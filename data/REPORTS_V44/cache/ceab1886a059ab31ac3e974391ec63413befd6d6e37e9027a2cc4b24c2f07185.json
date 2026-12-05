@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Soffman",
+        "pageid": 84688,
+        "size": 3722,
+        "wordcount": 518,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:15:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soffman/Image Gallery",
+        "pageid": 116085,
+        "size": 716,
+        "wordcount": 75,
+        "snippet": "",
+        "timestamp": "2025-11-22T23:33:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cyclops",
+        "pageid": 6412,
+        "size": 2467,
+        "wordcount": 358,
+        "snippet": "",
+        "timestamp": "2026-07-26T16:26:26Z"
+      }
+    ]
+  }
+}

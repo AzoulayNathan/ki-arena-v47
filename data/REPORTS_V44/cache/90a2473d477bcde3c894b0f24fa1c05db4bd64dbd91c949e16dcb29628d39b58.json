@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Krieg",
+        "pageid": 174873,
+        "size": 41717,
+        "wordcount": 6641,
+        "snippet": "",
+        "timestamp": "2026-06-18T10:45:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Krieg Pirates",
+        "pageid": 4831,
+        "size": 10724,
+        "wordcount": 1606,
+        "snippet": "",
+        "timestamp": "2026-04-29T19:08:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baratie Arc",
+        "pageid": 1537,
+        "size": 17135,
+        "wordcount": 2931,
+        "snippet": "",
+        "timestamp": "2026-10-24T09:36:42Z"
+      }
+    ]
+  }
+}

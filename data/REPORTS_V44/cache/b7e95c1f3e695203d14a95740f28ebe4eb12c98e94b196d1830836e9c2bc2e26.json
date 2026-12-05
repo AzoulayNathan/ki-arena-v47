@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Seastone",
+        "pageid": 2541,
+        "size": 17127,
+        "wordcount": 2671,
+        "snippet": "",
+        "timestamp": "2026-07-02T15:35:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "St. Briss",
+        "pageid": 2052,
+        "size": 6635,
+        "wordcount": 1075,
+        "snippet": "",
+        "timestamp": "2026-03-29T07:16:31Z"
+      }
+    ]
+  }
+}

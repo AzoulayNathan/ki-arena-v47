@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 141923,
+        "ns": 0,
+        "title": "Kairiken",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2094934,
+        "length": 2444,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kairiken",
+        "editurl": "https://onepiece.fandom.com/wiki/Kairiken?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kairiken",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kairiken Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kairiken Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kairiken Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

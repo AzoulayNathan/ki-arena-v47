@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Riakke",
+        "pageid": 426,
+        "size": 855,
+        "wordcount": 123,
+        "snippet": "",
+        "timestamp": "2020-07-13T11:10:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Liste des Hunters",
+        "pageid": 1498,
+        "size": 2713,
+        "wordcount": 310,
+        "snippet": "",
+        "timestamp": "2021-01-02T21:35:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gashita Bellam",
+        "pageid": 709,
+        "size": 4623,
+        "wordcount": 740,
+        "snippet": "",
+        "timestamp": "2025-03-14T13:01:42Z"
+      }
+    ]
+  }
+}

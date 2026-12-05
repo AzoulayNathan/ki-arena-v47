@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 5,
+      "suggestion": "chapel laem de speedwagon",
+      "suggestionsnippet": "<em>chapel laem</em> de speedwagon"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Robert E. O. Speedwagon/fr",
+        "pageid": 125416,
+        "size": 39480,
+        "wordcount": 5231,
+        "snippet": "énerve <span class=\"searchmatch\">Speedwagon</span>. En arrivant à Windknight, Zeppeli tente <span class=\"searchmatch\">de</span> toute façon <span class=\"searchmatch\">de</span> pousser un point <span class=\"searchmatch\">de</span> pression dans le diaphragme <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Speedwagon</span>, afin <span class=\"searchmatch\">de</span> lui donner",
+        "timestamp": "2026-11-20T01:33:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wamuu/fr",
+        "pageid": 137906,
+        "size": 51647,
+        "wordcount": 7452,
+        "snippet": "tourbillon <span class=\"searchmatch\">de</span> vapeur libérée <span class=\"searchmatch\">de</span> ses poumons, utilisant des tubes produits à partir <span class=\"searchmatch\">de</span> son propre corps afin <span class=\"searchmatch\">de</span> libérer l&#039;air à l&#039;intérieur <span class=\"searchmatch\">de</span> ses poumons",
+        "timestamp": "2026-11-20T01:30:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lucy Steel/fr",
+        "pageid": 128151,
+        "size": 39807,
+        "wordcount": 5768,
+        "snippet": "d&#039;étoiles. Lucy porte un <span class=\"searchmatch\">chapeau</span> cloche à plusieurs étages, <span class=\"searchmatch\">de</span> longs gants et un collier <span class=\"searchmatch\">de</span> perles. Elle est devenue myope et a besoin <span class=\"searchmatch\">de</span> lunettes pour observer",
+        "timestamp": "2026-11-20T01:19:29Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+function card(h,{finish='black',unit=null,compact=false,inspect=true,hidden=false,cls=''}

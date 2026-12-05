@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 68280,
+        "ns": 6,
+        "title": "Fichier:Big Mom Jolly Roger.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 333615,
+            "width": 884,
+            "height": 597,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Big_Mom_Jolly_Roger.png/revision/latest/scale-to-width-down/768?cb=20230614143455&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 519,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/73/Big_Mom_Jolly_Roger.png/revision/latest?cb=20230614143455&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Big_Mom_Jolly_Roger.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=68280",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-14T14:34:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Big Mom Jolly Roger",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 488658,
+        "ns": 6,
+        "title": "Fichier:Charlotte Mélisée Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 187495,
+            "width": 375,
+            "height": 633,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/38/Charlotte_M%C3%A9lis%C3%A9e_Manga_Infobox.png/revision/latest?cb=20200425193730&path-prefix=fr",
+            "thumbwidth": 375,
+            "thumbheight": 633,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/38/Charlotte_M%C3%A9lis%C3%A9e_Manga_Infobox.png/revision/latest?cb=20200425193730&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Charlotte_M%C3%A9lis%C3%A9e_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=488658",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-25T19:37:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte Mélisée Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 489050,
+        "ns": 6,
+        "title": "Fichier:Charlotte Mélisée Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 16845,
+            "width": 96,
+            "height": 96,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/39/Charlotte_M%C3%A9lis%C3%A9e_Portrait.png/revision/latest?cb=20200425220944&path-prefix=fr",
+            "thumbwidth": 96,
+            "thumbheight": 96,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/39/Charlotte_M%C3%A9lis%C3%A9e_Portrait.png/revision/latest?cb=20200425220944&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Charlotte_M%C3%A9lis%C3%A9e_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=489050",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-25T22:09:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte Mélisée Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 608881,
+        "ns": 6,
+        "title": "Fichier:Charlotte Mélisée Chapitre 854.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14130,
+            "width": 102,
+            "height": 102,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Charlotte_M%C3%A9lis%C3%A9e_Chapitre_854.png/revision/latest?cb=20230228213315&path-prefix=fr",
+            "thumbwidth": 102,
+            "thumbheight": 102,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Charlotte_M%C3%A9lis%C3%A9e_Chapitre_854.png/revision/latest?cb=20230228213315&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Charlotte_M%C3%A9lis%C3%A9e_Chapitre_854.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=608881",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-02-28T21:33:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte Mélisée Chapitre 854",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

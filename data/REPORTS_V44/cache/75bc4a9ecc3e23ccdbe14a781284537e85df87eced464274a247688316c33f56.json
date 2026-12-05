@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Trace (G.I card)",
+        "pageid": 19105,
+        "size": 3609,
+        "wordcount": 469,
+        "snippet": "",
+        "timestamp": "2026-07-27T10:32:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 130",
+        "pageid": 16216,
+        "size": 6118,
+        "wordcount": 984,
+        "snippet": "",
+        "timestamp": "2022-11-25T21:42:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Masadora",
+        "pageid": 5295,
+        "size": 6582,
+        "wordcount": 1016,
+        "snippet": "",
+        "timestamp": "2026-11-11T09:19:44Z"
+      }
+    ]
+  }
+}

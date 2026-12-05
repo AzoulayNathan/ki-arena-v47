@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Godo",
+        "pageid": 2794,
+        "size": 362,
+        "wordcount": 61,
+        "snippet": "",
+        "timestamp": "2025-11-09T15:50:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cotte de mailles en argent",
+        "pageid": 2699,
+        "size": 248,
+        "wordcount": 33,
+        "snippet": "",
+        "timestamp": "2025-11-12T14:59:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grunbeld",
+        "pageid": 2727,
+        "size": 571,
+        "wordcount": 89,
+        "snippet": "",
+        "timestamp": "2026-11-06T21:20:41Z"
+      }
+    ]
+  }
+}

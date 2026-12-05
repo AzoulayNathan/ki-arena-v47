@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 19120,
+        "ns": 0,
+        "title": "Kief",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1471296,
+        "length": 3944,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kief",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kief?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kief",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Franky Family Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Galley-La Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kief, Zambai et un autre charpentier.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kief Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kief Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kief Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kief Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

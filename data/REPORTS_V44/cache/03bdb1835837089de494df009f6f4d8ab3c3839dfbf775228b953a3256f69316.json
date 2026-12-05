@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Giin",
+        "pageid": 578212,
+        "size": 10499,
+        "wordcount": 1634,
+        "snippet": "",
+        "timestamp": "2026-10-06T18:20:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lorenzo Scattorin",
+        "pageid": 582270,
+        "size": 9898,
+        "wordcount": 1504,
+        "snippet": "",
+        "timestamp": "2024-10-14T00:15:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ginzō Matsuo",
+        "pageid": 178357,
+        "size": 454,
+        "wordcount": 60,
+        "snippet": "",
+        "timestamp": "2019-02-21T20:08:39Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Murisam",
+        "pageid": 592788,
+        "size": 5173,
+        "wordcount": 761,
+        "snippet": "",
+        "timestamp": "2025-08-14T03:01:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 10",
+        "pageid": 578133,
+        "size": 6345,
+        "wordcount": 961,
+        "snippet": "",
+        "timestamp": "2025-08-14T00:47:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Methiop",
+        "pageid": 592785,
+        "size": 5854,
+        "wordcount": 867,
+        "snippet": "",
+        "timestamp": "2026-03-28T03:54:03Z"
+      }
+    ]
+  }
+}

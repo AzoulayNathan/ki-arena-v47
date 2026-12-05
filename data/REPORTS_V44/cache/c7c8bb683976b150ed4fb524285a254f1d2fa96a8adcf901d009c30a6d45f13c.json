@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sara",
+        "pageid": 21556,
+        "size": 1707,
+        "wordcount": 222,
+        "snippet": "",
+        "timestamp": "2026-08-10T11:44:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sara's Hair",
+        "pageid": 84473,
+        "size": 2374,
+        "wordcount": 287,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:04:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sara/Image Gallery",
+        "pageid": 91132,
+        "size": 461,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2024-03-27T01:23:58Z"
+      }
+    ]
+  }
+}

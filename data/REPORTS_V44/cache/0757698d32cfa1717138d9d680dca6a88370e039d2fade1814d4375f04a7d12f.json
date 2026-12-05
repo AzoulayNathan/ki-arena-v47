@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Takao",
+        "pageid": 330430,
+        "size": 2250,
+        "wordcount": 305,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:23:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Taka",
+        "pageid": 348983,
+        "size": 2139,
+        "wordcount": 300,
+        "snippet": "",
+        "timestamp": "2025-10-05T16:22:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Atagoyama",
+        "pageid": 329714,
+        "size": 1476,
+        "wordcount": 185,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:12:52Z"
+      }
+    ]
+  }
+}

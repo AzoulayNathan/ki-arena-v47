@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bora",
+        "pageid": 2810,
+        "size": 10889,
+        "wordcount": 1723,
+        "snippet": "",
+        "timestamp": "2026-10-29T09:02:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Devastating Dodon-Pa!!!",
+        "pageid": 248191,
+        "size": 4172,
+        "wordcount": 628,
+        "snippet": "",
+        "timestamp": "2026-07-12T10:46:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Land of Korin",
+        "pageid": 5663,
+        "size": 8857,
+        "wordcount": 1424,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:22:43Z"
+      }
+    ]
+  }
+}

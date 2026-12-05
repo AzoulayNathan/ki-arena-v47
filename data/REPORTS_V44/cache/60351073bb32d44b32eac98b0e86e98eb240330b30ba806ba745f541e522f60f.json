@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Seastone",
+        "pageid": 2541,
+        "size": 17127,
+        "wordcount": 2671,
+        "snippet": "",
+        "timestamp": "2026-07-02T15:35:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeus",
+        "pageid": 291337,
+        "size": 45846,
+        "wordcount": 7441,
+        "snippet": "",
+        "timestamp": "2026-10-28T03:52:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Prometheus",
+        "pageid": 291338,
+        "size": 27504,
+        "wordcount": 4252,
+        "snippet": "",
+        "timestamp": "2026-12-02T21:52:37Z"
+      }
+    ]
+  }
+}

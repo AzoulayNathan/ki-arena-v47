@@ -1,0 +1,2 @@
+﻿id;universe;name;form;source_page;source_image;source_thumbnail;licence_confirmee;identite_verifiee;statut;erreur
+JOJO:jojo-arnold-fantome;JOJO;Arnold;Fantôme;;;;;;ECHEC_RECHERCHE;HTTPSConnectionPool(host='jojowiki.com', port=443): Max retries exceeded with url: /api.php?action=query&generator=search&gsrsearch=Arnold&gsrnamespace=0&gsrlimit=5&prop=pageimages

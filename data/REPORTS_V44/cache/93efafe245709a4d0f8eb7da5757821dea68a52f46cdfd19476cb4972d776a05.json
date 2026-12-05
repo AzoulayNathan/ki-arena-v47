@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 341255,
+        "ns": 6,
+        "title": "File:Nefertari D. Lili Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 160871,
+            "width": 282,
+            "height": 393,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/88/Nefertari_D._Lili_Manga_Infobox.png/revision/latest?cb=20240124003130",
+            "thumbwidth": 282,
+            "thumbheight": 393,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/88/Nefertari_D._Lili_Manga_Infobox.png/revision/latest?cb=20240124003130",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nefertari_D._Lili_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=341255",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-01-24T00:31:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nefertari D. Lili Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 346487,
+        "ns": 6,
+        "title": "File:Lili Painting.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 179405,
+            "width": 244,
+            "height": 399,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Lili_Painting.png/revision/latest?cb=20261126174359",
+            "thumbwidth": 244,
+            "thumbheight": 399,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Lili_Painting.png/revision/latest?cb=20261126174359",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Lili_Painting.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=346487",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-26T17:43:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lili Painting",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347995,
+        "ns": 6,
+        "title": "File:Nefertari D. Lili Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1040542,
+            "width": 913,
+            "height": 1070,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/a5/Nefertari_D._Lili_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240908021318",
+            "thumbwidth": 768,
+            "thumbheight": 900,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/a5/Nefertari_D._Lili_Anime_Infobox.png/revision/latest?cb=20240908021318",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nefertari_D._Lili_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347995",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-08T02:13:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nefertari D. Lili Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

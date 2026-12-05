@@ -1,0 +1,158 @@
+
+> ki-arena-arene-local@43.0.0 test
+> node --test tests/v40.test.mjs tests/v43.test.mjs
+
+TAP version 13
+# Subtest: Catalogue unique : six univers, catalogue assaini et aucune rareté historique dans les cartes actives
+ok 1 - Catalogue unique : six univers, catalogue assaini et aucune rareté historique dans les cartes actives
+  ---
+  duration_ms: 210.032413
+  type: 'test'
+  ...
+# Subtest: Une seed reproduit le draft, la carte et les ennemis; le mode réel crée une nouvelle seed
+ok 2 - Une seed reproduit le draft, la carte et les ennemis; le mode réel crée une nouvelle seed
+  ---
+  duration_ms: 43.513129
+  type: 'test'
+  ...
+# Subtest: Draft : sept choix, cinq identités, deux armes, double choix rejeté
+ok 3 - Draft : sept choix, cinq identités, deux armes, double choix rejeté
+  ---
+  duration_ms: 0.57064
+  type: 'test'
+  ...
+# Subtest: Connectivité de carte : aucun saut d’étape ni de route fermée
+ok 4 - Connectivité de carte : aucun saut d’étape ni de route fermée
+  ---
+  duration_ms: 0.801348
+  type: 'test'
+  ...
+# Subtest: Combat et bilan fonctionnent pour chacun des six mondes et leur mélange
+ok 5 - Combat et bilan fonctionnent pour chacun des six mondes et leur mélange
+  ---
+  duration_ms: 26.877834
+  type: 'test'
+  ...
+# Subtest: Récompenses : tokens consommés une seule fois et fin de cycle correctement appliquée
+ok 6 - Récompenses : tokens consommés une seule fois et fin de cycle correctement appliquée
+  ---
+  duration_ms: 1.106337
+  type: 'test'
+  ...
+# Subtest: Équipement : compatibilité univers, transfert exclusif et consommable consommé une fois
+ok 7 - Équipement : compatibilité univers, transfert exclusif et consommable consommé une fois
+  ---
+  duration_ms: 0.466163
+  type: 'test'
+  ...
+# Subtest: Leveling : 2/5/9/14 victoires, cap cinq et gains sans double bonus
+ok 8 - Leveling : 2/5/9/14 victoires, cap cinq et gains sans double bonus
+  ---
+  duration_ms: 0.211108
+  type: 'test'
+  ...
+# Subtest: Import : validation du roster et migration V39 préservent les statistiques
+ok 9 - Import : validation du roster et migration V39 préservent les statistiques
+  ---
+  duration_ms: 1.462624
+  type: 'test'
+  ...
+# Subtest: Paires terminables et doublons de clics rejetés
+ok 10 - Paires terminables et doublons de clics rejetés
+  ---
+  duration_ms: 0.861939
+  type: 'test'
+  ...
+# Subtest: Intrus et Relais : les six mondes vont jusqu’au résultat
+ok 11 - Intrus et Relais : les six mondes vont jusqu’au résultat
+  ---
+  duration_ms: 10.151992
+  type: 'test'
+  ...
+# Subtest: Draft Budget toujours solvable avec cinq cartes sans budget négatif
+ok 12 - Draft Budget toujours solvable avec cinq cartes sans budget négatif
+  ---
+  duration_ms: 214.256361
+  type: 'test'
+  ...
+# Subtest: Blind Rank : cinq emplacements uniques et résultat; Power Duel : double réponse refusée
+ok 13 - Blind Rank : cinq emplacements uniques et résultat; Power Duel : double réponse refusée
+  ---
+  duration_ms: 0.697592
+  type: 'test'
+  ...
+# Subtest: Enchères 2/3/4 joueurs : budgets positifs, cinq cartes, tous les matchs résolus
+ok 14 - Enchères 2/3/4 joueurs : budgets positifs, cinq cartes, tous les matchs résolus
+  ---
+  duration_ms: 11.832797
+  type: 'test'
+  ...
+# Subtest: Coupe, Garder ou tenter et Préférences : tours complets pour quatre joueurs
+ok 15 - Coupe, Garder ou tenter et Préférences : tours complets pour quatre joueurs
+  ---
+  duration_ms: 63.596974
+  type: 'test'
+  ...
+# Subtest: Régressions V39 : trois jeux mémoire et bilan de défaite Berserk
+ok 16 - Régressions V39 : trois jeux mémoire et bilan de défaite Berserk
+  ---
+  duration_ms: 29.921923
+  type: 'test'
+  ...
+# Subtest: Packs : cinq cartes valides dans six univers, ouvertures atomiques et probabilités exactes
+ok 17 - Packs : cinq cartes valides dans six univers, ouvertures atomiques et probabilités exactes
+  ---
+  duration_ms: 329.636208
+  type: 'test'
+  ...
+# Subtest: Progression : équipements de départ plafonnés à Rare et stock plus riche au chapitre suivant
+ok 18 - Progression : équipements de départ plafonnés à Rare et stock plus riche au chapitre suivant
+  ---
+  duration_ms: 4.089885
+  type: 'test'
+  ...
+# Subtest: Une transformation conserve niveau, victoires et finition spéciale sans changer de personnage
+ok 19 - Une transformation conserve niveau, victoires et finition spéciale sans changer de personnage
+  ---
+  duration_ms: 0.513314
+  type: 'test'
+  ...
+# Subtest: Les communes V40 ont une vraie diversité de rôles éditoriaux et d’effets mineurs
+ok 20 - Les communes V40 ont une vraie diversité de rôles éditoriaux et d’effets mineurs
+  ---
+  duration_ms: 0.464881
+  type: 'test'
+  ...
+# Subtest: La difficulté solo progresse réellement entre début, élite et boss de chapitre avancé
+ok 21 - La difficulté solo progresse réellement entre début, élite et boss de chapitre avancé
+  ---
+  duration_ms: 39.607753
+  type: 'test'
+  ...
+# Subtest: V43: every equipment and relic resolves to a dedicated valid local WebP
+ok 22 - V43: every equipment and relic resolves to a dedicated valid local WebP
+  ---
+  duration_ms: 273.081711
+  type: 'test'
+  ...
+# Subtest: V43: six world images and all 78 mode images exist
+ok 23 - V43: six world images and all 78 mode images exist
+  ---
+  duration_ms: 0.516018
+  type: 'test'
+  ...
+# Subtest: V43: metadata distinguishes provisional illustrations from reviewed sources
+ok 24 - V43: metadata distinguishes provisional illustrations from reviewed sources
+  ---
+  duration_ms: 0.943662
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1797.989046

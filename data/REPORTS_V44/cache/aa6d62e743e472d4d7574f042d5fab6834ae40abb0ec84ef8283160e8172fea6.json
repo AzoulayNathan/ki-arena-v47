@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Duplicate Vegeta",
+        "pageid": 552953,
+        "size": 16624,
+        "wordcount": 2562,
+        "snippet": "",
+        "timestamp": "2026-11-09T13:36:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Copy-Vegeta Saga",
+        "pageid": 551415,
+        "size": 36334,
+        "wordcount": 6105,
+        "snippet": "",
+        "timestamp": "2026-11-02T04:11:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Goku vs. the Duplicate Vegeta! Which One Is Going to Win?!",
+        "pageid": 551414,
+        "size": 7912,
+        "wordcount": 1199,
+        "snippet": "",
+        "timestamp": "2026-10-01T00:13:48Z"
+      }
+    ]
+  }
+}

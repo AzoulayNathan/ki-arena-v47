@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Technique de Substitution",
+        "pageid": 20814,
+        "size": 4497,
+        "wordcount": 688,
+        "snippet": "",
+        "timestamp": "2021-11-30T16:43:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Poudre Incendiaire Bleue",
+        "pageid": 34614,
+        "size": 2253,
+        "wordcount": 362,
+        "snippet": "",
+        "timestamp": "2022-01-19T20:32:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Poudre d'Écaille",
+        "pageid": 38771,
+        "size": 2118,
+        "wordcount": 318,
+        "snippet": "",
+        "timestamp": "2024-04-18T14:07:05Z"
+      }
+    ]
+  }
+}

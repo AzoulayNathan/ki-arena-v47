@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "SBS Volume 13",
+        "pageid": 9309,
+        "size": 5504,
+        "wordcount": 946,
+        "snippet": "",
+        "timestamp": "2023-01-26T21:48:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eddy",
+        "pageid": 4177,
+        "size": 2889,
+        "wordcount": 409,
+        "snippet": "",
+        "timestamp": "2026-08-30T05:17:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zushi Zushi no Mi",
+        "pageid": 314090,
+        "size": 9304,
+        "wordcount": 1414,
+        "snippet": "",
+        "timestamp": "2026-07-14T17:46:56Z"
+      }
+    ]
+  }
+}

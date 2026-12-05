@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Android 18",
+        "pageid": 1680,
+        "size": 21009,
+        "wordcount": 3321,
+        "snippet": "",
+        "timestamp": "2026-11-19T15:13:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sadistic 18",
+        "pageid": 29041,
+        "size": 5692,
+        "wordcount": 845,
+        "snippet": "",
+        "timestamp": "2026-08-26T01:53:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "17, 18...16?",
+        "pageid": 329763,
+        "size": 5649,
+        "wordcount": 812,
+        "snippet": "",
+        "timestamp": "2025-08-13T03:48:22Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Enfant de Makino",
+        "pageid": 614976,
+        "size": 3884,
+        "wordcount": 582,
+        "snippet": "",
+        "timestamp": "2026-10-10T17:16:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Makino",
+        "pageid": 1889,
+        "size": 7685,
+        "wordcount": 1188,
+        "snippet": "",
+        "timestamp": "2026-11-05T09:20:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 878",
+        "pageid": 514832,
+        "size": 3313,
+        "wordcount": 450,
+        "snippet": "",
+        "timestamp": "2026-06-26T00:40:49Z"
+      }
+    ]
+  }
+}

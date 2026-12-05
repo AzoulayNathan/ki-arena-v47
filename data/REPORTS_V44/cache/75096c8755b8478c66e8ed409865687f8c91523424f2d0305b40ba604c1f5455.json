@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chapitre 1176",
+        "pageid": 620062,
+        "size": 6499,
+        "wordcount": 1025,
+        "snippet": "",
+        "timestamp": "2026-11-02T11:45:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 581",
+        "pageid": 1857,
+        "size": 6157,
+        "wordcount": 895,
+        "snippet": "",
+        "timestamp": "2026-04-14T06:12:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 176",
+        "pageid": 608,
+        "size": 4669,
+        "wordcount": 706,
+        "snippet": "",
+        "timestamp": "2026-02-07T07:52:23Z"
+      }
+    ]
+  }
+}

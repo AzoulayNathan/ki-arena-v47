@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Monna",
+        "pageid": 594194,
+        "size": 10745,
+        "wordcount": 1684,
+        "snippet": "",
+        "timestamp": "2026-03-28T19:01:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giant Ball",
+        "pageid": 599861,
+        "size": 2061,
+        "wordcount": 310,
+        "snippet": "",
+        "timestamp": "2026-03-28T02:39:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "A Saiyan Oath! Vegeta's Resolve!",
+        "pageid": 597776,
+        "size": 12941,
+        "wordcount": 1993,
+        "snippet": "",
+        "timestamp": "2026-10-15T10:22:51Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.wrangler/
+dist/
+.playwright/
+test-results/
+playwright-report/
+tools/_tmp*
+*.pyc
+__pycache__/
+.idea/
+.vscode/

@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347457,
+        "ns": 0,
+        "title": "Hippie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126548,
+        "length": 2167,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hippie",
+        "editurl": "https://onepiece.fandom.com/wiki/Hippie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hippie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hippie Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hippie Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

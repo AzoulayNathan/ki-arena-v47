@@ -1,0 +1,926 @@
+[
+  {
+    "id": "crate-db",
+    "name": "Pack db",
+    "query": "Dragon Ball booster pack card game",
+    "dest": "assets/worlds/db/pack-closed.webp",
+    "kind": "crate"
+  },
+  {
+    "id": "crate-open-db",
+    "name": "Pack open db",
+    "query": "Dragon Ball booster pack card game open",
+    "dest": "assets/worlds/db/pack-open.webp",
+    "kind": "crate-open"
+  },
+  {
+    "id": "crate-hxh",
+    "name": "Pack hxh",
+    "query": "Hunter x Hunter card booster pack",
+    "dest": "assets/worlds/hxh/pack-closed.webp",
+    "kind": "crate"
+  },
+  {
+    "id": "crate-open-hxh",
+    "name": "Pack open hxh",
+    "query": "Hunter x Hunter card booster pack open",
+    "dest": "assets/worlds/hxh/pack-open.webp",
+    "kind": "crate-open"
+  },
+  {
+    "id": "crate-naruto",
+    "name": "Pack naruto",
+    "query": "Naruto card booster pack",
+    "dest": "assets/worlds/naruto/pack-closed.webp",
+    "kind": "crate"
+  },
+  {
+    "id": "crate-open-naruto",
+    "name": "Pack open naruto",
+    "query": "Naruto card booster pack open",
+    "dest": "assets/worlds/naruto/pack-open.webp",
+    "kind": "crate-open"
+  },
+  {
+    "id": "crate-onepiece",
+    "name": "Pack onepiece",
+    "query": "One Piece card booster pack",
+    "dest": "assets/worlds/onepiece/pack-closed.webp",
+    "kind": "crate"
+  },
+  {
+    "id": "crate-open-onepiece",
+    "name": "Pack open onepiece",
+    "query": "One Piece card booster pack open",
+    "dest": "assets/worlds/onepiece/pack-open.webp",
+    "kind": "crate-open"
+  },
+  {
+    "id": "crate-jojo",
+    "name": "Pack jojo",
+    "query": "JoJo Bizarre Adventure card booster pack",
+    "dest": "assets/worlds/jojo/pack-closed.webp",
+    "kind": "crate"
+  },
+  {
+    "id": "crate-open-jojo",
+    "name": "Pack open jojo",
+    "query": "JoJo Bizarre Adventure card booster pack open",
+    "dest": "assets/worlds/jojo/pack-open.webp",
+    "kind": "crate-open"
+  },
+  {
+    "id": "crate-berserk",
+    "name": "Pack berserk",
+    "query": "Berserk manga card booster pack",
+    "dest": "assets/worlds/berserk/pack-closed.webp",
+    "kind": "crate"
+  },
+  {
+    "id": "crate-open-berserk",
+    "name": "Pack open berserk",
+    "query": "Berserk manga card booster pack open",
+    "dest": "assets/worlds/berserk/pack-open.webp",
+    "kind": "crate-open"
+  },
+  {
+    "id": "DB:db-arme-epee-z",
+    "name": "DB:db-arme-epee-z",
+    "query": "DB:db-arme-epee-z anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-z.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-basho-sen-item",
+    "name": "DB:db-arme-basho-sen-item",
+    "query": "DB:db-arme-basho-sen-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-basho-sen-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-epee-de-shu",
+    "name": "DB:db-arme-epee-de-shu",
+    "query": "DB:db-arme-epee-de-shu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-de-shu.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-baton-de-kami-item",
+    "name": "DB:db-arme-baton-de-kami-item",
+    "query": "DB:db-arme-baton-de-kami-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-baton-de-kami-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-baton-magique-item",
+    "name": "DB:db-outil-baton-magique-item",
+    "query": "DB:db-outil-baton-magique-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-baton-magique-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-baton-de-karin-item",
+    "name": "DB:db-arme-baton-de-karin-item",
+    "query": "DB:db-arme-baton-de-karin-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-baton-de-karin-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-canon-de-pilaf-item",
+    "name": "DB:db-arme-canon-de-pilaf-item",
+    "query": "DB:db-arme-canon-de-pilaf-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-canon-de-pilaf-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-epee-de-trunks-item",
+    "name": "DB:db-arme-epee-de-trunks-item",
+    "query": "DB:db-arme-epee-de-trunks-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-de-trunks-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-fusil-de-lunch",
+    "name": "DB:db-arme-fusil-de-lunch",
+    "query": "DB:db-arme-fusil-de-lunch anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-de-lunch.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-arbalete-de-mai-item",
+    "name": "DB:db-arme-arbalete-de-mai-item",
+    "query": "DB:db-arme-arbalete-de-mai-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-arbalete-de-mai-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-epee-des-demons-item",
+    "name": "DB:db-arme-epee-des-demons-item",
+    "query": "DB:db-arme-epee-des-demons-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-des-demons-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-pistolet-de-mai",
+    "name": "DB:db-arme-pistolet-de-mai",
+    "query": "DB:db-arme-pistolet-de-mai anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-pistolet-de-mai.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-katana-de-yajirobe",
+    "name": "DB:db-arme-katana-de-yajirobe",
+    "query": "DB:db-arme-katana-de-yajirobe anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-katana-de-yajirobe.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-epee-de-tao-pai-pai",
+    "name": "DB:db-arme-epee-de-tao-pai-pai",
+    "query": "DB:db-arme-epee-de-tao-pai-pai anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-de-tao-pai-pai.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-canon-du-ruban-rouge-item",
+    "name": "DB:db-arme-canon-du-ruban-rouge-item",
+    "query": "DB:db-arme-canon-du-ruban-rouge-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-canon-du-ruban-rouge-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-fusil-de-mai-du-futur",
+    "name": "DB:db-arme-fusil-de-mai-du-futur",
+    "query": "DB:db-arme-fusil-de-mai-du-futur anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-de-mai-du-futur.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-casque-lame-de-chi-chi",
+    "name": "DB:db-arme-casque-lame-de-chi-chi",
+    "query": "DB:db-arme-casque-lame-de-chi-chi anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-casque-lame-de-chi-chi.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-marteau-de-goku-enfant-item",
+    "name": "DB:db-arme-marteau-de-goku-enfant-item",
+    "query": "DB:db-arme-marteau-de-goku-enfant-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-marteau-de-goku-enfant-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-lames-du-ninja-murasaki",
+    "name": "DB:db-arme-lames-du-ninja-murasaki",
+    "query": "DB:db-arme-lames-du-ninja-murasaki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-lames-du-ninja-murasaki.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-lance-ki-du-ruban-rouge",
+    "name": "DB:db-arme-lance-ki-du-ruban-rouge",
+    "query": "DB:db-arme-lance-ki-du-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-lance-ki-du-ruban-rouge.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-pistolet-laser-de-garde",
+    "name": "DB:db-arme-pistolet-laser-de-garde",
+    "query": "DB:db-arme-pistolet-laser-de-garde anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-pistolet-laser-de-garde.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-sabre-du-ninja-murasaki",
+    "name": "DB:db-arme-sabre-du-ninja-murasaki",
+    "query": "DB:db-arme-sabre-du-ninja-murasaki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-sabre-du-ninja-murasaki.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-arme-energetique-de-jaco-item",
+    "name": "DB:db-arme-arme-energetique-de-jaco-item",
+    "query": "DB:db-arme-arme-energetique-de-jaco-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-arme-energetique-de-jaco-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-canon-de-la-capsule-corp",
+    "name": "DB:db-arme-canon-de-la-capsule-corp",
+    "query": "DB:db-arme-canon-de-la-capsule-corp anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-canon-de-la-capsule-corp.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-fusil-d-assaut-ruban-rouge",
+    "name": "DB:db-arme-fusil-d-assaut-ruban-rouge",
+    "query": "DB:db-arme-fusil-d-assaut-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-d-assaut-ruban-rouge.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-hache-du-roi-demon-taureau",
+    "name": "DB:db-arme-hache-du-roi-demon-taureau",
+    "query": "DB:db-arme-hache-du-roi-demon-taureau anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-hache-du-roi-demon-taureau.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-fusil-de-l-armee-de-freezer",
+    "name": "DB:db-arme-fusil-de-l-armee-de-freezer",
+    "query": "DB:db-arme-fusil-de-l-armee-de-freezer anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-de-l-armee-de-freezer.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-lance-roquettes-ruban-rouge",
+    "name": "DB:db-arme-lance-roquettes-ruban-rouge",
+    "query": "DB:db-arme-lance-roquettes-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-lance-roquettes-ruban-rouge.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-epee-d-entrainement-de-gohan",
+    "name": "DB:db-arme-epee-d-entrainement-de-gohan",
+    "query": "DB:db-arme-epee-d-entrainement-de-gohan anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-d-entrainement-de-gohan.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-etoiles-de-ninja-de-murasaki",
+    "name": "DB:db-arme-etoiles-de-ninja-de-murasaki",
+    "query": "DB:db-arme-etoiles-de-ninja-de-murasaki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-etoiles-de-ninja-de-murasaki.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-arbalete-de-la-planete-vegeta",
+    "name": "DB:db-arme-arbalete-de-la-planete-vegeta",
+    "query": "DB:db-arme-arbalete-de-la-planete-vegeta anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-arbalete-de-la-planete-vegeta.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-arme-blaster-de-la-patrouille-galactique",
+    "name": "DB:db-arme-blaster-de-la-patrouille-galactique",
+    "query": "DB:db-arme-blaster-de-la-patrouille-galactique anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-blaster-de-la-patrouille-galactique.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-lame-du-relais",
+    "name": "DB:db-editorial-arme-lame-du-relais",
+    "query": "DB:db-editorial-arme-lame-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-lame-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-baton-du-relais",
+    "name": "DB:db-editorial-arme-baton-du-relais",
+    "query": "DB:db-editorial-arme-baton-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-baton-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-arc-du-relais",
+    "name": "DB:db-editorial-arme-arc-du-relais",
+    "query": "DB:db-editorial-arme-arc-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-arc-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-marteau-du-relais",
+    "name": "DB:db-editorial-arme-marteau-du-relais",
+    "query": "DB:db-editorial-arme-marteau-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-marteau-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-lance-du-relais",
+    "name": "DB:db-editorial-arme-lance-du-relais",
+    "query": "DB:db-editorial-arme-lance-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-lance-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-dague-du-relais",
+    "name": "DB:db-editorial-arme-dague-du-relais",
+    "query": "DB:db-editorial-arme-dague-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-dague-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-arme-arbalete-du-relais",
+    "name": "DB:db-editorial-arme-arbalete-du-relais",
+    "query": "DB:db-editorial-arme-arbalete-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-arbalete-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-uniforme-ginyu",
+    "name": "DB:db-armure-uniforme-ginyu",
+    "query": "DB:db-armure-uniforme-ginyu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-uniforme-ginyu.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-nappa-item",
+    "name": "DB:db-armure-armure-de-nappa-item",
+    "query": "DB:db-armure-armure-de-nappa-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-nappa-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-cape-de-piccolo",
+    "name": "DB:db-armure-cape-de-piccolo",
+    "query": "DB:db-armure-cape-de-piccolo anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-cape-de-piccolo.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-kimono-de-videl",
+    "name": "DB:db-armure-kimono-de-videl",
+    "query": "DB:db-armure-kimono-de-videl anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-kimono-de-videl.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-veste-de-trunks",
+    "name": "DB:db-armure-veste-de-trunks",
+    "query": "DB:db-armure-veste-de-trunks anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-veste-de-trunks.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-raditz-item",
+    "name": "DB:db-armure-armure-de-raditz-item",
+    "query": "DB:db-armure-armure-de-raditz-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-raditz-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-gi-leste-de-goku",
+    "name": "DB:db-armure-gi-leste-de-goku",
+    "query": "DB:db-armure-gi-leste-de-goku anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-gi-leste-de-goku.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-gilet-du-tournoi",
+    "name": "DB:db-armure-gilet-du-tournoi",
+    "query": "DB:db-armure-gilet-du-tournoi anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-gilet-du-tournoi.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-vetement-de-whis",
+    "name": "DB:db-armure-vetement-de-whis",
+    "query": "DB:db-armure-vetement-de-whis anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-vetement-de-whis.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-bardock",
+    "name": "DB:db-armure-armure-de-bardock",
+    "query": "DB:db-armure-armure-de-bardock anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-bardock.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-paragus",
+    "name": "DB:db-armure-armure-de-paragus",
+    "query": "DB:db-armure-armure-de-paragus anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-paragus.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-combinaison-de-c-17",
+    "name": "DB:db-armure-combinaison-de-c-17",
+    "query": "DB:db-armure-combinaison-de-c-17 anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-combinaison-de-c-17.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-d-elite-ginyu",
+    "name": "DB:db-armure-armure-d-elite-ginyu",
+    "query": "DB:db-armure-armure-d-elite-ginyu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-d-elite-ginyu.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-du-roi-vegeta",
+    "name": "DB:db-armure-armure-du-roi-vegeta",
+    "query": "DB:db-armure-armure-du-roi-vegeta anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-du-roi-vegeta.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-du-ruban-rouge-item",
+    "name": "DB:db-armure-armure-du-ruban-rouge-item",
+    "query": "DB:db-armure-armure-du-ruban-rouge-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-du-ruban-rouge-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-robe-du-gardien-namek",
+    "name": "DB:db-armure-robe-du-gardien-namek",
+    "query": "DB:db-armure-robe-du-gardien-namek anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-robe-du-gardien-namek.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-tenue-saiyan-de-gohan",
+    "name": "DB:db-armure-tenue-saiyan-de-gohan",
+    "query": "DB:db-armure-tenue-saiyan-de-gohan anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-tenue-saiyan-de-gohan.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-cape-du-grand-kaioshin",
+    "name": "DB:db-armure-cape-du-grand-kaioshin",
+    "query": "DB:db-armure-cape-du-grand-kaioshin anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-cape-du-grand-kaioshin.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-combat-saiyan",
+    "name": "DB:db-armure-armure-de-combat-saiyan",
+    "query": "DB:db-armure-armure-de-combat-saiyan anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-combat-saiyan.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-freezer-force",
+    "name": "DB:db-armure-armure-de-freezer-force",
+    "query": "DB:db-armure-armure-de-freezer-force anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-freezer-force.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-delite-de-vegeta-item",
+    "name": "DB:db-armure-armure-delite-de-vegeta-item",
+    "query": "DB:db-armure-armure-delite-de-vegeta-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-delite-de-vegeta-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-garde-du-palais-de-zen-o",
+    "name": "DB:db-armure-garde-du-palais-de-zen-o",
+    "query": "DB:db-armure-garde-du-palais-de-zen-o anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-garde-du-palais-de-zen-o.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-tenue-de-combat-de-gohan-item",
+    "name": "DB:db-armure-tenue-de-combat-de-gohan-item",
+    "query": "DB:db-armure-tenue-de-combat-de-gohan-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-tenue-de-combat-de-gohan-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-tenue-de-combat-de-trunks-item",
+    "name": "DB:db-armure-tenue-de-combat-de-trunks-item",
+    "query": "DB:db-armure-tenue-de-combat-de-trunks-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-tenue-de-combat-de-trunks-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-vegeta-saiyans",
+    "name": "DB:db-armure-armure-de-vegeta-saiyans",
+    "query": "DB:db-armure-armure-de-vegeta-saiyans anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-vegeta-saiyans.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-tenue-de-combat-de-freezer-item",
+    "name": "DB:db-armure-tenue-de-combat-de-freezer-item",
+    "query": "DB:db-armure-tenue-de-combat-de-freezer-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-tenue-de-combat-de-freezer-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-tenue-de-patrouille-galactique",
+    "name": "DB:db-armure-tenue-de-patrouille-galactique",
+    "query": "DB:db-armure-tenue-de-patrouille-galactique anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-tenue-de-patrouille-galactique.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-capsule-de-gohan-namek",
+    "name": "DB:db-armure-armure-capsule-de-gohan-namek",
+    "query": "DB:db-armure-armure-capsule-de-gohan-namek anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-capsule-de-gohan-namek.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-armure-de-l-armee-du-ruban-rouge",
+    "name": "DB:db-armure-armure-de-l-armee-du-ruban-rouge",
+    "query": "DB:db-armure-armure-de-l-armee-du-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-armure-de-l-armee-du-ruban-rouge.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-gilet-de-la-patrouille-galactique",
+    "name": "DB:db-armure-gilet-de-la-patrouille-galactique",
+    "query": "DB:db-armure-gilet-de-la-patrouille-galactique anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-gilet-de-la-patrouille-galactique.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-armure-carapace-d-entrainement-de-kame-sennin",
+    "name": "DB:db-armure-carapace-d-entrainement-de-kame-sennin",
+    "query": "DB:db-armure-carapace-d-entrainement-de-kame-sennin anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-carapace-d-entrainement-de-kame-sennin.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-plastron-du-relais",
+    "name": "DB:db-editorial-armure-plastron-du-relais",
+    "query": "DB:db-editorial-armure-plastron-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-plastron-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-gants-du-relais",
+    "name": "DB:db-editorial-armure-gants-du-relais",
+    "query": "DB:db-editorial-armure-gants-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-gants-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-manteau-du-relais",
+    "name": "DB:db-editorial-armure-manteau-du-relais",
+    "query": "DB:db-editorial-armure-manteau-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-manteau-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-brassards-du-relais",
+    "name": "DB:db-editorial-armure-brassards-du-relais",
+    "query": "DB:db-editorial-armure-brassards-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-brassards-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-garde-du-relais",
+    "name": "DB:db-editorial-armure-garde-du-relais",
+    "query": "DB:db-editorial-armure-garde-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-garde-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-veste-du-relais",
+    "name": "DB:db-editorial-armure-veste-du-relais",
+    "query": "DB:db-editorial-armure-veste-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-veste-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-cuirasse-du-relais",
+    "name": "DB:db-editorial-armure-cuirasse-du-relais",
+    "query": "DB:db-editorial-armure-cuirasse-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-cuirasse-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-armure-epaulieres-du-relais",
+    "name": "DB:db-editorial-armure-epaulieres-du-relais",
+    "query": "DB:db-editorial-armure-epaulieres-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-epaulieres-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-anneau-du-temps",
+    "name": "DB:db-outil-anneau-du-temps",
+    "query": "DB:db-outil-anneau-du-temps anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-anneau-du-temps.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-balise-de-namek",
+    "name": "DB:db-outil-balise-de-namek",
+    "query": "DB:db-outil-balise-de-namek anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-balise-de-namek.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-capsule-de-moto",
+    "name": "DB:db-outil-capsule-de-moto",
+    "query": "DB:db-outil-capsule-de-moto anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-capsule-de-moto.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-capsule-hoi-poi",
+    "name": "DB:db-outil-capsule-hoi-poi",
+    "query": "DB:db-outil-capsule-hoi-poi anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-capsule-hoi-poi.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-sceau-du-mafuba",
+    "name": "DB:db-outil-sceau-du-mafuba",
+    "query": "DB:db-outil-sceau-du-mafuba anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-sceau-du-mafuba.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-scouter-d-elite",
+    "name": "DB:db-outil-scouter-d-elite",
+    "query": "DB:db-outil-scouter-d-elite anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-scouter-d-elite.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-balise-de-riposte",
+    "name": "DB:db-outil-balise-de-riposte",
+    "query": "DB:db-outil-balise-de-riposte anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-balise-de-riposte.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-boussole-des-kaio",
+    "name": "DB:db-outil-boussole-des-kaio",
+    "query": "DB:db-outil-boussole-des-kaio anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-boussole-des-kaio.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-bracelet-de-bulma",
+    "name": "DB:db-outil-bracelet-de-bulma",
+    "query": "DB:db-outil-bracelet-de-bulma anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-bracelet-de-bulma.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-module-de-gravite",
+    "name": "DB:db-outil-module-de-gravite",
+    "query": "DB:db-outil-module-de-gravite anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-module-de-gravite.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-scouter-de-raditz",
+    "name": "DB:db-outil-scouter-de-raditz",
+    "query": "DB:db-outil-scouter-de-raditz anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-scouter-de-raditz.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-machine-de-gravite-item",
+    "name": "DB:db-outil-machine-de-gravite-item",
+    "query": "DB:db-outil-machine-de-gravite-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-machine-de-gravite-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-satellite-de-pilaf",
+    "name": "DB:db-outil-satellite-de-pilaf",
+    "query": "DB:db-outil-satellite-de-pilaf anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-satellite-de-pilaf.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-amplificateur-de-ki",
+    "name": "DB:db-outil-amplificateur-de-ki",
+    "query": "DB:db-outil-amplificateur-de-ki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-amplificateur-de-ki.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-bulma-s-dragon-radar-item",
+    "name": "DB:db-outil-bulma-s-dragon-radar-item",
+    "query": "DB:db-outil-bulma-s-dragon-radar-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-bulma-s-dragon-radar-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-capsule-d-observation",
+    "name": "DB:db-outil-capsule-d-observation",
+    "query": "DB:db-outil-capsule-d-observation anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-capsule-d-observation.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-detecteur-de-puissance-item",
+    "name": "DB:db-outil-detecteur-de-puissance-item",
+    "query": "DB:db-outil-detecteur-de-puissance-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-detecteur-de-puissance-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-cellule-de-regeneration",
+    "name": "DB:db-outil-cellule-de-regeneration",
+    "query": "DB:db-outil-cellule-de-regeneration anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-cellule-de-regeneration.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-navette-de-capsule-corp-item",
+    "name": "DB:db-outil-navette-de-capsule-corp-item",
+    "query": "DB:db-outil-navette-de-capsule-corp-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-navette-de-capsule-corp-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-projecteur-capsule-corp",
+    "name": "DB:db-outil-projecteur-capsule-corp",
+    "query": "DB:db-outil-projecteur-capsule-corp anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-projecteur-capsule-corp.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-turban-leste-de-piccolo",
+    "name": "DB:db-outil-turban-leste-de-piccolo",
+    "query": "DB:db-outil-turban-leste-de-piccolo anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-turban-leste-de-piccolo.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-telecommande-des-cyborgs",
+    "name": "DB:db-outil-telecommande-des-cyborgs",
+    "query": "DB:db-outil-telecommande-des-cyborgs anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-telecommande-des-cyborgs.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-dispositif-de-transmission",
+    "name": "DB:db-outil-dispositif-de-transmission",
+    "query": "DB:db-outil-dispositif-de-transmission anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-dispositif-de-transmission.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-machine-a-remonter-le-temps-item",
+    "name": "DB:db-outil-machine-a-remonter-le-temps-item",
+    "query": "DB:db-outil-machine-a-remonter-le-temps-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-machine-a-remonter-le-temps-item.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-horloge-de-la-salle-du-temps",
+    "name": "DB:db-outil-horloge-de-la-salle-du-temps",
+    "query": "DB:db-outil-horloge-de-la-salle-du-temps anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-horloge-de-la-salle-du-temps.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-outil-scanner-de-la-patrouille-galactique",
+    "name": "DB:db-outil-scanner-de-la-patrouille-galactique",
+    "query": "DB:db-outil-scanner-de-la-patrouille-galactique anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-scanner-de-la-patrouille-galactique.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-boussole-du-relais",
+    "name": "DB:db-editorial-outil-boussole-du-relais",
+    "query": "DB:db-editorial-outil-boussole-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-boussole-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-lentille-du-relais",
+    "name": "DB:db-editorial-outil-lentille-du-relais",
+    "query": "DB:db-editorial-outil-lentille-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-lentille-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-sifflet-du-relais",
+    "name": "DB:db-editorial-outil-sifflet-du-relais",
+    "query": "DB:db-editorial-outil-sifflet-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-sifflet-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-balise-du-relais",
+    "name": "DB:db-editorial-outil-balise-du-relais",
+    "query": "DB:db-editorial-outil-balise-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-balise-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-parchemin-du-relais",
+    "name": "DB:db-editorial-outil-parchemin-du-relais",
+    "query": "DB:db-editorial-outil-parchemin-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-parchemin-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-corde-du-relais",
+    "name": "DB:db-editorial-outil-corde-du-relais",
+    "query": "DB:db-editorial-outil-corde-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-corde-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-grapin-du-relais",
+    "name": "DB:db-editorial-outil-grapin-du-relais",
+    "query": "DB:db-editorial-outil-grapin-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-grapin-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-insigne-du-relais",
+    "name": "DB:db-editorial-outil-insigne-du-relais",
+    "query": "DB:db-editorial-outil-insigne-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-insigne-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-trousse-du-relais",
+    "name": "DB:db-editorial-outil-trousse-du-relais",
+    "query": "DB:db-editorial-outil-trousse-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-trousse-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-sceau-du-relais",
+    "name": "DB:db-editorial-outil-sceau-du-relais",
+    "query": "DB:db-editorial-outil-sceau-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-sceau-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-chronometre-du-relais",
+    "name": "DB:db-editorial-outil-chronometre-du-relais",
+    "query": "DB:db-editorial-outil-chronometre-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-chronometre-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-eclaireur-du-relais",
+    "name": "DB:db-editorial-outil-eclaireur-du-relais",
+    "query": "DB:db-editorial-outil-eclaireur-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-eclaireur-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-editorial-outil-bracelet-du-relais",
+    "name": "DB:db-editorial-outil-bracelet-du-relais",
+    "query": "DB:db-editorial-outil-bracelet-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-bracelet-du-relais.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-consommable-essence-de-ki",
+    "name": "DB:db-consommable-essence-de-ki",
+    "query": "DB:db-consommable-essence-de-ki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-consommable-essence-de-ki.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-consommable-haricot-senzu",
+    "name": "DB:db-consommable-haricot-senzu",
+    "query": "DB:db-consommable-haricot-senzu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-consommable-haricot-senzu.webp",
+    "kind": "equip"
+  },
+  {
+    "id": "DB:db-consommable-senzu-partage",
+    "name": "DB:db-consommable-senzu-partage",
+    "query": "DB:db-consommable-senzu-partage anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-consommable-senzu-partage.webp",
+    "kind": "equip"
+  }
+]

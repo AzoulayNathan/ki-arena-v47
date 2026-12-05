@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77929,
+        "ns": 0,
+        "title": "Bharate",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424992,
+        "length": 2377,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Bharate",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Bharate?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Bharate",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bharate SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 402 - Luzurus and Fugetsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

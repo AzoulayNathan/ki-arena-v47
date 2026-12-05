@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kahseral",
+        "pageid": 582451,
+        "size": 12962,
+        "wordcount": 2016,
+        "snippet": "",
+        "timestamp": "2026-06-06T20:33:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Justice Saber",
+        "pageid": 593615,
+        "size": 1498,
+        "wordcount": 195,
+        "snippet": "",
+        "timestamp": "2025-10-12T01:06:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kettle",
+        "pageid": 593475,
+        "size": 8110,
+        "wordcount": 1227,
+        "snippet": "",
+        "timestamp": "2025-08-15T16:22:13Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 114102,
+        "ns": 6,
+        "title": "File:Hidan's Scythe1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1243971,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/6/65/Hidan%27s_Scythe1.png/revision/latest/scale-to-width-down/768?cb=20160117131734",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/naruto/images/6/65/Hidan%27s_Scythe1.png/revision/latest?cb=20160117131734",
+            "descriptionurl": "https://naruto.fandom.com/wiki/File:Hidan%27s_Scythe1.png",
+            "descriptionshorturl": "https://naruto.fandom.com/index.php?curid=114102",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-01-17T13:17:34Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hidan's Scythe1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 179900,
+        "ns": 6,
+        "title": "File:Minato Kunai.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2474643,
+            "width": 1920,
+            "height": 1061,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/5/5b/Minato_Kunai.png/revision/latest/scale-to-width-down/768?cb=20150722174215",
+            "thumbwidth": 768,
+            "thumbheight": 424,
+            "url": "https://static.wikia.nocookie.net/naruto/images/5/5b/Minato_Kunai.png/revision/latest?cb=20150722174215",
+            "descriptionurl": "https://naruto.fandom.com/wiki/File:Minato_Kunai.png",
+            "descriptionshorturl": "https://naruto.fandom.com/index.php?curid=179900",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-07-22T17:42:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Minato Kunai",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

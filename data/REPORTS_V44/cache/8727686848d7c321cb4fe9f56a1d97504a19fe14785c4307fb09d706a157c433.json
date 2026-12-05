@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 12104,
+        "ns": 0,
+        "title": "Morning",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471579,
+        "length": 3874,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Morning",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Morning?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Morning",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Morning Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Morning Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Morning Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Morning Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

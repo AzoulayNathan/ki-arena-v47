@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 621030,
+        "ns": 0,
+        "title": "Dozan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1480734,
+        "length": 2642,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Dozan",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Dozan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Dozan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Image Non Disponible.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chakra Suppression Technique",
+        "pageid": 21989,
+        "size": 1720,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2025-10-26T23:02:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cursed Tongue Eradication Seal",
+        "pageid": 15750,
+        "size": 1640,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2022-04-11T18:26:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Self-Cursing Seal",
+        "pageid": 151523,
+        "size": 1312,
+        "wordcount": 190,
+        "snippet": "",
+        "timestamp": "2021-01-10T11:02:53Z"
+      }
+    ]
+  }
+}

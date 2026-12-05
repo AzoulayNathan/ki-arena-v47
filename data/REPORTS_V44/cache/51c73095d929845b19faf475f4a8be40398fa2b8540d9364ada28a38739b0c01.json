@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mukatolini",
+        "pageid": 4863,
+        "size": 2047,
+        "wordcount": 256,
+        "snippet": "",
+        "timestamp": "2026-08-11T10:54:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mukatolini's Lithographs",
+        "pageid": 85601,
+        "size": 1826,
+        "wordcount": 241,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:04:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mukatolini's Lithographs/Image Gallery",
+        "pageid": 91288,
+        "size": 750,
+        "wordcount": 83,
+        "snippet": "",
+        "timestamp": "2023-04-15T21:30:43Z"
+      }
+    ]
+  }
+}

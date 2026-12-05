@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Archaeologist",
+        "pageid": 4187,
+        "size": 9127,
+        "wordcount": 1353,
+        "snippet": "",
+        "timestamp": "2026-10-06T21:05:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 67",
+        "pageid": 17613,
+        "size": 8243,
+        "wordcount": 1298,
+        "snippet": "",
+        "timestamp": "2025-12-24T13:43:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "God Valley",
+        "pageid": 318072,
+        "size": 6028,
+        "wordcount": 922,
+        "snippet": "",
+        "timestamp": "2026-08-23T12:49:16Z"
+      }
+    ]
+  }
+}

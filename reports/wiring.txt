@@ -1,0 +1,137 @@
+=== imports ===
+import {mapMarkup48} from '../v48/map.js';
+import {cinemaCard} from '../v47/cards.js';
+import {attackProfile,animate47,atmosphere,sound47,rankOf,packColors} from '../v47/experience.js';
+import {cardMarkup21,hydrateCards21} from '../v21/cards.js';
+import {gearArt40 as gearSvg,artStatus43,artCaption43} from './art.js';
+import {relicCardEffects36} from '../v36/relic-effects.js';
+import * as E from './engine.js';
+import {collectionState,ensureStarterPack,pendingPacks,openPack,grantCreatorPacks,unlockCard} from '../v19/collection-rewards.js';
+const $=s=>document.querySelector(s),root=$('#app');const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='kiarena:v40:state',BACKUP='kiarena:v40:backup';let timer=null,noticeTimer=null,lock=false;
+const initial={schema:40,page:'home',worlds:['DB'],world:'DB',settings:{name:'Azoulay',sound:true,music:false,motion:true,creator:true,speed:1,seeded:false,seed:'KI-ARENA',difficulty:'adventure',packAutoReveal:true},run:null,mini:null,party:null,records:[],favorites:[],wins:0,opened:0};
+let S;try{S={...initial,...JSON.parse(localStorage.getItem(KEY)||'null')};S.settings={...initial.settings,...S.settings};if(S.run)E.validateRun(S.run)}catch{try{S={...initial,...JSON.parse(localStorage.getItem(BACKUP)||'null')};if(S.run)E.validateRun(S.run)}catch{S=structuredClone(initial)}}
+let openingPacks=false;let inventoryReturn=false;let modal=null,selected=0,reveal=null,revealTimer=null,filter={query:'',world:'all',rarity:'all',kind:'heroes',finish:'black',sort:'rarity',page:0,owned:false,favorites:false,art:'all'},modeFilter='all',expanded=true,packWorld=S.world,packCards=Array.isArray(S.lastPack?.cards)?S.lastPack.cards.slice(0,50):null,revealed=new Set(S.lastPack?.revealed||[]),pendingEquip=null,paused=false,battleHold=false,battleMini=false,comparison=false,lastToastMsg="",combatToastTimer=null;
+const R=()=>S.run,C=()=>E.catalog(S.worlds),ALL=E.all();
+function save(){try{const old=localStorage.getItem(KEY);if(old&&old.length<2500000)localStorage.setItem(BACKUP,old);localStorage.setItem(KEY,JSON.stringify(S));return true}catch{toast('Sauvegarde impossible : exporte ta partie depuis les réglages.');return false}}
+function toast(msg){if(!msg||msg===lastToastMsg&&$('.toast'))return;lastToastMsg=msg;$('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=msg;document.body.append(d);clearTimeout(notic
+
+=== sound47 / animate47 / attackProfile refs ===
+import {attackProfile,animate47,atmosphere,sound47,rankOf,packColors} from '../v47/experience.js';
+function cue(type){if(!S.settings.sound)return;try{if(sound47(audioContext(),type))return}catch{}const reduced=!S.settings.motion||matchMedia('(prefers-reduced-motion: reduce)').mat
+=>u.uid===e.actor),h=ALL.byId.get(unit?.cardId)||{},profile=attackProfile(e,h);cue(profile.family);animate47(e,actor,target,profile,{speed:S.settings.speed,motion:S.settings.motion&&!matchMedia
+
+=== combat schedule / tick ===
+-- function scheduleBattle @ 66372
+function scheduleBattle(){clearTimeout(timer);timer=setTimeout(tickBattle,Math.max(100,560/S.settings.speed))}
+function tickBattle(){const r=battleOwner();if(!r||r.phase!=='combat'||paused||modal)return;const b=r.battle;const visual=['hit','critical','skill_hit','counter_hit','shield','heal','ko','revive','dot','status','skill','buff','skip','dodge','ultimate','phase','cleanse'];let i=r.cursor||0;if(battleHold){battleHold=false;while(i<b.events.length&&!visual.includes(b.events[i].type))i++;}else{i=i+1;while(i<b.events.length&&!visual.includes(b.events[i].type))i++;}if(i>=b.events.length){finishBattleUI();return}r.cursor=i;const e=b.events[i];paintBattle(e);scheduleBattle();}
+function paintBattle(e){for(const f of e.units){const el=$(`[data-unit="${f.uid}"]`);if(!el)continue;el.classList.toggle('fallen',!f.alive);const bar=el.querySelector('.battle-hp i');if(bar)bar.style.width=f.hp/f.maxHp*100+'%';const hp=el.querySelector('.hp-number');if(hp)hp.textContent=f.hp+'/'+f.maxHp;const sh=el.querySelector('.shield-number');if(sh)sh.textContent=f.shield?'⬡ '+f.shield:'';const life=el.querySelector('[data-stat="hp"]');if(life)life.textContent=f.hp;const atk=el.querySelector('[data-stat="a
+-- function playCombat @ -1
+-- function tickBattle @ 66483
+function tickBattle(){const r=battleOwner();if(!r||r.phase!=='combat'||paused||modal)return;const b=r.battle;const visual=['hit','critical','skill_hit','counter_hit','shield','heal','ko','revive','dot','status','skill','buff','skip','dodge','ultimate','phase','cleanse'];let i=r.cursor||0;if(battleHold){battleHold=false;while(i<b.events.length&&!visual.includes(b.events[i].type))i++;}else{i=i+1;while(i<b.events.length&&!visual.includes(b.events[i].type))i++;}if(i>=b.events.length){finishBattleUI();return}r.cursor=i;const e=b.events[i];paintBattle(e);scheduleBattle();}
+function paintBattle(e){for(const f of e.units){const el=$(`[data-unit="${f.uid}"]`);if(!el)continue;el.classList.toggle('fallen',!f.alive);const bar=el.querySelector('.battle-hp i');if(bar)bar.style.width=f.hp/f.maxHp*100+'%';const hp=el.querySelector('.hp-number');if(hp)hp.textContent=f.hp+'/'+f.maxHp;const sh=el.querySelector('.shield-number');if(sh)sh.textContent=f.shield?'⬡ '+f.shield:'';const life=el.querySelector('[data-stat="hp"]');if(life)life.textContent=f.hp;const atk=el.querySelector('[data-stat="atk"]');if(atk)atk.textContent=f.atk;const vit=el.querySelector('[data-stat="vit"]');if(vit)vit.textContent=f.sp
+-- function combatStep @ -1
+-- battleLog @ -1
+-- e.type @ 5741
+e.type||'').toLowerCase();if(['ward','cover','bastion','shield','team_shield','barrier'].includes(raw))return 'shield';if(['haste','speed','slow'].includes(raw))return 'bolt';if(['mend','aid','chorus','heal_ally','instant_heal','regen','cleanse','purify'].includes(raw))return 'heart';if(['echo','pierce','leech','mark','retaliate','counter','critical','extra_strike','atk_buff','focus','stun','dodge','weaken','silence'].includes(raw))return raw==='dodge'?'bolt':'sword';return 'star'}
+function effectTone(e={}){const raw=(e.op||e.type||'').toLowerCase();if(['ward','cover','bastion','shield','team_shield','barrier'].includes(raw))return 'guard';if(['haste','speed','slow','dodge'].includes(raw))return 'tempo';if(['mend','aid','chorus','heal_ally','instant_heal','regen','cleanse','purify'].includes(raw))return 'life';if(['weaken','silence','mark','stun'].includes(raw))return 'control';return 'power'}
+function shortTag(txt=''){const words=String(txt).trim().split(/\s+/).slice(0,2).join(' ');return words.length>16?words.slice(0,15)+'…':words}
+function roleLabel(h){return h?.strategyRole||(!h?.category?'Combattant':(h.category||'Relique'))}
+function card(h,{finish='black',unit=null,compact=f
+-- cue('hit @ -1
+-- cue("hit @ -1
+-- cue('ko @ -1
+-- profile.family @ 68861
+profile.family);animate47(e,actor,target,profile,{speed:S.settings.speed,motion:S.settings.motion&&!matchMedia('(prefers-reduced-motion: reduce)').matches});if(target&&(Number(e.damage)>0||e.type==='heal'||e.type==='shield'||e.type==='ko')){const n=document.createElement('span');n.className='damage-float '+(e.type==='heal'?'heal':e.type==='shield'?'shield':profile.heavy?'crit':'');n.textContent=e.type==='ko'?'K.O.':Number(e.damage)>0?'−'+e.damage:e.type==='heal'?'Soin':'Bouclier';target.append(n);setTimeout(()=>n.remove(),1000)}}
+function finishBattleUI(){clearTimeout(timer);const owner=battleOwner();if(owner?.battle)owner.cursor=owner.battle.events.length;if(S.page==='party')P.finishMatch(S.party);else if(S.page==='mini'){if(S.mini.mode==='replay')S.mini.phase='result';else E.miniFinish(S.mini);}else{E.completeBattle(R());finishRun()}paused=false;battleHold=false;save();render();window.scrollTo(0,0);if(S.page==='run'){const bits=[];if(R()?.levelUps?.length)bits.push(...R().levelUps.map(u=>u.name+' · niveau '+u.level));if(R()?.evolutions?.length)bits.push(...R().evolutions.map(u=>u.fromName+' → '+u.toName));if(bits.length){toast(bits.join(' / '));cue('reward')}}}
+import * as P from
+
+=== gallery / experience pages ===
+function gallery: -1
+function experience: -1
+page==='gallery': -1
+fx-gallery: -1
+effects-gallery: -1
+Galerie: -1
+function atelier: 37221
+OBJECT: -1
+gearArt: 255
+itemFace: -1
+recovered: -1
+
+=== cards.js head ===
+// Cinema 07: one fixed reading grid; rarity changes material, image depth and typography.
+export const RANKS=['common','uncommon','rare','super_rare','epic','legendary','divine'];
+export const LABELS=['Commune','Peu commune','Rare','Super rare','Épique','Légendaire','Divine'];
+export const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const glyphs={atk:'M4 20 20 4l1 5L10 20M3 15l6 6',hp:'M12 21S1 15 2 8c1-7 9-5 10 0 1-5 9-7 10 0 1 7-10 13-10 13',vit:'M14 2 5 14h6l-1 8 9-13h-6Z',guard:'M12 2 21 6v7c-1 6-9 10-9 10S4 19 3 13V6Z',heal:'M12 3v18M3 12h18',control:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12 7v5l4 2',multi:'M3 7h15m-4-4 4 4-4 4M21 17H6m4-4-4 4 4 4',star:'m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z'};
+const icon=k=>`<img class="royal48-icon" src="assets/v48/icons/${k}.svg" alt="" aria-hidden="true">`;
+const spell=e=>{const v=[e.visual,e.name,e.op,e.type].join(' ').toLowerCase();return /kamehameha|rayon|beam|canon|laser/.test(v)?'beam':/foudre|éclair|lightning|thunder/.test(v)?'lightning':/glace|givre|frost|ice/.test(v)?'frost':/flamme|feu|burn|ember|fire/.test(v)?'flame':/poison|toxine/.test(v)?'poison':/vortex|tourbillon|orbit/.test(v)?'vortex':/slash|lame|tranch|sever|bleed|pierce/.test(v)?'slash':({guard:'guard',heal:'heal',vit:'lightning',control:'control',multi:'multi',atk:'slash',star:'aura'}[effectKind(e)]||'aura')};
+export function effectKind(e={}){const v=(e.op||e.type||'').toLowerCase();return /ward|cover|bastion|shield|guard|barrier/.test(v)?'guard':/heal|mend|aid|regen|purify|cleanse|revive|leech/.test(v)?'heal':/haste|speed|accel/.test(v)?'vit':/slow|silence|stun|mark|weaken|time|control/.test(v)?'control':/echo|barrage|multi|clone|chain|extra|splash/.test(v)?'multi':/pierce|shatter|bleed|sever|counter|retaliate|hit|critical|atk/.test(v)?'atk':'star'}
+export function cinemaCard(h,{finish='black',unit=null,art='',effects=[],compact=false}={}){
+ const rank=Math.max(0,RANKS.indexOf(h.rarit
+
+=== recovered-art.js head ===
+export const RECOVERED_ART={"ONEPIECE:fruit-bara-bara-no-mi":{"path":"assets/v47/recovered/f4c84fc67fb2b0769944f7cd.webp","status":"SOURCE_CANDIDATE_LOCAL","source":"https://www.onepieceapi.com/api/devil-fruits/0c619d1a-b1b2-4807-a5ec-72da575afa3b","source_image":"https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/bara-bara-no-mi.webp","license":"UNKNOWN_REVIEW_REQUIRED","canonical_verified":false},"ONEPIECE:fruit-sube-sube-no-mi":{"path":"assets/v47/recovered/73ecce1ae6275b9d2afb14cb.webp","status":"SOURCE_CANDIDATE_LOCAL","source":"https://www.onepieceapi.com/api/devil-fruits/d2438e14-1346-45b2-9017-3b35f7393abd","source_image":"https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/sube-sube-no-mi.webp","license":"UNKNOWN_REVIEW_REQUIRED","canonical_verified":false},"ONEPIECE:fruit-bomu-bomu-no-mi":{"path":"assets/v47/recovered/84e72f0c2be4ac77e4fa5833.webp","status":"SOURCE_CANDIDATE_LOCAL","source":"https://www.onepieceapi.com/api/devil-fruits/b051d3a5-baf2-43d5-add5-529dcd293fa8","source_image":"https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/bomu-bomu-no-mi.webp","license":"UNKNOWN_REVIEW_REQUIRED","canonical_verified":false},"ONEPIECE:fruit-kiro-kiro-no-mi":{"path":"assets/v47/recovered/189a66f8538c1a1f6999af9e.webp","status":"SOURCE_CANDIDATE_LOCAL","source":"https://www.onepieceapi.com/api/devil-fruits/57f6b8fc-29ba-4353-aa67-d1fdffa8cb29","source_image":"https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/kiro-kiro-no-mi.webp","license":"UNKNOWN_REVIEW_REQUIRED","canonical_verified":false},"ONEPIECE:fruit-doru-doru-no-mi":{"path":"assets/v47/recovered/3d0e780b2c6e9d11e4c5c4ea.webp","status":"SOURCE_CANDIDATE_LOCAL","source":"https://www.onepieceapi.com/api/devil-fruits/bfb7e539-d510-4bb9-af9c-83a55ac724f1","source_image":"https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/doru-doru-no-mi.we
+
+=== v193 ko stamp css ===
+t:14px 'Arena Text';color:#d8dfcf}.v193-spotlight.ko .v193-cutin{animation:v193-ko-in 1s cubic-bezier(.2,.8,.3,1) both}.v193-spotlight.ko .v193-cutin-card{width:170px;rotate:4deg;filter:saturate(.5)}.v193-ko-stamp{position:absolute;left:8%;top:35%;font:600 68px 'Arena Display';color:#fff0d0;rotate:-13deg;border-top:4px solid #eedbc1;border-bottom:4px solid #eedbc1;text-shadow:0 4px #332a32;line-height:1;box-shadow:0 4px 0 #162634;background:#682f30dd;padding:4px 14px}@keyframes v193-cutin-in{0%{opacity:0;transform:translate(-35px,5px) scale(.85)}25%,80%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(10px,-8px) scale(1.02)}}@keyframes v193-ko-in{0%{opacity:0;tr
+
+=== sfx ===
+arcade-loop.wav 384044
+charge.wav 18604
+energy.wav 11884
+heal.wav 17964
+impact.wav 9324
+ko.wav 25644
+shield.wav 12204
+tap.wav 3244
+ultimate.wav 35244
+whoosh.wav 7724
+
+=== other sfx dirs ===
+C:\Users\User\Downloads\KI_ARENA_V10_PLAY\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V11_IMPACT_LOCAL\KI_ARENA_V11_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V13_LOCAL\KI_ARENA_V13_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V15_LOCAL\KI_ARENA_V15_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V16_LOCAL\KI_ARENA_V16_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V18_LOCAL\KI_ARENA_V18_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V19_1_LOCAL\KI_ARENA_V19_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V19_1_LOCAL\KI_ARENA_V19_LOCAL_FINAL\_cf_deploy\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V19_3_EXTRACT\KI_ARENA_V19_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V20_HORIZONS\KI_ARENA_V20_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V21_ARCADE_LOCAL\KI_ARENA_V21_ARCADE_LOCAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V23_LOCAL\KI_ARENA_CLASSIC_WT\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V23_LOCAL\KI_ARENA_V23_LOCAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V23_LOCAL\KI_ARENA_V23_LOCAL\classic\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V23_LOCAL\KI_ARENA_V23_LOCAL\dist-cf\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V25_AUDIT\KI_ARENA_V25_LOCAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V28_EXTRACT\KI_ARENA_V28\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V30_EXTRACT\KI_ARENA_V30\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V31_EXTRACT\KI_ARENA_V31\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V32_EXTRACT\KI_ARENA_V32_OPERATIONNEL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V36_EXTRACT\KI_ARENA_V36\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V38_EXTRACT\KI_ARENA_V38_RECONSTRUCTION\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V39_EXTRACT\KI_ARENA_V39\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V40_EXTRACT\KI_ARENA_V40\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V42_EXTRACT\KI_ARENA_V40\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V44\KI_ARENA_V44\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V9_3_1_LOCAL\KI_ARENA_V9_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V9_GRAND_VOYAGE\KI_ARENA_V9_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+C:\Users\User\Downloads\KI_ARENA_V9_LOCAL_JOUABLE_RC1\KI_ARENA_V9_LOCAL_FINAL\assets\sfx: 10 -> ['arcade-loop.wav', 'charge.wav', 'energy.wav', 'heal.wav', 'impact.wav', 'ko.wav', 'shield.wav', 'tap.wav', 'ultimate.wav', 'whoosh.wav']
+
+=== dual-cta markup sites ===
+dual-cta">${button('Jouer','page','data-page="modes"','primary play-xl')}${R()&&R().phase!=='end'?button('Reprendre','page','data-page="run"','primary play-xl play-alt'):button('Nouvelle a
+dual-cta center">${button('Jouer','page','data-page="modes"','primary play-xl')}${R()&&R().phase!=='end'?button('Reprendre','page','data-page="run"','primary play-xl play-alt'):button('Nou
+dual-cta center">${button('Jouer','start-mode',
+dual-cta center">${button('Nouvelle aventure','new-run','','primary play-xl')}${R()&&R().phase!=='end'?button('Reprendre','page','data-page="run"','primary play-xl play-alt'):''}</div></as
+dual-cta">${button('Retour collection','page','data-page="collection"','primary play-xl play-alt')}</div><div class="design-gallery"><h2>Personnages</h2><div class="atelier-grid">${samples
+
+## g40 .home-hero
+.home-hero{position:relative;isolation:isolate;min-height:390px;background:#13203b;overflow:hidden;border:1px solid #b5945d88;border-radius:8px;box-shadow:0 15px 35px #0008}.home-hero:before{content:'';position:absolute;inset:0;z-index:-3;background:linear-gradient(90deg,#080e2090,#080e2040),var(--world-scene) center/cover;filter:brightness(.7)}.he
+
+## g40 .hero-copy
+.hero-copy{padding:43px 40px;position:relative;width:55%}.hero-copy h1{font-size:clamp(40px,5vw,75px);margin:14px 0 20px;line-height:.96}.hero-copy p{color:#d8deee;font-size:1rem}.hero-copy .eyebrow{font-size:9px}.hero-side{position:absolute;right:27px;top:25px;bottom:25px;width:210px;display:flex;flex-direction:column;gap:5px}.hero-side>b{font-siz
+
+## g40 .center
+.center{text-align:center;justify-content:center}.button.center{display:flex;margin:20px auto}.actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:22px}.panel{background:linear-gradient(145deg,#12213eea,#080f25f2);border:1px solid var(--line);border-radius:11px;box-shadow:inset 0 0 0 3px #081026a0,0 13px 25px #0004;padding:22

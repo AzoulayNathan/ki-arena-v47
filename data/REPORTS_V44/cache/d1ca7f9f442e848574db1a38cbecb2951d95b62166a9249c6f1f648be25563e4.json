@@ -1,0 +1,161 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 35371,
+        "ns": 6,
+        "title": "File:Baby Face.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 298497,
+            "width": 820,
+            "height": 1200,
+            "thumburl": "https://static.jojowiki.com/images/thumb/b/be/latest/20211010205142/Baby_Face.png/768px-Baby_Face.png",
+            "thumbwidth": 768,
+            "thumbheight": 1124,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/b/be/latest/20211010205142/Baby_Face.png",
+              "2": "https://static.jojowiki.com/images/b/be/latest/20211010205142/Baby_Face.png"
+            },
+            "url": "https://static.jojowiki.com/images/b/be/latest/20211010205142/Baby_Face.png",
+            "descriptionurl": "https://jojowiki.com/File:Baby_Face.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=35371",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-10T20:51:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baby Face",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 35372,
+        "ns": 6,
+        "title": "File:Baby Face 2 .png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 199876,
+            "width": 611,
+            "height": 802,
+            "thumburl": "https://static.jojowiki.com/images/a/ad/latest/20191015212711/Baby_Face_2_.png",
+            "thumbwidth": 611,
+            "thumbheight": 802,
+            "url": "https://static.jojowiki.com/images/a/ad/latest/20191015212711/Baby_Face_2_.png",
+            "descriptionurl": "https://jojowiki.com/File:Baby_Face_2_.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=35372",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:27:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baby Face 2 ",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 35373,
+        "ns": 6,
+        "title": "File:Baby Face anime .png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 344937,
+            "width": 642,
+            "height": 850,
+            "thumburl": "https://static.jojowiki.com/images/6/65/latest/20191015215412/Baby_Face_anime_.png",
+            "thumbwidth": 642,
+            "thumbheight": 850,
+            "url": "https://static.jojowiki.com/images/6/65/latest/20191015215412/Baby_Face_anime_.png",
+            "descriptionurl": "https://jojowiki.com/File:Baby_Face_anime_.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=35373",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:54:12Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baby Face anime ",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 35374,
+        "ns": 6,
+        "title": "File:Baby Face ps2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39323,
+            "width": 246,
+            "height": 496,
+            "thumburl": "https://static.jojowiki.com/images/e/ea/latest/20191015215034/Baby_Face_ps2.jpg",
+            "thumbwidth": 246,
+            "thumbheight": 496,
+            "url": "https://static.jojowiki.com/images/e/ea/latest/20191015215034/Baby_Face_ps2.jpg",
+            "descriptionurl": "https://jojowiki.com/File:Baby_Face_ps2.jpg",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=35374",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:50:34Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baby Face ps2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 35375,
+        "ns": 6,
+        "title": "File:Baby Face ref.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 374178,
+            "width": 611,
+            "height": 802,
+            "thumburl": "https://static.jojowiki.com/images/0/0f/latest/20191015213614/Baby_Face_ref.png",
+            "thumbwidth": 611,
+            "thumbheight": 802,
+            "url": "https://static.jojowiki.com/images/0/0f/latest/20191015213614/Baby_Face_ref.png",
+            "descriptionurl": "https://jojowiki.com/File:Baby_Face_ref.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=35375",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:36:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baby Face ref",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,709 @@
+{
+  "continue": {
+    "imcontinue": "1526|Naruto_defeating_Deva_path.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Zetsu spiralé",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Zetsu_spiral%C3%A9",
+        "editurl": "https://naruto.fandom.com/wiki/Zetsu_spiral%C3%A9?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Zetsu_spiral%C3%A9"
+      },
+      {
+        "pageid": 1526,
+        "ns": 0,
+        "title": "Naruto Uzumaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-24T18:26:09Z",
+        "lastrevid": 1469461,
+        "length": 257774,
+        "fullurl": "https://naruto.fandom.com/wiki/Naruto_Uzumaki",
+        "editurl": "https://naruto.fandom.com/wiki/Naruto_Uzumaki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Naruto_Uzumaki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Allied Forces Jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Shinobi Forces Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Amado's Interrogation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:As one's friend.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Libra.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asura Kurama Mode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biju Conference.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boruto training with Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boruto vs. Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cho-odama.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chūnin Ceremony.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Clones vs Shadows.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dark Naruto appears.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Delta Vs Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eight Man Squad.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FIRST NARUTO.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gaara awakens.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gamariki - Waterpistol.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hero of the Hidden Leaf.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hima and Naruto playing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hinata & Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iruka protects naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Itachi's Genjutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jigen vs Shinobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinchūriki clashes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaguya's Defeat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaguya Freezes Boys.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Karui Beating Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurama's Life Fades Away.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurama Vs Golem.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurama extracted from Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurama helps Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurama teams up.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurama vs Susanoo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Madara Attacked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minato and Kushina protect Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minato and Naruto bump fists.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minato leaving Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mujun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Multiple Shadow Clone Technique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's Baryon Mode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's Ninja Registration Photo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's Promise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's Rasengan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's SPSM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's Sage Mode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's Version 2 form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's clones vs Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's failed plea to Raikage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's first encounter with Hinata.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's intelligence.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto's tailed beast mode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto & Hinata Imprisoned.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto & Sasuke Wounded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto & Sasuke obtain Rikudo Power.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto - The Last.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Appearances.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Attacks Kaguya.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Captured.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Comforts Kawaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Creating Lava Rasenshuriken.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Departing Konoha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Holds Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Improving Resengan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Meets Isshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Overwhelming Isshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Part I.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Part II.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Part III.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Protects Kids.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Quelling Crowd.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Region Combo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Rescuing Kawaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Sasuke clash.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Shikamaru and Sai discussing Code.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Training Kawaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto Vs Kaguya.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto after Jiraiya's death.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Boruto at Ichiraku Ramen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Boruto fist bump.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Fourth Division vs. Madara.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Fukasaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Hiashi talk.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Hinata kiss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Kushina2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Kushina meet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Sai's first meeting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Sora meet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Utakata vs. Shiranami.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto attacks Obito anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto both parts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto bypasses A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto comforts Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto confesses to Hinata.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto crashes into Kisame.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto declares Kawaki his son.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1535,
+        "ns": 0,
+        "title": "Sasuke Uchiha",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:08:33Z",
+        "lastrevid": 1469081,
+        "length": 216542,
+        "fullurl": "https://naruto.fandom.com/wiki/Sasuke_Uchiha",
+        "editurl": "https://naruto.fandom.com/wiki/Sasuke_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Sasuke_Uchiha"
+      },
+      {
+        "pageid": 1942,
+        "ns": 0,
+        "title": "Iruka Umino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-04-09T02:21:17Z",
+        "lastrevid": 1462966,
+        "length": 32249,
+        "fullurl": "https://naruto.fandom.com/wiki/Iruka_Umino",
+        "editurl": "https://naruto.fandom.com/wiki/Iruka_Umino?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Iruka_Umino"
+      },
+      {
+        "pageid": 2791,
+        "ns": 0,
+        "title": "Yūgao Uzuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-19T06:45:57Z",
+        "lastrevid": 1458356,
+        "length": 12422,
+        "fullurl": "https://naruto.fandom.com/wiki/Y%C5%ABgao_Uzuki",
+        "editurl": "https://naruto.fandom.com/wiki/Y%C5%ABgao_Uzuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Y%C5%ABgao_Uzuki"
+      },
+      {
+        "pageid": 2824,
+        "ns": 0,
+        "title": "Hanabi Hyūga",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:56:40Z",
+        "lastrevid": 1467918,
+        "length": 31101,
+        "fullurl": "https://naruto.fandom.com/wiki/Hanabi_Hy%C5%ABga",
+        "editurl": "https://naruto.fandom.com/wiki/Hanabi_Hy%C5%ABga?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Hanabi_Hy%C5%ABga"
+      },
+      {
+        "pageid": 3108,
+        "ns": 0,
+        "title": "Nawaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-19T23:30:22Z",
+        "lastrevid": 1461671,
+        "length": 3249,
+        "fullurl": "https://naruto.fandom.com/wiki/Nawaki",
+        "editurl": "https://naruto.fandom.com/wiki/Nawaki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Nawaki"
+      },
+      {
+        "pageid": 3856,
+        "ns": 0,
+        "title": "Mikoto Uchiha",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-05-11T21:23:48Z",
+        "lastrevid": 1463833,
+        "length": 6241,
+        "fullurl": "https://naruto.fandom.com/wiki/Mikoto_Uchiha",
+        "editurl": "https://naruto.fandom.com/wiki/Mikoto_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Mikoto_Uchiha"
+      },
+      {
+        "pageid": 3979,
+        "ns": 0,
+        "title": "Homura Mitokado",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-21T01:59:00Z",
+        "lastrevid": 1466183,
+        "length": 18828,
+        "fullurl": "https://naruto.fandom.com/wiki/Homura_Mitokado",
+        "editurl": "https://naruto.fandom.com/wiki/Homura_Mitokado?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Homura_Mitokado"
+      },
+      {
+        "pageid": 7910,
+        "ns": 0,
+        "title": "Meizu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:15Z",
+        "lastrevid": 1442280,
+        "length": 3847,
+        "fullurl": "https://naruto.fandom.com/wiki/Meizu",
+        "editurl": "https://naruto.fandom.com/wiki/Meizu?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Meizu"
+      },
+      {
+        "pageid": 10388,
+        "ns": 0,
+        "title": "Taiseki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-03T01:54:28Z",
+        "lastrevid": 1468976,
+        "length": 2380,
+        "fullurl": "https://naruto.fandom.com/wiki/Taiseki",
+        "editurl": "https://naruto.fandom.com/wiki/Taiseki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Taiseki"
+      },
+      {
+        "pageid": 10409,
+        "ns": 0,
+        "title": "Nekobaa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-18T19:34:12Z",
+        "lastrevid": 1450350,
+        "length": 2186,
+        "fullurl": "https://naruto.fandom.com/wiki/Nekobaa",
+        "editurl": "https://naruto.fandom.com/wiki/Nekobaa?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Nekobaa"
+      },
+      {
+        "pageid": 10410,
+        "ns": 0,
+        "title": "Tamaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:18Z",
+        "lastrevid": 1450351,
+        "length": 4736,
+        "fullurl": "https://naruto.fandom.com/wiki/Tamaki",
+        "editurl": "https://naruto.fandom.com/wiki/Tamaki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Tamaki"
+      },
+      {
+        "pageid": 12991,
+        "ns": 0,
+        "title": "Bisuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:20Z",
+        "lastrevid": 1331510,
+        "length": 4130,
+        "fullurl": "https://naruto.fandom.com/wiki/Bisuke",
+        "editurl": "https://naruto.fandom.com/wiki/Bisuke?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Bisuke"
+      },
+      {
+        "pageid": 13700,
+        "ns": 0,
+        "title": "Akino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:21Z",
+        "lastrevid": 1331511,
+        "length": 3758,
+        "fullurl": "https://naruto.fandom.com/wiki/Akino",
+        "editurl": "https://naruto.fandom.com/wiki/Akino?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Akino"
+      },
+      {
+        "pageid": 33439,
+        "ns": 0,
+        "title": "Fusō",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:27Z",
+        "lastrevid": 1434646,
+        "length": 2344,
+        "fullurl": "https://naruto.fandom.com/wiki/Fus%C5%8D",
+        "editurl": "https://naruto.fandom.com/wiki/Fus%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Fus%C5%8D"
+      },
+      {
+        "pageid": 60055,
+        "ns": 0,
+        "title": "Chūkichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:46Z",
+        "lastrevid": 1451465,
+        "length": 5614,
+        "fullurl": "https://naruto.fandom.com/wiki/Ch%C5%ABkichi",
+        "editurl": "https://naruto.fandom.com/wiki/Ch%C5%ABkichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Ch%C5%ABkichi"
+      },
+      {
+        "pageid": 94438,
+        "ns": 0,
+        "title": "Urushi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-11T16:05:07Z",
+        "lastrevid": 1467689,
+        "length": 4407,
+        "fullurl": "https://naruto.fandom.com/wiki/Urushi",
+        "editurl": "https://naruto.fandom.com/wiki/Urushi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Urushi"
+      },
+      {
+        "pageid": 150457,
+        "ns": 0,
+        "title": "Ise",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-22T16:39:00Z",
+        "lastrevid": 1465234,
+        "length": 2425,
+        "fullurl": "https://naruto.fandom.com/wiki/Ise",
+        "editurl": "https://naruto.fandom.com/wiki/Ise?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Ise"
+      },
+      {
+        "pageid": 152719,
+        "ns": 0,
+        "title": "Tatsuma Aburame",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-27T10:39:31Z",
+        "lastrevid": 1458987,
+        "length": 1986,
+        "fullurl": "https://naruto.fandom.com/wiki/Tatsuma_Aburame",
+        "editurl": "https://naruto.fandom.com/wiki/Tatsuma_Aburame?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Tatsuma_Aburame"
+      }
+    ]
+  }
+}

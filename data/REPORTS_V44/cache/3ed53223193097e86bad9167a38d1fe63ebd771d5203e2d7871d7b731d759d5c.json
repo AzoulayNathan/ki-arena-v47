@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 541544,
+        "ns": 6,
+        "title": "File:Fuwa artwork.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 141883,
+            "width": 189,
+            "height": 348,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/4a/Fuwa_artwork.png/revision/latest?cb=20170824113343",
+            "thumbwidth": 189,
+            "thumbheight": 348,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/4a/Fuwa_artwork.png/revision/latest?cb=20170824113343",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Fuwa_artwork.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=541544",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-24T11:33:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Fuwa artwork",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 584802,
+        "ns": 6,
+        "title": "File:Fuwa Render.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 225611,
+            "width": 600,
+            "height": 744,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/08/Fuwa_Render.png/revision/latest?cb=20170511205521",
+            "thumbwidth": 600,
+            "thumbheight": 744,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/08/Fuwa_Render.png/revision/latest?cb=20170511205521",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Fuwa_Render.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=584802",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-05-11T20:55:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Fuwa Render",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 595992,
+        "ns": 6,
+        "title": "File:Fuwa0.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1266631,
+            "width": 1232,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/8/80/Fuwa0.png/revision/latest/scale-to-width-down/768?cb=20170824113501",
+            "thumbwidth": 768,
+            "thumbheight": 673,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/8/80/Fuwa0.png/revision/latest?cb=20170824113501",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Fuwa0.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=595992",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-24T11:35:01Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Fuwa0",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 595994,
+        "ns": 6,
+        "title": "File:FUwa.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1106533,
+            "width": 818,
+            "height": 962,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/48/FUwa.png/revision/latest/scale-to-width-down/768?cb=20170824113614",
+            "thumbwidth": 768,
+            "thumbheight": 903,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/48/FUwa.png/revision/latest?cb=20170824113614",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:FUwa.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=595994",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-24T11:36:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "FUwa",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 677712,
+        "ns": 6,
+        "title": "File:Fuwa (manga).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 254117,
+            "width": 965,
+            "height": 1320,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/92/Fuwa_%28manga%29.jpg/revision/latest/scale-to-width-down/768?cb=20250304112634",
+            "thumbwidth": 768,
+            "thumbheight": 1051,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/92/Fuwa_%28manga%29.jpg/revision/latest?cb=20250304112634",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Fuwa_(manga).jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=677712",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-04T11:26:34Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Fuwa (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

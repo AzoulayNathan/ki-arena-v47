@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Korin",
+        "pageid": 1709,
+        "size": 32858,
+        "wordcount": 5283,
+        "snippet": "",
+        "timestamp": "2026-11-26T17:50:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Karin-sama of Karin Tower",
+        "pageid": 546442,
+        "size": 778,
+        "wordcount": 103,
+        "snippet": "",
+        "timestamp": "2019-09-29T06:54:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Korin Tower",
+        "pageid": 4371,
+        "size": 6963,
+        "wordcount": 1148,
+        "snippet": "",
+        "timestamp": "2025-08-13T00:58:55Z"
+      }
+    ]
+  }
+}

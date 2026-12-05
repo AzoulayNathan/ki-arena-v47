@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1417,
+        "ns": 6,
+        "title": "Fichier:Rinsen.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17134,
+            "width": 106,
+            "height": 166,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/01/Rinsen.png/revision/latest?cb=20091212140110&path-prefix=fr",
+            "thumbwidth": 106,
+            "thumbheight": 166,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/01/Rinsen.png/revision/latest?cb=20091212140110&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Rinsen.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=1417",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-12-12T14:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Rinsen",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2945,
+        "ns": 6,
+        "title": "Fichier:Rinsen99.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 12415,
+            "width": 81,
+            "height": 86,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1c/Rinsen99.png/revision/latest?cb=20120917143041&path-prefix=fr",
+            "thumbwidth": 81,
+            "thumbheight": 86,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1c/Rinsen99.png/revision/latest?cb=20120917143041&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Rinsen99.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=2945",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-09-17T14:30:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Rinsen99",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Griffes de Chat",
+        "pageid": 12278,
+        "size": 2359,
+        "wordcount": 343,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:03:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nekomamushi",
+        "pageid": 298133,
+        "size": 37524,
+        "wordcount": 6032,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:39:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Allons voir notre compère, Maître Chavipère",
+        "pageid": 382200,
+        "size": 3282,
+        "wordcount": 488,
+        "snippet": "",
+        "timestamp": "2026-04-10T06:27:29Z"
+      }
+    ]
+  }
+}

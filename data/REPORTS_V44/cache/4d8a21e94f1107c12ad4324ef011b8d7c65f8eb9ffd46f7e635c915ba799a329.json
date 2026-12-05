@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 567864,
+        "ns": 0,
+        "title": "CB Galant",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470735,
+        "length": 5917,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/CB_Galant",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/CB_Galant?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/CB_Galant",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:CB Galant Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CB Galant Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CB Galant Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CB Galant il y a 42 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept de CB Gallant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PRE.png"
+          }
+        ]
+      }
+    ]
+  }
+}

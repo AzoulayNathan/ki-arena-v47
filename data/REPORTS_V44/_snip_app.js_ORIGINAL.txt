@@ -1,0 +1,1 @@
+.cards[i];if(ALL.byId.has(o.id))continue;p.archivedOriginalCards??=[];p.archivedOriginalCards.push(o);const world=E.WORLDS.includes(o.universe)?o.universe:p.worlds?.find(w=>E.WORLDS.includes(w))||'DB';const pool=E.catalog([world]).heroes.fi

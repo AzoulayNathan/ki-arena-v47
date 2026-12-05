@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bloster",
+        "pageid": 3930,
+        "size": 14846,
+        "wordcount": 2282,
+        "snippet": "",
+        "timestamp": "2026-09-07T07:39:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bloster/Image Gallery",
+        "pageid": 28629,
+        "size": 4116,
+        "wordcount": 533,
+        "snippet": "",
+        "timestamp": "2026-05-16T22:07:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 315",
+        "pageid": 7701,
+        "size": 5967,
+        "wordcount": 930,
+        "snippet": "",
+        "timestamp": "2025-09-01T05:34:49Z"
+      }
+    ]
+  }
+}

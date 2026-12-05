@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 114410,
+        "ns": 0,
+        "title": "Risnorth",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-26T15:58:53Z",
+        "lastrevid": 426211,
+        "length": 3778,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Risnorth",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Risnorth?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Risnorth",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:405 - Risnorth.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 405 - Chrollo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 31763,
+        "ns": 0,
+        "title": "Saga du prisonnier de la patrouille galactique",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T18:09:55Z",
+        "lastrevid": 118302,
+        "length": 5589,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Saga_du_prisonnier_de_la_patrouille_galactique",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Saga_du_prisonnier_de_la_patrouille_galactique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Saga_du_prisonnier_de_la_patrouille_galactique",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chapitre 42.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saga moro.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

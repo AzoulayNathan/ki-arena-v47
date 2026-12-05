@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Laser",
+        "pageid": 557,
+        "size": 14009,
+        "wordcount": 2333,
+        "snippet": "",
+        "timestamp": "2025-01-30T13:05:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 168",
+        "pageid": 10292,
+        "size": 2361,
+        "wordcount": 373,
+        "snippet": "",
+        "timestamp": "2022-05-29T08:51:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Prisonnier Footballeur",
+        "pageid": 1392,
+        "size": 448,
+        "wordcount": 68,
+        "snippet": "",
+        "timestamp": "2012-08-16T22:05:15Z"
+      }
+    ]
+  }
+}

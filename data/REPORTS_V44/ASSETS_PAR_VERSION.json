@@ -1,0 +1,939 @@
+{
+  "V25": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V25_AUDIT\\KI_ARENA_V25_LOCAL",
+    "FACE_DESIGN": "v20-cards-tmpl33-novine-final",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 22490,
+        "sha256_12": "84724830f846"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3069,
+        "sha256_12": "072ed7e139e5"
+      },
+      "src/v21/cards.js": {
+        "bytes": 7277,
+        "sha256_12": "92c63d9ad200"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 45788,
+        "sha256_12": "9c68c4a8d881"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 34816,
+        "sha256_12": "36247d01a6f0"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 8081,
+      "by_ext": {
+        ".mp3": 1,
+        ".png": 3,
+        ".svg": 723,
+        ".wav": 13,
+        ".webp": 7339,
+        ".woff2": 2
+      },
+      "by_top": {
+        "v25": 3019,
+        "portraits-onepiece": 2636,
+        "stylized": 621,
+        "portraits-db": 592,
+        "portraits-hxh": 532,
+        "portraits-naruto": 313,
+        "equipment": 95,
+        "v22": 46,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 22,
+        "v14": 20,
+        "theme": 17,
+        "v15": 12,
+        "sfx": 10,
+        "v11": 9,
+        "rogue": 6,
+        "v16": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "music": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3030,
+    "worlds_count": 4,
+    "modes_count": 0
+  },
+  "V28": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V28_EXTRACT\\KI_ARENA_V28",
+    "FACE_DESIGN": "v20-cards-tmpl33-v28-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23341,
+        "sha256_12": "c2d018993d04"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3069,
+        "sha256_12": "072ed7e139e5"
+      },
+      "src/v21/cards.js": {
+        "bytes": 6679,
+        "sha256_12": "f4cdbc077f53"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6188,
+      "by_ext": {
+        ".png": 3,
+        ".svg": 145,
+        ".wav": 13,
+        ".webp": 6025,
+        ".woff2": 2
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 22,
+        "v14": 20,
+        "theme": 17,
+        "worlds": 14,
+        "v15": 14,
+        "sfx": 10,
+        "v11": 9,
+        "v28": 9,
+        "v16": 7,
+        "rogue": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3258,
+    "worlds_count": 5,
+    "modes_count": 0
+  },
+  "V30": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V30_EXTRACT\\KI_ARENA_V30",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23373,
+        "sha256_12": "56afb655bb7f"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3069,
+        "sha256_12": "072ed7e139e5"
+      },
+      "src/v21/cards.js": {
+        "bytes": 6679,
+        "sha256_12": "f4cdbc077f53"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6241,
+      "by_ext": {
+        ".png": 3,
+        ".svg": 149,
+        ".wav": 13,
+        ".webp": 6074,
+        ".woff2": 2
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 22,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "sfx": 10,
+        "v11": 9,
+        "v28": 9,
+        "v16": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3274,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V31": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V31_EXTRACT\\KI_ARENA_V31",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23373,
+        "sha256_12": "56afb655bb7f"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3069,
+        "sha256_12": "072ed7e139e5"
+      },
+      "src/v21/cards.js": {
+        "bytes": 6679,
+        "sha256_12": "f4cdbc077f53"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6250,
+      "by_ext": {
+        ".png": 3,
+        ".svg": 149,
+        ".wav": 13,
+        ".webp": 6083,
+        ".woff2": 2
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 22,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3274,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V32": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V32_EXTRACT\\KI_ARENA_V32_OPERATIONNEL",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23373,
+        "sha256_12": "56afb655bb7f"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3069,
+        "sha256_12": "072ed7e139e5"
+      },
+      "src/v21/cards.js": {
+        "bytes": 6679,
+        "sha256_12": "f4cdbc077f53"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6326,
+      "by_ext": {
+        ".png": 3,
+        ".svg": 149,
+        ".wav": 13,
+        ".webp": 6159,
+        ".woff2": 2
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 22,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3282,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V36": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V36_EXTRACT\\KI_ARENA_V36",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23373,
+        "sha256_12": "56afb655bb7f"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3069,
+        "sha256_12": "072ed7e139e5"
+      },
+      "src/v21/cards.js": {
+        "bytes": 6929,
+        "sha256_12": "b2bc6106705d"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6336,
+      "by_ext": {
+        ".png": 5,
+        ".svg": 149,
+        ".wav": 13,
+        ".webp": 6169
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 20,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "v36": 12,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3282,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V38": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V38_EXTRACT\\KI_ARENA_V38_RECONSTRUCTION",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23420,
+        "sha256_12": "5eb9bfd3b89d"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3383,
+        "sha256_12": "f89a537f45a3"
+      },
+      "src/v21/cards.js": {
+        "bytes": 7775,
+        "sha256_12": "f2f190b9ca8a"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6336,
+      "by_ext": {
+        ".png": 5,
+        ".svg": 149,
+        ".wav": 13,
+        ".webp": 6169
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 20,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "v36": 12,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3282,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V39": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V39_EXTRACT\\KI_ARENA_V39",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23420,
+        "sha256_12": "5eb9bfd3b89d"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3383,
+        "sha256_12": "f89a537f45a3"
+      },
+      "src/v21/cards.js": {
+        "bytes": 7775,
+        "sha256_12": "f2f190b9ca8a"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      }
+    },
+    "assets": {
+      "total": 6336,
+      "by_ext": {
+        ".png": 5,
+        ".svg": 149,
+        ".wav": 13,
+        ".webp": 6169
+      },
+      "by_top": {
+        "v25": 3260,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 20,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "v36": 12,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 3282,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V40": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V40_EXTRACT\\KI_ARENA_V40",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23420,
+        "sha256_12": "5eb9bfd3b89d"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3383,
+        "sha256_12": "f89a537f45a3"
+      },
+      "src/v21/cards.js": {
+        "bytes": 7775,
+        "sha256_12": "f2f190b9ca8a"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      },
+      "src/v40/app.js": {
+        "bytes": 82360,
+        "sha256_12": "387b6ab5f37c"
+      },
+      "src/v40/game.css": {
+        "bytes": 74414,
+        "sha256_12": "63c2ee9fde56"
+      }
+    },
+    "assets": {
+      "total": 9242,
+      "by_ext": {
+        ".png": 6,
+        ".svg": 165,
+        ".wav": 13,
+        ".webp": 9058
+      },
+      "by_top": {
+        "v25": 3260,
+        "v40": 2906,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 20,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "v36": 12,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 6171,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V42": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V42_EXTRACT\\KI_ARENA_V40",
+    "FACE_DESIGN": "v20-cards-tmpl33-v30-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23420,
+        "sha256_12": "5eb9bfd3b89d"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3383,
+        "sha256_12": "f89a537f45a3"
+      },
+      "src/v21/cards.js": {
+        "bytes": 7775,
+        "sha256_12": "f2f190b9ca8a"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      },
+      "src/v40/app.js": {
+        "bytes": 84339,
+        "sha256_12": "f9f3e2103342"
+      },
+      "src/v40/game.css": {
+        "bytes": 79014,
+        "sha256_12": "34facc4f10be"
+      }
+    },
+    "assets": {
+      "total": 9242,
+      "by_ext": {
+        ".png": 6,
+        ".svg": 165,
+        ".wav": 13,
+        ".webp": 9058
+      },
+      "by_top": {
+        "v25": 3260,
+        "v40": 2906,
+        "equipment": 2024,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 20,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "v36": 12,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 6171,
+    "worlds_count": 6,
+    "modes_count": 0
+  },
+  "V44": {
+    "exists": true,
+    "root": "C:\\Users\\User\\Downloads\\KI_ARENA_V44\\KI_ARENA_V44",
+    "FACE_DESIGN": "v20-cards-tmpl33-v44-art",
+    "card_system_files": {
+      "src/v19/polish.js": {
+        "bytes": 23420,
+        "sha256_12": "c4300fd372a3"
+      },
+      "src/v19/card-spec.js": {
+        "bytes": 3383,
+        "sha256_12": "f89a537f45a3"
+      },
+      "src/v21/cards.js": {
+        "bytes": 7775,
+        "sha256_12": "f2f190b9ca8a"
+      },
+      "src/v21/finish.js": {
+        "bytes": 368,
+        "sha256_12": "7400f8303e7a"
+      },
+      "src/v21/arcade.css": {
+        "bytes": 46802,
+        "sha256_12": "bef555048014"
+      },
+      "src/v22/refonte.css": {
+        "bytes": 36515,
+        "sha256_12": "6457b0344afc"
+      },
+      "src/v24/polish.css": {
+        "bytes": 33938,
+        "sha256_12": "d2ff2bd06fe9"
+      },
+      "src/v40/app.js": {
+        "bytes": 86206,
+        "sha256_12": "1a017348e2a4"
+      },
+      "src/v40/game.css": {
+        "bytes": 88091,
+        "sha256_12": "c8fe970442a8"
+      },
+      "src/v44/cards.css": {
+        "bytes": 16884,
+        "sha256_12": "457a824daf66"
+      },
+      "src/v43/object-art.js": {
+        "bytes": 546170,
+        "sha256_12": "142c7724c76b"
+      },
+      "src/v44/object-art.js": {
+        "bytes": 546170,
+        "sha256_12": "142c7724c76b"
+      }
+    },
+    "assets": {
+      "total": 12769,
+      "by_ext": {
+        ".png": 6,
+        ".svg": 165,
+        ".wav": 13,
+        ".webp": 12585
+      },
+      "by_top": {
+        "v25": 3260,
+        "v40": 2906,
+        "equipment": 2024,
+        "v43": 1810,
+        "v44": 1717,
+        "v27": 329,
+        "portraits-jojo": 240,
+        "v22": 83,
+        "v33": 68,
+        "worlds": 42,
+        "v24": 42,
+        "v23": 38,
+        "v21": 26,
+        "v9": 20,
+        "v14": 20,
+        "theme": 17,
+        "v30": 16,
+        "v15": 16,
+        "v36": 12,
+        "sfx": 10,
+        "v11": 9,
+        "v31": 9,
+        "v28": 9,
+        "v16": 8,
+        "v32": 8,
+        "rogue": 6,
+        "ultimate": 6,
+        "v17": 4,
+        "v20": 4,
+        "v19": 3,
+        "portraits-fixed": 2,
+        "v13": 2,
+        "icon-192.png": 1,
+        "icon-512.png": 1,
+        "v192": 1
+      }
+    },
+    "portraits_count": 6171,
+    "worlds_count": 12,
+    "modes_count": 78
+  },
+  "ULTIMATE_CARD_CREATOR": {
+    "note": "Pack séparé — PAS la face in-game",
+    "root": "c:\\Users\\User\\Downloads\\KI_ARENA_ULTIMATE_CARD_CREATOR\\KI_ARENA_ULTIMATE_CARD_CREATOR",
+    "templates": [
+      "KI_ARENA_TEMPLATE_common_normal.html",
+      "KI_ARENA_TEMPLATE_common_rare.html",
+      "KI_ARENA_TEMPLATE_epic_normal.html",
+      "KI_ARENA_TEMPLATE_epic_rare.html",
+      "KI_ARENA_TEMPLATE_legendary_normal.html",
+      "KI_ARENA_TEMPLATE_legendary_rare.html",
+      "KI_ARENA_TEMPLATE_rare_normal.html",
+      "KI_ARENA_TEMPLATE_rare_rare.html",
+      "KI_ARENA_TEMPLATE_uncommon_normal.html",
+      "KI_ARENA_TEMPLATE_uncommon_rare.html",
+      "index.html"
+    ]
+  }
+}

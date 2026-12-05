@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Taro",
+        "pageid": 321247,
+        "size": 5716,
+        "wordcount": 890,
+        "snippet": "",
+        "timestamp": "2026-08-30T08:12:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Taro (Non-Canon)",
+        "pageid": 339779,
+        "size": 2141,
+        "wordcount": 315,
+        "snippet": "",
+        "timestamp": "2025-04-21T20:27:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chinpy",
+        "pageid": 307893,
+        "size": 14703,
+        "wordcount": 2221,
+        "snippet": "",
+        "timestamp": "2026-06-07T06:25:11Z"
+      }
+    ]
+  }
+}

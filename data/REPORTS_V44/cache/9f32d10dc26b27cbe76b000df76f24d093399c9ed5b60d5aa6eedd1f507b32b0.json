@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Korin Tower",
+        "pageid": 4371,
+        "size": 6963,
+        "wordcount": 1148,
+        "snippet": "",
+        "timestamp": "2025-08-13T00:58:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Karin's Quandary",
+        "pageid": 293052,
+        "size": 3588,
+        "wordcount": 538,
+        "snippet": "",
+        "timestamp": "2026-03-15T09:15:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Karin Sanctuary",
+        "pageid": 28705,
+        "size": 5056,
+        "wordcount": 824,
+        "snippet": "",
+        "timestamp": "2024-08-30T01:06:46Z"
+      }
+    ]
+  }
+}

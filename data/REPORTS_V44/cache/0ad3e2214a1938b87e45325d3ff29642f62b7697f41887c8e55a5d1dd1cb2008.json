@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bonebeard",
+        "pageid": 2088,
+        "size": 5092,
+        "wordcount": 767,
+        "snippet": "",
+        "timestamp": "2025-07-15T21:39:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 248 (Manga)",
+        "pageid": 6280,
+        "size": 4700,
+        "wordcount": 760,
+        "snippet": "",
+        "timestamp": "2024-09-17T03:39:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 308 (Manga)",
+        "pageid": 6483,
+        "size": 3396,
+        "wordcount": 520,
+        "snippet": "",
+        "timestamp": "2026-02-14T14:27:21Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 12,
+      "suggestion": "domenico pucci part 6 ball",
+      "suggestionsnippet": "domenico pucci part 6 <em>ball</em>"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Enrico Pucci",
+        "pageid": 1625,
+        "size": 40125,
+        "wordcount": 6810,
+        "snippet": "World, <span class=\"searchmatch\">Part</span> 5 Stone Ocean Chapter 124: Under World, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">6</span> Stone Ocean Chapter 125: Heavy Weather, <span class=\"searchmatch\">Part</span> 1 Stone Ocean Chapter 126: Heavy Weather, <span class=\"searchmatch\">Part</span> 2 (Mentioned)Mentioned",
+        "timestamp": "2026-12-01T01:42:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Enrico Pucci/fr",
+        "pageid": 124265,
+        "size": 29583,
+        "wordcount": 4898,
+        "snippet": "World, <span class=\"searchmatch\">Part</span> 5 Stone Ocean Chapter 124: Under World, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">6</span> Stone Ocean Chapter 125: Heavy Weather, <span class=\"searchmatch\">Part</span> 1 Stone Ocean Chapter 126: Heavy Weather, <span class=\"searchmatch\">Part</span> 2 (Mention)",
+        "timestamp": "2026-11-19T21:14:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Enrico Pucci/pt-br",
+        "pageid": 169671,
+        "size": 36432,
+        "wordcount": 5211,
+        "snippet": "vontade de Deus e o Destino - do qual <span class=\"searchmatch\">Pucci</span> chama de Gravidade - foram os mais falados sobre pelo <span class=\"searchmatch\">Pucci</span>. A história de <span class=\"searchmatch\">Pucci</span>, repleta de coincidências quase",
+        "timestamp": "2026-12-01T01:42:29Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Heavens Arena arc",
+        "pageid": 7675,
+        "size": 42788,
+        "wordcount": 7054,
+        "snippet": "",
+        "timestamp": "2026-07-26T14:49:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Leorio Paradinight",
+        "pageid": 1961,
+        "size": 54735,
+        "wordcount": 8705,
+        "snippet": "",
+        "timestamp": "2026-08-12T13:54:08Z"
+      }
+    ]
+  }
+}

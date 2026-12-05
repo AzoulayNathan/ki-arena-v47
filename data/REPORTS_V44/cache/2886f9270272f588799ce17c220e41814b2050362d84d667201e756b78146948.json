@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5188,
+        "ns": 0,
+        "title": "Ikose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2262708,
+        "length": 4028,
+        "fullurl": "https://dragonball.fandom.com/wiki/Ikose",
+        "editurl": "https://dragonball.fandom.com/wiki/Ikose?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ikose",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:142fhqdefault-480x319-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:196 20120224-17024754.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:196 20120224-17025279.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IkoseVsGotenNV01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IkoseVsGotenNV02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16294,
+        "ns": 0,
+        "title": "Château de l'Île de Drum",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1432268,
+        "length": 4987,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ch%C3%A2teau_de_l%27%C3%8Ele_de_Drum",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ch%C3%A2teau_de_l%27%C3%8Ele_de_Drum?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ch%C3%A2teau_de_l%27%C3%8Ele_de_Drum",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chateau de Drum Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chateau de Drum Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Château de l'Île de Drum Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Château de l'Île de Drum Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Château de l'Île de Drum Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Logo Ile Box L.png"
+          }
+        ]
+      }
+    ]
+  }
+}

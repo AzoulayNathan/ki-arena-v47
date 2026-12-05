@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Frères Mizuta",
+        "pageid": 29485,
+        "size": 3156,
+        "wordcount": 463,
+        "snippet": "",
+        "timestamp": "2026-11-06T20:54:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yorki",
+        "pageid": 7449,
+        "size": 7402,
+        "wordcount": 1132,
+        "snippet": "",
+        "timestamp": "2026-11-06T20:54:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Brook",
+        "pageid": 232,
+        "size": 5746,
+        "wordcount": 890,
+        "snippet": "",
+        "timestamp": "2026-11-06T20:54:49Z"
+      }
+    ]
+  }
+}

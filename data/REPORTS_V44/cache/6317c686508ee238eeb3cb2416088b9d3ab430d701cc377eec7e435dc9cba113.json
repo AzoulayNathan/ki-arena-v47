@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hassam",
+        "pageid": 5076,
+        "size": 2159,
+        "wordcount": 291,
+        "snippet": "",
+        "timestamp": "2026-08-20T11:09:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mitsuba",
+        "pageid": 3615,
+        "size": 3024,
+        "wordcount": 417,
+        "snippet": "",
+        "timestamp": "2026-11-30T21:14:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 322",
+        "pageid": 4759,
+        "size": 5611,
+        "wordcount": 840,
+        "snippet": "",
+        "timestamp": "2025-09-01T05:52:53Z"
+      }
+    ]
+  }
+}

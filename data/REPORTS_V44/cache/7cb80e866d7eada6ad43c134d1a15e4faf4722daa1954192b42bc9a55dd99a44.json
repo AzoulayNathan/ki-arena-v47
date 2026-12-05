@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Potage",
+        "pageid": 553695,
+        "size": 9166,
+        "wordcount": 1471,
+        "snippet": "",
+        "timestamp": "2024-03-12T02:18:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Potaufeu",
+        "pageid": 552977,
+        "size": 1965,
+        "wordcount": 274,
+        "snippet": "",
+        "timestamp": "2020-10-17T11:56:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gryll",
+        "pageid": 552959,
+        "size": 5178,
+        "wordcount": 801,
+        "snippet": "",
+        "timestamp": "2026-05-01T05:03:59Z"
+      }
+    ]
+  }
+}

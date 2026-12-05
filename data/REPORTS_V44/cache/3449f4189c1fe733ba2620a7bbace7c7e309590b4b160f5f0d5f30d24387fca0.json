@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 235104,
+        "ns": 6,
+        "title": "File:Baburu Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 119095,
+            "width": 379,
+            "height": 551,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/01/Baburu_Manga_Infobox.png/revision/latest?cb=20240815223217",
+            "thumbwidth": 379,
+            "thumbheight": 551,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/01/Baburu_Manga_Infobox.png/revision/latest?cb=20240815223217",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Baburu_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=235104",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-15T22:32:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baburu Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348896,
+        "ns": 6,
+        "title": "File:Baburu in the Anime.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 291472,
+            "width": 455,
+            "height": 455,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Baburu_in_the_Anime.png/revision/latest?cb=20241101201932",
+            "thumbwidth": 455,
+            "thumbheight": 455,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Baburu_in_the_Anime.png/revision/latest?cb=20241101201932",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Baburu_in_the_Anime.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348896",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-01T20:19:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baburu in the Anime",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

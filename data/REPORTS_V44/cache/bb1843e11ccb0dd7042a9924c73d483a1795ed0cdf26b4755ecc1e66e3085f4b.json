@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 321403,
+        "ns": 0,
+        "title": "Yamon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131074,
+        "length": 2872,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yamon",
+        "editurl": "https://onepiece.fandom.com/wiki/Yamon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yamon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Yamon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamon Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamon Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

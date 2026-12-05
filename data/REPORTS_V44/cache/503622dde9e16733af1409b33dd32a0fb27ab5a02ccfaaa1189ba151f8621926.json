@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 10780,
+        "ns": 0,
+        "title": "Sirènes Quintuplées",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1455042,
+        "length": 5138,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sir%C3%A8nes_Quintupl%C3%A9es",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sir%C3%A8nes_Quintupl%C3%A9es?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sir%C3%A8nes_Quintupl%C3%A9es",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Camie Anime Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ichika Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nika (Sirène) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sanka Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sirènes Quintuplées Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sirènes Quintuplées Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yonka Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yonka Two Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

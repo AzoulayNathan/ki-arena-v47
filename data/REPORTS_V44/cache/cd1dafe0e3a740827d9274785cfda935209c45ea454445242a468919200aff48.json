@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 537124,
+        "ns": 6,
+        "title": "File:Monaca2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 227464,
+            "width": 417,
+            "height": 418,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/ef/Monaca2.png/revision/latest?cb=20151216010702",
+            "thumbwidth": 417,
+            "thumbheight": 418,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/ef/Monaca2.png/revision/latest?cb=20151216010702",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Monaca2.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=537124",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-12-16T01:07:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monaca2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 572502,
+        "ns": 6,
+        "title": "File:Monaka (anime).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1062367,
+            "width": 781,
+            "height": 1797,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/df/Monaka_%28anime%29.png/revision/latest/scale-to-width-down/768?cb=20250218193951",
+            "thumbwidth": 768,
+            "thumbheight": 1767,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/df/Monaka_%28anime%29.png/revision/latest?cb=20250218193951",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Monaka_(anime).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=572502",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-18T19:39:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monaka (anime)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 572504,
+        "ns": 6,
+        "title": "File:Monaka (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 368943,
+            "width": 677,
+            "height": 1569,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/dc/Monaka_%28manga%29.png/revision/latest?cb=20210819103200",
+            "thumbwidth": 677,
+            "thumbheight": 1569,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/dc/Monaka_%28manga%29.png/revision/latest?cb=20210819103200",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Monaka_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=572504",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-08-19T10:32:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monaka (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 606922,
+        "ns": 6,
+        "title": "File:Monaka.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 79434,
+            "width": 1024,
+            "height": 576,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e0/Monaka.jpg/revision/latest/scale-to-width-down/768?cb=20180115022151",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e0/Monaka.jpg/revision/latest?cb=20180115022151",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Monaka.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=606922",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-15T02:21:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monaka",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 668792,
+        "ns": 6,
+        "title": "File:Monaka truck.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2997860,
+            "width": 1422,
+            "height": 823,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/c/c4/Monaka_truck.PNG/revision/latest/scale-to-width-down/768?cb=20230604201504",
+            "thumbwidth": 768,
+            "thumbheight": 444,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/c/c4/Monaka_truck.PNG/revision/latest?cb=20230604201504",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Monaka_truck.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=668792",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-04T20:15:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monaka truck",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

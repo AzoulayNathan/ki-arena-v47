@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Capsule Hop-Pop",
+        "pageid": 18764,
+        "size": 1088,
+        "wordcount": 173,
+        "snippet": "",
+        "timestamp": "2026-10-20T10:40:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Transporteurs Time Breakers",
+        "pageid": 41421,
+        "size": 5705,
+        "wordcount": 920,
+        "snippet": "",
+        "timestamp": "2021-09-26T08:45:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pod de transport de Freezer",
+        "pageid": 3963,
+        "size": 1716,
+        "wordcount": 245,
+        "snippet": "",
+        "timestamp": "2025-03-20T07:26:41Z"
+      }
+    ]
+  }
+}

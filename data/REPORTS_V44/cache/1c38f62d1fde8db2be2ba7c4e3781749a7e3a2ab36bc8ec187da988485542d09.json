@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Flying Thunder God Technique",
+        "pageid": 2667,
+        "size": 9020,
+        "wordcount": 1338,
+        "snippet": "",
+        "timestamp": "2025-11-18T15:04:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lightning Release: Lightning Rod",
+        "pageid": 7256,
+        "size": 1013,
+        "wordcount": 142,
+        "snippet": "",
+        "timestamp": "2024-12-03T01:21:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Scientific Ninja Tools",
+        "pageid": 251833,
+        "size": 21387,
+        "wordcount": 3006,
+        "snippet": "",
+        "timestamp": "2026-07-05T11:22:09Z"
+      }
+    ]
+  }
+}

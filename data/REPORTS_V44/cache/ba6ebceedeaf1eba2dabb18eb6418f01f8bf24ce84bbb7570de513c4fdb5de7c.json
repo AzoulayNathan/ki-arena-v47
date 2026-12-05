@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Makino's Child",
+        "pageid": 348119,
+        "size": 3718,
+        "wordcount": 541,
+        "snippet": "",
+        "timestamp": "2026-12-04T02:09:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Makino",
+        "pageid": 1816,
+        "size": 14037,
+        "wordcount": 2220,
+        "snippet": "",
+        "timestamp": "2026-12-04T02:03:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 497",
+        "pageid": 76771,
+        "size": 2524,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2025-04-05T06:47:03Z"
+      }
+    ]
+  }
+}

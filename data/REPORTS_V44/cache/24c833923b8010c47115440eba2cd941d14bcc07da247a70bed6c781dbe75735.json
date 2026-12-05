@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Glutbunny",
+        "pageid": 348253,
+        "size": 2793,
+        "wordcount": 410,
+        "snippet": "",
+        "timestamp": "2026-08-14T03:18:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ginny",
+        "pageid": 343572,
+        "size": 14011,
+        "wordcount": 2173,
+        "snippet": "",
+        "timestamp": "2026-10-09T00:58:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jewelry Bonney",
+        "pageid": 8549,
+        "size": 91541,
+        "wordcount": 14745,
+        "snippet": "",
+        "timestamp": "2026-12-04T03:21:22Z"
+      }
+    ]
+  }
+}

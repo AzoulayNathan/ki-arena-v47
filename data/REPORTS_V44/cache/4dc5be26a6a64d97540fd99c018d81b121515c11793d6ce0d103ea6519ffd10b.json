@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Morio",
+        "pageid": 7780,
+        "size": 51582,
+        "wordcount": 8167,
+        "snippet": "",
+        "timestamp": "2025-12-14T22:29:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Morio (JJL)",
+        "pageid": 8392,
+        "size": 4796,
+        "wordcount": 743,
+        "snippet": "",
+        "timestamp": "2025-02-12T13:08:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rues de Morioh (JoJo's Bizarre Adventure : All Star Battle)",
+        "pageid": 683,
+        "size": 1516,
+        "wordcount": 242,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:06:25Z"
+      }
+    ]
+  }
+}

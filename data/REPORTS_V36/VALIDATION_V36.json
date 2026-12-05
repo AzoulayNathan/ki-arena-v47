@@ -1,0 +1,45 @@
+{
+  "edition": "V36",
+  "cards": 4867,
+  "categories": {
+    "personnage": 3136,
+    "arme": 467,
+    "armure": 316,
+    "outil": 316,
+    "consommable": 316,
+    "relique": 316
+  },
+  "rarities": {
+    "common": 1215,
+    "uncommon": 1021,
+    "rare": 835,
+    "super_rare": 680,
+    "epic": 527,
+    "legendary": 393,
+    "divine": 196
+  },
+  "image_missing_or_corrupt": 0,
+  "cross_identity_duplicate_groups_to_review": 20,
+  "source_status_counts": {
+    "FALLBACK_ART_V27_NON_CANON": 162,
+    "REVIEW": 2917,
+    "ORIGINAL_ILLUSTRATION_V27": 15,
+    "ILLUSTRATION_ORIGINALE_V32_NON_CANON": 8,
+    "ORIGINAL_ILLUSTRATION_V30": 16,
+    "EXACT_FORM_REVIEWED": 4,
+    "CHARACTER_REFERENCE_REVIEWED": 4,
+    "ORIGINAL_ILLUSTRATION_V31": 1,
+    "ORIGINAL_ILLUSTRATION_V28": 9,
+    "ASSET_PRESENT_CANON_UNVERIFIED": 1731
+  },
+  "visual_canonicity_validated": false,
+  "browser_interactive_qa_passed": false,
+  "note": "L’existence et le décodage du fichier ne prouvent pas que le portrait est fidèle au personnage et à sa forme.",
+  "rarity_relic_behavior": "Chaque relique V25 a 1 capacité native et 0 à 3 tactiques additionnelles exécutables en combat selon sa rareté (7 niveaux). Les reliques historiques hors V25 conservent leurs règles.",
+  "automated_tests_passed": 64,
+  "automated_tests_failed": 0,
+  "http_critical_resources_ok": 8,
+  "full_browser_navigation_tested": false,
+  "visual_mockup_pixel_identical": false,
+  "pack_appearance": "Six couples fermé/ouvert existants distincts ; présentation redesignée, animation navigateur non certifiée."
+}

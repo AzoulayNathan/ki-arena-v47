@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347880,
+        "ns": 6,
+        "title": "File:Caucasusman Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1016486,
+            "width": 1144,
+            "height": 892,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Caucasusman_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240905061936",
+            "thumbwidth": 768,
+            "thumbheight": 599,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Caucasusman_Anime_Infobox.png/revision/latest?cb=20240905061936",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Caucasusman_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347880",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-05T06:19:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caucasusman Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348049,
+        "ns": 6,
+        "title": "File:Caucasusman Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 82877,
+            "width": 358,
+            "height": 354,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/53/Caucasusman_Manga_Infobox.png/revision/latest?cb=20240909161438",
+            "thumbwidth": 358,
+            "thumbheight": 354,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/53/Caucasusman_Manga_Infobox.png/revision/latest?cb=20240909161438",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Caucasusman_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348049",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-09T16:14:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caucasusman Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

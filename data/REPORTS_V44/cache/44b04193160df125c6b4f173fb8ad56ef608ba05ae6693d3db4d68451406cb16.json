@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Escargophones",
+        "pageid": 1793,
+        "size": 20177,
+        "wordcount": 2891,
+        "snippet": "",
+        "timestamp": "2026-10-13T14:10:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Voix de Toute Chose",
+        "pageid": 386833,
+        "size": 9767,
+        "wordcount": 1546,
+        "snippet": "",
+        "timestamp": "2026-01-29T07:07:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Julie Basecqz",
+        "pageid": 537154,
+        "size": 25524,
+        "wordcount": 3314,
+        "snippet": "",
+        "timestamp": "2026-11-12T23:31:55Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Boingo",
+        "pageid": 2925,
+        "size": 10654,
+        "wordcount": 1696,
+        "snippet": "",
+        "timestamp": "2024-03-05T19:46:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Thoth",
+        "pageid": 1844,
+        "size": 7747,
+        "wordcount": 1160,
+        "snippet": "",
+        "timestamp": "2025-08-16T22:54:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oingo",
+        "pageid": 2924,
+        "size": 8112,
+        "wordcount": 1267,
+        "snippet": "",
+        "timestamp": "2024-04-21T17:30:17Z"
+      }
+    ]
+  }
+}

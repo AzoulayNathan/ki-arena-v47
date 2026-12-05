@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "The Arrival of Raditz",
+        "pageid": 3731,
+        "size": 10191,
+        "wordcount": 1721,
+        "snippet": "",
+        "timestamp": "2025-04-09T22:18:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "The New Threat",
+        "pageid": 4334,
+        "size": 18570,
+        "wordcount": 3164,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:09:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Z: Lord Slug",
+        "pageid": 3458,
+        "size": 37982,
+        "wordcount": 6305,
+        "snippet": "",
+        "timestamp": "2026-11-08T00:50:16Z"
+      }
+    ]
+  }
+}

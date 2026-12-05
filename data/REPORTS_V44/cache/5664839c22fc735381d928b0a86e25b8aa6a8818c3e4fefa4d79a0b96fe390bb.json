@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347042,
+        "ns": 6,
+        "title": "File:Nodoi Wakan Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 85709,
+            "width": 341,
+            "height": 459,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Nodoi_Wakan_Manga_Infobox.png/revision/latest?cb=20240705135253",
+            "thumbwidth": 341,
+            "thumbheight": 459,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Nodoi_Wakan_Manga_Infobox.png/revision/latest?cb=20240705135253",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nodoi_Wakan_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347042",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05T13:52:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nodoi Wakan Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347043,
+        "ns": 6,
+        "title": "File:Nodoi Wakan Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1203394,
+            "width": 967,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/60/Nodoi_Wakan_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240705135316",
+            "thumbwidth": 768,
+            "thumbheight": 858,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/60/Nodoi_Wakan_Anime_Infobox.png/revision/latest?cb=20240705135316",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nodoi_Wakan_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347043",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05T13:53:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nodoi Wakan Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347051,
+        "ns": 6,
+        "title": "File:Kawamatsu Defeats Waiters.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1808077,
+            "width": 1055,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Kawamatsu_Defeats_Waiters.png/revision/latest/scale-to-width-down/768?cb=20240705150924",
+            "thumbwidth": 768,
+            "thumbheight": 874,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Kawamatsu_Defeats_Waiters.png/revision/latest?cb=20240705150924",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kawamatsu_Defeats_Waiters.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347051",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05T15:09:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kawamatsu Defeats Waiters",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

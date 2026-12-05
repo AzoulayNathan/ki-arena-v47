@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 612041,
+        "ns": 6,
+        "title": "Fichier:Yaneno Chinode Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 194597,
+            "width": 444,
+            "height": 444,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/bd/Yaneno_Chinode_Portrait.png/revision/latest?cb=20240526155648&path-prefix=fr",
+            "thumbwidth": 444,
+            "thumbheight": 444,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/bd/Yaneno_Chinode_Portrait.png/revision/latest?cb=20240526155648&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Yaneno_Chinode_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=612041",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-05-26T15:56:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yaneno Chinode Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 612042,
+        "ns": 6,
+        "title": "Fichier:Yaneno Chinode Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 63153,
+            "width": 167,
+            "height": 230,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Yaneno_Chinode_Manga_Infobox.png/revision/latest?cb=20240608223436&path-prefix=fr",
+            "thumbwidth": 167,
+            "thumbheight": 230,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Yaneno_Chinode_Manga_Infobox.png/revision/latest?cb=20240608223436&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Yaneno_Chinode_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=612042",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-08T22:34:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yaneno Chinode Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 613908,
+        "ns": 6,
+        "title": "Fichier:Yaneno Chinode Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 826794,
+            "width": 855,
+            "height": 965,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/4b/Yaneno_Chinode_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240526021921&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 867,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/4b/Yaneno_Chinode_Anime_Infobox.png/revision/latest?cb=20240526021921&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Yaneno_Chinode_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=613908",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-05-26T02:19:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yaneno Chinode Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 618581,
+        "ns": 6,
+        "title": "Fichier:Corps Complet de Yaneno Chinode.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 71186,
+            "width": 128,
+            "height": 448,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Corps_Complet_de_Yaneno_Chinode.png/revision/latest?cb=20250914200404&path-prefix=fr",
+            "thumbwidth": 128,
+            "thumbheight": 448,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Corps_Complet_de_Yaneno_Chinode.png/revision/latest?cb=20250914200404&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Corps_Complet_de_Yaneno_Chinode.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=618581",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-14T20:04:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Corps Complet de Yaneno Chinode",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

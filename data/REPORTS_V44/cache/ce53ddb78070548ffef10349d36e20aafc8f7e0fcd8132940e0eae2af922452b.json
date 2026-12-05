@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 179,
+      "suggestion": "stroheim part 2 ball",
+      "suggestionsnippet": "stroheim part 2 <em>ball</em>"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rudol von Stroheim",
+        "pageid": 3448,
+        "size": 41683,
+        "wordcount": 4870,
+        "snippet": "and JoJo, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">2</span> Battle Tendency Chapter 63 (107): JoJo: The Final Ripple, <span class=\"searchmatch\">Part</span> 1 Battle Tendency Chapter 64 (108): JoJo: The Final Ripple, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">2</span> Battle",
+        "timestamp": "2026-12-02T13:31:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Unnamed Characters/Part 2",
+        "pageid": 152629,
+        "size": 55513,
+        "wordcount": 8102,
+        "snippet": "<span class=\"searchmatch\">Part</span> 1 <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">2</span> <span class=\"searchmatch\">Part</span> 3 <span class=\"searchmatch\">Part</span> 4 <span class=\"searchmatch\">Part</span> 5 <span class=\"searchmatch\">Part</span> 6 <span class=\"searchmatch\">Part</span> 7 <span class=\"searchmatch\">Part</span> 8 <span class=\"searchmatch\">Part</span> 9 TSKR Spin-Offs Other Works See also: Minor Characters in <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">2</span> This is a list of unnamed",
+        "timestamp": "2026-11-28T09:58:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nazis",
+        "pageid": 3151,
+        "size": 21282,
+        "wordcount": 2909,
+        "snippet": "JoJo, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">2</span> Battle Tendency Chapter 64 (108): JoJo: The Final Ripple, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">2</span> Battle Tendency Chapter 65 (109): Kars the Superbeing is Born, <span class=\"searchmatch\">Part</span> 1 Battle",
+        "timestamp": "2026-11-02T10:56:31Z"
+      }
+    ]
+  }
+}

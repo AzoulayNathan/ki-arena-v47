@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kyo",
+        "pageid": 346174,
+        "size": 8893,
+        "wordcount": 1375,
+        "snippet": "",
+        "timestamp": "2026-03-15T12:32:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Polo Gram",
+        "pageid": 353176,
+        "size": 3482,
+        "wordcount": 500,
+        "snippet": "",
+        "timestamp": "2026-11-24T23:45:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kurozumi Higurashi",
+        "pageid": 320174,
+        "size": 12094,
+        "wordcount": 1816,
+        "snippet": "",
+        "timestamp": "2026-10-11T12:04:01Z"
+      }
+    ]
+  }
+}

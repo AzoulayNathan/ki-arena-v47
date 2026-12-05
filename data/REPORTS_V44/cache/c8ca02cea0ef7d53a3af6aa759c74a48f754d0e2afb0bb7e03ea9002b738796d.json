@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bulma/Power and Abilities",
+        "pageid": 669924,
+        "size": 20804,
+        "wordcount": 3428,
+        "snippet": "",
+        "timestamp": "2026-09-02T20:34:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bulma Brief/Dragonball Evolution",
+        "pageid": 7486,
+        "size": 6162,
+        "wordcount": 980,
+        "snippet": "",
+        "timestamp": "2026-08-31T23:30:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bulma/Gallery",
+        "pageid": 542867,
+        "size": 40448,
+        "wordcount": 6520,
+        "snippet": "",
+        "timestamp": "2026-11-27T06:53:13Z"
+      }
+    ]
+  }
+}

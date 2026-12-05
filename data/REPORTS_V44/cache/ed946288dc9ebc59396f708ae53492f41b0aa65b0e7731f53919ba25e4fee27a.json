@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 13,
+      "suggestion": "plant de tonio",
+      "suggestionsnippet": "<em>plant</em> de tonio"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tonio Trussardi/fr",
+        "pageid": 166579,
+        "size": 18986,
+        "wordcount": 2618,
+        "snippet": "s&#039;établir dans la petite ville <span class=\"searchmatch\">de</span> province <span class=\"searchmatch\">de</span> Morioh. Il explique qu&#039;il voulait profiter <span class=\"searchmatch\">de</span> la position <span class=\"searchmatch\">de</span> Morioh, près <span class=\"searchmatch\">de</span> la côte et <span class=\"searchmatch\">de</span> zones agricoles pour obtenir",
+        "timestamp": "2026-11-20T01:26:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pearl Jam/fr",
+        "pageid": 135246,
+        "size": 7808,
+        "wordcount": 952,
+        "snippet": "pouvoir. ” —<span class=\"searchmatch\">Tonio</span> Trussardi, Chapter 306 Pearl Jam (パール・ジャム, Pāru Jamu) est le Stand <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Tonio</span> Trussardi apparaissant dans la quatrième partie <span class=\"searchmatch\">de</span> JoJo&#039;s Bizarre",
+        "timestamp": "2026-11-20T01:30:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Okuyasu Nijimura/fr",
+        "pageid": 127194,
+        "size": 72373,
+        "wordcount": 10537,
+        "snippet": "cuisine, Okuyasu le suit et tombe sur le <span class=\"searchmatch\">plat</span> principal, <span class=\"searchmatch\">de</span> l&#039;agneau avec <span class=\"searchmatch\">de</span> la compote <span class=\"searchmatch\">de</span> pommes. Mangeant le <span class=\"searchmatch\">plat</span> malgré sa douleur, ses tripes explosent",
+        "timestamp": "2026-11-20T01:28:51Z"
+      }
+    ]
+  }
+}

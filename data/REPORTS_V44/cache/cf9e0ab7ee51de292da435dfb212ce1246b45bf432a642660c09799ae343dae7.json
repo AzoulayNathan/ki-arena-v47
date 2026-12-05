@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 20263,
+        "ns": 0,
+        "title": "Gin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:06:37Z",
+        "lastrevid": 113081,
+        "length": 2699,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Gin",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Gin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Gin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-96-4 (2).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Geen & Angel.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gin1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Imagesa.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Univers 12 (Symbole).png"
+          }
+        ]
+      }
+    ]
+  }
+}

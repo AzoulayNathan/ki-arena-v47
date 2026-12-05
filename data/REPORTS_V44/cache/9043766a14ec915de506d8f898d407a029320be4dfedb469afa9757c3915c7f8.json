@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bateau épicerie de la Marine",
+        "pageid": 220583,
+        "size": 1684,
+        "wordcount": 225,
+        "snippet": "",
+        "timestamp": "2022-01-30T23:06:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Rookies de la Marine",
+        "pageid": 372019,
+        "size": 10506,
+        "wordcount": 1726,
+        "snippet": "",
+        "timestamp": "2026-02-07T12:28:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marine",
+        "pageid": 299,
+        "size": 72333,
+        "wordcount": 11254,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:07:50Z"
+      }
+    ]
+  }
+}

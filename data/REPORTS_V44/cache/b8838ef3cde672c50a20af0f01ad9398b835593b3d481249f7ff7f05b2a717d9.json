@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Meitō Sasanishiki",
+        "pageid": 3995,
+        "size": 657,
+        "wordcount": 90,
+        "snippet": "",
+        "timestamp": "2026-09-20T09:01:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ninja Murasaki",
+        "pageid": 1918,
+        "size": 5270,
+        "wordcount": 851,
+        "snippet": "",
+        "timestamp": "2026-08-23T06:00:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sabre de Yamcha",
+        "pageid": 28798,
+        "size": 1188,
+        "wordcount": 184,
+        "snippet": "",
+        "timestamp": "2026-08-22T06:15:58Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Décuplés",
+        "pageid": 437635,
+        "size": 16176,
+        "wordcount": 2489,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:13:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gocha Gocha no Mi",
+        "pageid": 506508,
+        "size": 4323,
+        "wordcount": 674,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:31:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Prince",
+        "pageid": 247682,
+        "size": 2478,
+        "wordcount": 350,
+        "snippet": "",
+        "timestamp": "2026-04-13T08:18:58Z"
+      }
+    ]
+  }
+}

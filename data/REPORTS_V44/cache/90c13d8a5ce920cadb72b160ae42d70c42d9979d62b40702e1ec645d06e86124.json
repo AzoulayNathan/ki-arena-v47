@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Cornstarch",
+        "pageid": 310850,
+        "size": 5298,
+        "wordcount": 745,
+        "snippet": "",
+        "timestamp": "2026-08-28T19:45:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Wafers",
+        "pageid": 310857,
+        "size": 2400,
+        "wordcount": 317,
+        "snippet": "",
+        "timestamp": "2026-07-16T09:00:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Wiro",
+        "pageid": 313356,
+        "size": 2026,
+        "wordcount": 263,
+        "snippet": "",
+        "timestamp": "2026-07-16T09:00:34Z"
+      }
+    ]
+  }
+}

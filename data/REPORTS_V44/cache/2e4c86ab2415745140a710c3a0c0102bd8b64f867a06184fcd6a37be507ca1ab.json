@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 8
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vento Aureo/fr",
+        "pageid": 154129,
+        "size": 59910,
+        "wordcount": 6865,
+        "snippet": "rend en Italie dans la ville <span class=\"searchmatch\">de</span> Naples pour enquêter sur un certain Haruno Shiobana à la requête <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Jotaro</span> Kujo. A la sortie <span class=\"searchmatch\">de</span> l&#039;aéroport, Koichi rencontre",
+        "timestamp": "2026-10-25T05:14:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Keicho Nijimura/fr",
+        "pageid": 167486,
+        "size": 24111,
+        "wordcount": 3184,
+        "snippet": "en travers <span class=\"searchmatch\">de</span> son chemin, il a tout <span class=\"searchmatch\">de</span> même sauvé Okuyasu <span class=\"searchmatch\">de</span> Red Hot Chili Pepper au prix <span class=\"searchmatch\">de</span> sa vie, montrant qu&#039;il aimait son frère en fin <span class=\"searchmatch\">de</span> compte, ce",
+        "timestamp": "2026-11-20T01:14:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Golden Wind (Anime)/fr",
+        "pageid": 183320,
+        "size": 63295,
+        "wordcount": 7144,
+        "snippet": "La fortune <span class=\"searchmatch\">de</span> Polpo ! (ポルポの遺産を狙え！ Porupo no Isan o Nerae!) : 2 novembre 2018   La nouvelle <span class=\"searchmatch\">de</span> la mort <span class=\"searchmatch\">de</span> Polpo se répand. Deux gangsters <span class=\"searchmatch\">de</span> Passione discutent",
+        "timestamp": "2026-07-13T04:22:11Z"
+      }
+    ]
+  }
+}

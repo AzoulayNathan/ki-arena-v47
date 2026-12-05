@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Barry Kahn",
+        "pageid": 30750,
+        "size": 15711,
+        "wordcount": 2481,
+        "snippet": "",
+        "timestamp": "2026-10-13T17:58:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Great Saiyaman Film",
+        "pageid": 4423,
+        "size": 6798,
+        "wordcount": 1111,
+        "snippet": "",
+        "timestamp": "2024-09-08T05:15:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Watagash",
+        "pageid": 574162,
+        "size": 9687,
+        "wordcount": 1488,
+        "snippet": "",
+        "timestamp": "2026-10-13T17:50:39Z"
+      }
+    ]
+  }
+}

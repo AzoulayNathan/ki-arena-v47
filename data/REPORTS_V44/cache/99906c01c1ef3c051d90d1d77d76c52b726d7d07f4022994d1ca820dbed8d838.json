@@ -1,0 +1,30 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 2,
+      "suggestion": "martha de tarkus",
+      "suggestionsnippet": "<em>martha</em> de tarkus"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Robert E. O. Speedwagon/fr",
+        "pageid": 125416,
+        "size": 39480,
+        "wordcount": 5231,
+        "snippet": "peu <span class=\"searchmatch\">de</span> temps après et est contraint <span class=\"searchmatch\">de</span> combattre une armée <span class=\"searchmatch\">de</span> zombies; Speedwagon aide en attaquant quelques-uns avec un <span class=\"searchmatch\">marteau</span>. Lorsque le bras <span class=\"searchmatch\">de</span> Zeppeli",
+        "timestamp": "2026-11-20T01:33:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/fr",
+        "pageid": 123006,
+        "size": 69670,
+        "wordcount": 12094,
+        "snippet": "acceptable <span class=\"searchmatch\">de</span> tromper et <span class=\"searchmatch\">de</span> tricher dans un combat du moment qu&#039;il n&#039;y a pas <span class=\"searchmatch\">de</span> cruauté. Joseph ne respecte pas les règles et il a par exemple essayé <span class=\"searchmatch\">de</span> tricher",
+        "timestamp": "2026-11-20T01:11:06Z"
+      }
+    ]
+  }
+}

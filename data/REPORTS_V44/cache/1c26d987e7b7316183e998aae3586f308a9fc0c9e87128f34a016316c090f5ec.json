@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4855,
+        "ns": 0,
+        "title": "Michael",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-11T12:00:08Z",
+        "lastrevid": 424328,
+        "length": 1870,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Michael",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Michael?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Michael",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michael.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michael 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michael Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spain Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

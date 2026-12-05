@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Astrid",
+        "pageid": 617403,
+        "size": 10104,
+        "wordcount": 1630,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:37:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1153",
+        "pageid": 617442,
+        "size": 5433,
+        "wordcount": 879,
+        "snippet": "",
+        "timestamp": "2026-10-23T19:36:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1154",
+        "pageid": 617962,
+        "size": 6850,
+        "wordcount": 1119,
+        "snippet": "",
+        "timestamp": "2026-10-23T21:35:48Z"
+      }
+    ]
+  }
+}

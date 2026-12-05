@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71793,
+        "ns": 6,
+        "title": "File:Chap 400 - Madwig.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185166,
+            "width": 437,
+            "height": 378,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/98/Chap_400_-_Madwig.png/revision/latest?cb=20260801223631",
+            "thumbwidth": 437,
+            "thumbheight": 378,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/98/Chap_400_-_Madwig.png/revision/latest?cb=20260801223631",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_400_-_Madwig.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71793",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-01T22:36:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 400 - Madwig",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

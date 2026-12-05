@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25649,
+        "ns": 6,
+        "title": "File:SBS Vol 23 1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 50594,
+            "width": 348,
+            "height": 223,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c2/SBS_Vol_23_1.png/revision/latest?cb=20180529143310",
+            "thumbwidth": 348,
+            "thumbheight": 223,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c2/SBS_Vol_23_1.png/revision/latest?cb=20180529143310",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:SBS_Vol_23_1.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=25649",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-29T14:33:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SBS Vol 23 1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 35651,
+        "ns": 6,
+        "title": "File:NoPicAvailable.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 27697,
+            "width": 600,
+            "height": 600,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d5/NoPicAvailable.png/revision/latest?cb=20210110135101",
+            "thumbwidth": 600,
+            "thumbheight": 600,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d5/NoPicAvailable.png/revision/latest?cb=20210110135101",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:NoPicAvailable.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=35651",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-10T13:51:01Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "NoPicAvailable",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

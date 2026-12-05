@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cerberus (Sword)",
+        "pageid": 350046,
+        "size": 6232,
+        "wordcount": 889,
+        "snippet": "",
+        "timestamp": "2026-08-19T11:21:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cerberus",
+        "pageid": 5161,
+        "size": 5391,
+        "wordcount": 834,
+        "snippet": "",
+        "timestamp": "2025-11-02T05:40:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece in France",
+        "pageid": 26356,
+        "size": 39050,
+        "wordcount": 5295,
+        "snippet": "",
+        "timestamp": "2026-08-14T23:17:24Z"
+      }
+    ]
+  }
+}

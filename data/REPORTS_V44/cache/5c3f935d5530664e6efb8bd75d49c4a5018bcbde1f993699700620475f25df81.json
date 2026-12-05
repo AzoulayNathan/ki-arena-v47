@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 346953,
+        "ns": 0,
+        "title": "Hanafuda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2139211,
+        "length": 5642,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hanafuda",
+        "editurl": "https://onepiece.fandom.com/wiki/Hanafuda?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hanafuda",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hanafuda Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hanafuda Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

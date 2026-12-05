@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Allied Shinobi Forces",
+        "pageid": 25605,
+        "size": 13233,
+        "wordcount": 1956,
+        "snippet": "",
+        "timestamp": "2026-08-13T23:45:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryūha Armament Alliance",
+        "pageid": 166669,
+        "size": 694,
+        "wordcount": 99,
+        "snippet": "",
+        "timestamp": "2023-12-04T02:33:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Allied Shinobi Forces Technique",
+        "pageid": 188143,
+        "size": 3714,
+        "wordcount": 533,
+        "snippet": "",
+        "timestamp": "2026-01-05T10:13:44Z"
+      }
+    ]
+  }
+}

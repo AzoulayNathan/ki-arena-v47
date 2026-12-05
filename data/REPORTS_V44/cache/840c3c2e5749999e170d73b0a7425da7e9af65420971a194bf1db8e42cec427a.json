@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ange",
+        "pageid": 349712,
+        "size": 10223,
+        "wordcount": 1620,
+        "snippet": "",
+        "timestamp": "2026-11-26T01:47:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soul",
+        "pageid": 346322,
+        "size": 5955,
+        "wordcount": 955,
+        "snippet": "",
+        "timestamp": "2026-01-11T23:15:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Fragrance",
+        "pageid": 347351,
+        "size": 9493,
+        "wordcount": 1282,
+        "snippet": "",
+        "timestamp": "2026-10-13T10:14:30Z"
+      }
+    ]
+  }
+}

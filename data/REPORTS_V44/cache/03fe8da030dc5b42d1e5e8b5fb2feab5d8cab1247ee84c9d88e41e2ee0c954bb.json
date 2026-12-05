@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sky Island Saga",
+        "pageid": 1549,
+        "size": 2122,
+        "wordcount": 289,
+        "snippet": "",
+        "timestamp": "2026-11-22T23:24:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cream Mist",
+        "pageid": 327859,
+        "size": 3950,
+        "wordcount": 580,
+        "snippet": "",
+        "timestamp": "2026-09-27T08:43:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Irodori no Kuni",
+        "pageid": 308821,
+        "size": 5266,
+        "wordcount": 612,
+        "snippet": "",
+        "timestamp": "2020-09-26T21:31:05Z"
+      }
+    ]
+  }
+}

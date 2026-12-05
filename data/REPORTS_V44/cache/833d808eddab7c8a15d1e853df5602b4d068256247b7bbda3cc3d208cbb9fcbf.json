@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25233,
+        "ns": 6,
+        "title": "Fichier:Jelly.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 160490,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/79/Jelly.jpg/revision/latest/scale-to-width-down/768?cb=20170924193043&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/79/Jelly.jpg/revision/latest?cb=20170924193043&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Jelly.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=25233",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-24T19:30:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jelly",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 25234,
+        "ns": 6,
+        "title": "Fichier:Zeno Palace.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1603274,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/eb/Zeno_Palace.png/revision/latest/scale-to-width-down/768?cb=20170924193226&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/eb/Zeno_Palace.png/revision/latest?cb=20170924193226&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Zeno_Palace.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=25234",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-24T19:32:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zeno Palace",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 25235,
+        "ns": 6,
+        "title": "Fichier:HorribleSubs-Dragon-Ball-Super-78-480p.mkv snapshot 13.32 2017.02.12 02.44.02.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20514,
+            "width": 848,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/62/HorribleSubs-Dragon-Ball-Super-78-480p.mkv_snapshot_13.32_2017.02.12_02.44.02.jpg/revision/latest/scale-to-width-down/768?cb=20170924195758&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 435,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/62/HorribleSubs-Dragon-Ball-Super-78-480p.mkv_snapshot_13.32_2017.02.12_02.44.02.jpg/revision/latest?cb=20170924195758&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:HorribleSubs-Dragon-Ball-Super-78-480p.mkv_snapshot_13.32_2017.02.12_02.44.02.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=25235",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-24T19:57:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "HorribleSubs-Dragon-Ball-Super-78-480p.mkv snapshot 13.32 2017.02.12 02.44.02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 25236,
+        "ns": 6,
+        "title": "Fichier:Goku and friends in zeno palace.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 76974,
+            "width": 1024,
+            "height": 576,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/0b/Goku_and_friends_in_zeno_palace.jpg/revision/latest/scale-to-width-down/768?cb=20170924195932&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/0b/Goku_and_friends_in_zeno_palace.jpg/revision/latest?cb=20170924195932&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Goku_and_friends_in_zeno_palace.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=25236",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-24T19:59:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Goku and friends in zeno palace",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

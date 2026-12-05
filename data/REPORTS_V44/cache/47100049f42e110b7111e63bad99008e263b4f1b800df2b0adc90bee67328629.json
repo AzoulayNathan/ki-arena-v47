@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kakin Empire",
+        "pageid": 4899,
+        "size": 54899,
+        "wordcount": 8590,
+        "snippet": "",
+        "timestamp": "2026-11-19T13:13:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kakin Military",
+        "pageid": 114809,
+        "size": 38845,
+        "wordcount": 6176,
+        "snippet": "",
+        "timestamp": "2026-11-27T20:52:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rihan",
+        "pageid": 71661,
+        "size": 13096,
+        "wordcount": 2035,
+        "snippet": "",
+        "timestamp": "2026-08-10T19:59:15Z"
+      }
+    ]
+  }
+}

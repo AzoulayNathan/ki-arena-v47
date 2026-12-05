@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dr. Flappe",
+        "pageid": 3334,
+        "size": 5571,
+        "wordcount": 814,
+        "snippet": "",
+        "timestamp": "2026-11-06T03:14:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Secret of Dr. Flappe",
+        "pageid": 5642,
+        "size": 8985,
+        "wordcount": 1416,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:51:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dr. Flappe's house",
+        "pageid": 292671,
+        "size": 693,
+        "wordcount": 99,
+        "snippet": "",
+        "timestamp": "2022-11-28T18:00:51Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+function art(h){return h?.category||h?.params?gearSvg({...h,category:h.category||'relique'}

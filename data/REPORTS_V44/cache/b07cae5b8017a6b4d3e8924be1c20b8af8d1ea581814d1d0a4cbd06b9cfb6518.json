@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yokotani",
+        "pageid": 96656,
+        "size": 17552,
+        "wordcount": 2739,
+        "snippet": "",
+        "timestamp": "2026-08-29T12:10:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yokotani/Image Gallery",
+        "pageid": 96841,
+        "size": 995,
+        "wordcount": 127,
+        "snippet": "",
+        "timestamp": "2026-12-03T03:20:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Terebellum",
+        "pageid": 96644,
+        "size": 9248,
+        "wordcount": 1409,
+        "snippet": "",
+        "timestamp": "2026-08-09T22:51:01Z"
+      }
+    ]
+  }
+}

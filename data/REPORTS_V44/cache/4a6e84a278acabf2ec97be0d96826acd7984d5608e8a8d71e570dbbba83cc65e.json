@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Alliance Shinobi",
+        "pageid": 1686,
+        "size": 11064,
+        "wordcount": 1741,
+        "snippet": "",
+        "timestamp": "2026-03-13T14:09:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Quartier Général de l'Alliance Shinobi",
+        "pageid": 34896,
+        "size": 2198,
+        "wordcount": 345,
+        "snippet": "",
+        "timestamp": "2020-08-24T21:26:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Technique de l'Alliance Shinobi",
+        "pageid": 34415,
+        "size": 4560,
+        "wordcount": 709,
+        "snippet": "",
+        "timestamp": "2021-01-27T21:06:57Z"
+      }
+    ]
+  }
+}

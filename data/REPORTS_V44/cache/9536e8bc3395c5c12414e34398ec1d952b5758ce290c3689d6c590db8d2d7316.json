@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Crazy Diamond",
+        "pageid": 1802,
+        "size": 10789,
+        "wordcount": 1674,
+        "snippet": "",
+        "timestamp": "2026-10-29T12:40:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Josuke Higashikata",
+        "pageid": 3299,
+        "size": 76607,
+        "wordcount": 12555,
+        "snippet": "",
+        "timestamp": "2026-11-05T12:12:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Diamond is Unbreakable",
+        "pageid": 376,
+        "size": 5926,
+        "wordcount": 819,
+        "snippet": "",
+        "timestamp": "2024-08-09T22:12:21Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hokage",
+        "pageid": 1529,
+        "size": 9634,
+        "wordcount": 1477,
+        "snippet": "",
+        "timestamp": "2026-11-24T04:51:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hokage Rock",
+        "pageid": 12341,
+        "size": 5566,
+        "wordcount": 861,
+        "snippet": "",
+        "timestamp": "2026-07-09T06:20:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hokage Residence",
+        "pageid": 4534,
+        "size": 1753,
+        "wordcount": 267,
+        "snippet": "",
+        "timestamp": "2024-09-22T00:41:39Z"
+      }
+    ]
+  }
+}

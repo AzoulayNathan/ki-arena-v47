@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 114280,
+        "ns": 0,
+        "title": "Worio Bay",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 423902,
+        "length": 4674,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Worio_Bay",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Worio_Bay?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Worio_Bay",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:403 - Worio.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 403 - Kaiser and Worio.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

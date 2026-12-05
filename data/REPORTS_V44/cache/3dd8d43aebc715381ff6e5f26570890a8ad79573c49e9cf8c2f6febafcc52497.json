@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 8
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wamuu/fr",
+        "pageid": 137906,
+        "size": 51647,
+        "wordcount": 7452,
+        "snippet": "tourbillon <span class=\"searchmatch\">de</span> vapeur libérée <span class=\"searchmatch\">de</span> ses poumons, utilisant des tubes produits à partir <span class=\"searchmatch\">de</span> son propre corps afin <span class=\"searchmatch\">de</span> libérer l&#039;air à l&#039;intérieur <span class=\"searchmatch\">de</span> ses poumons",
+        "timestamp": "2026-11-20T01:30:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryohei Higashikata/fr",
+        "pageid": 170521,
+        "size": 19575,
+        "wordcount": 2617,
+        "snippet": "respecté et apprécie <span class=\"searchmatch\">de</span> sa communauté, car on voit que les murs <span class=\"searchmatch\">de</span> sa chambres sont couvertes avec des messages <span class=\"searchmatch\">de</span> remerciements d&#039;enfants. <span class=\"searchmatch\">De</span> même, Ryohei aime",
+        "timestamp": "2026-11-20T01:15:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/fr",
+        "pageid": 123006,
+        "size": 69670,
+        "wordcount": 12094,
+        "snippet": "combat. Au début <span class=\"searchmatch\">de</span> son aventure, le seul point positif <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Joseph</span> est sa loyauté envers sa famille et ses amis. <span class=\"searchmatch\">Joseph</span> prend soin <span class=\"searchmatch\">de</span> sa grand-mère Erina",
+        "timestamp": "2026-11-20T01:11:06Z"
+      }
+    ]
+  }
+}

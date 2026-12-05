@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 28411,
+        "ns": 6,
+        "title": "File:WorldMartialArtsTSymbol.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 92503,
+            "width": 576,
+            "height": 432,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/97/WorldMartialArtsTSymbol.png/revision/latest?cb=20150523145742",
+            "thumbwidth": 576,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/97/WorldMartialArtsTSymbol.png/revision/latest?cb=20150523145742",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:WorldMartialArtsTSymbol.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=28411",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-05-23T14:57:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "WorldMartialArtsTSymbol",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 117871,
+        "ns": 6,
+        "title": "File:Knock1.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 115648,
+            "width": 448,
+            "height": 358,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/2c/Knock1.PNG/revision/latest?cb=20110710002213",
+            "thumbwidth": 448,
+            "thumbheight": 358,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/2c/Knock1.PNG/revision/latest?cb=20110710002213",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Knock1.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=117871",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-07-10T00:22:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Knock1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

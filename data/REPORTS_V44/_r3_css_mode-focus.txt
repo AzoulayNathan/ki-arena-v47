@@ -1,0 +1,1 @@
+.mode-focus{display:grid;grid-template-columns:200px 1fr auto;gap:26px;align-items:center;margin-top:26px;padding:14px}.mode-focus-art{height:145px;background-size:cover;background-position:center;border:1px solid var(--line);border-radius:6px}.mode-focus h2{font-size:30px;margin-bottom:11px}.mode-focus>.button{margin:0 20px}.setup-layout{display:g

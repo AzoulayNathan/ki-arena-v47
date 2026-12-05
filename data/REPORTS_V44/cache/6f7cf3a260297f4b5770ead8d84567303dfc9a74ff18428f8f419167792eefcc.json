@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Goku Black",
+        "pageid": 565857,
+        "size": 98148,
+        "wordcount": 16021,
+        "snippet": "",
+        "timestamp": "2026-11-08T03:06:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Saiyan Rosé",
+        "pageid": 559764,
+        "size": 25621,
+        "wordcount": 4164,
+        "snippet": "",
+        "timestamp": "2026-10-14T06:01:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zamasu",
+        "pageid": 551537,
+        "size": 35442,
+        "wordcount": 5737,
+        "snippet": "",
+        "timestamp": "2026-07-30T22:47:04Z"
+      }
+    ]
+  }
+}

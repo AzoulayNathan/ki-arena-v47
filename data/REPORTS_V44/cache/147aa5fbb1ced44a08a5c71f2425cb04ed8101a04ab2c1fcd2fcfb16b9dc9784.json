@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Madara Uchiwa",
+        "pageid": 77,
+        "size": 48502,
+        "wordcount": 8134,
+        "snippet": "",
+        "timestamp": "2025-12-17T23:02:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Susanô",
+        "pageid": 2856,
+        "size": 16478,
+        "wordcount": 2700,
+        "snippet": "",
+        "timestamp": "2025-08-19T12:12:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armure de Sable",
+        "pageid": 1578,
+        "size": 1703,
+        "wordcount": 261,
+        "snippet": "",
+        "timestamp": "2024-05-30T13:14:45Z"
+      }
+    ]
+  }
+}

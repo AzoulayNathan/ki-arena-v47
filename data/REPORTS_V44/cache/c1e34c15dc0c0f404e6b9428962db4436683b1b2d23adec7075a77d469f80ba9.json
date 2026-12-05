@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 72369,
+        "ns": 6,
+        "title": "File:Umanma SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7207,
+            "width": 130,
+            "height": 130,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/29/Umanma_SC_Portrait.png/revision/latest?cb=20181116125740",
+            "thumbwidth": 130,
+            "thumbheight": 130,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/29/Umanma_SC_Portrait.png/revision/latest?cb=20181116125740",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Umanma_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=72369",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-16T12:57:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Umanma SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 84351,
+        "ns": 6,
+        "title": "File:Unseen Ability.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19080,
+            "width": 250,
+            "height": 250,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Unseen_Ability.png/revision/latest?cb=20191021091005",
+            "thumbwidth": 250,
+            "thumbheight": 250,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Unseen_Ability.png/revision/latest?cb=20191021091005",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Unseen_Ability.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=84351",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-21T09:10:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unseen Ability",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

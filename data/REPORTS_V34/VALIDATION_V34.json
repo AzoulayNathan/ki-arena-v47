@@ -1,0 +1,90 @@
+{
+  "release": "KI ARENA V34 — reprise ciblée",
+  "source": "KI_ARENA_V33_REWORK_JEU_COMPLET.zip",
+  "checks": {
+    "js_tests_passed": 43,
+    "js_tests_failed": 0,
+    "images_v33_checked": 52,
+    "image_decode_failures": [],
+    "http_requests": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "bytes": 2422
+      },
+      {
+        "path": "src/v19/ui.js",
+        "status": 200,
+        "bytes": 97242
+      },
+      {
+        "path": "src/v19/pages.js",
+        "status": 200,
+        "bytes": 7036
+      },
+      {
+        "path": "src/v34/fidelity.css",
+        "status": 200,
+        "bytes": 19407
+      },
+      {
+        "path": "src/v15/home.js",
+        "status": 200,
+        "bytes": 4925
+      },
+      {
+        "path": "src/v17/mode-carousel.js",
+        "status": 200,
+        "bytes": 6307
+      },
+      {
+        "path": "src/v14/acts.js",
+        "status": 200,
+        "bytes": 1808
+      },
+      {
+        "path": "src/v15/arcade.js",
+        "status": 200,
+        "bytes": 10635
+      },
+      {
+        "path": "assets/v33/univers/fonds/JOJO_fond.webp",
+        "status": 200,
+        "bytes": 392178
+      },
+      {
+        "path": "assets/v33/packs/closed/NARUTO_closed.webp",
+        "status": 200,
+        "bytes": 48714
+      },
+      {
+        "path": "assets/v33/packs/open/NARUTO_open.webp",
+        "status": 200,
+        "bytes": 47990
+      },
+      {
+        "path": "assets/v33/solo/acts/act-03-archipel.webp",
+        "status": 200,
+        "bytes": 156616
+      }
+    ],
+    "http_failed": 0
+  },
+  "repairs": [
+    "Réel composant V19 de la sélection des mondes remanié : auparavant V33 stylisait un module non utilisé",
+    "Suppression du CSS V32 qui injectait des captures écran complètes sous les composants",
+    "Nouvelle charte unifiée bleu nuit, or adouci, violet, styles adaptés écran mobile",
+    "Choix multi-univers, option collection, seed, import de sauvegarde préservés",
+    "16 modes conservent les actions et ont des fonds distincts sans texte intégré",
+    "Six biomes du mode Solo raccordés au système original de map, 4 illustrations de nœuds",
+    "Mémoire / Intrus / Relais utilisent leurs illustrations dédiées",
+    "Packs et images ouvertes/fermées conservés et raccordés",
+    "Dépendance circulaire entre reliques et service des médias supprimée",
+    "Cache applicatif versionné V34 et nouveau lanceur Windows"
+  ],
+  "not_verified": [
+    "Navigation Chromium complète et screenshots runtime (navigations bloquées par environnement)",
+    "Correspondance canonique individuelle des milliers de portraits hérités",
+    "Validation tactile, GPU, sur matériel utilisateur"
+  ]
+}

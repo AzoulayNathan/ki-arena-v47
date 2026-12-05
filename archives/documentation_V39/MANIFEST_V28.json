@@ -1,0 +1,16 @@
+{
+  "release": "KI ARENA V28",
+  "cards": 4867,
+  "heroes": 3136,
+  "items": 1415,
+  "relics": 316,
+  "newOps": 19,
+  "signatureRules": 166,
+  "signatureCards": 194,
+  "totalKeywords": 63,
+  "allEffectsIncludingRelics": 9699,
+  "newPortraits": 9,
+  "oldAssetsUnverified": 4530,
+  "tests": "9 historiques + 5 nouveaux, 1200 simulations + 300 équilibrées",
+  "sources": "Base V27, fan art original V28 ; visuels hérités non certifiés"
+}

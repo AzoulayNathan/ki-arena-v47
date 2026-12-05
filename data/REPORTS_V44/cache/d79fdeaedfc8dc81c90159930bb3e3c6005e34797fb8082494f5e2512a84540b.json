@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jiraya",
+        "pageid": 105,
+        "size": 63684,
+        "wordcount": 10383,
+        "snippet": "",
+        "timestamp": "2025-08-08T10:38:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chef du Village de Jômae",
+        "pageid": 39799,
+        "size": 3445,
+        "wordcount": 533,
+        "snippet": "",
+        "timestamp": "2026-04-21T22:44:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc du Manuel de Ninpô de Jiraya : L'Histoire du Héros Naruto",
+        "pageid": 25980,
+        "size": 2765,
+        "wordcount": 362,
+        "snippet": "",
+        "timestamp": "2026-07-03T23:27:36Z"
+      }
+    ]
+  }
+}

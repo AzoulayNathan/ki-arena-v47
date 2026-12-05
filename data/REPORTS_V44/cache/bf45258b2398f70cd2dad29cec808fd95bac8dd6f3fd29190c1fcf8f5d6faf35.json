@@ -1,0 +1,41 @@
+{
+  "continue": {
+    "iistart": "2023-03-01T13:50:10Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 608895,
+        "ns": 6,
+        "title": "Fichier:Tera Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 23287,
+            "width": 124,
+            "height": 124,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b1/Tera_Portrait.png/revision/latest?cb=20230422193628&path-prefix=fr",
+            "thumbwidth": 124,
+            "thumbheight": 124,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b1/Tera_Portrait.png/revision/latest?cb=20230422193628&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Tera_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=608895",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-04-22T19:36:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tera Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

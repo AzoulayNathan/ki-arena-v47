@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chiaotzu",
+        "pageid": 1765,
+        "size": 57474,
+        "wordcount": 9227,
+        "snippet": "",
+        "timestamp": "2026-11-01T04:46:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Psychic Spark",
+        "pageid": 44055,
+        "size": 1649,
+        "wordcount": 227,
+        "snippet": "",
+        "timestamp": "2026-01-05T15:54:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oushou",
+        "pageid": 597160,
+        "size": 5272,
+        "wordcount": 815,
+        "snippet": "",
+        "timestamp": "2024-10-08T06:47:08Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 321408,
+        "ns": 6,
+        "title": "File:Yamon Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37248,
+            "width": 108,
+            "height": 232,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Yamon_Manga_Infobox.png/revision/latest?cb=20260405211900",
+            "thumbwidth": 108,
+            "thumbheight": 232,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Yamon_Manga_Infobox.png/revision/latest?cb=20260405211900",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Yamon_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=321408",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-04-05T21:19:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamon Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 328473,
+        "ns": 6,
+        "title": "File:Yamon Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 494856,
+            "width": 660,
+            "height": 801,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Yamon_Anime_Infobox.png/revision/latest?cb=20210321035754",
+            "thumbwidth": 660,
+            "thumbheight": 801,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Yamon_Anime_Infobox.png/revision/latest?cb=20210321035754",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Yamon_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328473",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-03-21T03:57:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamon Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352719,
+        "ns": 6,
+        "title": "File:Yamon Concept Art.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 224326,
+            "width": 684,
+            "height": 630,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f7/Yamon_Concept_Art.png/revision/latest?cb=20250916042547",
+            "thumbwidth": 684,
+            "thumbheight": 630,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f7/Yamon_Concept_Art.png/revision/latest?cb=20250916042547",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Yamon_Concept_Art.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352719",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-16T04:25:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamon Concept Art",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

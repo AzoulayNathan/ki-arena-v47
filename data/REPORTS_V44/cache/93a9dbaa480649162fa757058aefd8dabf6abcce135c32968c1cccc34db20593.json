@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hasky",
+        "pageid": 3336,
+        "size": 7537,
+        "wordcount": 1195,
+        "snippet": "",
+        "timestamp": "2026-04-28T05:12:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hasky's Followers",
+        "pageid": 25866,
+        "size": 5161,
+        "wordcount": 765,
+        "snippet": "",
+        "timestamp": "2026-02-27T02:54:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Master Thief, Hasky",
+        "pageid": 5644,
+        "size": 7184,
+        "wordcount": 1107,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:20:56Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 59
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jumpin' Jack Flash",
+        "pageid": 2745,
+        "size": 9963,
+        "wordcount": 1150,
+        "snippet": "ability <span class=\"searchmatch\">Jumpin</span>&#039; <span class=\"searchmatch\">Jack</span> <span class=\"searchmatch\">Flash&#039;s</span> anti-gravity starting to take effect <span class=\"searchmatch\">Jumpin</span>&#039; <span class=\"searchmatch\">Jack</span> <span class=\"searchmatch\">Flash</span> attacking <span class=\"searchmatch\">Jumpin</span>&#039; <span class=\"searchmatch\">Jack</span> <span class=\"searchmatch\">Flash</span> clashing with Weather Report <span class=\"searchmatch\">Jumpin</span>&#039; Jack",
+        "timestamp": "2026-12-02T21:22:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lang Rangler",
+        "pageid": 2852,
+        "size": 17844,
+        "wordcount": 2259,
+        "snippet": "Monster Strike; <span class=\"searchmatch\">Lang</span> <span class=\"searchmatch\">Rangler</span> Master of Zero Gravity Space, <span class=\"searchmatch\">Lang</span> <span class=\"searchmatch\">Rangler</span> <span class=\"searchmatch\">Lang</span> <span class=\"searchmatch\">Rangler</span> (Chibi) Master of Zero Gravity Space, <span class=\"searchmatch\">Lang</span> <span class=\"searchmatch\">Rangler</span> (Chibi) Render,",
+        "timestamp": "2026-11-19T09:16:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "SO Chapter 43",
+        "pageid": 3735,
+        "size": 3981,
+        "wordcount": 386,
+        "snippet": "begin to suffocate. Characters Jolyne Cujoh Weather Report <span class=\"searchmatch\">Lang</span> <span class=\"searchmatch\">Rangler</span> Stands <span class=\"searchmatch\">Jumpin</span>&#039; <span class=\"searchmatch\">Jack</span> <span class=\"searchmatch\">Flash</span> Weather Report Stone Free Author&#039;s Comment TranslationTranscript",
+        "timestamp": "2026-01-08T18:37:08Z"
+      }
+    ]
+  }
+}

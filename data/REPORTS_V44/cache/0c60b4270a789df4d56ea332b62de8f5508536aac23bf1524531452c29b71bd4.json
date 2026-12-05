@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 114681,
+        "ns": 0,
+        "title": "Anesuto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425055,
+        "length": 11053,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Anesuto",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Anesuto?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Anesuto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Anesuto SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2915,
+        "ns": 6,
+        "title": "Fichier:L'avion de Videl.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 53236,
+            "width": 561,
+            "height": 391,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/21/L%27avion_de_Videl.jpg/revision/latest?cb=20130604191633&path-prefix=fr",
+            "thumbwidth": 561,
+            "thumbheight": 391,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/21/L%27avion_de_Videl.jpg/revision/latest?cb=20130604191633&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:L%27avion_de_Videl.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=2915",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-06-04T19:16:33Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "L'avion de Videl",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

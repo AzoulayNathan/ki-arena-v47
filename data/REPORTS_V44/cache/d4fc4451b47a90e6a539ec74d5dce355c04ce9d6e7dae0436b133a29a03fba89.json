@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 66809,
+        "ns": 6,
+        "title": "File:Naipei SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 87269,
+            "width": 330,
+            "height": 330,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d2/Naipei_SC_Portrait.png/revision/latest?cb=20260629004623",
+            "thumbwidth": 330,
+            "thumbheight": 330,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d2/Naipei_SC_Portrait.png/revision/latest?cb=20260629004623",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Naipei_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=66809",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-06-29T00:46:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Naipei SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

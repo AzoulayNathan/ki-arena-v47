@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 341105,
+        "ns": 0,
+        "title": "Gambo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137094,
+        "length": 3387,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gambo",
+        "editurl": "https://onepiece.fandom.com/wiki/Gambo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gambo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gambo 4 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gambo Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gambo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gambo Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gambo Initial Anime Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gambo Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

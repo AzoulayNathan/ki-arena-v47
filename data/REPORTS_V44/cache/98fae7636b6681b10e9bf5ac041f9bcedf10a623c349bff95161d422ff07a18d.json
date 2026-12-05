@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Belerainte",
+        "pageid": 68273,
+        "size": 9801,
+        "wordcount": 1513,
+        "snippet": "",
+        "timestamp": "2026-08-23T15:44:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Belerainte/Image Gallery",
+        "pageid": 68589,
+        "size": 1386,
+        "wordcount": 181,
+        "snippet": "",
+        "timestamp": "2026-07-16T12:44:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 376",
+        "pageid": 71959,
+        "size": 10658,
+        "wordcount": 1596,
+        "snippet": "",
+        "timestamp": "2026-07-19T15:49:11Z"
+      }
+    ]
+  }
+}

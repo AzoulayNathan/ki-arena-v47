@@ -1,0 +1,721 @@
+{
+  "continue": {
+    "imcontinue": "256|Aya's_death.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Captain Tennille",
+        "to": "Minor Characters/Part 3",
+        "tofragment": "Captain Tennille"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 153,
+        "ns": 0,
+        "title": "Alessi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363333,
+        "length": 19065,
+        "fullurl": "https://jojowiki.com/Alessi",
+        "editurl": "https://jojowiki.com/index.php?title=Alessi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Alessi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Alessi1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AlessiFirst.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AlessiPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AlessiPPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AlessiStandPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Confronts Polnareff Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Drowning Polnareff Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Reveals Axe Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi Sethan summon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi acts dumb.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi card.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi drowns Polnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi end.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi face close-up.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi face close-up 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi first appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi kicks kid Polnareff (kinda messed up bro).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi personality.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi shoots Polnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessi washing Polnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessiax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessichad.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alessisfc.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CandyToyMiniFigure2-5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CandyToyMiniFigure2-5alt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 205 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 205 Magazine Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaAlessi.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIODoulHFTF.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Egypt 9 Glory Gods (Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Italy.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 10.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 11.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 13.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HFTF Alessi 9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Heavy Gauge Alessi 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Heavy Gauge Alessi WIP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Here's Alessi Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IchibanKuji StardustCrusaders8.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-246.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-308.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-374.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJoGoGoPart3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JotaroKid Alessi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JumpShopSCPinSet3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Jotaro Punches Alessi Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:LINE SC Vol. 2 sticker 17.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Alessi Attack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Alessi Coin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Alessi Creep.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Alessi Point.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Alessi PreAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Alessi Win.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXAlessiBeatdown.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXAlessiTauntsPolnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXChildJotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXChildPolnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXPolnareffConfrontsAlessi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXPolnareffWarnsJotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Polnareff shit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Quote.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RPS Alessi.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SCHeritagePoster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SCSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SCWaferLineup2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SCep32-3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDC-2NiformationLineup2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDCSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDCSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SecretJoJoCharactersSJR-V6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sethan1stAppearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SethanMangaAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sushiro×JOJOSC-PostcardSet15.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sushiro×JOJOSC-StickerSet13.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:US BD Set 3 MS 49.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Weiß Schwarz Stardust Crusaders Booster Pack69.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Weiß Schwarz Stardust Crusaders Booster Pack70.png"
+          }
+        ]
+      },
+      {
+        "pageid": 256,
+        "ns": 0,
+        "title": "Aya Tsuji",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363999,
+        "length": 17066,
+        "fullurl": "https://jojowiki.com/Aya_Tsuji",
+        "editurl": "https://jojowiki.com/index.php?title=Aya_Tsuji&action=edit",
+        "canonicalurl": "https://jojowiki.com/Aya_Tsuji",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:AnimateFairDU Bromide.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnimateFairDU Scrunchie2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnimateFairDU SmartphoneCase2.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 453,
+        "ns": 0,
+        "title": "Chaka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363957,
+        "length": 14511,
+        "fullurl": "https://jojowiki.com/Chaka",
+        "editurl": "https://jojowiki.com/index.php?title=Chaka&action=edit",
+        "canonicalurl": "https://jojowiki.com/Chaka"
+      },
+      {
+        "pageid": 1258,
+        "ns": 0,
+        "title": "Coco Jumbo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363624,
+        "length": 17052,
+        "fullurl": "https://jojowiki.com/Coco_Jumbo",
+        "editurl": "https://jojowiki.com/index.php?title=Coco_Jumbo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Coco_Jumbo"
+      },
+      {
+        "pageid": 1460,
+        "ns": 0,
+        "title": "Devo the Cursed",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363341,
+        "length": 15811,
+        "fullurl": "https://jojowiki.com/Devo_the_Cursed",
+        "editurl": "https://jojowiki.com/index.php?title=Devo_the_Cursed&action=edit",
+        "canonicalurl": "https://jojowiki.com/Devo_the_Cursed"
+      },
+      {
+        "pageid": 1547,
+        "ns": 0,
+        "title": "Dire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1366897,
+        "length": 16095,
+        "fullurl": "https://jojowiki.com/Dire",
+        "editurl": "https://jojowiki.com/index.php?title=Dire&action=edit",
+        "canonicalurl": "https://jojowiki.com/Dire"
+      },
+      {
+        "pageid": 1817,
+        "ns": 0,
+        "title": "Forever",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1367484,
+        "length": 17425,
+        "fullurl": "https://jojowiki.com/Forever",
+        "editurl": "https://jojowiki.com/index.php?title=Forever&action=edit",
+        "canonicalurl": "https://jojowiki.com/Forever"
+      },
+      {
+        "pageid": 1969,
+        "ns": 0,
+        "title": "Gray Fly",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363338,
+        "length": 13266,
+        "fullurl": "https://jojowiki.com/Gray_Fly",
+        "editurl": "https://jojowiki.com/index.php?title=Gray_Fly&action=edit",
+        "canonicalurl": "https://jojowiki.com/Gray_Fly"
+      },
+      {
+        "pageid": 1997,
+        "ns": 0,
+        "title": "Guccio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359199,
+        "length": 10462,
+        "fullurl": "https://jojowiki.com/Guccio",
+        "editurl": "https://jojowiki.com/index.php?title=Guccio&action=edit",
+        "canonicalurl": "https://jojowiki.com/Guccio"
+      },
+      {
+        "pageid": 2003,
+        "ns": 0,
+        "title": "Gwess",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1365218,
+        "length": 26827,
+        "fullurl": "https://jojowiki.com/Gwess",
+        "editurl": "https://jojowiki.com/index.php?title=Gwess&action=edit",
+        "canonicalurl": "https://jojowiki.com/Gwess"
+      },
+      {
+        "pageid": 2779,
+        "ns": 0,
+        "title": "Ken Oyanagi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363562,
+        "length": 19001,
+        "fullurl": "https://jojowiki.com/Ken_Oyanagi",
+        "editurl": "https://jojowiki.com/index.php?title=Ken_Oyanagi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ken_Oyanagi"
+      },
+      {
+        "pageid": 3019,
+        "ns": 0,
+        "title": "Mario Zeppeli",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367706,
+        "length": 14049,
+        "fullurl": "https://jojowiki.com/Mario_Zeppeli",
+        "editurl": "https://jojowiki.com/index.php?title=Mario_Zeppeli&action=edit",
+        "canonicalurl": "https://jojowiki.com/Mario_Zeppeli"
+      },
+      {
+        "pageid": 3067,
+        "ns": 0,
+        "title": "Miraschon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359184,
+        "length": 19447,
+        "fullurl": "https://jojowiki.com/Miraschon",
+        "editurl": "https://jojowiki.com/index.php?title=Miraschon&action=edit",
+        "canonicalurl": "https://jojowiki.com/Miraschon"
+      },
+      {
+        "pageid": 3155,
+        "ns": 0,
+        "title": "Nena",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367720,
+        "length": 16217,
+        "fullurl": "https://jojowiki.com/Nena",
+        "editurl": "https://jojowiki.com/index.php?title=Nena&action=edit",
+        "canonicalurl": "https://jojowiki.com/Nena"
+      },
+      {
+        "pageid": 3401,
+        "ns": 0,
+        "title": "Robert E. O. Speedwagon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1366868,
+        "length": 73624,
+        "fullurl": "https://jojowiki.com/Robert_E._O._Speedwagon",
+        "editurl": "https://jojowiki.com/index.php?title=Robert_E._O._Speedwagon&action=edit",
+        "canonicalurl": "https://jojowiki.com/Robert_E._O._Speedwagon"
+      },
+      {
+        "pageid": 4603,
+        "ns": 0,
+        "title": "Tonio Trussardi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363558,
+        "length": 43166,
+        "fullurl": "https://jojowiki.com/Tonio_Trussardi",
+        "editurl": "https://jojowiki.com/index.php?title=Tonio_Trussardi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Tonio_Trussardi"
+      },
+      {
+        "pageid": 4610,
+        "ns": 0,
+        "title": "Toshikazu Hazamada",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363557,
+        "length": 30261,
+        "fullurl": "https://jojowiki.com/Toshikazu_Hazamada",
+        "editurl": "https://jojowiki.com/index.php?title=Toshikazu_Hazamada&action=edit",
+        "canonicalurl": "https://jojowiki.com/Toshikazu_Hazamada"
+      },
+      {
+        "pageid": 4806,
+        "ns": 0,
+        "title": "Wang Chan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1362945,
+        "length": 23106,
+        "fullurl": "https://jojowiki.com/Wang_Chan",
+        "editurl": "https://jojowiki.com/index.php?title=Wang_Chan&action=edit",
+        "canonicalurl": "https://jojowiki.com/Wang_Chan"
+      },
+      {
+        "pageid": 4988,
+        "ns": 0,
+        "title": "ZZ",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363346,
+        "length": 13285,
+        "fullurl": "https://jojowiki.com/ZZ",
+        "editurl": "https://jojowiki.com/index.php?title=ZZ&action=edit",
+        "canonicalurl": "https://jojowiki.com/ZZ"
+      },
+      {
+        "pageid": 156475,
+        "ns": 0,
+        "title": "Minor Characters/Part 3",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:45Z",
+        "lastrevid": 1363373,
+        "length": 19095,
+        "fullurl": "https://jojowiki.com/Minor_Characters/Part_3",
+        "editurl": "https://jojowiki.com/index.php?title=Minor_Characters/Part_3&action=edit",
+        "canonicalurl": "https://jojowiki.com/Minor_Characters/Part_3"
+      }
+    ]
+  }
+}

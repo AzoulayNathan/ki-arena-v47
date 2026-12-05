@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 355461,
+        "ns": 6,
+        "title": "File:Zaza Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 876809,
+            "width": 717,
+            "height": 669,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/21/Zaza_Manga_Infobox.png/revision/latest?cb=20261108181253",
+            "thumbwidth": 717,
+            "thumbheight": 669,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/21/Zaza_Manga_Infobox.png/revision/latest?cb=20261108181253",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Zaza_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=355461",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-08T18:12:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zaza Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 357377,
+        "ns": 6,
+        "title": "File:Luffy Inflates Zaza.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3008615,
+            "width": 1696,
+            "height": 1282,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Luffy_Inflates_Zaza.png/revision/latest/scale-to-width-down/768?cb=20261108151329",
+            "thumbwidth": 768,
+            "thumbheight": 581,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/06/Luffy_Inflates_Zaza.png/revision/latest?cb=20261108151329",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Luffy_Inflates_Zaza.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=357377",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-08T15:13:29Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Luffy Inflates Zaza",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

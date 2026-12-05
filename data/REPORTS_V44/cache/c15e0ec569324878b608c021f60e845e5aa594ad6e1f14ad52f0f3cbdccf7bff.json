@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 346724,
+        "ns": 6,
+        "title": "File:Giant Warrior Pirates Vs Marines.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2349062,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/21/Giant_Warrior_Pirates_Vs_Marines.png/revision/latest/scale-to-width-down/768?cb=20251116162138",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/21/Giant_Warrior_Pirates_Vs_Marines.png/revision/latest?cb=20251116162138",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Giant_Warrior_Pirates_Vs_Marines.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=346724",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-11-16T16:21:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Giant Warrior Pirates Vs Marines",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 356673,
+        "ns": 6,
+        "title": "File:Achao Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 190538,
+            "width": 388,
+            "height": 331,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Achao_Manga_Infobox.png/revision/latest?cb=20260830121723",
+            "thumbwidth": 388,
+            "thumbheight": 331,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Achao_Manga_Infobox.png/revision/latest?cb=20260830121723",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Achao_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=356673",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-30T12:17:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Achao Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 356674,
+        "ns": 6,
+        "title": "File:Achao Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 458906,
+            "width": 618,
+            "height": 645,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/7f/Achao_Anime_Infobox.png/revision/latest?cb=20260830124943",
+            "thumbwidth": 618,
+            "thumbheight": 645,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/7f/Achao_Anime_Infobox.png/revision/latest?cb=20260830124943",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Achao_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=356674",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-30T12:49:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Achao Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

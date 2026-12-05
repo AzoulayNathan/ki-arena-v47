@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 518739,
+        "ns": 0,
+        "title": "Zott",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472352,
+        "length": 2554,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Zott",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Zott?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Zott",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:MM.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zott Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zott Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zott Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zott jeune Marine.png"
+          }
+        ]
+      }
+    ]
+  }
+}

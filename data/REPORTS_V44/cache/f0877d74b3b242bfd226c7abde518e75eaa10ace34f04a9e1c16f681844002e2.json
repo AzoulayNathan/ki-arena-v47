@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Whis",
+        "pageid": 409642,
+        "size": 10531,
+        "wordcount": 1648,
+        "snippet": "",
+        "timestamp": "2026-11-27T15:36:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Whis",
+        "pageid": 566776,
+        "size": 2607,
+        "wordcount": 345,
+        "snippet": "",
+        "timestamp": "2026-09-04T04:35:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Whis Symbol Gi",
+        "pageid": 587416,
+        "size": 5164,
+        "wordcount": 835,
+        "snippet": "",
+        "timestamp": "2026-06-30T11:01:54Z"
+      }
+    ]
+  }
+}

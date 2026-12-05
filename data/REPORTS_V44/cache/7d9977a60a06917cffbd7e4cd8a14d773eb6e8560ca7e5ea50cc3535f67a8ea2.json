@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Équipage de Kid",
+        "pageid": 2321,
+        "size": 15437,
+        "wordcount": 2496,
+        "snippet": "",
+        "timestamp": "2026-11-06T15:35:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eustass Kid",
+        "pageid": 1258,
+        "size": 63033,
+        "wordcount": 10374,
+        "snippet": "",
+        "timestamp": "2026-11-04T14:07:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pirates/Super Rookies",
+        "pageid": 95326,
+        "size": 4976,
+        "wordcount": 721,
+        "snippet": "",
+        "timestamp": "2026-11-07T17:07:08Z"
+      }
+    ]
+  }
+}

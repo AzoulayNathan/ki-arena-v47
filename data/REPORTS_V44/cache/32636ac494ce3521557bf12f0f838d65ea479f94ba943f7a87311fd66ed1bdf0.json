@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tori Tori no Mi, Model: Phoenix",
+        "pageid": 312163,
+        "size": 37711,
+        "wordcount": 5598,
+        "snippet": "",
+        "timestamp": "2026-07-02T18:19:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "SBS Volume 39",
+        "pageid": 16221,
+        "size": 9391,
+        "wordcount": 1648,
+        "snippet": "",
+        "timestamp": "2026-02-09T05:04:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Warabide Sword",
+        "pageid": 334947,
+        "size": 4792,
+        "wordcount": 699,
+        "snippet": "",
+        "timestamp": "2026-04-16T01:39:33Z"
+      }
+    ]
+  }
+}

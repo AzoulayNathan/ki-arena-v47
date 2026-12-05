@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Methiop",
+        "pageid": 592785,
+        "size": 5854,
+        "wordcount": 867,
+        "snippet": "",
+        "timestamp": "2026-03-28T03:54:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 10",
+        "pageid": 578133,
+        "size": 6345,
+        "wordcount": 961,
+        "snippet": "",
+        "timestamp": "2025-08-14T00:47:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rampage! A Crazed Warrior's Savagery Awakens!",
+        "pageid": 589152,
+        "size": 13869,
+        "wordcount": 2115,
+        "snippet": "",
+        "timestamp": "2026-10-01T04:40:56Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "continue": {
+    "imcontinue": "6757|Baskerville_avec_costume.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Kerville",
+        "to": "Baskerville"
+      },
+      {
+        "from": "Matryoseka",
+        "to": "Princesses Matryo"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 383,
+        "ns": 0,
+        "title": "Crocodile",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1479083,
+        "length": 62182,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Crocodile",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Crocodile?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Crocodile",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Impel Down à Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Aqua Luffy.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baroque Works Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Changement Tome 398a.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Changement Tome 398b.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CharaColleCan-Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Combat final entre Crocodile et Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crochet Venimeux de Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crochet et Lame de Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile, Babe et Daz bonez en prison.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Alabasta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Ancien Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Avis de Recherche Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Avis de Recherche Red.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Avis de Recherche Vivre Card.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile BB.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile BarbeBlanche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Dream Pointer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Figurine 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Film 14.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Habits Impel Down.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Hungry Days.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Impel Down.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Luffy Pirate Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Manga ID.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Nico Robin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Nouveau Monde.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile One Py Berry Match.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Pirate Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Pirate Warriors 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Portrait of Pirates.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Post Ellipse.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Pre Ellipse Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Super Effect.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Tenue Egg Head.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile avec ses deux mains.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile déshydrate Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile empale Luffy avec son crochet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile enfant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile et Bonez dans le Nouveau Monde.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile femme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile protège Alubarna d'une invasion de pirates.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile âgé de 43 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile éxécution.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Effet du Poison du Crochet de Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Figuarts Zero Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GashaponGrandBattle1-Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GashaponGrandBattle2-Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImpelRfl.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Luffy Crocodile ID.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Luffy rencontre Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mizu Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OnePieceLogbox-Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:One day Crocodile et Daz Bones.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Petit Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raftel Hill Croco"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raftel Hill Crocodile"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rêve de Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SBS 90 chapitre 910 fils Crocodile Mihawk Doflamingo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suna Suna no Mi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tashigi arrête Crocodile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:We Are (Remix TVXQ) - Crocodile.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2866,
+        "ns": 0,
+        "title": "Outlook III",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:36:54Z",
+        "lastrevid": 1471756,
+        "length": 5106,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Outlook_III",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Outlook_III?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Outlook_III",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Outlook III Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Outlook III Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Outlook III Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Outlook III Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Outlook III sans chapeau.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Symbole famille.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 3928,
+        "ns": 0,
+        "title": "Gardes Tsumegeri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T03:32:19Z",
+        "lastrevid": 1441465,
+        "length": 4472,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Gardes_Tsumegeri",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Gardes_Tsumegeri?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Gardes_Tsumegeri",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Arrow Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barrel Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Brahm Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gardes Tsumegeri Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gardes Tsumegeri Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hyota Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6282,
+        "ns": 0,
+        "title": "Mikazuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471484,
+        "length": 4844,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Mikazuki",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Mikazuki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Mikazuki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki Vaincu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki avec Pauly.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikazuki entier.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Petit Berry.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6757,
+        "ns": 0,
+        "title": "Baskerville",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470611,
+        "length": 12642,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Baskerville",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Baskerville?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Baskerville",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:And Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bas Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baskerville Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baskerville Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baskerville Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baskerville Sabre Maillet.png"
+          }
+        ]
+      },
+      {
+        "pageid": 7576,
+        "ns": 0,
+        "title": "Basilic",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T07:55:16Z",
+        "lastrevid": 1472382,
+        "length": 3223,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Basilic",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Basilic?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Basilic"
+      },
+      {
+        "pageid": 7969,
+        "ns": 0,
+        "title": "Speed Jill",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1472096,
+        "length": 5616,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Speed_Jill",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Speed_Jill?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Speed_Jill"
+      },
+      {
+        "pageid": 9975,
+        "ns": 0,
+        "title": "Kinemon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477170,
+        "length": 71232,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kinemon",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kinemon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kinemon"
+      },
+      {
+        "pageid": 17274,
+        "ns": 0,
+        "title": "Great Michael",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1369592,
+        "length": 3043,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Great_Michael",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Great_Michael?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Great_Michael"
+      },
+      {
+        "pageid": 460875,
+        "ns": 0,
+        "title": "Princesses Matryo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471822,
+        "length": 2996,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Princesses_Matryo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Princesses_Matryo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Princesses_Matryo"
+      },
+      {
+        "pageid": 518739,
+        "ns": 0,
+        "title": "Zott",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472352,
+        "length": 2554,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Zott",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Zott?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Zott"
+      },
+      {
+        "pageid": 525237,
+        "ns": 0,
+        "title": "Ahiru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470529,
+        "length": 3902,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ahiru",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ahiru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ahiru"
+      },
+      {
+        "pageid": 562008,
+        "ns": 0,
+        "title": "Taro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472144,
+        "length": 7755,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Taro",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Taro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Taro"
+      },
+      {
+        "pageid": 601809,
+        "ns": 0,
+        "title": "Cezar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470738,
+        "length": 2767,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Cezar",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Cezar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Cezar"
+      },
+      {
+        "pageid": 602558,
+        "ns": 0,
+        "title": "Serizawa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472036,
+        "length": 2501,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Serizawa",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Serizawa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Serizawa"
+      },
+      {
+        "pageid": 602562,
+        "ns": 0,
+        "title": "Wakasa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472283,
+        "length": 3062,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Wakasa",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Wakasa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Wakasa"
+      },
+      {
+        "pageid": 602582,
+        "ns": 0,
+        "title": "Zabo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472335,
+        "length": 4644,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Zabo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Zabo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Zabo"
+      },
+      {
+        "pageid": 604638,
+        "ns": 0,
+        "title": "Zangirimaru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472338,
+        "length": 4030,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Zangirimaru",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Zangirimaru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Zangirimaru"
+      },
+      {
+        "pageid": 607111,
+        "ns": 0,
+        "title": "Kirintauros",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471312,
+        "length": 3120,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kirintauros",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kirintauros?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kirintauros"
+      },
+      {
+        "pageid": 614943,
+        "ns": 0,
+        "title": "Redwolf",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477104,
+        "length": 2701,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Redwolf",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Redwolf?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Redwolf"
+      }
+    ]
+  }
+}

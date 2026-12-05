@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71795,
+        "ns": 6,
+        "title": "File:Deruboro SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1638,
+            "width": 69,
+            "height": 69,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/2c/Deruboro_SC_Portrait.png/revision/latest?cb=20181026112720",
+            "thumbwidth": 69,
+            "thumbheight": 69,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/2c/Deruboro_SC_Portrait.png/revision/latest?cb=20181026112720",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Deruboro_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71795",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-26T11:27:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Deruboro SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5076,
+        "ns": 0,
+        "title": "Hassam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-20T11:09:28Z",
+        "lastrevid": 424711,
+        "length": 2159,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Hassam",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Hassam?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Hassam",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South Korea Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

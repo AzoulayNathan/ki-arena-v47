@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tonio Trussardi",
+        "pageid": 2847,
+        "size": 11062,
+        "wordcount": 1765,
+        "snippet": "",
+        "timestamp": "2024-03-15T16:44:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pearl Jam",
+        "pageid": 3435,
+        "size": 6083,
+        "wordcount": 964,
+        "snippet": "",
+        "timestamp": "2024-08-04T19:53:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Massimo Volpe",
+        "pageid": 6048,
+        "size": 11915,
+        "wordcount": 1810,
+        "snippet": "",
+        "timestamp": "2024-07-12T20:23:42Z"
+      }
+    ]
+  }
+}

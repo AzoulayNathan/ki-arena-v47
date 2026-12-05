@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Garde de la Barrière de Konoha",
+        "pageid": 20722,
+        "size": 3542,
+        "wordcount": 595,
+        "snippet": "",
+        "timestamp": "2021-07-20T23:31:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Barrière Ninjutsu",
+        "pageid": 7891,
+        "size": 2894,
+        "wordcount": 445,
+        "snippet": "",
+        "timestamp": "2025-08-15T18:10:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Libération de Barrière",
+        "pageid": 40135,
+        "size": 948,
+        "wordcount": 131,
+        "snippet": "",
+        "timestamp": "2026-10-09T22:52:45Z"
+      }
+    ]
+  }
+}

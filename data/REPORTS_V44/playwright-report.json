@@ -1,0 +1,153 @@
+{
+  "base": "http://127.0.0.1:4444",
+  "viewports": [
+    {
+      "viewport": "1920x1080",
+      "reached": "map",
+      "ok": true,
+      "steps": [
+        {
+          "step": "01-home",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-01-home.png",
+          "ok": true
+        },
+        {
+          "step": "02-worlds",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-02-worlds.png",
+          "ok": true
+        },
+        {
+          "step": "03-modes",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-03-modes.png",
+          "ok": true
+        },
+        {
+          "step": "04-solo-or-setup",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-04-solo-or-setup.png",
+          "ok": true
+        },
+        {
+          "step": "05-run-start",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-05-run-start.png",
+          "ok": true
+        },
+        {
+          "step": "06-draft",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-06-draft.png",
+          "ok": true
+        },
+        {
+          "step": "07-map",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-07-map.png",
+          "ok": true
+        },
+        {
+          "step": "08-after-node",
+          "screenshot": "data/REPORTS_V44/playwright/1920x1080-08-after-node.png",
+          "ok": true
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "viewport": "1440x900",
+      "reached": "map",
+      "ok": true,
+      "steps": [
+        {
+          "step": "01-home",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-01-home.png",
+          "ok": true
+        },
+        {
+          "step": "02-worlds",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-02-worlds.png",
+          "ok": true
+        },
+        {
+          "step": "03-modes",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-03-modes.png",
+          "ok": true
+        },
+        {
+          "step": "04-solo-or-setup",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-04-solo-or-setup.png",
+          "ok": true
+        },
+        {
+          "step": "05-run-start",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-05-run-start.png",
+          "ok": true
+        },
+        {
+          "step": "06-draft",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-06-draft.png",
+          "ok": true
+        },
+        {
+          "step": "07-map",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-07-map.png",
+          "ok": true
+        },
+        {
+          "step": "08-after-node",
+          "screenshot": "data/REPORTS_V44/playwright/1440x900-08-after-node.png",
+          "ok": true
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "viewport": "1366x768",
+      "reached": "map",
+      "ok": true,
+      "steps": [
+        {
+          "step": "01-home",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-01-home.png",
+          "ok": true
+        },
+        {
+          "step": "02-worlds",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-02-worlds.png",
+          "ok": true
+        },
+        {
+          "step": "03-modes",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-03-modes.png",
+          "ok": true
+        },
+        {
+          "step": "04-solo-or-setup",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-04-solo-or-setup.png",
+          "ok": true
+        },
+        {
+          "step": "05-run-start",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-05-run-start.png",
+          "ok": true
+        },
+        {
+          "step": "06-draft",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-06-draft.png",
+          "ok": true
+        },
+        {
+          "step": "07-map",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-07-map.png",
+          "ok": true
+        },
+        {
+          "step": "08-after-node",
+          "screenshot": "data/REPORTS_V44/playwright/1366x768-08-after-node.png",
+          "ok": true
+        }
+      ],
+      "pageErrors": []
+    }
+  ],
+  "errors": [],
+  "startedAt": "2026-12-04T14:22:25.054Z",
+  "finishedAt": "2026-12-04T14:24:10.462Z",
+  "ok": true
+}

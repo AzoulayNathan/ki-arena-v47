@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Puck",
+        "pageid": 2286,
+        "size": 2094,
+        "wordcount": 342,
+        "snippet": "",
+        "timestamp": "2025-09-08T06:03:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Evarella",
+        "pageid": 2373,
+        "size": 373,
+        "wordcount": 60,
+        "snippet": "",
+        "timestamp": "2025-08-22T06:03:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Danan",
+        "pageid": 2364,
+        "size": 481,
+        "wordcount": 81,
+        "snippet": "",
+        "timestamp": "2025-11-29T19:37:52Z"
+      }
+    ]
+  }
+}

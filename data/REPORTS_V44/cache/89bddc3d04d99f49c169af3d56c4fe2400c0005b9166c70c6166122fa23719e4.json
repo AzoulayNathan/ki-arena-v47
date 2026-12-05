@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 95827,
+        "ns": 0,
+        "title": "Tevelares",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 423963,
+        "length": 6681,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Tevelares",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Tevelares?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Tevelares",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 391 - Tevelares.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 391 - Tevelares and Quorolle fire at Hinrigh.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 391 - Three Heil-Ly members.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 393 - Tevelares and Quorolle return.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

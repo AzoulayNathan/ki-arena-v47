@@ -1,0 +1,6152 @@
+{
+  "protocol": "40 seeds per configuration; target first completed chapter. First draft offer, leftmost path, highest stats or healing rewards, basic shop/equipment; at most 250 actions.",
+  "results": [
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "DB"
+      ],
+      "n": 40,
+      "clears": 39,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "ONEPIECE"
+      ],
+      "n": 40,
+      "clears": 39,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "NARUTO"
+      ],
+      "n": 40,
+      "clears": 40,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "HXH"
+      ],
+      "n": 40,
+      "clears": 38,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "JOJO"
+      ],
+      "n": 40,
+      "clears": 40,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "BERSERK"
+      ],
+      "n": 40,
+      "clears": 40,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "discovery",
+      "worlds": [
+        "DB",
+        "ONEPIECE",
+        "NARUTO",
+        "HXH",
+        "JOJO",
+        "BERSERK"
+      ],
+      "n": 40,
+      "clears": 40,
+      "losses": 0,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "DB"
+      ],
+      "n": 40,
+      "clears": 35,
+      "losses": 4,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "ONEPIECE"
+      ],
+      "n": 40,
+      "clears": 37,
+      "losses": 2,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "NARUTO"
+      ],
+      "n": 40,
+      "clears": 37,
+      "losses": 3,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "HXH"
+      ],
+      "n": 40,
+      "clears": 34,
+      "losses": 4,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "JOJO"
+      ],
+      "n": 40,
+      "clears": 37,
+      "losses": 3,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "BERSERK"
+      ],
+      "n": 40,
+      "clears": 35,
+      "losses": 5,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "adventure",
+      "worlds": [
+        "DB",
+        "ONEPIECE",
+        "NARUTO",
+        "HXH",
+        "JOJO",
+        "BERSERK"
+      ],
+      "n": 40,
+      "clears": 36,
+      "losses": 4,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "DB"
+      ],
+      "n": 40,
+      "clears": 22,
+      "losses": 17,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "ONEPIECE"
+      ],
+      "n": 40,
+      "clears": 26,
+      "losses": 13,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 3,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "NARUTO"
+      ],
+      "n": 40,
+      "clears": 20,
+      "losses": 20,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "HXH"
+      ],
+      "n": 40,
+      "clears": 17,
+      "losses": 21,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 7,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "event",
+          "wins": 2,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "JOJO"
+      ],
+      "n": 40,
+      "clears": 25,
+      "losses": 15,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "BERSERK"
+      ],
+      "n": 40,
+      "clears": 22,
+      "losses": 18,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 7,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 7,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 6,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 4,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    },
+    {
+      "difficulty": "challenge",
+      "worlds": [
+        "DB",
+        "ONEPIECE",
+        "NARUTO",
+        "HXH",
+        "JOJO",
+        "BERSERK"
+      ],
+      "n": 40,
+      "clears": 23,
+      "losses": 17,
+      "stuck": 0,
+      "runs": [
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 7,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 2,
+          "battles": 3,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 8,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 7,
+          "battles": 8,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 9,
+          "battles": 9,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 1,
+          "battles": 2,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 7,
+          "battles": 7,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 5,
+          "battles": 5,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 3,
+          "battles": 4,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 5,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 1,
+          "phase": "map",
+          "wins": 6,
+          "battles": 6,
+          "stuck": null
+        },
+        {
+          "act": 0,
+          "phase": "end",
+          "wins": 4,
+          "battles": 5,
+          "stuck": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "continue": {
+    "imcontinue": "6287|Jericho_Portrait.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Matryosaka",
+        "to": "Matryo Princesses"
+      },
+      {
+        "from": "Sugamichi",
+        "to": "Sugamichi and Warazane"
+      },
+      {
+        "from": "Rhodes",
+        "to": "Giant Warrior Pirates",
+        "tofragment": "Crew Members"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Princesse des Poissons Rouges",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Princesse_des_Poissons_Rouges",
+        "editurl": "https://onepiece.fandom.com/wiki/Princesse_des_Poissons_Rouges?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Princesse_des_Poissons_Rouges"
+      },
+      {
+        "ns": 0,
+        "title": "Saint Don Quichotte Mjosgard",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Saint_Don_Quichotte_Mjosgard",
+        "editurl": "https://onepiece.fandom.com/wiki/Saint_Don_Quichotte_Mjosgard?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saint_Don_Quichotte_Mjosgard"
+      },
+      {
+        "ns": 0,
+        "title": "Oignon",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Oignon",
+        "editurl": "https://onepiece.fandom.com/wiki/Oignon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Oignon"
+      },
+      {
+        "ns": 0,
+        "title": "Lombric",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Lombric",
+        "editurl": "https://onepiece.fandom.com/wiki/Lombric?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lombric"
+      },
+      {
+        "pageid": 2240,
+        "ns": 0,
+        "title": "Polo Marco",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137511,
+        "length": 65395,
+        "fullurl": "https://onepiece.fandom.com/wiki/Polo_Marco",
+        "editurl": "https://onepiece.fandom.com/wiki/Polo_Marco?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Polo_Marco",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Akainu Attacked With Haki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Borsalino Attacks Marco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Borsalino vs. Marco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Edward Newgate Compared to Normal Humans.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Garp Punches Marco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hoo-in.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:King Vs Marco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Log Jinbe Alt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Log Marineford Alt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco's Egghead Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco's Original Tattoo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco3DS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco 26 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Everyday.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Flame Wings Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Half Phoenix Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Human-Beast Digital Colors.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Jaya Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Jumputi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco New Year Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco One Day.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco One Piece Ambition.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Original Anime Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Phoenix Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Pirate Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Post-Timeskip Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Pre Timeskip Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Premiere Show.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Second Anime Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Second Egghead Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Super Grand Battle X.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Talks to Ace.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Vs. All Stars.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Wano Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Wano Country Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Wax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco and Samurai Paying Respects to the Fallen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco at Age 15.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco at Age 25.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco knees King.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco vs. Big Mom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco vs. Kuzan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Memorial Wall Marco Statue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Miss Buckin encounters Marco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Burning Blood Marco the Phoenix (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Payback War Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Polo Marco Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Polo Marco Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Polo Marco Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Polo Marco Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Portrait of Pirates Marco Figurine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shanks and Marco at Whitebeard and Ace's Funeral.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomb of Ace and Whitebeard.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tori Tori no Mi, Model Phoenix Beast Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whitebeard Pirates 30 Years Ago.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4777,
+        "ns": 0,
+        "title": "Tomato Gang",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2042584,
+        "length": 2499,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tomato_Gang",
+        "editurl": "https://onepiece.fandom.com/wiki/Tomato_Gang?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tomato_Gang",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tomato Gang Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomato Gang in Grand Battle! 3.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6287,
+        "ns": 0,
+        "title": "Giant Warrior Pirates",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2133918,
+        "length": 20043,
+        "fullurl": "https://onepiece.fandom.com/wiki/Giant_Warrior_Pirates",
+        "editurl": "https://onepiece.fandom.com/wiki/Giant_Warrior_Pirates?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Giant_Warrior_Pirates",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Achao Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bent's Father Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bjorn (Pirate) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blyue Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brogy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Carmel Saves the Giant Warrior Pirates.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Demons And MMA March.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dorry And Brogy Defeat MMA.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dorry Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gantonio Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates' Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates' Ships.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 1 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 2 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 3 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 4 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 5 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 6 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 7 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 8 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Member 9 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Original Member 1 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Original Member 2 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Vs Marines.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Vs Moms.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giants Arrive On Egghead.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Great Eirik Chef Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Great Eirik Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hogan Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141921,
+        "ns": 0,
+        "title": "Shanba",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116742,
+        "length": 3619,
+        "fullurl": "https://onepiece.fandom.com/wiki/Shanba",
+        "editurl": "https://onepiece.fandom.com/wiki/Shanba?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Shanba"
+      },
+      {
+        "pageid": 141923,
+        "ns": 0,
+        "title": "Kairiken",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2094934,
+        "length": 2444,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kairiken",
+        "editurl": "https://onepiece.fandom.com/wiki/Kairiken?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kairiken"
+      },
+      {
+        "pageid": 307643,
+        "ns": 0,
+        "title": "Matryo Princesses",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121787,
+        "length": 2663,
+        "fullurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses",
+        "editurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses"
+      },
+      {
+        "pageid": 308958,
+        "ns": 0,
+        "title": "Kotetsu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2018868,
+        "length": 1940,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kotetsu",
+        "editurl": "https://onepiece.fandom.com/wiki/Kotetsu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kotetsu"
+      },
+      {
+        "pageid": 312086,
+        "ns": 0,
+        "title": "Louis Arnote",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138060,
+        "length": 3759,
+        "fullurl": "https://onepiece.fandom.com/wiki/Louis_Arnote",
+        "editurl": "https://onepiece.fandom.com/wiki/Louis_Arnote?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Louis_Arnote"
+      },
+      {
+        "pageid": 315263,
+        "ns": 0,
+        "title": "Kinoko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104031,
+        "length": 5766,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kinoko",
+        "editurl": "https://onepiece.fandom.com/wiki/Kinoko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kinoko"
+      },
+      {
+        "pageid": 329458,
+        "ns": 0,
+        "title": "Ikkaku (Wano)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104783,
+        "length": 2268,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ikkaku_(Wano)",
+        "editurl": "https://onepiece.fandom.com/wiki/Ikkaku_(Wano)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ikkaku_(Wano)"
+      },
+      {
+        "pageid": 330472,
+        "ns": 0,
+        "title": "Sugamichi and Warazane",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104824,
+        "length": 2562,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sugamichi_and_Warazane",
+        "editurl": "https://onepiece.fandom.com/wiki/Sugamichi_and_Warazane?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sugamichi_and_Warazane"
+      },
+      {
+        "pageid": 346174,
+        "ns": 0,
+        "title": "Kyo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107377,
+        "length": 8893,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kyo",
+        "editurl": "https://onepiece.fandom.com/wiki/Kyo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kyo"
+      },
+      {
+        "pageid": 347459,
+        "ns": 0,
+        "title": "Scimitarta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2109301,
+        "length": 2109,
+        "fullurl": "https://onepiece.fandom.com/wiki/Scimitarta",
+        "editurl": "https://onepiece.fandom.com/wiki/Scimitarta?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Scimitarta"
+      },
+      {
+        "pageid": 348939,
+        "ns": 0,
+        "title": "Rakushitemo Terusubehainaika",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132704,
+        "length": 3122,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika",
+        "editurl": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika"
+      },
+      {
+        "pageid": 352131,
+        "ns": 0,
+        "title": "Marlon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2093560,
+        "length": 6610,
+        "fullurl": "https://onepiece.fandom.com/wiki/Marlon",
+        "editurl": "https://onepiece.fandom.com/wiki/Marlon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Marlon"
+      },
+      {
+        "pageid": 356646,
+        "ns": 0,
+        "title": "Achao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2138036,
+        "length": 4103,
+        "fullurl": "https://onepiece.fandom.com/wiki/Achao",
+        "editurl": "https://onepiece.fandom.com/wiki/Achao?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Achao"
+      }
+    ]
+  }
+}

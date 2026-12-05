@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tagenpaku",
+        "pageid": 114685,
+        "size": 10315,
+        "wordcount": 1571,
+        "snippet": "",
+        "timestamp": "2026-08-09T23:03:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tagenpaku/Image Gallery",
+        "pageid": 114693,
+        "size": 755,
+        "wordcount": 86,
+        "snippet": "",
+        "timestamp": "2024-12-18T21:51:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kōbihi",
+        "pageid": 114679,
+        "size": 10148,
+        "wordcount": 1571,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:00:49Z"
+      }
+    ]
+  }
+}

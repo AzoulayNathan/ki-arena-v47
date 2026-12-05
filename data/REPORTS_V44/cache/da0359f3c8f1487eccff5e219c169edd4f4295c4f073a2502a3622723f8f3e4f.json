@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Capone Pez",
+        "pageid": 288415,
+        "size": 10753,
+        "wordcount": 1732,
+        "snippet": "",
+        "timestamp": "2026-07-16T05:20:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Capone Bege",
+        "pageid": 8548,
+        "size": 67030,
+        "wordcount": 10917,
+        "snippet": "",
+        "timestamp": "2026-07-16T05:21:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shiro Shiro no Mi",
+        "pageid": 281277,
+        "size": 12479,
+        "wordcount": 1985,
+        "snippet": "",
+        "timestamp": "2026-05-26T05:45:06Z"
+      }
+    ]
+  }
+}

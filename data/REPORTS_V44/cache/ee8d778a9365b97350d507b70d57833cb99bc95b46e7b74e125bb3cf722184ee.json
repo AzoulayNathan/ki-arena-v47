@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4977,
+        "ns": 0,
+        "title": "Dabra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-23T12:59:44Z",
+        "lastrevid": 114466,
+        "length": 8498,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Dabra",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Dabra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Dabra",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:481px-DaburaMBS.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:600full-dabura.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:640px-DabraFlashback2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dabra.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dabura11.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-09-24-21h09m14s119.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-09-24-21h09m19s162.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-09-24-21h10m46s12.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-24-16h54m22s192.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

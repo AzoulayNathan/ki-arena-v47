@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Piccolo",
+        "pageid": 1813,
+        "size": 19956,
+        "wordcount": 3155,
+        "snippet": "",
+        "timestamp": "2026-09-22T03:11:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Piccolo Jr. Saga",
+        "pageid": 2855,
+        "size": 48499,
+        "wordcount": 7917,
+        "snippet": "",
+        "timestamp": "2026-11-09T15:18:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "King Piccolo",
+        "pageid": 1922,
+        "size": 74947,
+        "wordcount": 12049,
+        "snippet": "",
+        "timestamp": "2026-10-22T07:26:23Z"
+      }
+    ]
+  }
+}

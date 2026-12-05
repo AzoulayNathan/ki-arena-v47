@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25008,
+        "ns": 6,
+        "title": "Fichier:Morning Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 59763,
+            "width": 195,
+            "height": 307,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/69/Morning_Manga_Infobox.png/revision/latest?cb=20170718201048&path-prefix=fr",
+            "thumbwidth": 195,
+            "thumbheight": 307,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/69/Morning_Manga_Infobox.png/revision/latest?cb=20170718201048&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Morning_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=25008",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-18T20:10:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Morning Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 339769,
+        "ns": 6,
+        "title": "Fichier:Morning Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 71179,
+            "width": 245,
+            "height": 245,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f8/Morning_Portrait.png/revision/latest?cb=20170916204459&path-prefix=fr",
+            "thumbwidth": 245,
+            "thumbheight": 245,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f8/Morning_Portrait.png/revision/latest?cb=20170916204459&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Morning_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=339769",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-16T20:44:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Morning Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 408457,
+        "ns": 6,
+        "title": "Fichier:Morning Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 281233,
+            "width": 408,
+            "height": 479,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Morning_Anime_Infobox.png/revision/latest?cb=20170916203915&path-prefix=fr",
+            "thumbwidth": 408,
+            "thumbheight": 479,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Morning_Anime_Infobox.png/revision/latest?cb=20170916203915&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Morning_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=408457",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-16T20:39:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Morning Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 610981,
+        "ns": 6,
+        "title": "Fichier:Morning Live Action.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 450193,
+            "width": 646,
+            "height": 810,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/28/Morning_Live_Action.png/revision/latest?cb=20230905100846&path-prefix=fr",
+            "thumbwidth": 646,
+            "thumbheight": 810,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/28/Morning_Live_Action.png/revision/latest?cb=20230905100846&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Morning_Live_Action.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=610981",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-05T10:08:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Morning Live Action",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Œuf du Monde Parfait",
+        "pageid": 2746,
+        "size": 613,
+        "wordcount": 97,
+        "snippet": "",
+        "timestamp": "2025-12-20T12:34:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Apôtre",
+        "pageid": 2422,
+        "size": 958,
+        "wordcount": 137,
+        "snippet": "",
+        "timestamp": "2026-09-23T07:00:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fœtus",
+        "pageid": 2833,
+        "size": 339,
+        "wordcount": 63,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:42:03Z"
+      }
+    ]
+  }
+}

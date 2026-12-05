@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Obito Uchiwa",
+        "pageid": 1017,
+        "size": 61333,
+        "wordcount": 10146,
+        "snippet": "",
+        "timestamp": "2026-01-02T03:06:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tobi",
+        "pageid": 333,
+        "size": 26057,
+        "wordcount": 4345,
+        "snippet": "",
+        "timestamp": "2023-04-28T14:22:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Qui es-tu, à la fin ?",
+        "pageid": 19125,
+        "size": 3128,
+        "wordcount": 471,
+        "snippet": "",
+        "timestamp": "2026-06-16T22:23:35Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+﻿id;univers;categorie;nom;forme;chemin;fichier_existe;validation;probleme
+DB:db-dium-base;DB;personnage;Dium;Base;assets/v25/portraits/db/db-dium-base.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Capture d’interface à la place du personnage
+DB:db-arale-norimaki-base;DB;personnage;Aralé Norimaki;Base;assets/v25/portraits/db/db-arale-norimaki-base.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photo réelle à la place du personnage
+DB:db-outil-capsule-de-moto;DB;outil;Capsule de moto;;assets/equipment/db/db-outil-capsule-de-moto.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Portrait photographique hors sujet
+DB:db-outil-module-de-gravite;DB;outil;Module de gravité;;assets/equipment/db/db-outil-module-de-gravite.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photographie/document animalier hors sujet
+DB:db-outil-satellite-de-pilaf;DB;outil;Satellite de Pilaf;;assets/equipment/db/db-outil-satellite-de-pilaf.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photographie de ville hors sujet
+HXH:hxh-cheadle-yorkshire-source;HXH;personnage;Cheadle Yorkshire;Base;assets/v25/portraits/hxh/hxh-cheadle-yorkshire-source.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photo d’architecture au lieu du personnage
+HXH:hxh-baise-source;HXH;personnage;Baise;Base;assets/v25/portraits/hxh/hxh-baise-source.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photo de voiture au lieu du personnage
+HXH:hxh-knuckle-bine-base;HXH;personnage;Knuckle Bine;Base;assets/v25/portraits/hxh/hxh-knuckle-bine-base.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Produit alimentaire au lieu du personnage
+HXH:hxh-uvogin-base;HXH;personnage;Uvogin;Base;assets/v25/portraits/hxh/hxh-uvogin-base.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photo de personne réelle au lieu du personnage
+HXH:hxh-outil-carte-trace;HXH;outil;Carte Trace;;assets/equipment/hxh/hxh-outil-carte-trace.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photo de sportif hors sujet
+HXH:hxh-outil-carte-risky-dice-item;HXH;outil;Carte Risky Dice;;assets/equipment/hxh/hxh-outil-carte-risky-dice-item.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Visuel commercial hors sujet
+NARUTO:naruto-motoi-base;NARUTO;personnage;Motoi;Base;assets/v25/portraits/naruto/naruto-motoi-base.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Photographie de moto au lieu du personnage
+NARUTO:naruto-naruto-uzumaki-shippuden-base;NARUTO;personnage;Naruto Uzumaki;Shippuden · base;assets/v25/portraits/naruto/naruto-naruto-uzumaki-shippuden-base.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Logo Naruto à la place du portrait
+NARUTO:naruto-armure-veste-du-clan-aburame;NARUTO;armure;Veste du clan Aburame;;assets/equipment/naruto/naruto-armure-veste-du-clan-aburame.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Tableur/document à la place du vêtement
+NARUTO:naruto-consommable-bandages-d-iruka;NARUTO;bonus;Bandages d'Iruka;;assets/equipment/naruto/naruto-consommable-bandages-d-iruka.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Logo d’anime à la place de l’objet
+ONEPIECE:onepiece-editorial-arme-dague-du-rempart;ONEPIECE;arme;Dague du rempart;;assets/equipment/onepiece/onepiece-editorial-arme-dague-du-rempart.webp;OUI;ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE;Schéma d’entreprise à la place de la dague

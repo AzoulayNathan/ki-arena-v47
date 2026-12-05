@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chapter 226",
+        "pageid": 5795,
+        "size": 4851,
+        "wordcount": 823,
+        "snippet": "",
+        "timestamp": "2026-03-24T02:38:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 111",
+        "pageid": 2923,
+        "size": 6833,
+        "wordcount": 1081,
+        "snippet": "",
+        "timestamp": "2026-03-22T13:02:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryu Ryu no Mi, Model: Kirin",
+        "pageid": 350907,
+        "size": 23557,
+        "wordcount": 3635,
+        "snippet": "",
+        "timestamp": "2026-11-19T06:41:03Z"
+      }
+    ]
+  }
+}

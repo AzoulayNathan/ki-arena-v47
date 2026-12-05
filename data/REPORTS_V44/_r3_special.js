@@ -1,0 +1,1 @@
+(i+1,7):'special')+'" aria-hidden="true"></i>').join('')+''+(special?'<b class="v22-special-mark" title="Édition spéciale : statistiques / intensité numérique +10 %">SP +10 %</b>':'')+'<span class="v21-card-copy"><strong>'+E(h.name)+'</strong><span class="v21-card-form">'+E(form)

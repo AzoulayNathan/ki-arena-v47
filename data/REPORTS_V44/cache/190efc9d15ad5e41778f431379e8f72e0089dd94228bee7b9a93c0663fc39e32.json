@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dorias",
+        "pageid": 1004,
+        "size": 855,
+        "wordcount": 132,
+        "snippet": "",
+        "timestamp": "2014-05-02T17:44:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rippo",
+        "pageid": 425,
+        "size": 9404,
+        "wordcount": 1543,
+        "snippet": "",
+        "timestamp": "2024-08-18T21:50:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pokkuru",
+        "pageid": 601,
+        "size": 14773,
+        "wordcount": 2350,
+        "snippet": "",
+        "timestamp": "2024-06-23T11:56:58Z"
+      }
+    ]
+  }
+}

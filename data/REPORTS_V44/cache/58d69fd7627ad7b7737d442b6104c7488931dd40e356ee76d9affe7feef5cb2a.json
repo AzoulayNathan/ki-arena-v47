@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 7,
+      "suggestion": "trouble de passione",
+      "suggestionsnippet": "<em>trouble</em> de passione"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Angelica Attanasio/fr",
+        "pageid": 182094,
+        "size": 13686,
+        "wordcount": 2007,
+        "snippet": "devants pour essayer <span class=\"searchmatch\">de</span> freiner l&#039;équipe <span class=\"searchmatch\">de</span> Fugo, mais Kocaqi se fait tuer. Lorsque la nouvelle <span class=\"searchmatch\">de</span> sa mort parvient aux oreilles <span class=\"searchmatch\">de</span> la section des narcotiques",
+        "timestamp": "2026-11-19T20:23:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Bucciarati/fr",
+        "pageid": 124494,
+        "size": 16283,
+        "wordcount": 2309,
+        "snippet": "dirigeants <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Passione</span>, permettant à Giorno <span class=\"searchmatch\">de</span> réaliser son rêve <span class=\"searchmatch\">de</span> devenir un gang-star et <span class=\"searchmatch\">de</span> changer la mafia italienne pour le mieux. Recrutement <span class=\"searchmatch\">de</span> Fugo",
+        "timestamp": "2026-07-03T14:26:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/History/fr",
+        "pageid": 137033,
+        "size": 87406,
+        "wordcount": 12605,
+        "snippet": "à la solde <span class=\"searchmatch\">de</span> DIO. Les héros décident d&#039;extraire le germe <span class=\"searchmatch\">de</span> chair sur le front <span class=\"searchmatch\">de</span> Polnareff et ainsi Jotaro libère Polnareff <span class=\"searchmatch\">de</span> l&#039;emprise <span class=\"searchmatch\">de</span> DIO. Polnareff",
+        "timestamp": "2026-07-05T02:13:36Z"
+      }
+    ]
+  }
+}

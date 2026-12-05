@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wapol",
+        "pageid": 596,
+        "size": 24765,
+        "wordcount": 3990,
+        "snippet": "",
+        "timestamp": "2026-11-06T20:47:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "L'Incroyable destin de Wapol le glouton",
+        "pageid": 16782,
+        "size": 9191,
+        "wordcount": 1455,
+        "snippet": "",
+        "timestamp": "2026-10-08T22:57:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage du Bliking",
+        "pageid": 25202,
+        "size": 3322,
+        "wordcount": 488,
+        "snippet": "",
+        "timestamp": "2026-11-06T16:19:36Z"
+      }
+    ]
+  }
+}

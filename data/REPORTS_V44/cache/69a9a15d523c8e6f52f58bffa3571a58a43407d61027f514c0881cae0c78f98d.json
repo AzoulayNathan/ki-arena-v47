@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Melody",
+        "pageid": 2313,
+        "size": 54234,
+        "wordcount": 8655,
+        "snippet": "",
+        "timestamp": "2026-09-02T10:25:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Melody/Image Gallery",
+        "pageid": 22018,
+        "size": 22145,
+        "wordcount": 3076,
+        "snippet": "",
+        "timestamp": "2025-09-28T17:09:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Character Song Collection: Phantom Troupe",
+        "pageid": 10806,
+        "size": 1314,
+        "wordcount": 174,
+        "snippet": "",
+        "timestamp": "2023-06-21T21:22:58Z"
+      }
+    ]
+  }
+}

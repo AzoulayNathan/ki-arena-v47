@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 498
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Stone Free",
+        "pageid": 4050,
+        "size": 18374,
+        "wordcount": 3286,
+        "snippet": "break <span class=\"searchmatch\">free</span> from this <span class=\"searchmatch\">stone</span> ocean. ” —<span class=\"searchmatch\">Jolyne</span> <span class=\"searchmatch\">Cujoh</span>, <span class=\"searchmatch\">Stone</span> Ocean Chapter 9: <span class=\"searchmatch\">Stone</span> <span class=\"searchmatch\">Free</span>, Part 2 <span class=\"searchmatch\">Stone</span> <span class=\"searchmatch\">Free</span> (ストーン・フリー, Sutōn Furī) is the Stand of <span class=\"searchmatch\">Jolyne</span> Cujoh",
+        "timestamp": "2026-11-25T22:24:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Moira May",
+        "pageid": 200122,
+        "size": 2389,
+        "wordcount": 156,
+        "snippet": "Fire Force, and Nebra Silva from Black Clover. Role <span class=\"searchmatch\">Jolyne</span> <span class=\"searchmatch\">Cujoh</span> Role <span class=\"searchmatch\">Stone</span> <span class=\"searchmatch\">Free</span> Role Irene Role <span class=\"searchmatch\">Jolyne&#039;s</span> Doppelgänger https://www.synchronkartei.de/sprecher/6462/2",
+        "timestamp": "2025-09-30T09:41:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Patt Souza",
+        "pageid": 200853,
+        "size": 2454,
+        "wordcount": 141,
+        "snippet": "anime&#039;s Brazilian Portuguese dub. Role Suzi Q Role <span class=\"searchmatch\">Jolyne</span> <span class=\"searchmatch\">Cujoh</span> Role <span class=\"searchmatch\">Stone</span> <span class=\"searchmatch\">Free</span> Role Irene Role <span class=\"searchmatch\">Jolyne&#039;s</span> Doppelgänger https://www.animenewsnetwork.com/encyclopedia/people",
+        "timestamp": "2026-07-13T21:07:46Z"
+      }
+    ]
+  }
+}

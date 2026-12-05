@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Martinne",
+        "pageid": 578257,
+        "size": 5428,
+        "wordcount": 774,
+        "snippet": "",
+        "timestamp": "2026-10-02T02:16:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marcarita",
+        "pageid": 577795,
+        "size": 10025,
+        "wordcount": 1495,
+        "snippet": "",
+        "timestamp": "2026-11-27T07:20:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giin",
+        "pageid": 578212,
+        "size": 10499,
+        "wordcount": 1634,
+        "snippet": "",
+        "timestamp": "2026-10-06T18:20:59Z"
+      }
+    ]
+  }
+}

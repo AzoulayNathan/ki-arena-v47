@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armures de combat",
+        "pageid": 9966,
+        "size": 9868,
+        "wordcount": 1571,
+        "snippet": "",
+        "timestamp": "2026-12-01T15:29:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soldats de Freezer",
+        "pageid": 13406,
+        "size": 2626,
+        "wordcount": 407,
+        "snippet": "",
+        "timestamp": "2026-05-04T06:30:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armée de Freezer",
+        "pageid": 20388,
+        "size": 6950,
+        "wordcount": 1095,
+        "snippet": "",
+        "timestamp": "2026-09-19T14:43:42Z"
+      }
+    ]
+  }
+}

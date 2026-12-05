@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Guillotine Drop",
+        "pageid": 23231,
+        "size": 1741,
+        "wordcount": 252,
+        "snippet": "",
+        "timestamp": "2026-01-21T22:22:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Anger of the Sky and the Cherry Blossom and the Earth",
+        "pageid": 2768,
+        "size": 691,
+        "wordcount": 110,
+        "snippet": "",
+        "timestamp": "2020-12-14T21:35:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Parade",
+        "pageid": 19421,
+        "size": 6717,
+        "wordcount": 881,
+        "snippet": "",
+        "timestamp": "2025-12-01T23:27:26Z"
+      }
+    ]
+  }
+}

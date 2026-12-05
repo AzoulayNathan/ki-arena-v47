@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hinokizu",
+        "pageid": 341011,
+        "size": 3962,
+        "wordcount": 606,
+        "snippet": "",
+        "timestamp": "2026-11-06T16:42:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bartolomeo",
+        "pageid": 199939,
+        "size": 61484,
+        "wordcount": 9871,
+        "snippet": "",
+        "timestamp": "2026-11-22T14:05:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Smoker",
+        "pageid": 327207,
+        "size": 57914,
+        "wordcount": 9276,
+        "snippet": "",
+        "timestamp": "2026-12-01T19:41:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "The First Two Fights",
+        "pageid": 423127,
+        "size": 4894,
+        "wordcount": 735,
+        "snippet": "",
+        "timestamp": "2025-05-25T21:37:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pintar",
+        "pageid": 4115,
+        "size": 4883,
+        "wordcount": 716,
+        "snippet": "",
+        "timestamp": "2026-07-06T23:51:30Z"
+      }
+    ]
+  }
+}

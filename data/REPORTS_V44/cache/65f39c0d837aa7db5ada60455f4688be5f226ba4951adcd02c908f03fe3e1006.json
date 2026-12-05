@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Knuckle Bine",
+        "pageid": 561,
+        "size": 44899,
+        "wordcount": 7432,
+        "snippet": "",
+        "timestamp": "2026-09-11T13:21:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jaken",
+        "pageid": 670,
+        "size": 633,
+        "wordcount": 103,
+        "snippet": "",
+        "timestamp": "2011-06-20T21:52:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Prisonnier Footballeur",
+        "pageid": 1392,
+        "size": 448,
+        "wordcount": 68,
+        "snippet": "",
+        "timestamp": "2012-08-16T22:05:15Z"
+      }
+    ]
+  }
+}

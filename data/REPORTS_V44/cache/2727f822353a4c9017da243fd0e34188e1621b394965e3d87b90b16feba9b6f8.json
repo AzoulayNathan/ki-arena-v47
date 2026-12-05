@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lynch Fullbokko",
+        "pageid": 78133,
+        "size": 16705,
+        "wordcount": 2743,
+        "snippet": "",
+        "timestamp": "2026-08-12T13:48:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lynch Fullbokko/Image Gallery",
+        "pageid": 78138,
+        "size": 1272,
+        "wordcount": 202,
+        "snippet": "",
+        "timestamp": "2024-11-11T22:16:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Perigord",
+        "pageid": 95983,
+        "size": 7375,
+        "wordcount": 1142,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:52:16Z"
+      }
+    ]
+  }
+}

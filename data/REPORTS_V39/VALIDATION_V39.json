@@ -1,0 +1,93 @@
+{
+  "release": "KI ARENA V39 — réparation des cartes, draft, récompenses et combats",
+  "base": "KI ARENA V38 source",
+  "automated_tests": {
+    "passed": 81,
+    "failed": 0,
+    "suite": "npm test",
+    "status": "passed"
+  },
+  "visual_tests": {
+    "status": "partial",
+    "method": "Chromium set_content of actual HTML/CSS components with real assets inlined",
+    "screens": [
+      "seven-card rarity comparison",
+      "actual V22 draft desktop",
+      "actual V22 draft mobile"
+    ],
+    "not_done": [
+      "full interactive Chromium end-to-end across game screens",
+      "full in-game combat animation video QA",
+      "all portrait identities canonically validated"
+    ]
+  },
+  "catalogue": {
+    "total_cards": 4867,
+    "heroes": 3136,
+    "equipment": 1415,
+    "relics": 316,
+    "rarity_labels": [
+      "Commune",
+      "Peu commune",
+      "Rare",
+      "Super rare",
+      "Épique",
+      "Légendaire",
+      "Divine"
+    ],
+    "hero_effect_slots": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "equipment_effect_slots": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "ratios": [
+      25,
+      21,
+      17,
+      14,
+      11,
+      8,
+      4
+    ]
+  },
+  "gameplay_checks": [
+    "one-universe V25 draft renders actual cards",
+    "seven-pick draft leads to map",
+    "difficulty monotone by act and elite/boss order",
+    "combat sim ends without exception",
+    "level wins thresholds 2,5,9,14 capped at level 5",
+    "same-person-only transformations",
+    "level stats carried into battle"
+  ],
+  "fixes": [
+    "V25 registry version propagated into Solo views",
+    "common card gains low-strength effect",
+    "mystery card reveal resolves actual gained card",
+    "large 2.3-second pick reveal queue with multiple events",
+    "draft inspection per offer",
+    "rarity FX stronger with less clutter on front face",
+    "black/white/gold finishes remain separate",
+    "Solo route hit targets and labels improved",
+    "actor/target animation increased and combat pacing adjusted"
+  ],
+  "known_limitations": [
+    "portrait canonical correctness not individually verified; existing V38 suspect portraits preserved",
+    "no full-browser end-to-end proof of menus, packs, Solo and combat animations",
+    "new UI animations not verified visually at all seven rarity levels on physical devices",
+    "existing layered stylesheets remain, with V39 final overrides; no wholesale architectural rewrite",
+    "tests are primarily structural/unit simulations, not complete UX certification"
+  ]
+}

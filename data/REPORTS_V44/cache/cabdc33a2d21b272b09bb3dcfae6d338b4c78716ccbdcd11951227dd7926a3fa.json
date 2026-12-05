@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Copper",
+        "pageid": 7118,
+        "size": 1991,
+        "wordcount": 316,
+        "snippet": "",
+        "timestamp": "2026-12-01T21:40:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Général White",
+        "pageid": 7086,
+        "size": 4568,
+        "wordcount": 772,
+        "snippet": "",
+        "timestamp": "2026-10-28T18:13:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball épisode 67",
+        "pageid": 17365,
+        "size": 1842,
+        "wordcount": 293,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:57:03Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Soufflé",
+        "pageid": 96662,
+        "size": 5567,
+        "wordcount": 828,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:10:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soufflé/Image Gallery",
+        "pageid": 104288,
+        "size": 616,
+        "wordcount": 79,
+        "snippet": "",
+        "timestamp": "2024-04-17T22:42:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 131 (2011)",
+        "pageid": 27232,
+        "size": 5680,
+        "wordcount": 857,
+        "snippet": "",
+        "timestamp": "2025-09-01T23:49:27Z"
+      }
+    ]
+  }
+}

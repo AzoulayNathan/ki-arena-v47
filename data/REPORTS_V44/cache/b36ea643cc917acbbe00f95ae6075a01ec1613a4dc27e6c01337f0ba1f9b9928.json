@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Minorhinocéros",
+        "pageid": 8116,
+        "size": 4523,
+        "wordcount": 656,
+        "snippet": "",
+        "timestamp": "2026-10-09T18:07:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zushi Zushi no Mi",
+        "pageid": 134753,
+        "size": 6843,
+        "wordcount": 1033,
+        "snippet": "",
+        "timestamp": "2026-10-15T13:32:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jiki Jiki no Mi",
+        "pageid": 22805,
+        "size": 13357,
+        "wordcount": 2063,
+        "snippet": "",
+        "timestamp": "2026-11-04T20:19:50Z"
+      }
+    ]
+  }
+}

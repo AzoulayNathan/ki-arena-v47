@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Scouter",
+        "pageid": 4206,
+        "size": 6679,
+        "wordcount": 1096,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:08:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Élite de Dodoria",
+        "pageid": 5108,
+        "size": 2010,
+        "wordcount": 305,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:48:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soldats félins du Red Pants",
+        "pageid": 36482,
+        "size": 10377,
+        "wordcount": 1708,
+        "snippet": "",
+        "timestamp": "2021-04-11T14:19:27Z"
+      }
+    ]
+  }
+}

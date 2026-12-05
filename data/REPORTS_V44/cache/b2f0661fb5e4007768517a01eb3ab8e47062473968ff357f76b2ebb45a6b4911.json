@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tapkar",
+        "pageid": 11299,
+        "size": 3261,
+        "wordcount": 466,
+        "snippet": "",
+        "timestamp": "2025-08-11T00:23:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Water Fight",
+        "pageid": 4421,
+        "size": 6705,
+        "wordcount": 976,
+        "snippet": "",
+        "timestamp": "2026-09-27T02:55:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alien Announcer",
+        "pageid": 14056,
+        "size": 3669,
+        "wordcount": 501,
+        "snippet": "",
+        "timestamp": "2025-08-11T00:06:28Z"
+      }
+    ]
+  }
+}

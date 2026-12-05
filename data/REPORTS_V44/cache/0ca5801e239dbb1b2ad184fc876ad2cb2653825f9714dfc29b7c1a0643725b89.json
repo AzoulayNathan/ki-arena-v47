@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 615108,
+        "ns": 6,
+        "title": "Fichier:Mugin Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 222418,
+            "width": 566,
+            "height": 365,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Mugin_Manga_Infobox.png/revision/latest?cb=20241006163853&path-prefix=fr",
+            "thumbwidth": 566,
+            "thumbheight": 365,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Mugin_Manga_Infobox.png/revision/latest?cb=20241006163853&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Mugin_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=615108",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-06T16:38:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mugin Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 615109,
+        "ns": 6,
+        "title": "Fichier:Mugin Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 272683,
+            "width": 583,
+            "height": 583,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Mugin_Portrait.png/revision/latest?cb=20260419162716&path-prefix=fr",
+            "thumbwidth": 583,
+            "thumbheight": 583,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Mugin_Portrait.png/revision/latest?cb=20260419162716&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Mugin_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=615109",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-04-19T16:27:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mugin Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 620582,
+        "ns": 6,
+        "title": "Fichier:Mugin Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1355574,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Mugin_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20260419162353&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Mugin_Anime_Infobox.png/revision/latest?cb=20260419162353&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Mugin_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=620582",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-04-19T16:23:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mugin Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

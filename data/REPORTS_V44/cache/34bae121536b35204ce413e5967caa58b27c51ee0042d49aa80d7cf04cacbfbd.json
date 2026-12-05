@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Akatsuki",
+        "pageid": 1572,
+        "size": 37482,
+        "wordcount": 5713,
+        "snippet": "",
+        "timestamp": "2026-10-30T00:24:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cloak of Invisibility Technique",
+        "pageid": 2168,
+        "size": 1989,
+        "wordcount": 284,
+        "snippet": "",
+        "timestamp": "2023-07-07T08:45:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Demon Fox Cloak",
+        "pageid": 4143,
+        "size": 818,
+        "wordcount": 133,
+        "snippet": "",
+        "timestamp": "2024-01-08T19:11:21Z"
+      }
+    ]
+  }
+}

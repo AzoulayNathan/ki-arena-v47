@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Peekaf",
+        "pageid": 2189,
+        "size": 4667,
+        "wordcount": 790,
+        "snippet": "",
+        "timestamp": "2025-12-18T10:56:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 102 (Manga)",
+        "pageid": 4686,
+        "size": 4434,
+        "wordcount": 783,
+        "snippet": "",
+        "timestamp": "2026-02-14T12:27:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elf",
+        "pageid": 2194,
+        "size": 4886,
+        "wordcount": 758,
+        "snippet": "",
+        "timestamp": "2026-08-01T20:23:39Z"
+      }
+    ]
+  }
+}

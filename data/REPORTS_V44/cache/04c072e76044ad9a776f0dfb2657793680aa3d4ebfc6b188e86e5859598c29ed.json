@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25735,
+        "ns": 6,
+        "title": "File:Annin1.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 65452,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/48/Annin1.jpg/revision/latest?cb=20091229004736",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/48/Annin1.jpg/revision/latest?cb=20091229004736",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Annin1.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=25735",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-12-29T00:47:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annin1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 169380,
+        "ns": 6,
+        "title": "File:Annin3.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 548251,
+            "width": 708,
+            "height": 531,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/d2/Annin3.png/revision/latest?cb=20250313203742",
+            "thumbwidth": 708,
+            "thumbheight": 531,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/d2/Annin3.png/revision/latest?cb=20250313203742",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Annin3.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=169380",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-13T20:37:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annin3",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 169382,
+        "ns": 6,
+        "title": "File:Annin5.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 508263,
+            "width": 708,
+            "height": 531,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f0/Annin5.png/revision/latest?cb=20250305034210",
+            "thumbwidth": 708,
+            "thumbheight": 531,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f0/Annin5.png/revision/latest?cb=20250305034210",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Annin5.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=169382",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-05T03:42:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annin5",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 169383,
+        "ns": 6,
+        "title": "File:Annin6.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 583889,
+            "width": 708,
+            "height": 531,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/59/Annin6.png/revision/latest?cb=20250305014147",
+            "thumbwidth": 708,
+            "thumbheight": 531,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/59/Annin6.png/revision/latest?cb=20250305014147",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Annin6.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=169383",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-05T01:41:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annin6",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 169386,
+        "ns": 6,
+        "title": "File:Annin7.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 207023,
+            "width": 300,
+            "height": 459,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/c/c2/Annin7.png/revision/latest?cb=20111005054513",
+            "thumbwidth": 300,
+            "thumbheight": 459,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/c/c2/Annin7.png/revision/latest?cb=20111005054513",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Annin7.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=169386",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-10-05T05:45:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Annin7",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

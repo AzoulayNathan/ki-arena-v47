@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 74509,
+        "ns": 0,
+        "title": "Borizoi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T18:28:04Z",
+        "lastrevid": 426271,
+        "length": 3051,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Borizoi",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Borizoi?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Borizoi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Borizoi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

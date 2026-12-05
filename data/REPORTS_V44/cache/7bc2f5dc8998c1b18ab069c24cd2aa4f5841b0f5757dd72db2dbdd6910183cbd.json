@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Urouge",
+        "pageid": 8552,
+        "size": 20309,
+        "wordcount": 3159,
+        "snippet": "",
+        "timestamp": "2026-11-22T17:58:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Douglas Bullet",
+        "pageid": 313946,
+        "size": 25837,
+        "wordcount": 4053,
+        "snippet": "",
+        "timestamp": "2026-11-18T03:19:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ope Ope no Mi",
+        "pageid": 24113,
+        "size": 59418,
+        "wordcount": 9553,
+        "snippet": "",
+        "timestamp": "2026-06-12T20:23:16Z"
+      }
+    ]
+  }
+}

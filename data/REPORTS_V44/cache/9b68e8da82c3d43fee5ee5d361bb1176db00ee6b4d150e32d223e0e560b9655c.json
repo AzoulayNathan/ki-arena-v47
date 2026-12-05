@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 284096,
+        "ns": 0,
+        "title": "Hippo Gentleman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2133193,
+        "length": 6976,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hippo_Gentleman",
+        "editurl": "https://onepiece.fandom.com/wiki/Hippo_Gentleman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hippo_Gentleman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hippo Gentleman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hippo Gentleman Boss Luffy Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hippo Gentleman Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi and Hippo Gentleman Defeated by Brook in Boss Luffy Special.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usopp Impact Dial Hippo Gentleman.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 28081,
+        "ns": 6,
+        "title": "Fichier:Première Grande Guerre Shinobi.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1807318,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/9/9d/Premi%C3%A8re_Grande_Guerre_Shinobi.png/revision/latest/scale-to-width-down/768?cb=20161126093854&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/naruto/images/9/9d/Premi%C3%A8re_Grande_Guerre_Shinobi.png/revision/latest?cb=20161126093854&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Premi%C3%A8re_Grande_Guerre_Shinobi.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=28081",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-11-26T09:38:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Première Grande Guerre Shinobi",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 33633,
+        "ns": 6,
+        "title": "Fichier:Homura Mitokado Partie III.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 407061,
+            "width": 720,
+            "height": 540,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/a/a2/Homura_Mitokado_Partie_III.png/revision/latest?cb=20200524090302&path-prefix=fr",
+            "thumbwidth": 720,
+            "thumbheight": 540,
+            "url": "https://static.wikia.nocookie.net/naruto/images/a/a2/Homura_Mitokado_Partie_III.png/revision/latest?cb=20200524090302&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Homura_Mitokado_Partie_III.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=33633",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-05-24T09:03:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Homura Mitokado Partie III",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

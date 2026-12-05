@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ann",
+        "pageid": 296534,
+        "size": 11323,
+        "wordcount": 1758,
+        "snippet": "",
+        "timestamp": "2026-02-22T15:40:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bian",
+        "pageid": 222467,
+        "size": 9742,
+        "wordcount": 1476,
+        "snippet": "",
+        "timestamp": "2025-01-18T20:29:45Z"
+      }
+    ]
+  }
+}

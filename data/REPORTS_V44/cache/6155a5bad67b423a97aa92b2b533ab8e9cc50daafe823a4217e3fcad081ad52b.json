@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 26521,
+        "ns": 0,
+        "title": "Chef des Shandias",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471884,
+        "length": 4142,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Chef_des_Shandias",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Chef_des_Shandias?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Chef_des_Shandias",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chef Shandia Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chef Shandia Portrait Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chef des Shandia Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chef des Shandias Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chef des Shandias Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chef des Shandias Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chef shandia.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

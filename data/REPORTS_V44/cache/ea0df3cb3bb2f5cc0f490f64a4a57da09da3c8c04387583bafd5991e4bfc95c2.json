@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mutaito Training Academy",
+        "pageid": 71126,
+        "size": 4057,
+        "wordcount": 602,
+        "snippet": "",
+        "timestamp": "2025-03-04T04:28:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "King Furry",
+        "pageid": 4116,
+        "size": 9102,
+        "wordcount": 1363,
+        "snippet": "",
+        "timestamp": "2026-10-30T20:43:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "King Chappa",
+        "pageid": 4722,
+        "size": 8103,
+        "wordcount": 1228,
+        "snippet": "",
+        "timestamp": "2026-05-18T02:18:01Z"
+      }
+    ]
+  }
+}

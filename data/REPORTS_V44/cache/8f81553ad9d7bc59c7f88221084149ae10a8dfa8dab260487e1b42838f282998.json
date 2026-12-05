@@ -1,0 +1,709 @@
+{
+  "continue": {
+    "imcontinue": "1650|Gohan_forms.jpeg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Tenshinhan",
+        "to": "Tien Shinhan"
+      },
+      {
+        "from": "Kibito Shin",
+        "to": "Kibito Kai"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Kaioshin de l'Est",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Kaioshin_de_l%27Est",
+        "editurl": "https://dragonball.fandom.com/wiki/Kaioshin_de_l%27Est?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kaioshin_de_l%27Est"
+      },
+      {
+        "ns": 0,
+        "title": "Krilin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Krilin",
+        "editurl": "https://dragonball.fandom.com/wiki/Krilin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Krilin"
+      },
+      {
+        "pageid": 1577,
+        "ns": 0,
+        "title": "Nail",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2260597,
+        "length": 39044,
+        "fullurl": "https://dragonball.fandom.com/wiki/Nail",
+        "editurl": "https://dragonball.fandom.com/wiki/Nail?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Nail",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:10585.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BT3Nail opening.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bt 3 43.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBO - Towa collects Nail's blood.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions Most Powerful Namekian Alive Nail (Guru's Introduction).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions Nail Ultra Fusion Dance (5-Way Fusion).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fut.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan, Defeat Your Dad!! - Nail charges.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku is Ginyu and Ginyu is Goku - Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku is Ginyu and Ginyu is Goku - Nail without arm.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:HP6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HP9.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Nail.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mystic Flasher 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nail.Ep.28.DBZK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nail2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:NailNamek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NailRegenerationTechnique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nail (Full Color Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nail DBZ Ep 71 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nail card.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Piccolo (Nail and Kami).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Piccolo finds Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Piccolo surrounded by Kami and Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raging Blast 2 - Nail.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raging Blast 2 - Nail gameplay.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Special Project Toyotarou Drew It!! - Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Guru drawing out Krillin's potential.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wa093.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Demon Hand.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Nail Character Scan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1592,
+        "ns": 0,
+        "title": "Zarbon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2271896,
+        "length": 54906,
+        "fullurl": "https://dragonball.fandom.com/wiki/Zarbon",
+        "editurl": "https://dragonball.fandom.com/wiki/Zarbon?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zarbon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:AppuleZarbonOrdersNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Frieza, Zarbon, and Dodoria contemplate the Saiyans fate.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Zarbon discussing the Saiyans are growing strength.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BejitaZabonDodoriaDragonBallSuperEp2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai Tenkaichi - Zarbon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Capturarasasfaa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBSuperFriezaForce.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBSuperZarbonDodoria.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dodobon.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DodoriaZarbonEarth.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dodoria zarbon hd 3.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fusionreborn15.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:PsTrophyZarbonDodoria.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TimeBreakerLogo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Time Breaker Zarbon base.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Time Breaker Zarbon monster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Time Breaker monster zarbon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ZarbonGotKilled.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ZarbonNamekNV02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ZarbonTransformsVsVegetaNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ZarbonVsVegeta2ndTime-Kai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ZarbonVsVegetaIINV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zarbon DBZ Ep 56 002.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zarbon and Vegeta collide.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zarbon confronts Vegeta, Krillin, and Bulma (Full Color Manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zarbon finding an injured Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zarbon reports back to Frieza after defeating Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ZarbonshockedFriezaMad.Ep.26.DBZK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zarbontransformed.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 1606,
+        "ns": 0,
+        "title": "Goten",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2265700,
+        "length": 9586,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goten",
+        "editurl": "https://dragonball.fandom.com/wiki/Goten?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goten",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GotenNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Goten artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Teen Goten (DBS manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1644,
+        "ns": 0,
+        "title": "Tien Shinhan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2272972,
+        "length": 12244,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tien_Shinhan",
+        "editurl": "https://dragonball.fandom.com/wiki/Tien_Shinhan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tien_Shinhan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TienWMATEp87.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tien Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tien Shinhan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1650,
+        "ns": 0,
+        "title": "Gohan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2274275,
+        "length": 28649,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gohan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bojack Unbound - Gohan in the Intergalactic World Tournament.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz-revival-of-f-gohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan's work.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan (Kanzenban vol. 27).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan Yelling at Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan anime profile 3.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1653,
+        "ns": 0,
+        "title": "Cell Jr.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2276175,
+        "length": 39356,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cell_Jr.",
+        "editurl": "https://dragonball.fandom.com/wiki/Cell_Jr.?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cell_Jr."
+      },
+      {
+        "pageid": 1708,
+        "ns": 0,
+        "title": "Trunks",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T04:18:56Z",
+        "lastrevid": 2280492,
+        "length": 11532,
+        "fullurl": "https://dragonball.fandom.com/wiki/Trunks",
+        "editurl": "https://dragonball.fandom.com/wiki/Trunks?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Trunks"
+      },
+      {
+        "pageid": 2079,
+        "ns": 0,
+        "title": "Bardock",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2279340,
+        "length": 84514,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bardock",
+        "editurl": "https://dragonball.fandom.com/wiki/Bardock?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bardock"
+      },
+      {
+        "pageid": 2830,
+        "ns": 0,
+        "title": "Kibito Kai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2274299,
+        "length": 23273,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kibito_Kai",
+        "editurl": "https://dragonball.fandom.com/wiki/Kibito_Kai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kibito_Kai"
+      },
+      {
+        "pageid": 541513,
+        "ns": 0,
+        "title": "Fuwa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-12T21:21:45Z",
+        "lastrevid": 2245720,
+        "length": 8174,
+        "fullurl": "https://dragonball.fandom.com/wiki/Fuwa",
+        "editurl": "https://dragonball.fandom.com/wiki/Fuwa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Fuwa"
+      },
+      {
+        "pageid": 576006,
+        "ns": 0,
+        "title": "Caulifla",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2276843,
+        "length": 50473,
+        "fullurl": "https://dragonball.fandom.com/wiki/Caulifla",
+        "editurl": "https://dragonball.fandom.com/wiki/Caulifla?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Caulifla"
+      },
+      {
+        "pageid": 577724,
+        "ns": 0,
+        "title": "Basil",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:35:36Z",
+        "lastrevid": 2278959,
+        "length": 16670,
+        "fullurl": "https://dragonball.fandom.com/wiki/Basil",
+        "editurl": "https://dragonball.fandom.com/wiki/Basil?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Basil"
+      },
+      {
+        "pageid": 577725,
+        "ns": 0,
+        "title": "Lavender",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:40:28Z",
+        "lastrevid": 2278965,
+        "length": 17812,
+        "fullurl": "https://dragonball.fandom.com/wiki/Lavender",
+        "editurl": "https://dragonball.fandom.com/wiki/Lavender?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Lavender"
+      },
+      {
+        "pageid": 577794,
+        "ns": 0,
+        "title": "Roh",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T19:08:43Z",
+        "lastrevid": 2251297,
+        "length": 8227,
+        "fullurl": "https://dragonball.fandom.com/wiki/Roh",
+        "editurl": "https://dragonball.fandom.com/wiki/Roh?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roh"
+      },
+      {
+        "pageid": 582451,
+        "ns": 0,
+        "title": "Kahseral",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:22:59Z",
+        "lastrevid": 2251306,
+        "length": 12962,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kahseral",
+        "editurl": "https://dragonball.fandom.com/wiki/Kahseral?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kahseral"
+      },
+      {
+        "pageid": 584381,
+        "ns": 0,
+        "title": "Kale",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2276896,
+        "length": 61238,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kale",
+        "editurl": "https://dragonball.fandom.com/wiki/Kale?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kale"
+      },
+      {
+        "pageid": 594176,
+        "ns": 0,
+        "title": "Saonel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T19:08:41Z",
+        "lastrevid": 2272477,
+        "length": 10306,
+        "fullurl": "https://dragonball.fandom.com/wiki/Saonel",
+        "editurl": "https://dragonball.fandom.com/wiki/Saonel?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Saonel"
+      }
+    ]
+  }
+}

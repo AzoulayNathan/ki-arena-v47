@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Aburame Clan",
+        "pageid": 4535,
+        "size": 5108,
+        "wordcount": 780,
+        "snippet": "",
+        "timestamp": "2025-12-16T00:14:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Torune Aburame",
+        "pageid": 17963,
+        "size": 12156,
+        "wordcount": 1941,
+        "snippet": "",
+        "timestamp": "2026-09-19T20:43:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Clans",
+        "pageid": 28993,
+        "size": 1732,
+        "wordcount": 257,
+        "snippet": "",
+        "timestamp": "2026-09-13T16:37:46Z"
+      }
+    ]
+  }
+}

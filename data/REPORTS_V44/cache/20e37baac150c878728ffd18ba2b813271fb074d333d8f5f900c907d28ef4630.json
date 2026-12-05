@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dirt Boss",
+        "pageid": 15606,
+        "size": 2791,
+        "wordcount": 397,
+        "snippet": "",
+        "timestamp": "2026-11-12T23:35:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Forest Boss",
+        "pageid": 15608,
+        "size": 2427,
+        "wordcount": 325,
+        "snippet": "",
+        "timestamp": "2026-11-12T23:31:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Boss",
+        "pageid": 24052,
+        "size": 5166,
+        "wordcount": 844,
+        "snippet": "",
+        "timestamp": "2024-08-24T13:32:47Z"
+      }
+    ]
+  }
+}

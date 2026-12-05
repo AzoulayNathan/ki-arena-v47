@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Giran",
+        "pageid": 4104,
+        "size": 15053,
+        "wordcount": 2367,
+        "snippet": "",
+        "timestamp": "2026-10-21T13:01:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giras",
+        "pageid": 27098,
+        "size": 4257,
+        "wordcount": 643,
+        "snippet": "",
+        "timestamp": "2026-07-21T20:38:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giran's Village",
+        "pageid": 28108,
+        "size": 1165,
+        "wordcount": 171,
+        "snippet": "",
+        "timestamp": "2024-03-29T12:52:38Z"
+      }
+    ]
+  }
+}

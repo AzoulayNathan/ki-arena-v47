@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Touchdown on Namek",
+        "pageid": 4523,
+        "size": 7181,
+        "wordcount": 1215,
+        "snippet": "",
+        "timestamp": "2026-09-29T04:03:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Namek Saga",
+        "pageid": 1593,
+        "size": 45873,
+        "wordcount": 7390,
+        "snippet": "",
+        "timestamp": "2026-09-10T00:19:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Krillin/Gallery",
+        "pageid": 540626,
+        "size": 25335,
+        "wordcount": 3788,
+        "snippet": "",
+        "timestamp": "2026-10-07T03:02:57Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Tserriednich Hui Guo Rou",
+        "to": "Tserriednich Hoicoro"
+      },
+      {
+        "from": "Uvogin",
+        "to": "Uvoguine"
+      },
+      {
+        "from": "Silva Zoldyck",
+        "to": "Silva Zoldik"
+      },
+      {
+        "from": "Illumi Zoldyck",
+        "to": "Irumi Zoldik"
+      },
+      {
+        "from": "Uvoguine",
+        "to": "Uvôguine"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Biscuit Krueger",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Biscuit_Krueger",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Biscuit_Krueger?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Biscuit_Krueger"
+      },
+      {
+        "ns": 0,
+        "title": "Razor",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Razor",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Razor?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Razor"
+      },
+      {
+        "ns": 0,
+        "title": "Camilla Hui Guo Rou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Camilla_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Camilla_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Camilla_Hui_Guo_Rou"
+      },
+      {
+        "ns": 0,
+        "title": "Phinks Magcub",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Phinks_Magcub",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Phinks_Magcub?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Phinks_Magcub"
+      },
+      {
+        "ns": 0,
+        "title": "Knov",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Knov",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Knov?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Knov"
+      },
+      {
+        "ns": 0,
+        "title": "Morel Mackernasey",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Morel_Mackernasey",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Morel_Mackernasey?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Morel_Mackernasey"
+      },
+      {
+        "ns": 0,
+        "title": "Halkenburg Hui Guo Rou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Halkenburg_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Halkenburg_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Halkenburg_Hui_Guo_Rou"
+      },
+      {
+        "ns": 0,
+        "title": "Neferpitou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Neferpitou",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Neferpitou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Neferpitou"
+      },
+      {
+        "ns": 0,
+        "title": "Shoot McMahon",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Shoot_McMahon",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Shoot_McMahon?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Shoot_McMahon"
+      },
+      {
+        "ns": 0,
+        "title": "Zigg Zoldyck",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Zigg_Zoldyck",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Zigg_Zoldyck?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Zigg_Zoldyck"
+      },
+      {
+        "pageid": 265,
+        "ns": 0,
+        "title": "Uvôguine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-07-25T20:45:54Z",
+        "lastrevid": 52861,
+        "length": 26557,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Uv%C3%B4guine",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Uv%C3%B4guine?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Uv%C3%B4guine",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Uvo-BigBangImpact.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvo99.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:UvoDeath.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvogin punches worm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvogine-2011.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvoguine-Manga.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvoguine-Moon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:UvoguineAttached.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:UvoguineEatHiru.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvoguine 1999 apparence.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvoguine apparence 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvô \"tuant\" Sharnalk.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 347,
+        "ns": 0,
+        "title": "Irumi Zoldik",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-10-21T03:18:50Z",
+        "lastrevid": 53035,
+        "length": 41669,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Irumi_Zoldik",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Irumi_Zoldik?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Irumi_Zoldik",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:200px-IllumiHypnoticSpell.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:200px-Illumi Disguised As Hisoka.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:200px-Needle-humans.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:2IrumiDesign2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Edit2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon throws Illumi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi - 138.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi - 145.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi Gittarackur HQ.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi Zoldyck 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi Zoldyck Manga.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi and ten donss.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi threatening Hisoka.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Irumi99.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:IrumiDesign1999.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:IrumiDesign2011 .jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 360,
+        "ns": 0,
+        "title": "Silva Zoldik",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-01-08T20:53:29Z",
+        "lastrevid": 53081,
+        "length": 21370,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Silva_Zoldik",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Silva_Zoldik?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Silva_Zoldik",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:250px-Silva nen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SilvaDesign2011.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SilvaDesign99.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SilvaKillDjido2.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SilvaKillsDjido.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SilvaManga.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SilvaZoldick.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silva 99.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silva Zoldyck 2011.png"
+          }
+        ]
+      },
+      {
+        "pageid": 550,
+        "ns": 0,
+        "title": "Isaac Netero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-08-22T12:28:34Z",
+        "lastrevid": 52612,
+        "length": 48978,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Isaac_Netero",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Isaac_Netero?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Isaac_Netero",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Hyakushiki-Kannon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Isaac Netero-341.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kannon-0.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kannon-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kannon-99.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kannon-Paume3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KannonFace.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Netero-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Netero-BallGame.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Netero-KiruaSad.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Netero.99.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Netero.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:NeteroFightClothes.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:NeteroItw.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:NeteroTraining.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Netero’sPunch.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 556,
+        "ns": 0,
+        "title": "Genthru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-11T13:20:36Z",
+        "lastrevid": 53191,
+        "length": 25911,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Genthru",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Genthru?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Genthru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Genthru99.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GenthruManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Genthru 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Habilidad Genthru Countdown.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Little flower.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 587,
+        "ns": 0,
+        "title": "Zazan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-05-19T07:13:51Z",
+        "lastrevid": 52377,
+        "length": 14444,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Zazan",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Zazan?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Zazan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:180px-Zazan appearence 2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:180px-Zazan burnt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:200px-Zazan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:250px-Monster Queen Form-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:250px-Queen Shot.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zazan.png"
+          }
+        ]
+      },
+      {
+        "pageid": 867,
+        "ns": 0,
+        "title": "Meruem",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-10T22:14:52Z",
+        "lastrevid": 53179,
+        "length": 54324,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Meruem",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Meruem?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Meruem",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:130 - King's wings.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:IMG 1260.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mereum.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meruem's En.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MeruemVS Netero.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meruem Je suis le Roi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meruem and Komugi playing Gungi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meruem brings Knuckle and Meleoron for interrogation.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meruem frappant de manière mortelle Neferupitô..PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meruem manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mort Meruem.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roi Kimera Ant. 2.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2796,
+        "ns": 0,
+        "title": "Beyond Netero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-01-30T14:02:17Z",
+        "lastrevid": 52836,
+        "length": 11967,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Beyond_Netero",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Beyond_Netero?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Beyond_Netero",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Beyond Netero 2.png"
+          }
+        ]
+      },
+      {
+        "pageid": 13440,
+        "ns": 0,
+        "title": "Benjamin Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-07-26T23:47:03Z",
+        "lastrevid": 45751,
+        "length": 3244,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Benjamin_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Benjamin_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Benjamin_Hui_Guo_Rou",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chap 373 - Benjamin Baton.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Edit3.png"
+          }
+        ]
+      },
+      {
+        "pageid": 13448,
+        "ns": 0,
+        "title": "Tserriednich Hoicoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-10T22:23:48Z",
+        "lastrevid": 53183,
+        "length": 19741,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Tserriednich_Hoicoro",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Tserriednich_Hoicoro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Tserriednich_Hoicoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Tser1Beast.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tser2Beast.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:TserBeast2b.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tseri hatsu.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tserried hatsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tserriednich bete de nen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Unnamed.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 14129,
+        "ns": 0,
+        "title": "Kaiô Shin du Sud",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T13:57:29Z",
+        "lastrevid": 112497,
+        "length": 3708,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kai%C3%B4_Shin_du_Sud",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kai%C3%B4_Shin_du_Sud?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kai%C3%B4_Shin_du_Sud",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dieu kaio du Sud.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaioshin du nord et la kaioshin ouest.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaïo shin du sud.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Majin Boo vs kaioshin sud.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:South kaioshin.png"
+          }
+        ]
+      }
+    ]
+  }
+}

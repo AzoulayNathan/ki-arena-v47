@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Icaros Mucchi",
+        "pageid": 4545,
+        "size": 17599,
+        "wordcount": 2825,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:32:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 9 (Special Edited Version)",
+        "pageid": 625920,
+        "size": 1688,
+        "wordcount": 208,
+        "snippet": "",
+        "timestamp": "2026-11-14T00:34:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Daidalos",
+        "pageid": 54966,
+        "size": 2785,
+        "wordcount": 433,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:49:14Z"
+      }
+    ]
+  }
+}

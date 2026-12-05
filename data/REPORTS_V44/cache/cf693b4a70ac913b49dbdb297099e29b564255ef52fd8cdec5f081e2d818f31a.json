@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Spice",
+        "pageid": 3942,
+        "size": 14056,
+        "wordcount": 2231,
+        "snippet": "",
+        "timestamp": "2026-08-22T19:52:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Spice Boys",
+        "pageid": 3974,
+        "size": 4207,
+        "wordcount": 643,
+        "snippet": "",
+        "timestamp": "2025-05-24T01:53:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vinegar",
+        "pageid": 3946,
+        "size": 11020,
+        "wordcount": 1720,
+        "snippet": "",
+        "timestamp": "2026-08-22T19:11:40Z"
+      }
+    ]
+  }
+}

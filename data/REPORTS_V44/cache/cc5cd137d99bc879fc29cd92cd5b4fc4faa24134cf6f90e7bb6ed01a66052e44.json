@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 510823,
+        "ns": 0,
+        "title": "Alpagaman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477089,
+        "length": 5024,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Alpagaman",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Alpagaman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Alpagaman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alpagaman Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alpagaman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alpagaman Haki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alpagaman Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alpagaman Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

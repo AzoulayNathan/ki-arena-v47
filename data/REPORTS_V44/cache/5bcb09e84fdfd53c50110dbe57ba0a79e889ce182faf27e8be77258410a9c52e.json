@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Idasa",
+        "pageid": 4708,
+        "size": 4873,
+        "wordcount": 711,
+        "snippet": "",
+        "timestamp": "2026-11-16T03:28:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Idasam",
+        "pageid": 21492,
+        "size": 6320,
+        "wordcount": 984,
+        "snippet": "",
+        "timestamp": "2025-09-27T18:24:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "The World Tournament",
+        "pageid": 4938,
+        "size": 6969,
+        "wordcount": 1065,
+        "snippet": "",
+        "timestamp": "2026-11-16T03:28:43Z"
+      }
+    ]
+  }
+}

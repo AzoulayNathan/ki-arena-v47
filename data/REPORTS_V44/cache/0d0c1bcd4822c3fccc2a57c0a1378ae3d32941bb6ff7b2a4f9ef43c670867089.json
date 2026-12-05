@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 9173,
+        "ns": 0,
+        "title": "Puntar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T14:02:21Z",
+        "lastrevid": 112809,
+        "length": 1851,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Puntar",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Puntar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Puntar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Punta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Puntar en joie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Puntar ko ! .png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2015-04-18-08h13m51s29.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2015-04-18-08h14m14s11.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2015-04-18-08h14m26s124.png"
+          }
+        ]
+      }
+    ]
+  }
+}

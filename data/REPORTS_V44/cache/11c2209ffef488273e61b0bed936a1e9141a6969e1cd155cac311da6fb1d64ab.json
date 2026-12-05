@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rose Miniature",
+        "pageid": 1529,
+        "size": 6002,
+        "wordcount": 935,
+        "snippet": "",
+        "timestamp": "2024-06-30T21:52:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Isaac Netero",
+        "pageid": 550,
+        "size": 48978,
+        "wordcount": 7928,
+        "snippet": "",
+        "timestamp": "2024-08-22T12:28:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Meruem",
+        "pageid": 867,
+        "size": 54324,
+        "wordcount": 9043,
+        "snippet": "",
+        "timestamp": "2026-09-10T22:14:52Z"
+      }
+    ]
+  }
+}

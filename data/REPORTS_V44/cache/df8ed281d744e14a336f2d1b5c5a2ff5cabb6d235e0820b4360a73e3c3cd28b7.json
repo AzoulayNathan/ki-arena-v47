@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Frieza Force",
+        "pageid": 13030,
+        "size": 86694,
+        "wordcount": 13384,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:42:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Death Beam",
+        "pageid": 3511,
+        "size": 20734,
+        "wordcount": 3443,
+        "snippet": "",
+        "timestamp": "2026-11-03T10:20:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Frieza",
+        "pageid": 325654,
+        "size": 5930,
+        "wordcount": 861,
+        "snippet": "",
+        "timestamp": "2026-10-15T20:21:13Z"
+      }
+    ]
+  }
+}

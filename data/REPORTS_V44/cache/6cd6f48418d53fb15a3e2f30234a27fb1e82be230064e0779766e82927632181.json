@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Locus",
+        "pageid": 2721,
+        "size": 440,
+        "wordcount": 79,
+        "snippet": "",
+        "timestamp": "2025-10-28T05:03:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cercle protecteur",
+        "pageid": 2819,
+        "size": 113,
+        "wordcount": 20,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:19:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épée de salamandre",
+        "pageid": 2706,
+        "size": 226,
+        "wordcount": 32,
+        "snippet": "",
+        "timestamp": "2025-11-25T21:14:03Z"
+      }
+    ]
+  }
+}

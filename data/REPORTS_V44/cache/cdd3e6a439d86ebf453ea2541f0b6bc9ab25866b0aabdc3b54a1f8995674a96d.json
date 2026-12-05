@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Broly (Full Power)",
+        "pageid": 31772,
+        "size": 4410,
+        "wordcount": 668,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:44:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Full Power Saiyan 4 Genkai Toppa",
+        "pageid": 35930,
+        "size": 3029,
+        "wordcount": 429,
+        "snippet": "",
+        "timestamp": "2026-05-24T06:02:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kamé Sennin",
+        "pageid": 2260,
+        "size": 36068,
+        "wordcount": 5997,
+        "snippet": "",
+        "timestamp": "2026-10-24T07:10:56Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Saint Manmayer Glow",
+        "pageid": 622195,
+        "size": 5454,
+        "wordcount": 834,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:06:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Famille Manmayer",
+        "pageid": 611977,
+        "size": 4185,
+        "wordcount": 615,
+        "snippet": "",
+        "timestamp": "2026-07-01T11:58:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sainte Manmayer Gunko",
+        "pageid": 616036,
+        "size": 37002,
+        "wordcount": 5985,
+        "snippet": "",
+        "timestamp": "2026-12-03T20:06:09Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 188325,
+        "ns": 6,
+        "title": "File:Nami Manga Pre Timeskip Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2705470,
+            "width": 1037,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Nami_Manga_Pre_Timeskip_Infobox.png/revision/latest/scale-to-width-down/768?cb=20231008103557",
+            "thumbwidth": 768,
+            "thumbheight": 889,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Nami_Manga_Pre_Timeskip_Infobox.png/revision/latest?cb=20231008103557",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nami_Manga_Pre_Timeskip_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=188325",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-10-08T10:35:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nami Manga Pre Timeskip Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 189341,
+        "ns": 6,
+        "title": "File:Featured Article.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185896,
+            "width": 331,
+            "height": 254,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2f/Featured_Article.png/revision/latest?cb=20130203135905",
+            "thumbwidth": 331,
+            "thumbheight": 254,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2f/Featured_Article.png/revision/latest?cb=20130203135905",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Featured_Article.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=189341",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-02-03T13:59:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Featured Article",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Foo Fighters",
+        "pageid": 3802,
+        "size": 12678,
+        "wordcount": 2035,
+        "snippet": "",
+        "timestamp": "2026-10-31T10:23:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Foo Fighters (Stand)",
+        "pageid": 3772,
+        "size": 6040,
+        "wordcount": 957,
+        "snippet": "",
+        "timestamp": "2022-10-17T14:42:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Brûle, Foo Fighters (épisode)",
+        "pageid": 8547,
+        "size": 1625,
+        "wordcount": 244,
+        "snippet": "",
+        "timestamp": "2023-02-23T10:47:22Z"
+      }
+    ]
+  }
+}

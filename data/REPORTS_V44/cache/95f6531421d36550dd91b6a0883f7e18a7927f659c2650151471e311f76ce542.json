@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 36,
+      "suggestion": "vento de kakyoin",
+      "suggestionsnippet": "<em>vento</em> de kakyoin"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "J. Geil/fr",
+        "pageid": 134105,
+        "size": 18320,
+        "wordcount": 2499,
+        "snippet": "qu&#039;il a aimé écouter les cris <span class=\"searchmatch\">de</span> Chérie. J. Geil possède un certain niveau <span class=\"searchmatch\">de</span> confiance et <span class=\"searchmatch\">de</span> ruse. Sûr <span class=\"searchmatch\">de</span> l&#039;invincibilité <span class=\"searchmatch\">de</span> son Hanged Man, J. Geil n&#039;a",
+        "timestamp": "2026-11-20T01:07:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Holy Kujo/pt-br",
+        "pageid": 183610,
+        "size": 18168,
+        "wordcount": 2036,
+        "snippet": "ferido <span class=\"searchmatch\">Kakyoin</span> e cuidando <span class=\"searchmatch\">de</span> suas feridas. <span class=\"searchmatch\">Kakyoin</span> se sente inspirado por ela, a chamando <span class=\"searchmatch\">de</span> alguém que lhe faz sentir paz ao estar perto. Apesar <span class=\"searchmatch\">de</span> sua idade",
+        "timestamp": "2026-11-20T01:05:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/pt-br",
+        "pageid": 169667,
+        "size": 78791,
+        "wordcount": 13077,
+        "snippet": "padrão <span class=\"searchmatch\">de</span> círculos alternativos e cruzes sobre uma camisa <span class=\"searchmatch\">de</span> gola alta com o emblema <span class=\"searchmatch\">de</span> palma no pescoço. Seu chapéu tem uma linha <span class=\"searchmatch\">de</span> símbolos <span class=\"searchmatch\">de</span> Vênus",
+        "timestamp": "2026-11-22T02:03:19Z"
+      }
+    ]
+  }
+}

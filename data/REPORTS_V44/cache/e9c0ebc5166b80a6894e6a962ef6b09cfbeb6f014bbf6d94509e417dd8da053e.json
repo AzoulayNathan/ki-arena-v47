@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kabuto Yakushi",
+        "pageid": 649,
+        "size": 42033,
+        "wordcount": 6722,
+        "snippet": "",
+        "timestamp": "2026-10-26T10:06:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Les Desseins de Kabuto !",
+        "pageid": 16929,
+        "size": 1642,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2024-05-09T14:10:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sensei de Kabuto",
+        "pageid": 5668,
+        "size": 4682,
+        "wordcount": 739,
+        "snippet": "",
+        "timestamp": "2026-12-01T19:14:00Z"
+      }
+    ]
+  }
+}

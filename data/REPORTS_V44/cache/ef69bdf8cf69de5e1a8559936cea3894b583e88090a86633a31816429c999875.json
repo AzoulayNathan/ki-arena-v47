@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chōchō Akimichi",
+        "pageid": 151973,
+        "size": 59658,
+        "wordcount": 9830,
+        "snippet": "",
+        "timestamp": "2026-08-19T02:35:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Akimichi Clan",
+        "pageid": 3116,
+        "size": 4197,
+        "wordcount": 634,
+        "snippet": "",
+        "timestamp": "2026-08-14T08:29:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chōji Akimichi",
+        "pageid": 1550,
+        "size": 68012,
+        "wordcount": 11335,
+        "snippet": "",
+        "timestamp": "2026-01-17T14:24:56Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "import_cardMarkup21": true,
+    "card_uses_markup21": true,
+    "hydrate_called": true,
+    "draft_choose_short": true,
+    "draft_no_fluff_spans": true,
+    "modes_play_xl": true,
+    "worlds_play": true,
+    "body_v30_classes": true,
+    "css_arcade": true,
+    "css_refonte": true,
+    "css_v24": true,
+    "css_bridge": true,
+    "engine_or_app_difficulty_settings": true,
+    "engine_or_app_level_up_or_xp": true,
+    "engine_or_app_double_person_block": true,
+    "engine_or_app_gold_finish_bonus": true,
+    "engine_or_app_crate_or_pack": true,
+    "card_call_sites": 28,
+    "modes_present": true,
+    "difficulty_files": [
+      "src\\v20\\difficulty.js"
+    ],
+    "finish_45_45_10": true
+  },
+  "failed": []
+}

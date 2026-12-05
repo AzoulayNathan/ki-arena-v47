@@ -1,0 +1,2891 @@
+[
+  {
+    "id": "10113b1e-7809-45bd-b120-035123a2d623",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "ace-sword",
+    "name": {
+      "en": "Ace",
+      "jp": "エース",
+      "romaji": "Ēsu"
+    },
+    "category": "blade",
+    "type": "Cutlass",
+    "grade": "Supreme Grade",
+    "meaning": null,
+    "first_chapter": 0,
+    "first_episode": 0,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "6a965392-c9f6-4ff7-bede-2fdb7ee38e65",
+        "name": {
+          "en": "Gol D. Roger",
+          "jp": "ゴール・ディー・ロジャー",
+          "romaji": "Gōru Dī Rojā"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/gol-d-roger.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3ad3a7cc-0e0f-4975-8a60-bddcfccc340b",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "murakumogiri",
+    "name": {
+      "en": "Murakumogiri",
+      "jp": "むら雲切",
+      "romaji": "Murakumogiri"
+    },
+    "category": "blade",
+    "type": "Naginata",
+    "grade": "Supreme Grade",
+    "meaning": "Gathering-Clouds Cutter",
+    "first_chapter": 434,
+    "first_episode": 316,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "89171a04-06b3-44d5-84f3-efc3423c28cd",
+        "name": {
+          "en": "Edward Newgate",
+          "jp": "エドワード・二ューゲート",
+          "romaji": "Edowādo Nyūgēto"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/edward-newgate.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4b359ca1-ae14-40b7-bc73-06f806f63734",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "shodai-kitetsu",
+    "name": {
+      "en": "Shodai Kitetsu",
+      "jp": "初代鬼徹",
+      "romaji": "Shodai Kitetsu"
+    },
+    "category": "blade",
+    "type": "Cursed Sword",
+    "grade": "Supreme Grade",
+    "meaning": "First Generation Ogre/Oni Piercer",
+    "first_chapter": 233,
+    "first_episode": 151,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "e15a7bbc-1148-4157-b678-772b6f158cd5",
+        "name": {
+          "en": "Ethanbaron V. Nusjuro",
+          "jp": "イーザンバロン・V・ナス寿郎聖",
+          "romaji": "Īzanbaron Bui Nasujurō Sei"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ethanbaron-v-nusjuro.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "35b749e6-a4f9-4b3e-928f-7970372136b0",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "yakuza-kasen",
+    "name": {
+      "en": "Yakuza Kasen",
+      "jp": "やくざ火線",
+      "romaji": "Yakuza Kasen"
+    },
+    "category": "blade",
+    "type": "Shikomizue",
+    "grade": "Supreme Grade",
+    "meaning": "Yakuza Firing Line",
+    "first_chapter": 701,
+    "first_episode": 630,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "8db6ffbe-357d-4dcf-99e6-59d8b7319e75",
+        "name": {
+          "en": "Issho",
+          "jp": "イッショウ",
+          "romaji": "Isshō"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/issho.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d627d563-7c6a-4bcc-9a2f-5e5df3d7894a",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "yoru",
+    "name": {
+      "en": "Yoru",
+      "jp": "夜",
+      "romaji": null
+    },
+    "category": "blade",
+    "type": "Single-edged greatsword; Black Blade",
+    "grade": "Supreme Grade",
+    "meaning": "Night",
+    "first_chapter": 49,
+    "first_episode": 23,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "d83161be-b332-4f69-984e-5f5635dde6a8",
+        "name": {
+          "en": "Dracule Mihawk",
+          "jp": "ジュラキュール・ミホーク",
+          "romaji": "Jurakyūru Mihōku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/dracule-mihawk.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "9ec389ec-5389-49c3-ac66-8bf44fc2be61",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "ame-no-habakiri",
+    "name": {
+      "en": "Ame no Habakiri",
+      "jp": "天羽々斬",
+      "romaji": "Ame no Habakiri"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Great Grade",
+    "meaning": "Snake-Slayer/Feathery Cutter of Heaven",
+    "first_chapter": 954,
+    "first_episode": 955,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "f6d11316-7ed3-4050-9f86-58a9d5e324b2",
+        "name": {
+          "en": "Kouzuki Momonosuke",
+          "jp": "光月モモの助",
+          "romaji": "Kōzuki Momonosuke"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-momonosuke.webp",
+        "is_active": true
+      },
+      {
+        "id": "b21d04a6-f070-48e3-95ee-27cfac5a1d7f",
+        "name": {
+          "en": "Kouzuki Oden",
+          "jp": "光月おでん",
+          "romaji": "Kōzuki Oden"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-oden.webp",
+        "is_active": false
+      },
+      {
+        "id": "6ed5b1e1-dd16-4d38-aa83-3eef45ed8bc9",
+        "name": {
+          "en": "Kouzuki Sukiyaki",
+          "jp": "光月スキヤキ",
+          "romaji": "Kōzuki Sukiyaki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-sukiyaki.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "8121d701-a362-46f4-83bb-13cf14127b60",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "enma",
+    "name": {
+      "en": "Enma",
+      "jp": "閻魔",
+      "romaji": "Enma"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Great Grade",
+    "meaning": "Enma (Yama)",
+    "first_chapter": 954,
+    "first_episode": 955,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "faf3b05c-f6e6-402f-85bc-f1a707be8e8d",
+        "name": {
+          "en": "Roronoa Zoro",
+          "jp": "ロロノア・ゾロ",
+          "romaji": "Roronoa Zoro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roronoa-zoro.webp",
+        "is_active": true
+      },
+      {
+        "id": "c0e22c3a-901c-4f70-aa8a-a833afbe13d2",
+        "name": {
+          "en": "Kouzuki Hiyori",
+          "jp": "光月日和",
+          "romaji": "Kōzuki Hiyori"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-hiyori.webp",
+        "is_active": false
+      },
+      {
+        "id": "b21d04a6-f070-48e3-95ee-27cfac5a1d7f",
+        "name": {
+          "en": "Kouzuki Oden",
+          "jp": "光月おでん",
+          "romaji": "Kōzuki Oden"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-oden.webp",
+        "is_active": false
+      },
+      {
+        "id": "86ad3f4a-be84-44f1-8ab8-520b9f411c64",
+        "name": {
+          "en": "Shimotsuki Kouzaburou",
+          "jp": "霜月コウ三郎",
+          "romaji": "Shimotsuki Kōzaburō"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "13af42f3-9fef-48f8-9338-4471ce229a17",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "nidai-kitetsu",
+    "name": {
+      "en": "Nidai Kitetsu",
+      "jp": "二代鬼徹",
+      "romaji": "Nidai Kitetsu"
+    },
+    "category": "blade",
+    "type": "Katana; Cursed sword",
+    "grade": "Great Grade",
+    "meaning": "Second Generation Ogre/Oni Piercer",
+    "first_chapter": 912,
+    "first_episode": 897,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "6ed5b1e1-dd16-4d38-aa83-3eef45ed8bc9",
+        "name": {
+          "en": "Kouzuki Sukiyaki",
+          "jp": "光月スキヤキ",
+          "romaji": "Kōzuki Sukiyaki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-sukiyaki.webp",
+        "is_active": true
+      },
+      {
+        "id": "06913053-627b-40b0-87b2-aa85c9d748c4",
+        "name": {
+          "en": "Kotetsu",
+          "jp": "古徹"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "17fbef1b-7bd3-4b70-9295-f182527b81c1",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "shusui",
+    "name": {
+      "en": "Shusui",
+      "jp": "秋水",
+      "romaji": "Shūsui"
+    },
+    "category": "blade",
+    "type": "Katana, Black Sword",
+    "grade": "Great Grade",
+    "meaning": "Autumn Water",
+    "first_chapter": 448,
+    "first_episode": 342,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "faf3b05c-f6e6-402f-85bc-f1a707be8e8d",
+        "name": {
+          "en": "Roronoa Zoro",
+          "jp": "ロロノア・ゾロ",
+          "romaji": "Roronoa Zoro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roronoa-zoro.webp",
+        "is_active": false
+      },
+      {
+        "id": "4e36dc5e-f50e-46c3-8d94-9ad460c9a144",
+        "name": {
+          "en": "Shimotsuki Ryuma",
+          "jp": "霜月リューマ",
+          "romaji": "Shimotsuki Ryūma"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shimotsuki-ryuma.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "dafb1254-d493-4d46-b615-2c9c5bec4412",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "wado-ichimonji",
+    "name": {
+      "en": "Wado Ichimonji",
+      "jp": "和道一文字",
+      "romaji": "Wadō Ichimonji"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Great Grade",
+    "meaning": "Straight Line through the Path of Harmony/Harmony Path Beeline",
+    "first_chapter": 5,
+    "first_episode": 2,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "faf3b05c-f6e6-402f-85bc-f1a707be8e8d",
+        "name": {
+          "en": "Roronoa Zoro",
+          "jp": "ロロノア・ゾロ",
+          "romaji": "Roronoa Zoro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roronoa-zoro.webp",
+        "is_active": true
+      },
+      {
+        "id": "f86bc639-f2e0-472f-ba57-d650ddf7aad8",
+        "name": {
+          "en": "Shimotsuki Koushirou",
+          "jp": "霜月コウシロウ",
+          "romaji": "Shimotsuki Kōshirō"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shimotsuki-koushirou.webp",
+        "is_active": false
+      },
+      {
+        "id": "86ad3f4a-be84-44f1-8ab8-520b9f411c64",
+        "name": {
+          "en": "Shimotsuki Kouzaburou",
+          "jp": "霜月コウ三郎",
+          "romaji": "Shimotsuki Kōzaburō"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      },
+      {
+        "id": "d5fd78cf-3dd7-423e-a736-35504cdafc93",
+        "name": {
+          "en": "Shimotsuki Kuina",
+          "jp": "霜月くいな",
+          "romaji": "Shimotsuki Kuina"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shimotsuki-kuina.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "71d5509e-c7e5-438f-8885-7f5217076b85",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kashu",
+    "name": {
+      "en": "Kashu",
+      "jp": "花洲",
+      "romaji": "Kashū"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Skillful Grade",
+    "meaning": "Flower Province",
+    "first_chapter": 128,
+    "first_episode": 79,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "fc9b07cd-76b4-4cb1-8ebf-7552f54c33b2",
+        "name": {
+          "en": "Tashigi",
+          "jp": "たしぎ",
+          "romaji": "Tashigi"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tashigi.webp",
+        "is_active": true
+      },
+      {
+        "id": "af73e590-44c3-4f9b-ae87-f663b2f7fc4c",
+        "name": {
+          "en": "Mr. 11",
+          "jp": "Mr. 11",
+          "romaji": "Misutā Irebun"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "e57c717d-61f9-44e3-aa78-acc6a9f1e7a0",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "oto-and-kogarashi",
+    "name": {
+      "en": "Oto and Kogarashi",
+      "jp": "桜十; 木枯し",
+      "romaji": "Ōtō; Kōgarashi"
+    },
+    "category": "blade",
+    "type": "Jian",
+    "grade": "Skillful Grade",
+    "meaning": "Cherry Ten; Wintry Wind",
+    "first_chapter": 0,
+    "first_episode": 0,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "f2282bdf-c445-4cb0-a633-92e2ad898d4b",
+        "name": {
+          "en": "Shiki",
+          "jp": "シキ"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shiki.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d25e7d97-f8a0-4f7a-9a46-a7b0c97ba85b",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "yamaoroshi",
+    "name": {
+      "en": "Yamaoroshi",
+      "jp": "山颪",
+      "romaji": "Yamaoroshi"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Skillful Grade",
+    "meaning": "Wind Blowing down from the Mountain",
+    "first_chapter": null,
+    "first_episode": null,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "fc9b07cd-76b4-4cb1-8ebf-7552f54c33b2",
+        "name": {
+          "en": "Tashigi",
+          "jp": "たしぎ",
+          "romaji": "Tashigi"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tashigi.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "60f9c341-e13d-4f02-9116-a59ba79521f6",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "yubashiri",
+    "name": {
+      "en": "Yubashiri",
+      "jp": "雪走",
+      "romaji": null
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Skillful Grade",
+    "meaning": "Snow Run",
+    "first_chapter": 97,
+    "first_episode": 49,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "fabd69b0-52ee-4d23-8f47-5f1a79d9e54a",
+        "name": {
+          "en": "Ipponmatsu",
+          "jp": "いっぽんマツ"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ipponmatsu.webp",
+        "is_active": false
+      },
+      {
+        "id": "faf3b05c-f6e6-402f-85bc-f1a707be8e8d",
+        "name": {
+          "en": "Roronoa Zoro",
+          "jp": "ロロノア・ゾロ",
+          "romaji": "Roronoa Zoro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roronoa-zoro.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "561c1835-6f91-421b-b02c-2fd18c05cd3e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "sandai-kitetsu",
+    "name": {
+      "en": "Sandai Kitetsu",
+      "jp": "三代鬼徹",
+      "romaji": "Sandai Kitetsu"
+    },
+    "category": "blade",
+    "type": "Katana; Cursed sword",
+    "grade": "Grade",
+    "meaning": "Third Generation Ogre/Oni Piercer",
+    "first_chapter": 97,
+    "first_episode": 49,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "faf3b05c-f6e6-402f-85bc-f1a707be8e8d",
+        "name": {
+          "en": "Roronoa Zoro",
+          "jp": "ロロノア・ゾロ",
+          "romaji": "Roronoa Zoro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roronoa-zoro.webp",
+        "is_active": true
+      },
+      {
+        "id": "fabd69b0-52ee-4d23-8f47-5f1a79d9e54a",
+        "name": {
+          "en": "Ipponmatsu",
+          "jp": "いっぽんマツ"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ipponmatsu.webp",
+        "is_active": false
+      },
+      {
+        "id": "6ed5b1e1-dd16-4d38-aa83-3eef45ed8bc9",
+        "name": {
+          "en": "Kouzuki Sukiyaki",
+          "jp": "光月スキヤキ",
+          "romaji": "Kōzuki Sukiyaki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kouzuki-sukiyaki.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "fb24f8e9-a888-4eb3-847f-ed75297cb469",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "shigure",
+    "name": {
+      "en": "Shigure",
+      "jp": "時雨",
+      "romaji": null
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": "Grade",
+    "meaning": "Timely Rain",
+    "first_chapter": 97,
+    "first_episode": 49,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "fc9b07cd-76b4-4cb1-8ebf-7552f54c33b2",
+        "name": {
+          "en": "Tashigi",
+          "jp": "たしぎ",
+          "romaji": "Tashigi"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tashigi.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "1106e519-9aac-41b7-b889-b73eddf1a420",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "axe-of-xingtian",
+    "name": {
+      "en": "Axe of Xingtian",
+      "jp": "刑天の斧",
+      "romaji": "Keiten no Ono"
+    },
+    "category": "blade",
+    "type": "Axe",
+    "grade": null,
+    "meaning": "Axe of Punishing Heaven",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "253081ba-6154-42fa-ac22-516731cc59f1",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "bamboo",
+    "name": {
+      "en": "Bamboo",
+      "jp": "バンブー",
+      "romaji": "Banbū"
+    },
+    "category": "blade",
+    "type": "Longsword",
+    "grade": null,
+    "meaning": "Bamboo",
+    "first_chapter": 365,
+    "first_episode": 255,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "6c917a14-d099-4204-b522-5031d646e15a",
+        "name": {
+          "en": "T Bone",
+          "jp": "Tボーン",
+          "romaji": "Tī Bōn"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/t-bone.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4dc3678b-c174-48d6-8ef4-3b1b79113528",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "beethoven",
+    "name": {
+      "en": "Beethoven",
+      "jp": "兵闘鞭",
+      "romaji": "Beitōben"
+    },
+    "category": "other",
+    "type": "Whip",
+    "grade": null,
+    "meaning": "Military Combat Whip",
+    "first_chapter": 1061,
+    "first_episode": 1090,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "9f30a669-4d08-4efe-b7b7-6f687c39f58b",
+        "name": {
+          "en": "Kujaku",
+          "jp": "孔雀",
+          "romaji": "Kujaku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kujaku.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "5fcb4d62-c906-4dc9-bbfc-ae68b929f13e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "bohu",
+    "name": {
+      "en": "Bohu",
+      "jp": "虚無剣",
+      "romaji": "Bōfū"
+    },
+    "category": "blade",
+    "type": "Cutlass",
+    "grade": null,
+    "meaning": "Emptiness Sword",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c516eaf0-bddd-4ee2-9599-937609da0965",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "bruiser-axe",
+    "name": {
+      "en": "Bruiser Axe",
+      "jp": "ブルーザーアックス",
+      "romaji": "Burūzā Akkusu"
+    },
+    "category": "blade",
+    "type": "Giant-sized Battleaxe",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 116,
+    "first_episode": 71,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "0ee861b1-1982-4485-8500-a4ccc6aef5a6",
+        "name": {
+          "en": "Brogy",
+          "jp": "ブロギー",
+          "romaji": "Burogī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/brogy.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "65d803a2-c883-4e9f-b315-39f819890458",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "bubbly-coral",
+    "name": {
+      "en": "Bubbly Coral",
+      "jp": "バブリーサンゴ",
+      "romaji": "Baburī Sango"
+    },
+    "category": "other",
+    "type": null,
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 620,
+    "first_episode": 531,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "f9f73dce-d7a2-42f8-ad6a-436ed6a4240a",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "buggy-balls",
+    "name": {
+      "en": "Buggy Balls",
+      "jp": "特製バギー玉",
+      "romaji": "Tokusei Bagī Dama"
+    },
+    "category": "projectile",
+    "type": "Highly explosive cannonballs",
+    "grade": null,
+    "meaning": "Special Buggy Balls",
+    "first_chapter": 10,
+    "first_episode": 5,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "b27faad0-1f98-4493-b420-45ff98a151a5",
+        "name": {
+          "en": "Buggy",
+          "jp": "バギー",
+          "romaji": "Bagī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/buggy.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b0cd415a-a90a-418b-ac6c-f75b0b090e02",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "burn-bazooka",
+    "name": {
+      "en": "Burn Bazooka",
+      "jp": "燃焼砲",
+      "romaji": "Bān Bazūka"
+    },
+    "category": "projectile",
+    "type": "Dial-enhanced bazooka",
+    "grade": null,
+    "meaning": "Burning Cannon",
+    "first_chapter": 237,
+    "first_episode": 153,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "a173d902-7f99-402e-9f5c-c7418858e390",
+        "name": {
+          "en": "Conis",
+          "jp": "コニス",
+          "romaji": "Konisu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/conis.webp",
+        "is_active": true
+      },
+      {
+        "id": "20e7b99e-2bd6-4e53-839b-1e93ad3d7c05",
+        "name": {
+          "en": "Wyper",
+          "jp": "ワイパー",
+          "romaji": "Waipā"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wyper.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "80757b92-6b43-412d-a5d1-948f9d70de02",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "burn-blade",
+    "name": {
+      "en": "Burn Blade",
+      "jp": "燃焼剣",
+      "romaji": "Bān Burēdo"
+    },
+    "category": "blade",
+    "type": "Dial-powered Sword",
+    "grade": null,
+    "meaning": "Burning Sword",
+    "first_chapter": 264,
+    "first_episode": 172,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "49bd21b9-d56a-4159-8db2-bd95b67841d4",
+        "name": {
+          "en": "Aisa",
+          "jp": "アイサ",
+          "romaji": "Aisa"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/aisa.webp",
+        "is_active": true
+      },
+      {
+        "id": "b49ae997-0cbd-4d9a-a4cb-b733155b9e56",
+        "name": {
+          "en": "Kamakiri",
+          "jp": "カマキリ",
+          "romaji": "Kamakiri"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kamakiri.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "af04df8c-02f9-4778-9eec-571dbbbb8eea",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "candy-jacket",
+    "name": {
+      "en": "Candy Jacket",
+      "jp": "キャンディジャケット",
+      "romaji": "Kyandi Jaketto"
+    },
+    "category": "projectile",
+    "type": "Armor piercing bullets",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 851,
+    "first_episode": 817,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "c1b29194-7f9c-4ca1-98c0-f7af323e7820",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "cat-claws",
+    "name": {
+      "en": "Cat Claws",
+      "jp": "猫の手",
+      "romaji": "Neko no Te"
+    },
+    "category": "blade",
+    "type": "Iron claws",
+    "grade": null,
+    "meaning": "Hands of the Cat",
+    "first_chapter": 28,
+    "first_episode": 12,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "71d677bc-fc1c-423d-9da7-2409f9f2a99b",
+        "name": {
+          "en": "Kuro",
+          "jp": "クロ",
+          "romaji": "Kuro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kuro.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "317b3b40-1c6b-46a6-a2f9-b44ea2adaf8b",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "clima-tact",
+    "name": {
+      "en": "Clima-Tact",
+      "jp": "天候棒",
+      "romaji": "Kurima Takuto"
+    },
+    "category": "polearm",
+    "type": "Modified Bō",
+    "grade": null,
+    "meaning": "Weather Staff",
+    "first_chapter": 165,
+    "first_episode": 117,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "469b5f4e-11e3-441e-adcc-6c943dd1e016",
+        "name": {
+          "en": "Nami",
+          "jp": "ナミ",
+          "romaji": "Nami"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nami.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "2f22829e-cf1b-4948-b104-fbb62122d93e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "cutie-baton",
+    "name": {
+      "en": "Cutie Baton",
+      "jp": "キューティバトン",
+      "romaji": "Kyūti Baton"
+    },
+    "category": "other",
+    "type": "Baton",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 305,
+    "first_episode": 207,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "7480c892-9a88-4437-a417-480bd77cef8a",
+        "name": {
+          "en": "Porche",
+          "jp": "ポルチェ",
+          "romaji": "Poruche"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/porche.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4e080e8d-2361-40ab-9fae-6d7cc569b30d",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "daisenso",
+    "name": {
+      "en": "Daisenso",
+      "jp": "大戦槍",
+      "romaji": "Daisensō"
+    },
+    "category": "blade",
+    "type": "Spear",
+    "grade": null,
+    "meaning": "Mighty Battle Spear",
+    "first_chapter": 64,
+    "first_episode": 28,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "f83e8690-183d-4f4d-bc09-53ffd37acfb8",
+        "name": {
+          "en": "Krieg",
+          "jp": "クリーク",
+          "romaji": "Kurīku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/don-krieg.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "56bb3382-7651-405b-ba23-b1751e4dede0",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "dragon-horn",
+    "name": {
+      "en": "Dragon Horn",
+      "jp": "竜の角笛",
+      "romaji": "Ryū no Tsunobue"
+    },
+    "category": "other",
+    "type": "Horn",
+    "grade": null,
+    "meaning": "Dragon Horn",
+    "first_chapter": null,
+    "first_episode": null,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "2991c6ba-2239-4b31-92c8-47f178363234",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "durandal",
+    "name": {
+      "en": "Durandal",
+      "jp": "デュランダル",
+      "romaji": "Dyurandaru"
+    },
+    "category": "blade",
+    "type": "Rapier",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 704,
+    "first_episode": 633,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "98a50174-3bb5-43b0-b90f-a0d0dd67e064",
+        "name": {
+          "en": "Cavendish",
+          "jp": "キャベンディッシュ",
+          "romaji": "Kyabendisshu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/cavendish.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "841bc10c-7c51-4af4-ad6d-e16b2a0c3f4e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "eclipse",
+    "name": {
+      "en": "Eclipse",
+      "jp": "エクリプス",
+      "romaji": "Ekuripusu"
+    },
+    "category": "blade",
+    "type": "Saber",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 957,
+    "first_episode": 958,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "4620b767-9c0a-49b5-8379-e037aa87c390",
+        "name": {
+          "en": "Rocks D. Xebec",
+          "jp": "ロックス・ディー・ジーベック",
+          "romaji": "Rokkusu Dī Jībekku"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/rocks-d-xebec.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "56b57f87-653e-4ef3-9bdc-78bf3a8344f7",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "eisen-whip",
+    "name": {
+      "en": "Eisen Whip",
+      "jp": "鉄の鞭",
+      "romaji": "Aizen Wippu"
+    },
+    "category": "blade",
+    "type": "Dial-enhanced Sword",
+    "grade": null,
+    "meaning": "Iron Whip",
+    "first_chapter": 252,
+    "first_episode": 165,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "71e24adf-b84c-469a-bf95-6f03f4af8bc8",
+        "name": {
+          "en": "Ohm",
+          "jp": "オーム",
+          "romaji": "Ōmu"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ohm.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d4b91459-543d-481b-a50a-bfaf6e9ec1a9",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "excite-bullets",
+    "name": {
+      "en": "Excite Bullets",
+      "jp": "疫災弾",
+      "romaji": "Ekisaito Dan"
+    },
+    "category": "projectile",
+    "type": "Infectious ammunition",
+    "grade": null,
+    "meaning": "Plague Bullets",
+    "first_chapter": 948,
+    "first_episode": 947,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "7f8ef37b-7028-4b6a-a053-8a16515ab48c",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "flash-gun",
+    "name": {
+      "en": "Flash Gun",
+      "jp": "閃光銃",
+      "romaji": "Furasshu Gan"
+    },
+    "category": "projectile",
+    "type": "Dial-equipped flintlock",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 249,
+    "first_episode": 163,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "e91ae0b5-f0bb-46f9-b0f7-37dffe6f79a2",
+        "name": {
+          "en": "Braham",
+          "jp": "ブラハム",
+          "romaji": "Burahamu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/braham.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "dc5ce4bd-833a-4534-a0f0-d94c6f99e9ae",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "flintlock-44-caliber-6-shot-revolver",
+    "name": {
+      "en": "Flintlock .44 Caliber 6 Shot Revolver",
+      "jp": "フリントロック式44口径6連発リボルバー",
+      "romaji": "Furintorokku Shiki Yonjūyon Kōkei Rokurenpatsu Riborubā"
+    },
+    "category": "projectile",
+    "type": "Flintlock",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 124,
+    "first_episode": 75,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "4baef525-b10a-486f-8de9-3c887854a862",
+        "name": {
+          "en": "Gem",
+          "jp": "ジェム",
+          "romaji": "Jemu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/gem.webp",
+        "is_active": true
+      },
+      {
+        "id": "783ba55d-7721-487f-9a22-9c6f49d853a3",
+        "name": {
+          "en": "Gladius",
+          "jp": "グラディウス",
+          "romaji": "Guradiusu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/gladius.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "ab35486d-79b2-4706-aa03-8ac5195deb24",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "flower-bullets",
+    "name": {
+      "en": "Flower Bullets",
+      "jp": "お花弾",
+      "romaji": "O-Hana-dan"
+    },
+    "category": "projectile",
+    "type": "Environment-transforming ammo",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 1080,
+    "first_episode": 1114,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "3c56f7f2-9b87-4139-8d2e-a6eeca68ae93",
+        "name": {
+          "en": "Hibari",
+          "jp": "ひばり",
+          "romaji": "Hibari"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/hibari.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3f8bfa6f-6619-42bd-92c1-753225f9842b",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "fragarach",
+    "name": {
+      "en": "Fragarach",
+      "jp": "海神剣",
+      "romaji": "Furagarahha"
+    },
+    "category": "blade",
+    "type": "Longsword",
+    "grade": null,
+    "meaning": "Sea God Sword",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "5a2a5661-86ce-4756-82fe-94a5bd842fbc",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "franken",
+    "name": {
+      "en": "Franken",
+      "jp": "フラン剣",
+      "romaji": "Furanken"
+    },
+    "category": "blade",
+    "type": "Sword",
+    "grade": null,
+    "meaning": "Fran-Sword",
+    "first_chapter": 636,
+    "first_episode": 557,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "3ebbc5c0-c096-4c78-9c37-7711dcbea676",
+        "name": {
+          "en": "Franky",
+          "jp": "フランキー",
+          "romaji": "Furankī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/franky.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d8fa700a-8508-47c5-95af-1aba877c7cae",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "gero-gero-gun",
+    "name": {
+      "en": "Gero Gero Gun",
+      "jp": "ゲロゲロ銃",
+      "romaji": "Gerogero Gan"
+    },
+    "category": "projectile",
+    "type": "Customized flintlock",
+    "grade": null,
+    "meaning": "Ribbit-Ribbit Gun",
+    "first_chapter": 205,
+    "first_episode": 124,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "a2d53cc7-fad8-4e58-90fa-0f2d4631f6f2",
+        "name": {
+          "en": "Miss Father's Day",
+          "jp": "ミス・ファーザーズデー",
+          "romaji": "Misu Fāzāzu Dē"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/miss-father-s-day.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "88058ae7-10ed-4243-b533-5e79f2dc5e25",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "ginga-pachinko",
+    "name": {
+      "en": "Ginga Pachinko",
+      "jp": "銀河パチンコ",
+      "romaji": "Ginga Pachinko"
+    },
+    "category": "projectile",
+    "type": "Slingshot",
+    "grade": null,
+    "meaning": "Galaxy Slingshot",
+    "first_chapter": 27,
+    "first_episode": 9,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "bd288065-0d18-4091-b548-25ba3f522b29",
+        "name": {
+          "en": "Usopp",
+          "jp": "ウソップ",
+          "romaji": "Usoppu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/usopp.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d87f374f-c6d9-40cd-a21b-54248c7b846c",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "gram-sword",
+    "name": {
+      "en": "Gram",
+      "jp": "憤怒剣",
+      "romaji": "Guramu"
+    },
+    "category": "blade",
+    "type": "Saber",
+    "grade": null,
+    "meaning": "Wrath Sword",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      },
+      {
+        "id": "89480411-0398-4fff-b5aa-5acf58e782ca",
+        "name": {
+          "en": "Saint Shepherd Sommers",
+          "jp": "シェパード・ソマーズ聖",
+          "romaji": "Shepādo Somāzu Sei"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shepherd-sommers.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d3fdda2a-063f-4116-b126-e921c7861fb5",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "gryphon",
+    "name": {
+      "en": "Gryphon",
+      "jp": "グリフォン",
+      "romaji": "Gurifon"
+    },
+    "category": "blade",
+    "type": "Saber",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 234,
+    "first_episode": 151,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "87f24734-b6fc-44de-9b04-a3c2eb1b4d6a",
+        "name": {
+          "en": "Shanks",
+          "jp": "シャンクス",
+          "romaji": "Shankusu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shanks.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "e44a7587-0fef-4e28-b03f-8d09e340d515",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "hassaikai",
+    "name": {
+      "en": "Hassaikai",
+      "jp": "八斎戒",
+      "romaji": "Hassaikai"
+    },
+    "category": "blade",
+    "type": "Kanabo",
+    "grade": null,
+    "meaning": "Eight Purifications",
+    "first_chapter": 824,
+    "first_episode": 779,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "d6bd3dbe-778a-415c-8887-c3afb1db8f4a",
+        "name": {
+          "en": "Kaido",
+          "jp": "カイドウ",
+          "romaji": "Kaidō"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kaido.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6c16226d-2080-44a0-a8ae-7baa3c48db99",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "heat-javelin",
+    "name": {
+      "en": "Heat Javelin",
+      "jp": "熱の槍",
+      "romaji": "Hīto Jaberin"
+    },
+    "category": "polearm",
+    "type": "Dial-enhanced Lance",
+    "grade": null,
+    "meaning": "Thermal Lance",
+    "first_chapter": 241,
+    "first_episode": 155,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "e0d99d55-49ff-4094-b704-724f7f0cbaf8",
+        "name": {
+          "en": "Shura",
+          "jp": "シュラ",
+          "romaji": "Shura"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shura.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "aba87814-bb5a-484c-b85c-981555a9bd4a",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "honebami-toshiro",
+    "name": {
+      "en": "Honebami Toshiro",
+      "jp": "骨喰藤四郎",
+      "romaji": "Honebami Tōshirō"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": null,
+    "meaning": "Toshiro's Bone-Eater",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "5c02bbd1-2a3a-4a40-bc1e-ece3f90b6277",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "igarappa",
+    "name": {
+      "en": "Igarappa",
+      "jp": "イガラッパ",
+      "romaji": null
+    },
+    "category": "projectile",
+    "type": "Shotgun",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 106,
+    "first_episode": 64,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "07594491-d3e8-495f-9cbf-c19811c07e4e",
+        "name": {
+          "en": "Igaram",
+          "jp": "イガラム",
+          "romaji": "Igaramu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/igaram.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b9fdbe88-d486-43b9-bd5a-44ac65b98edc",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kabuto",
+    "name": {
+      "en": "Kabuto",
+      "jp": "カブト",
+      "romaji": "Kabuto"
+    },
+    "category": "projectile",
+    "type": "Dial-powered slingshot",
+    "grade": null,
+    "meaning": "Helmet",
+    "first_chapter": 390,
+    "first_episode": 274,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "bd288065-0d18-4091-b548-25ba3f522b29",
+        "name": {
+          "en": "Usopp",
+          "jp": "ウソップ",
+          "romaji": "Usoppu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/usopp.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "ef0f0303-fa7d-4dc7-a8b9-a3404b25ccd4",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "karakuri-rasento",
+    "name": {
+      "en": "Karakuri Rasento",
+      "jp": "絡繰螺旋刀",
+      "romaji": "Karakuri Rasentō"
+    },
+    "category": "blade",
+    "type": "Mechanized Sword",
+    "grade": null,
+    "meaning": "Mechanical Spiral/Helix Sword",
+    "first_chapter": 982,
+    "first_episode": 989,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "7e7b0234-81f2-4cc4-9b0c-988d75b4c9b6",
+        "name": {
+          "en": "Sasaki",
+          "jp": "ササキ",
+          "romaji": "Sasaki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/sasaki.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c117aa3d-5d3c-41bc-aca9-7634cca50b8e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "karakuri-sword",
+    "name": {
+      "en": "Karakuri Sword",
+      "jp": "絡繰刀",
+      "romaji": "Karakuri-tō"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": null,
+    "meaning": "Entanglement Sword",
+    "first_chapter": 916,
+    "first_episode": 904,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "a6f973a1-e549-4691-bbf6-bba90141bdd4",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kessui",
+    "name": {
+      "en": "Kessui",
+      "jp": "血吸",
+      "romaji": null
+    },
+    "category": "blade",
+    "type": "Naginata",
+    "grade": null,
+    "meaning": "Blood Sucker",
+    "first_chapter": 541,
+    "first_episode": 443,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "0952101f-d070-4007-a3e5-e0b9a2914845",
+        "name": {
+          "en": "Hannyabal",
+          "jp": "ハンニャバル",
+          "romaji": "Hannyabaru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/hannyabal.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6bd35bce-a277-4c0c-bf50-56b401f81e63",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kikoku",
+    "name": {
+      "en": "Kikoku",
+      "jp": "鬼哭",
+      "romaji": null
+    },
+    "category": "blade",
+    "type": "Ōdachi; Cursed Sword",
+    "grade": null,
+    "meaning": "Oni/Ogre Wail",
+    "first_chapter": 498,
+    "first_episode": 392,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "d97d1d19-0873-4c48-8014-2a4578344895",
+        "name": {
+          "en": "Trafalgar D. Water Law",
+          "jp": "トラファルガー・ディー・ワーテル・ロー",
+          "romaji": "Torafarugā Dī Wāteru Rō"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/trafalgar-d-water-law.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "7896d0f3-d09a-4de3-aaa3-985ed18f1631",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kiribachi",
+    "name": {
+      "en": "Kiribachi",
+      "jp": "キリバチ",
+      "romaji": "Kiribachi"
+    },
+    "category": "blade",
+    "type": "Saw-patterned zanbato",
+    "grade": null,
+    "meaning": "Cutting Plectrum",
+    "first_chapter": 92,
+    "first_episode": 42,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "38fa47cb-fb44-46b6-af1a-147876c76a41",
+        "name": {
+          "en": "Arlong",
+          "jp": "アーロン",
+          "romaji": "Āron"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/arlong.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "42b2001f-62b8-496b-9348-f740fb2f5563",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kirisame",
+    "name": {
+      "en": "Kirisame",
+      "jp": "キリサメ",
+      "romaji": "Kirisame"
+    },
+    "category": "blade",
+    "type": "Dorsal fin mounted blade",
+    "grade": null,
+    "meaning": "Cutting Shark, Drizzle",
+    "first_chapter": 637,
+    "first_episode": 558,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "8fa39c8b-4655-4ba6-a042-2e83e6d3dc48",
+        "name": {
+          "en": "Hody Jones",
+          "jp": "ホーディ・ジョーンズ",
+          "romaji": "Hōdi Jōnzu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/hody-jones.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "69fc8cb3-fc43-4671-b704-ba8734b83259",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kogatana",
+    "name": {
+      "en": "Kogatana",
+      "jp": "小刀",
+      "romaji": "Kogatana"
+    },
+    "category": "blade",
+    "type": "Kogatana",
+    "grade": null,
+    "meaning": "Small Knife",
+    "first_chapter": 49,
+    "first_episode": 24,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "d83161be-b332-4f69-984e-5f5635dde6a8",
+        "name": {
+          "en": "Dracule Mihawk",
+          "jp": "ジュラキュール・ミホーク",
+          "romaji": "Jurakyūru Mihōku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/dracule-mihawk.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "1c15e41e-dab0-4288-86f8-3a696d3c493e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kuro-kabuto",
+    "name": {
+      "en": "Kuro Kabuto",
+      "jp": "\"黒\"カブト",
+      "romaji": "Kuro Kabuto"
+    },
+    "category": "projectile",
+    "type": "Modified slingshot",
+    "grade": null,
+    "meaning": "Black Helmet",
+    "first_chapter": 598,
+    "first_episode": 517,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "bd288065-0d18-4091-b548-25ba3f522b29",
+        "name": {
+          "en": "Usopp",
+          "jp": "ウソップ",
+          "romaji": "Usoppu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/usopp.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c2253f2a-8b0f-4d13-aa46-2c40f34e1aa4",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "kx-launcher",
+    "name": {
+      "en": "KX Launcher",
+      "jp": "KXランチャー",
+      "romaji": "Kē-Ekkusu Ranchā"
+    },
+    "category": "projectile",
+    "type": "RPG",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 859,
+    "first_episode": 828,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "d78790cb-f3ca-4455-b0da-37898874dac3",
+        "name": {
+          "en": "Caesar Clown",
+          "jp": "シーザー・クラウン",
+          "romaji": "Shīzā Kuraun"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/caesar-clown.webp",
+        "is_active": true
+      },
+      {
+        "id": "d34e1721-27b2-485f-bd47-e8f400e43e6c",
+        "name": {
+          "en": "Capone Bege",
+          "jp": "カポネ・ベッジ",
+          "romaji": "Kapone Bejji"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/capone-bege.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "2f35340a-4faa-45b1-a354-91e8a1ac1c06",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "longinus",
+    "name": {
+      "en": "Longinus",
+      "jp": "聖命槍",
+      "romaji": "Ronginusu"
+    },
+    "category": "polearm",
+    "type": "Spear",
+    "grade": null,
+    "meaning": "Holy Life Spear",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      },
+      {
+        "id": "9e9f12cd-cf49-4960-aa77-8780b50f790f",
+        "name": {
+          "en": "Saint Rimoshifu Killingham",
+          "jp": "リモシフ・キリンガム聖",
+          "romaji": "Rimoshifu Kiringamu Sei"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/rimoshifu-killingham.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f5fd31bb-a1ec-45da-b7a3-e9aa4911ae35",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "mh5",
+    "name": {
+      "en": "MH5",
+      "jp": "猛毒ガス弾 M・H・5",
+      "romaji": "Mōdoku Gasu-Dan Emu-Eichi-Faibu"
+    },
+    "category": "other",
+    "type": "Gas",
+    "grade": null,
+    "meaning": "MH5",
+    "first_chapter": 62,
+    "first_episode": 27,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "f83e8690-183d-4f4d-bc09-53ffd37acfb8",
+        "name": {
+          "en": "Krieg",
+          "jp": "クリーク",
+          "romaji": "Kurīku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/don-krieg.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "a135b8d3-8b74-4a72-9ac2-72aa31c56857",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "milky-arrow",
+    "name": {
+      "en": "Milky Arrow",
+      "jp": "雲の矢",
+      "romaji": "Mirukī Arō"
+    },
+    "category": "projectile",
+    "type": "Dial-tipped arrows",
+    "grade": null,
+    "meaning": "Arrow of Cloud",
+    "first_chapter": 242,
+    "first_episode": 156,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "ec30f90d-a269-4590-a45b-4b0137fb6797",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "mogura",
+    "name": {
+      "en": "Mogura",
+      "jp": "土竜",
+      "romaji": "Mogura"
+    },
+    "category": "blade",
+    "type": "Trident",
+    "grade": null,
+    "meaning": "Mole/Earth Dragon",
+    "first_chapter": 862,
+    "first_episode": 832,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "e7461381-f3bc-4d85-9585-990a82b927bc",
+        "name": {
+          "en": "Charlotte Katakuri",
+          "jp": "シャーロット・カタクリ",
+          "romaji": "Shārotto Katakuri"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-katakuri.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6e4a7b64-38ac-4e39-83eb-4818ab8e1786",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "mother-flame",
+    "name": {
+      "en": "Mother Flame",
+      "jp": "マザーフレイム",
+      "romaji": "Mazā Fureimu"
+    },
+    "category": "other",
+    "type": null,
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 1060,
+    "first_episode": 1089,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "4a8f87c6-0f4c-4ddd-91b7-de7ce2dc7ad7",
+        "name": {
+          "en": "Imu",
+          "jp": "イム",
+          "romaji": "Imu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/imu.webp",
+        "is_active": true
+      },
+      {
+        "id": "31028c2a-99c5-4514-91a4-4e8c27f8885a",
+        "name": {
+          "en": "Vegapunk",
+          "jp": "Dr.ベガパンク",
+          "romaji": "Dokutā Begapanku"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/vegapunk.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "2d86f7f8-dfda-4ce8-9e47-c53670a43230",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "muramasa",
+    "name": {
+      "en": "Muramasa",
+      "jp": "村正",
+      "romaji": "Muramasa"
+    },
+    "category": "blade",
+    "type": null,
+    "grade": null,
+    "meaning": "Village Correctness",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d17140e3-b6f6-43de-b89a-fa1627aab48c",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "nakiri-swords",
+    "name": {
+      "en": "Nakiri Swords",
+      "jp": "菜切り刀",
+      "romaji": "Nakiri-tō"
+    },
+    "category": "blade",
+    "type": null,
+    "grade": null,
+    "meaning": "Vegetable-Cutting Sword",
+    "first_chapter": 44,
+    "first_episode": 19,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "339522b8-d908-4a97-acec-0ad033ab55cc",
+        "name": {
+          "en": "Johnny",
+          "jp": "ジョニー",
+          "romaji": "Jonī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/johnny.webp",
+        "is_active": true
+      },
+      {
+        "id": "d697dc9d-0a80-4d77-8fc1-d6dfb70f1cef",
+        "name": {
+          "en": "Yosaku",
+          "jp": "ヨサク",
+          "romaji": "Yosaku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yosaku.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "838e59b8-066b-4d0a-99e8-d7aa7bed0e44",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "nanashaku-jitte",
+    "name": {
+      "en": "Nanashaku Jitte",
+      "jp": "七尺十手",
+      "romaji": null
+    },
+    "category": "polearm",
+    "type": "Seastone-tipped jitte",
+    "grade": null,
+    "meaning": "Seven Shaku Ten Hand",
+    "first_chapter": 98,
+    "first_episode": 48,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "f2e4d82b-4c3f-4518-a087-1329ef0cf7db",
+        "name": {
+          "en": "Smoker",
+          "jp": "スモーカー",
+          "romaji": "Sumōkā"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/smoker.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "20858551-8d20-42e7-a732-6eedba2361b8",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "nemesis",
+    "name": {
+      "en": "Nemesis",
+      "jp": "天罰剣",
+      "romaji": "Nemeshisu"
+    },
+    "category": "blade",
+    "type": "Greatsword",
+    "grade": null,
+    "meaning": "Divine Judgment Sword",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "351ece5d-ab1a-4749-b3ee-d7b35af9861e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "nonosama-bo",
+    "name": {
+      "en": "Nonosama Bo",
+      "jp": "のの様棒",
+      "romaji": "Nonosama Bō"
+    },
+    "category": "blade",
+    "type": "Bō",
+    "grade": null,
+    "meaning": "God staff",
+    "first_chapter": 254,
+    "first_episode": 167,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "2cb6530f-bdb0-4889-bb2a-b7cfa57c3f14",
+        "name": {
+          "en": "Enel",
+          "jp": "エネル",
+          "romaji": "Eneru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/enel.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "15cd82d7-50b0-44ba-8149-fbd7cde904f5",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "peacock-slashers",
+    "name": {
+      "en": "Peacock Slashers",
+      "jp": "孔雀スラッシャー",
+      "romaji": "Kujakkī Surasshā"
+    },
+    "category": "blade",
+    "type": "Blade on string",
+    "grade": null,
+    "meaning": "Peacock Slashers",
+    "first_chapter": 109,
+    "first_episode": 65,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "d1055a39-3785-4658-aa07-4c7837089f9c",
+        "name": {
+          "en": "Nefertari Vivi",
+          "jp": "ネフェルタリ・ビビ",
+          "romaji": "Neferutari Bibi"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nefertari-vivi.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b6628128-df7c-4cb3-ae37-b80748184e5e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "perfect-clima-tact",
+    "name": {
+      "en": "Perfect Clima-Tact",
+      "jp": "完全版 \"天候棒\"",
+      "romaji": "Pāfekuto Kurima Takuto"
+    },
+    "category": "polearm",
+    "type": "Dial-powered Bō",
+    "grade": null,
+    "meaning": "Completed Weather Staff",
+    "first_chapter": 368,
+    "first_episode": 258,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "469b5f4e-11e3-441e-adcc-6c943dd1e016",
+        "name": {
+          "en": "Nami",
+          "jp": "ナミ",
+          "romaji": "Nami"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nami.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "dcd9d683-facf-4ba7-b0ab-c723f54daf9c",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "poseidon",
+    "name": {
+      "en": "Poseidon",
+      "jp": "ポセイドン",
+      "romaji": "Poseidon"
+    },
+    "category": "other",
+    "type": "Ancient Weapon",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 612,
+    "first_episode": 531,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "c552edf6-670a-471d-9e7d-1d844e0e6813",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "pretzel",
+    "name": {
+      "en": "Pretzel",
+      "jp": "プレッツェル",
+      "romaji": "Purettseru"
+    },
+    "category": "blade",
+    "type": "Longsword",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 835,
+    "first_episode": 796,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "86e1c42f-cf96-45d3-82fe-f1b0231adeee",
+        "name": {
+          "en": "Charlotte Cracker",
+          "jp": "シャーロット・クラッカー",
+          "romaji": "Shārotto Kurakkā"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-cracker.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6b47b984-1279-40a8-af0a-0137a414a765",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "punishers",
+    "name": {
+      "en": "Punishers",
+      "jp": "パニッシャー",
+      "romaji": "Panisshā"
+    },
+    "category": "blade",
+    "type": "Rotating Sickle Gauntlets",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 498,
+    "first_episode": 392,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "a22abe45-b852-4f50-9161-c715fd199bfd",
+        "name": {
+          "en": "Killer",
+          "jp": "キラー",
+          "romaji": "Kirā"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/killer.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "632d265c-ac92-47c4-965f-f87722c757ba",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "raiu",
+    "name": {
+      "en": "Raiu",
+      "jp": "雷雨",
+      "romaji": "Raiu"
+    },
+    "category": "blade",
+    "type": "Nodachi",
+    "grade": null,
+    "meaning": "Thunderstorm",
+    "first_chapter": 542,
+    "first_episode": 444,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "cac1861c-c64a-4822-a3b2-95fb5b7b20eb",
+        "name": {
+          "en": "Shiryu",
+          "jp": "シリュウ",
+          "romaji": "Shiryū"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shiryu.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "eeeaa0de-5b65-4f63-b2b5-3e182a0f2907",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "royal-drum-crown-7-shot-bliking-cannon",
+    "name": {
+      "en": "Royal Drum Crown 7-Shot Bliking Cannon",
+      "jp": "ロイヤルドラムクラウン７連散弾ブリキング大砲",
+      "romaji": "Roiyaru Doramu Kuraun Nana-ren Shotto Burikingu Kyanon"
+    },
+    "category": "projectile",
+    "type": "Multiple-barreled cannon",
+    "grade": null,
+    "meaning": "Royal Drum Crown Seven Continuous Shot Bliking Cannon",
+    "first_chapter": 150,
+    "first_episode": 89,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "9a8c536f-e34b-4f93-80b0-1849d8d33979",
+        "name": {
+          "en": "Wapol",
+          "jp": "Waporu",
+          "romaji": "ワポル"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wapol.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "fe817ea0-a12e-400e-b7c9-aa97ecb2aa01",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "same-kiri-bocho",
+    "name": {
+      "en": "Same-kiri Bocho",
+      "jp": "鮫切包丁",
+      "romaji": "Same-kiri Bōchō"
+    },
+    "category": "blade",
+    "type": "Zanbato",
+    "grade": null,
+    "meaning": "Shark Cut Cleaver",
+    "first_chapter": 717,
+    "first_episode": 647,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "84e88c32-9ffc-4afa-be90-bca4b95b304b",
+        "name": {
+          "en": "Bastille",
+          "jp": "バスティーユ",
+          "romaji": "Basutīyu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bastille.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "7c7dcbb0-3ba8-4719-9d1e-8780d8e6c20f",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "senriku",
+    "name": {
+      "en": "Senriku",
+      "jp": "千陸",
+      "romaji": null
+    },
+    "category": "projectile",
+    "type": "Long-ranged rifle",
+    "grade": null,
+    "meaning": "Thousand Lands",
+    "first_chapter": 222,
+    "first_episode": 146,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "a3f079ce-8538-4cd6-92ad-c4b1374d1808",
+        "name": {
+          "en": "Van Augur",
+          "jp": "ヴァン・オーガー",
+          "romaji": "Van Ōgā"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/van-augur.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "a2f81790-3615-497b-83eb-12e46184498a",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "shirauo",
+    "name": {
+      "en": "Shirauo",
+      "jp": "白魚",
+      "romaji": "Shirauo"
+    },
+    "category": "blade",
+    "type": "Nodachi",
+    "grade": null,
+    "meaning": "Icefish",
+    "first_chapter": 827,
+    "first_episode": 786,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "c10c0a7a-fef3-4e75-ab37-57db4eeecd48",
+        "name": {
+          "en": "Charlotte Amande",
+          "jp": "シャーロット・アマンド",
+          "romaji": "Shārotto Amando"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-amande.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "a41ae010-b994-4c80-bd24-a4fb804496d7",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "sorcery-clima-tact",
+    "name": {
+      "en": "Sorcery Clima-Tact",
+      "jp": "魔法の天候棒",
+      "romaji": "Sōsarī Kurima Takuto"
+    },
+    "category": "polearm",
+    "type": "Modified Bō",
+    "grade": null,
+    "meaning": "Magical Weather Staff",
+    "first_chapter": 598,
+    "first_episode": 517,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "469b5f4e-11e3-441e-adcc-6c943dd1e016",
+        "name": {
+          "en": "Nami",
+          "jp": "ナミ",
+          "romaji": "Nami"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nami.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f59a37f2-a4dd-4f92-8f1a-81d654d5343e",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "soto-muso",
+    "name": {
+      "en": "Soto Muso",
+      "jp": "外無双",
+      "romaji": "Soto Musō"
+    },
+    "category": "blade",
+    "type": "Katana",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 948,
+    "first_episode": 948,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "90466566-acaa-4f44-b2f0-009f9284ed03",
+        "name": {
+          "en": "Kawamatsu",
+          "jp": "河松",
+          "romaji": "Kawamatsu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kawamatsu.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "05e7ca02-188e-4c1b-91d6-4dc8446906f8",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "soul-solid",
+    "name": {
+      "en": "Soul Solid",
+      "jp": "魂の喪剣",
+      "romaji": "Souru Soriddo"
+    },
+    "category": "blade",
+    "type": "Shikomizue",
+    "grade": null,
+    "meaning": "Mourning Sword of Soul",
+    "first_chapter": 442,
+    "first_episode": 337,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "baae92a0-0b52-4e4e-a679-dd695e280664",
+        "name": {
+          "en": "Brook",
+          "jp": "ブルック",
+          "romaji": "Burukku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/brook.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "27392a33-cd2b-43b1-9215-6ff3ffb16431",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "stigma",
+    "name": {
+      "en": "Stigma",
+      "jp": "怨魔剣",
+      "romaji": "Sutiguma"
+    },
+    "category": "blade",
+    "type": "Sword",
+    "grade": null,
+    "meaning": "Vengeful Demon Sword",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "797b78f7-79dd-424c-92a0-3b44a8d72206",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "sukesan-and-kakusan",
+    "name": {
+      "en": "Sukesan and Kakusan",
+      "jp": "助参; 角参",
+      "romaji": "Sukesan; Kakusan"
+    },
+    "category": "blade",
+    "type": "Dual katana",
+    "grade": null,
+    "meaning": "Assist Three; Angle Three",
+    "first_chapter": 659,
+    "first_episode": 584,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "24eb4629-7d4e-4ebf-81ce-973ba1835e0a",
+        "name": {
+          "en": "Kin'emon",
+          "jp": "錦えもん",
+          "romaji": "Kin'emon"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kinemon.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "e5ef536c-aa8f-458f-8864-e733515bafe2",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "takeru",
+    "name": {
+      "en": "Takeru",
+      "jp": "建",
+      "romaji": "Takeru"
+    },
+    "category": "blade",
+    "type": "Kanabo",
+    "grade": null,
+    "meaning": "Leader of a fearless tribe; to build",
+    "first_chapter": 983,
+    "first_episode": 990,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "ca275aa6-40e5-47e0-9c47-d75a8a2ab48a",
+        "name": {
+          "en": "Yamato",
+          "jp": "ヤマト",
+          "romaji": "Yamato"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yamato.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4b2d350f-cb15-40fd-81d0-4838459a6b16",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "ten-fold-axe",
+    "name": {
+      "en": "Ten-Fold Axe",
+      "jp": "10連斬撃",
+      "romaji": "Jūren Akkusu"
+    },
+    "category": "other",
+    "type": "Dials-sash",
+    "grade": null,
+    "meaning": "Ten-Fold Slashing",
+    "first_chapter": 261,
+    "first_episode": 171,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "baefa21a-a322-4f3c-83ac-6753a1a23016",
+        "name": {
+          "en": "Yama",
+          "jp": "ヤマ"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yama.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "1d16db20-7f00-4f3c-bbc7-f9e4b3bf1033",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "terry-sword",
+    "name": {
+      "en": "Terry Sword",
+      "jp": "テリーソード",
+      "romaji": "Terī Sōdo"
+    },
+    "category": "blade",
+    "type": "Giant-sized longsword",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 116,
+    "first_episode": 71,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "7d1c08fe-1250-4de2-b7ff-015003c91a13",
+        "name": {
+          "en": "Dorry",
+          "jp": "ドリー",
+          "romaji": "Dorī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/dorry.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "2ac2ad0b-3948-4273-b8e9-b17336f5efa7",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "tohu",
+    "name": {
+      "en": "Tohu",
+      "jp": "混沌剣",
+      "romaji": "Tōfū"
+    },
+    "category": "blade",
+    "type": "Cutlass",
+    "grade": null,
+    "meaning": "Chaos Sword",
+    "first_chapter": 907,
+    "first_episode": 886,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "061570e7-62f2-4d73-bf3e-61d5448f8e86",
+        "name": {
+          "en": "Nerona Imu",
+          "jp": "ネロナ・イム聖",
+          "romaji": "Nerona Imu Sei"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b3059ca9-e78b-4a17-8a7e-4de62f2ca459",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "tsuji-shibai",
+    "name": {
+      "en": "Tsuji Shibai",
+      "jp": "辻死梅",
+      "romaji": "Tsuji Shibai"
+    },
+    "category": "blade",
+    "type": "Brush (Katana)",
+    "grade": null,
+    "meaning": "Street Death Plum",
+    "first_chapter": 754,
+    "first_episode": 691,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "828976dc-8476-45d4-b072-e1c10cb99d52",
+        "name": {
+          "en": "Kurozumi Kanjuro",
+          "jp": "黒炭カン十郎",
+          "romaji": "Kurozumi Kanjūrō"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kurozumi-kanjuro.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "1586cce4-c256-4335-8337-97fbd390aaa8",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "uranus",
+    "name": {
+      "en": "Uranus",
+      "jp": "ウラヌス",
+      "romaji": "Uranusu"
+    },
+    "category": "other",
+    "type": "Ancient Weapon",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 650,
+    "first_episode": 570,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "fa0d0e42-ebe9-4d34-b141-5df8e7d9c090",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "walker",
+    "name": {
+      "en": "Walker",
+      "jp": "ウォーカー",
+      "romaji": "Wōkā"
+    },
+    "category": "projectile",
+    "type": "Revolver",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 851,
+    "first_episode": 817,
+    "image_url": null,
+    "owners": []
+  },
+  {
+    "id": "abf6b320-e471-4b8b-8a49-a07f232746c8",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "warabide-sword",
+    "name": {
+      "en": "Warabide Sword",
+      "jp": "藁備手刀",
+      "romaji": "Warabide-tō"
+    },
+    "category": "blade",
+    "type": "Longsword",
+    "grade": null,
+    "meaning": "Straw-Providing Hand Sword",
+    "first_chapter": 498,
+    "first_episode": 392,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "6249f734-5603-42df-a0fc-cd5be8988df7",
+        "name": {
+          "en": "Basil Hawkins",
+          "jp": "バジル・ホーキンス",
+          "romaji": "Bajiru Hōkinsu"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/basil-hawkins.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "a81f48a4-6034-442f-a4ab-084abdbe48a2",
+    "created_at": "2026-11-30T11:29:53.436559+00:00",
+    "slug": "yellow-gun",
+    "name": {
+      "en": "Yellow Gun",
+      "jp": "黄色い銃",
+      "romaji": "Kīroi Jū"
+    },
+    "category": "projectile",
+    "type": "Customized flintlock",
+    "grade": null,
+    "meaning": null,
+    "first_chapter": 205,
+    "first_episode": 124,
+    "image_url": null,
+    "owners": [
+      {
+        "id": "82cb3ceb-eaa6-4d95-9352-25070c28d6ee",
+        "name": {
+          "en": "Mr. 7",
+          "jp": "Mr. 7",
+          "romaji": "Misutā Sebun"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Baroque Works",
+        "pageid": 312946,
+        "size": 30310,
+        "wordcount": 4426,
+        "snippet": "",
+        "timestamp": "2026-10-23T21:19:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Miss Goldenweek's \"Operation: Meet Baroque Works\"",
+        "pageid": 7695,
+        "size": 7273,
+        "wordcount": 990,
+        "snippet": "",
+        "timestamp": "2024-01-10T19:08:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marianne",
+        "pageid": 1963,
+        "size": 15236,
+        "wordcount": 2280,
+        "snippet": "",
+        "timestamp": "2026-11-26T03:56:50Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Furykov",
+        "pageid": 66719,
+        "size": 26260,
+        "wordcount": 4154,
+        "snippet": "",
+        "timestamp": "2026-10-01T19:40:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Furykov/Image Gallery",
+        "pageid": 68586,
+        "size": 2252,
+        "wordcount": 319,
+        "snippet": "",
+        "timestamp": "2026-11-29T19:00:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 415",
+        "pageid": 116835,
+        "size": 16243,
+        "wordcount": 2630,
+        "snippet": "",
+        "timestamp": "2026-11-29T22:29:12Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vados",
+        "pageid": 524850,
+        "size": 29995,
+        "wordcount": 4883,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:44:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vados/Gallery",
+        "pageid": 602096,
+        "size": 3040,
+        "wordcount": 479,
+        "snippet": "",
+        "timestamp": "2026-10-02T02:13:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Destruction's Concerto",
+        "pageid": 579302,
+        "size": 1906,
+        "wordcount": 267,
+        "snippet": "",
+        "timestamp": "2024-10-03T01:05:45Z"
+      }
+    ]
+  }
+}

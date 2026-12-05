@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 96714,
+        "ns": 0,
+        "title": "Gipper",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424780,
+        "length": 7844,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Gipper",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Gipper?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Gipper",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Gipper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Gipper threatening Otocin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Soldiers raiding.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gipper SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

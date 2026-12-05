@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gardien de la forêt",
+        "pageid": 105097,
+        "size": 2514,
+        "wordcount": 360,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:50:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Boss",
+        "pageid": 20801,
+        "size": 4670,
+        "wordcount": 764,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:47:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Forêt de la tentation",
+        "pageid": 336894,
+        "size": 5103,
+        "wordcount": 824,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:02:15Z"
+      }
+    ]
+  }
+}

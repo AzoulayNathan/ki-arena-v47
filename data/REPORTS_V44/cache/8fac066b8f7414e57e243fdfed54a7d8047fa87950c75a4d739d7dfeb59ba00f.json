@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329455,
+        "ns": 6,
+        "title": "File:Ikkaku (Wano) Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 75861,
+            "width": 317,
+            "height": 269,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Ikkaku_%28Wano%29_Manga_Infobox.png/revision/latest?cb=20210630052714",
+            "thumbwidth": 317,
+            "thumbheight": 269,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Ikkaku_%28Wano%29_Manga_Infobox.png/revision/latest?cb=20210630052714",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Ikkaku_(Wano)_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329455",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-30T05:27:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ikkaku (Wano) Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329456,
+        "ns": 6,
+        "title": "File:Ikkaku (Wano) Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2019245,
+            "width": 1329,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Ikkaku_%28Wano%29_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210630052749",
+            "thumbwidth": 768,
+            "thumbheight": 624,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Ikkaku_%28Wano%29_Anime_Infobox.png/revision/latest?cb=20210630052749",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Ikkaku_(Wano)_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329456",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-30T05:27:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ikkaku (Wano) Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

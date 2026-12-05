@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Masahiro Hamamori",
+        "pageid": 672800,
+        "size": 3262,
+        "wordcount": 433,
+        "snippet": "",
+        "timestamp": "2024-07-05T02:38:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "David Matranga",
+        "pageid": 670276,
+        "size": 17845,
+        "wordcount": 2663,
+        "snippet": "",
+        "timestamp": "2026-07-20T03:54:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marina Inoue",
+        "pageid": 662491,
+        "size": 14236,
+        "wordcount": 2160,
+        "snippet": "",
+        "timestamp": "2024-06-27T13:17:05Z"
+      }
+    ]
+  }
+}

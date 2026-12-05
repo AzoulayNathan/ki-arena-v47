@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ken'i Wang",
+        "pageid": 72361,
+        "size": 21847,
+        "wordcount": 3614,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:30:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ken'i Wang/Image Gallery",
+        "pageid": 72471,
+        "size": 1694,
+        "wordcount": 244,
+        "snippet": "",
+        "timestamp": "2026-07-03T15:39:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 378",
+        "pageid": 72290,
+        "size": 13202,
+        "wordcount": 2052,
+        "snippet": "",
+        "timestamp": "2025-09-01T15:50:29Z"
+      }
+    ]
+  }
+}

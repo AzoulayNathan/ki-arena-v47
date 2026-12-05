@@ -1,0 +1,22 @@
+{
+  "changed_files": 37,
+  "new_files": 25,
+  "patch_bytes": 1534696,
+  "examples": [
+    "package.json",
+    "LANCER_KI_ARENA_V30_WINDOWS.bat",
+    "LANCER_SUR_PC_WINDOWS.bat",
+    "sw.js",
+    "LANCER_KI_ARENA_V29_WINDOWS.bat",
+    "LANCER_SERVEUR_WINDOWS.bat",
+    "manifest.webmanifest",
+    "README_V30.md",
+    "index.html",
+    "scripts/local-server-v19.mjs",
+    "tests/v30.test.mjs",
+    "assets/v30/portraits/db-goku-super-saiyan-2.webp",
+    "assets/v30/portraits/naruto-zetsu-blanc-base.webp",
+    "assets/v30/portraits/db-buu-super-buu-gohan-absorbe.webp",
+    "assets/v30/portraits/db-kid-buu-source.webp"
+  ]
+}

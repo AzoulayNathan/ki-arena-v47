@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Obito Uchiha",
+        "pageid": 2671,
+        "size": 93064,
+        "wordcount": 14924,
+        "snippet": "",
+        "timestamp": "2026-08-30T00:25:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tobi (Zetsu)",
+        "pageid": 103136,
+        "size": 13648,
+        "wordcount": 2128,
+        "snippet": "",
+        "timestamp": "2026-11-21T04:05:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Obito Uchiha (chapter)",
+        "pageid": 101669,
+        "size": 3250,
+        "wordcount": 510,
+        "snippet": "",
+        "timestamp": "2024-05-19T18:20:21Z"
+      }
+    ]
+  }
+}

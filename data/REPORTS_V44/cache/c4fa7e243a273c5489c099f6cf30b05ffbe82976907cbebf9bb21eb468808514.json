@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 341249,
+        "ns": 0,
+        "title": "Nefertari D. Lili",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2139021,
+        "length": 10394,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nefertari_D._Lili",
+        "editurl": "https://onepiece.fandom.com/wiki/Nefertari_D._Lili?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nefertari_D._Lili",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Lili Painting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nefertari D. Lili Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nefertari D. Lili Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

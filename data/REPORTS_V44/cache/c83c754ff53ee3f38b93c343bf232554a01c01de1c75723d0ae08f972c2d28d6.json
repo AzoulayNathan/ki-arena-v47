@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "One Piece: Unlimited Adventure",
+        "pageid": 2685,
+        "size": 60868,
+        "wordcount": 8618,
+        "snippet": "",
+        "timestamp": "2026-04-21T22:30:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Impel Down Arc",
+        "pageid": 10928,
+        "size": 90546,
+        "wordcount": 15801,
+        "snippet": "",
+        "timestamp": "2026-10-31T03:17:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Poison",
+        "pageid": 16798,
+        "size": 14547,
+        "wordcount": 2233,
+        "snippet": "",
+        "timestamp": "2026-03-23T12:45:48Z"
+      }
+    ]
+  }
+}

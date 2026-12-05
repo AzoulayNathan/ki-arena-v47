@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 96702,
+        "ns": 6,
+        "title": "File:Chap 394 - Gipper threatening Otocin.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 234904,
+            "width": 627,
+            "height": 522,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b7/Chap_394_-_Gipper_threatening_Otocin.png/revision/latest?cb=20221113230140",
+            "thumbwidth": 627,
+            "thumbheight": 522,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b7/Chap_394_-_Gipper_threatening_Otocin.png/revision/latest?cb=20221113230140",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_394_-_Gipper_threatening_Otocin.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=96702",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-13T23:01:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 394 - Gipper threatening Otocin",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 96705,
+        "ns": 6,
+        "title": "File:Chap 394 - Borksen.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 397483,
+            "width": 585,
+            "height": 651,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/10/Chap_394_-_Borksen.png/revision/latest?cb=20221113230434",
+            "thumbwidth": 585,
+            "thumbheight": 651,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/10/Chap_394_-_Borksen.png/revision/latest?cb=20221113230434",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_394_-_Borksen.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=96705",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-13T23:04:34Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 394 - Borksen",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 108657,
+        "ns": 6,
+        "title": "File:Otocin.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 57162,
+            "width": 272,
+            "height": 215,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/ed/Otocin.png/revision/latest?cb=20231027051320",
+            "thumbwidth": 272,
+            "thumbheight": 215,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/ed/Otocin.png/revision/latest?cb=20231027051320",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Otocin.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=108657",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-10-27T05:13:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Otocin",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

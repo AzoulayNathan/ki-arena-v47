@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77873,
+        "ns": 0,
+        "title": "Hignori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424710,
+        "length": 4463,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Hignori",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Hignori?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Hignori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hignori SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unknown.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unseen Ability.png"
+          }
+        ]
+      }
+    ]
+  }
+}

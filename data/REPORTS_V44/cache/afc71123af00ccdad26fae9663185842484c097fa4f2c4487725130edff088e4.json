@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 7969,
+        "ns": 0,
+        "title": "Speed Jill",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1472096,
+        "length": 5616,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Speed_Jill",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Speed_Jill?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Speed_Jill",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:BE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Speed Jill Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Speed Jill Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Speed Jill Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Speed Jill Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Speed jiru au début de la guerre.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

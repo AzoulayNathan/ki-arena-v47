@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sylph Cloak",
+        "pageid": 2268,
+        "size": 2054,
+        "wordcount": 299,
+        "snippet": "",
+        "timestamp": "2025-12-29T22:42:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sylph Sword",
+        "pageid": 2267,
+        "size": 2013,
+        "wordcount": 317,
+        "snippet": "",
+        "timestamp": "2025-12-29T22:35:52Z"
+      }
+    ]
+  }
+}

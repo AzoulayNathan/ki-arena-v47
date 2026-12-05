@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 596286,
+        "ns": 6,
+        "title": "File:Rota&Prum.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 237794,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/bc/Rota%26Prum.jpg/revision/latest/scale-to-width-down/768?cb=20170827105223",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/bc/Rota%26Prum.jpg/revision/latest?cb=20170827105223",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Rota%26Prum.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596286",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-27T10:52:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Rota&Prum",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 596840,
+        "ns": 6,
+        "title": "File:Prum2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 169105,
+            "width": 1364,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/db/Prum2.jpg/revision/latest/scale-to-width-down/768?cb=20170905183946",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/db/Prum2.jpg/revision/latest?cb=20170905183946",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Prum2.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596840",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-05T18:39:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Prum2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 596841,
+        "ns": 6,
+        "title": "File:Prum3.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 170260,
+            "width": 1364,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/79/Prum3.jpg/revision/latest/scale-to-width-down/768?cb=20170905184051",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/79/Prum3.jpg/revision/latest?cb=20170905184051",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Prum3.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596841",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-05T18:40:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Prum3",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 596842,
+        "ns": 6,
+        "title": "File:Prum1.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 198094,
+            "width": 1364,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/b9/Prum1.jpg/revision/latest/scale-to-width-down/768?cb=20170905184320",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/b9/Prum1.jpg/revision/latest?cb=20170905184320",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Prum1.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596842",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-05T18:43:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Prum1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 617720,
+        "ns": 6,
+        "title": "File:Prum.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 113973,
+            "width": 359,
+            "height": 333,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/be/Prum.PNG/revision/latest?cb=20180527072338",
+            "thumbwidth": 359,
+            "thumbheight": 333,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/be/Prum.PNG/revision/latest?cb=20180527072338",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Prum.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=617720",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T07:23:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Prum",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

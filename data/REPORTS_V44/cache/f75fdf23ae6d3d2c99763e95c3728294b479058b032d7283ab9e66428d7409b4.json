@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cartes à Sort",
+        "pageid": 11260,
+        "size": 11003,
+        "wordcount": 1820,
+        "snippet": "",
+        "timestamp": "2016-02-16T01:37:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cartes de G.I.",
+        "pageid": 1044,
+        "size": 7332,
+        "wordcount": 1071,
+        "snippet": "",
+        "timestamp": "2023-09-02T17:19:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Boîte de Gin",
+        "pageid": 757,
+        "size": 1340,
+        "wordcount": 226,
+        "snippet": "",
+        "timestamp": "2011-07-06T12:46:23Z"
+      }
+    ]
+  }
+}

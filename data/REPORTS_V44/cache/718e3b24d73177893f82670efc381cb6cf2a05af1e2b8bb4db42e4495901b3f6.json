@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Renko",
+        "pageid": 97355,
+        "size": 4773,
+        "wordcount": 732,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:16:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Renko/Image Gallery",
+        "pageid": 97363,
+        "size": 371,
+        "wordcount": 40,
+        "snippet": "",
+        "timestamp": "2025-01-01T22:57:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kirimori Valley",
+        "pageid": 97357,
+        "size": 516,
+        "wordcount": 60,
+        "snippet": "",
+        "timestamp": "2022-12-04T23:28:06Z"
+      }
+    ]
+  }
+}

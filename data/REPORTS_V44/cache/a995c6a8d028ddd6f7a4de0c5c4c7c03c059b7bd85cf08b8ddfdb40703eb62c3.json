@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 307979,
+        "ns": 0,
+        "title": "Charlotte High-Fat",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2133070,
+        "length": 6457,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_High-Fat",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_High-Fat?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_High-Fat",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte High-Fat Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte High-Fat Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:High-Fat full view.png"
+          }
+        ]
+      }
+    ]
+  }
+}

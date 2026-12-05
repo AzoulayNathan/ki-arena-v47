@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Linssen",
+        "pageid": 4777,
+        "size": 8830,
+        "wordcount": 1290,
+        "snippet": "",
+        "timestamp": "2026-08-12T13:51:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hunter × Hunter Arena Battle/Action Cards/Page 2",
+        "pageid": 94467,
+        "size": 69595,
+        "wordcount": 9304,
+        "snippet": "",
+        "timestamp": "2023-07-21T23:15:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Linssen/Image Gallery",
+        "pageid": 26932,
+        "size": 4899,
+        "wordcount": 608,
+        "snippet": "",
+        "timestamp": "2024-07-07T10:40:42Z"
+      }
+    ]
+  }
+}

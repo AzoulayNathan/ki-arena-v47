@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ninja Cuisinier",
+        "pageid": 33992,
+        "size": 1066,
+        "wordcount": 160,
+        "snippet": "",
+        "timestamp": "2020-07-28T20:40:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ninja Médecin",
+        "pageid": 2362,
+        "size": 3544,
+        "wordcount": 499,
+        "snippet": "",
+        "timestamp": "2021-04-21T08:41:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shinobi",
+        "pageid": 1623,
+        "size": 6696,
+        "wordcount": 1053,
+        "snippet": "",
+        "timestamp": "2025-02-28T16:21:11Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kankurō",
+        "pageid": 1546,
+        "size": 55448,
+        "wordcount": 8970,
+        "snippet": "",
+        "timestamp": "2026-03-29T04:47:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Karasu",
+        "pageid": 5516,
+        "size": 2686,
+        "wordcount": 408,
+        "snippet": "",
+        "timestamp": "2024-10-05T02:57:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Run, Kankurō",
+        "pageid": 14269,
+        "size": 3263,
+        "wordcount": 485,
+        "snippet": "",
+        "timestamp": "2026-10-25T01:48:13Z"
+      }
+    ]
+  }
+}

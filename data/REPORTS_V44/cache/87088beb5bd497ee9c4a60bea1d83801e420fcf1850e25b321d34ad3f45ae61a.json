@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Agnilasa",
+        "pageid": 603299,
+        "size": 13517,
+        "wordcount": 2062,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:35:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Destruction Burst",
+        "pageid": 674553,
+        "size": 2166,
+        "wordcount": 304,
+        "snippet": "",
+        "timestamp": "2025-07-08T06:12:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "All-Out War! The Ultimate Four-Fold Union vs. the 7th Universe's Total Offensive!",
+        "pageid": 603287,
+        "size": 9836,
+        "wordcount": 1358,
+        "snippet": "",
+        "timestamp": "2026-11-28T23:55:15Z"
+      }
+    ]
+  }
+}

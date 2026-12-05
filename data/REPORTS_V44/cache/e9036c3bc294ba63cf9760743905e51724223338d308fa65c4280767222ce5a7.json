@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Owen",
+        "pageid": 2732,
+        "size": 297,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2025-10-25T04:59:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Magnifico",
+        "pageid": 2545,
+        "size": 378,
+        "wordcount": 55,
+        "snippet": "",
+        "timestamp": "2025-08-22T06:03:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gerrico",
+        "pageid": 2772,
+        "size": 113,
+        "wordcount": 16,
+        "snippet": "",
+        "timestamp": "2025-11-20T08:10:06Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77278,
+        "ns": 0,
+        "title": "Rice",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424124,
+        "length": 3581,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Rice",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Rice?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Rice",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 386 - Ryce.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 414 - Luzurus Predicts Special Martial Law.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

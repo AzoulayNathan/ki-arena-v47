@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fukumi",
+        "pageid": 335493,
+        "size": 1765,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2026-01-04T13:25:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fugetsu Family",
+        "pageid": 320201,
+        "size": 2118,
+        "wordcount": 275,
+        "snippet": "",
+        "timestamp": "2024-08-14T02:43:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fukurokuju",
+        "pageid": 313493,
+        "size": 13825,
+        "wordcount": 2038,
+        "snippet": "",
+        "timestamp": "2025-11-03T19:24:37Z"
+      }
+    ]
+  }
+}

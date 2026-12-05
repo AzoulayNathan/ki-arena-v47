@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Watagash",
+        "pageid": 574162,
+        "size": 9687,
+        "wordcount": 1488,
+        "snippet": "",
+        "timestamp": "2026-10-13T17:50:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Possession",
+        "pageid": 453077,
+        "size": 8036,
+        "wordcount": 1231,
+        "snippet": "",
+        "timestamp": "2025-10-22T23:35:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Barry Kahn",
+        "pageid": 30750,
+        "size": 15711,
+        "wordcount": 2481,
+        "snippet": "",
+        "timestamp": "2026-10-13T17:58:17Z"
+      }
+    ]
+  }
+}

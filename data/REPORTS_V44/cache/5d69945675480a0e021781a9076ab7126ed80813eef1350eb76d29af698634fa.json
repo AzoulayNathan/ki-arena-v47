@@ -1,0 +1,19 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 1
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tomoko Higashikata/fr",
+        "pageid": 156812,
+        "size": 18658,
+        "wordcount": 2476,
+        "snippet": "caractère <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Josuke</span> en se demandant <span class=\"searchmatch\">de</span> qui il tient son tempérament, son père Ryohei pensant en privé que c&#039;est Tomoko qui a donné à <span class=\"searchmatch\">Josuke</span> son caractère",
+        "timestamp": "2026-11-20T01:26:23Z"
+      }
+    ]
+  }
+}

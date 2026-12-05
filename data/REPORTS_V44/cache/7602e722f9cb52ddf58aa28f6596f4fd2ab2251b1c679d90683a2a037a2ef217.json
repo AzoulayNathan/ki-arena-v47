@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 67273,
+        "ns": 0,
+        "title": "Nugui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424467,
+        "length": 6457,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Nugui",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Nugui?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Nugui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 349 - Tserriednich puts his blood.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 371 - Kakin Tree.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 413 - Halkenburg Burial Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakin Butler.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

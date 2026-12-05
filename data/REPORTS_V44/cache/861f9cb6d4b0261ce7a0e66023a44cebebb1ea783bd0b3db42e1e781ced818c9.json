@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "C-16",
+        "pageid": 3985,
+        "size": 10635,
+        "wordcount": 1820,
+        "snippet": "",
+        "timestamp": "2026-10-22T07:04:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Perfect C-16",
+        "pageid": 18947,
+        "size": 1237,
+        "wordcount": 189,
+        "snippet": "",
+        "timestamp": "2025-12-05T07:58:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "C-16 (futur)",
+        "pageid": 44027,
+        "size": 1021,
+        "wordcount": 127,
+        "snippet": "",
+        "timestamp": "2025-12-05T06:29:50Z"
+      }
+    ]
+  }
+}

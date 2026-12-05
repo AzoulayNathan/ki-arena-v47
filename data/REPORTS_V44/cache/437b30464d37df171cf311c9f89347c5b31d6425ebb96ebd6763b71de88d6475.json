@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "McKinley",
+        "pageid": 27707,
+        "size": 6280,
+        "wordcount": 1012,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:06:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 243",
+        "pageid": 695,
+        "size": 3508,
+        "wordcount": 519,
+        "snippet": "",
+        "timestamp": "2026-02-15T16:11:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 182",
+        "pageid": 18618,
+        "size": 9191,
+        "wordcount": 1550,
+        "snippet": "",
+        "timestamp": "2026-07-09T10:28:35Z"
+      }
+    ]
+  }
+}

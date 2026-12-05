@@ -1,0 +1,706 @@
+{
+  "continue": {
+    "imcontinue": "370|Super_Saiyajin_vs_Freezer.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Chapuchai",
+        "to": "Chapchai"
+      },
+      {
+        "from": "Paparoni",
+        "to": "Papperoni"
+      },
+      {
+        "from": "Harmira",
+        "to": "Hamira"
+      },
+      {
+        "from": "Yakon",
+        "to": "Yacon"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Za Priccio",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Za_Priccio",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Za_Priccio?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Za_Priccio"
+      },
+      {
+        "ns": 0,
+        "title": "Maître Kaio de l'Ouest",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_de_l%27Ouest",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_de_l%27Ouest?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_de_l%27Ouest"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Kaio",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Grand_Kaio",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Grand_Kaio?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Grand_Kaio"
+      },
+      {
+        "ns": 0,
+        "title": "Vieux Kaioshin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Vieux_Kaioshin",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Vieux_Kaioshin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Vieux_Kaioshin"
+      },
+      {
+        "ns": 0,
+        "title": "Rozie",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Rozie",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Rozie?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Rozie"
+      },
+      {
+        "ns": 0,
+        "title": "Maître Kaio du Sud",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_du_Sud",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_du_Sud?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_du_Sud"
+      },
+      {
+        "ns": 0,
+        "title": "Maître Kaio de l'Est",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_de_l%27Est",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_de_l%27Est?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ma%C3%AEtre_Kaio_de_l%27Est"
+      },
+      {
+        "ns": 0,
+        "title": "Pintar",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Pintar",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Pintar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Pintar"
+      },
+      {
+        "pageid": 370,
+        "ns": 0,
+        "title": "Freezer",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 119789,
+        "length": 58583,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Freezer",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Freezer?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Freezer",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:1246895982893 f-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:2204548-frieza final form.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:5425940-6487857529-50867.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:5c1431b564e84.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:676444103.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:7-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:BlackFreezer.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Black Freezer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cell mort .png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:D83664b9f1e666c8a369e0da99fce3ad.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DCABDiCUwAAL-n8.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DCBN2l7XoAA0QuU.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs-94-8 (2).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs a.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs r.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs t.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Episode-108-Subtitle-Indonesia.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Episode-93-21-363x204.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Episode-95-Recap-Review.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-108-105.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-108-203.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-93-17.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-95-27.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-95-291-310x165.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-ball-super-episode-94-3-jpg.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-ball-super-frieza-vs-murichim-via-youtube-mastar-media 1473463.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Empereur de retour.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FRIEZAFINALFORM50%.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feezer 5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freeza001.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freeza002.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freeza003.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezacoupé.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer, goku et Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer-fictional-character.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer3frm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer3rdform.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FreezerFinal.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer (Saga de la Surivie de l'Univers).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer 1ºForma.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer 2015.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer 4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer DBS.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer DBS sur Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer congelé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer destruction.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer editeur.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer en enfer.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer et Cell dans GT.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer et goku vs Jiren.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer et son père vaincu par Paikuhan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer jubile.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer meurt dbs.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer pressentiment.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer ressuscité par Whis.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer robot.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer sans armure.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer torture Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer vs Kurirn.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer vs Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer vs Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Freezer évoqué dbs sh.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frezza.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza100%.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FriezaFormeBase.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FriezaTransformation1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat6.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat 0.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza attacks beat 0 0"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza dd.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza go to attack beat.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza go to attack beat 0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanVSFreezer.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Goku vs Freezer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GoldenFreezer-0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Golden Freeza DBS Opening.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Golden Freezer (Artwork) (Super Dragon Ball Heroes).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Golden freezer vs Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:IMG 20170707 001307.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Images freezer.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Imagesf.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krilin imagine Freezer.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Magenta-parle-de-Capsule-Corp.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maxresdefault.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MechaFreezer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mecha Freezer-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mecha freeza and cold 6-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Son Goku vs Freezer fin de la planète.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Son Gokû vs Freezer fin de la planète.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1236,
+        "ns": 0,
+        "title": "Général Blue",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T21:41:24Z",
+        "lastrevid": 119808,
+        "length": 9454,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/G%C3%A9n%C3%A9ral_Blue",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/G%C3%A9n%C3%A9ral_Blue?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/G%C3%A9n%C3%A9ral_Blue"
+      },
+      {
+        "pageid": 1852,
+        "ns": 0,
+        "title": "Annin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-05-23T18:45:24Z",
+        "lastrevid": 113283,
+        "length": 3904,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Annin",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Annin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Annin"
+      },
+      {
+        "pageid": 2736,
+        "ns": 0,
+        "title": "Yacon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T14:22:24Z",
+        "lastrevid": 119062,
+        "length": 4350,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Yacon",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Yacon?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Yacon"
+      },
+      {
+        "pageid": 5931,
+        "ns": 0,
+        "title": "Chapchai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T14:22:29Z",
+        "lastrevid": 119065,
+        "length": 1947,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Chapchai",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Chapchai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Chapchai"
+      },
+      {
+        "pageid": 11057,
+        "ns": 0,
+        "title": "Sorbet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:57Z",
+        "lastrevid": 120534,
+        "length": 2676,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Sorbet",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Sorbet?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Sorbet"
+      },
+      {
+        "pageid": 24428,
+        "ns": 0,
+        "title": "Kettle",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113908,
+        "length": 2519,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kettle",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kettle?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kettle"
+      },
+      {
+        "pageid": 24664,
+        "ns": 0,
+        "title": "Caway",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113911,
+        "length": 2477,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Caway",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Caway?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Caway"
+      },
+      {
+        "pageid": 24917,
+        "ns": 0,
+        "title": "Papperoni",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113635,
+        "length": 5721,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Papperoni",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Papperoni?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Papperoni"
+      },
+      {
+        "pageid": 25041,
+        "ns": 0,
+        "title": "Dr Rota",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113139,
+        "length": 4187,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Dr_Rota",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Dr_Rota?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Dr_Rota"
+      },
+      {
+        "pageid": 26641,
+        "ns": 0,
+        "title": "Hamira",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113136,
+        "length": 6193,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Hamira",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Hamira?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Hamira"
+      },
+      {
+        "pageid": 26798,
+        "ns": 0,
+        "title": "Prum",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:10:43Z",
+        "lastrevid": 118854,
+        "length": 4189,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Prum",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Prum?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Prum"
+      }
+    ]
+  }
+}

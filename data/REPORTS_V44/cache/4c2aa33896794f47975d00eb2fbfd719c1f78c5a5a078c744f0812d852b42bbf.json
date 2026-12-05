@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114419,
+        "ns": 6,
+        "title": "File:405 - Risnorth.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 390032,
+            "width": 572,
+            "height": 780,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/3/33/405_-_Risnorth.png/revision/latest?cb=20241104054047",
+            "thumbwidth": 572,
+            "thumbheight": 780,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/3/33/405_-_Risnorth.png/revision/latest?cb=20241104054047",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:405_-_Risnorth.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114419",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-04T05:40:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "405 - Risnorth",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114492,
+        "ns": 6,
+        "title": "File:Chap 405 - Chrollo.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2661418,
+            "width": 1991,
+            "height": 1919,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/4/40/Chap_405_-_Chrollo.png/revision/latest/scale-to-width-down/768?cb=20241106073413",
+            "thumbwidth": 768,
+            "thumbheight": 740,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/4/40/Chap_405_-_Chrollo.png/revision/latest?cb=20241106073413",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_405_-_Chrollo.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114492",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-06T07:34:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 405 - Chrollo",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

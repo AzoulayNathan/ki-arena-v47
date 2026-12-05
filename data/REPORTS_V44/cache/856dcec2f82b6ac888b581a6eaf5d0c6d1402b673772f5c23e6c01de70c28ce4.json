@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4790,
+        "ns": 0,
+        "title": "Chapuchai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-01T02:33:45Z",
+        "lastrevid": 2275092,
+        "length": 3115,
+        "fullurl": "https://dragonball.fandom.com/wiki/Chapuchai",
+        "editurl": "https://dragonball.fandom.com/wiki/Chapuchai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Chapuchai",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:7Chapuchai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChapuClones.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapuchai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChapuchaiVsOlibu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Z - Buu's Fury 1403146568384.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GTSouthKai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Olibu vs chapuchai.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

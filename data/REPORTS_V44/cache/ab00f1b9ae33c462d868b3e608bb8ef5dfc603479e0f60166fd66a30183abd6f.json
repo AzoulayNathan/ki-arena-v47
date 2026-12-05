@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 612040,
+        "ns": 0,
+        "title": "Yaneno Chinode",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472316,
+        "length": 3022,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Yaneno_Chinode",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Yaneno_Chinode?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Yaneno_Chinode",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Corps Complet de Yaneno Chinode.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yaneno Chinode Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yaneno Chinode Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yaneno Chinode Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

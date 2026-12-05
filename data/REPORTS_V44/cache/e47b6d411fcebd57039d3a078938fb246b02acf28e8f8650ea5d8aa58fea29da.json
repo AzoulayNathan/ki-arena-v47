@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sherry Polnareff",
+        "pageid": 2835,
+        "size": 4010,
+        "wordcount": 601,
+        "snippet": "",
+        "timestamp": "2024-07-19T19:04:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jean-Pierre Polnareff",
+        "pageid": 351,
+        "size": 57272,
+        "wordcount": 9107,
+        "snippet": "",
+        "timestamp": "2026-10-31T07:12:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Justice - Partie 2 (épisode)",
+        "pageid": 2647,
+        "size": 3960,
+        "wordcount": 643,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:40:54Z"
+      }
+    ]
+  }
+}

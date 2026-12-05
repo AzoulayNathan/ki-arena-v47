@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sorrel",
+        "pageid": 590865,
+        "size": 6236,
+        "wordcount": 918,
+        "snippet": "",
+        "timestamp": "2026-08-27T20:03:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Roselle",
+        "pageid": 590880,
+        "size": 4612,
+        "wordcount": 673,
+        "snippet": "",
+        "timestamp": "2026-05-04T23:00:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 9",
+        "pageid": 577734,
+        "size": 8391,
+        "wordcount": 1272,
+        "snippet": "",
+        "timestamp": "2026-05-05T17:29:20Z"
+      }
+    ]
+  }
+}

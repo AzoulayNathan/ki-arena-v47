@@ -1,0 +1,1 @@
+includes(artStatus43(h)):String(h.artStatus).startsWith('DOWNLOADED')||String(h.artStatus).includes('REVIEWED')))&&(!q||(h.name+' '+(h.form||'')+' '+(h.category||'')).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(q)

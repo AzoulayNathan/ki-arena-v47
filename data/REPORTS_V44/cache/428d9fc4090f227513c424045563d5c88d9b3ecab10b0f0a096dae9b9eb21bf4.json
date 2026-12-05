@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73812,
+        "ns": 6,
+        "title": "File:The Arab world Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180924,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest/scale-to-width-down/768?cb=20180627061818",
+            "thumbwidth": 768,
+            "thumbheight": 512,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest?cb=20180627061818",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:The_Arab_world_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73812",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-27T06:18:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Arab world Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 81731,
+        "ns": 6,
+        "title": "File:Yasuda.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 36986,
+            "width": 225,
+            "height": 225,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a5/Yasuda.png/revision/latest?cb=20190330184428",
+            "thumbwidth": 225,
+            "thumbheight": 225,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a5/Yasuda.png/revision/latest?cb=20190330184428",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Yasuda.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=81731",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-03-30T18:44:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yasuda",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 92509,
+        "ns": 6,
+        "title": "File:Yasuda left in disbelief.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 209363,
+            "width": 762,
+            "height": 497,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/21/Yasuda_left_in_disbelief.png/revision/latest?cb=20220626053604",
+            "thumbwidth": 762,
+            "thumbheight": 497,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/21/Yasuda_left_in_disbelief.png/revision/latest?cb=20220626053604",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Yasuda_left_in_disbelief.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=92509",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-06-26T05:36:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yasuda left in disbelief",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

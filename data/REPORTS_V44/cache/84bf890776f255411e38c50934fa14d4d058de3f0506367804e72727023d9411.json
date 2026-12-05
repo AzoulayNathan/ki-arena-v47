@@ -1,0 +1,37 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 354251,
+        "ns": 6,
+        "title": "File:Billy the Yabuki Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 156458,
+            "width": 411,
+            "height": 351,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f2/Billy_the_Yabuki_Manga_Infobox.png/revision/latest?cb=20260305174003",
+            "thumbwidth": 411,
+            "thumbheight": 351,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f2/Billy_the_Yabuki_Manga_Infobox.png/revision/latest?cb=20260305174003",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Billy_the_Yabuki_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=354251",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-05T17:40:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Billy the Yabuki Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 619963,
+        "ns": 0,
+        "title": "Ratatosk",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472506,
+        "length": 3568,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ratatosk",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ratatosk?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ratatosk",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Ratatosk Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ratatosk Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

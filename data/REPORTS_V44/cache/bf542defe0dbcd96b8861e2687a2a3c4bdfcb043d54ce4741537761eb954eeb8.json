@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Agu",
+        "pageid": 579894,
+        "size": 4991,
+        "wordcount": 747,
+        "snippet": "",
+        "timestamp": "2026-09-04T04:42:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "List of tertiary characters",
+        "pageid": 11756,
+        "size": 212468,
+        "wordcount": 34285,
+        "snippet": "",
+        "timestamp": "2026-10-21T06:13:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Universe 12",
+        "pageid": 578265,
+        "size": 2423,
+        "wordcount": 329,
+        "snippet": "",
+        "timestamp": "2026-09-04T04:43:27Z"
+      }
+    ]
+  }
+}

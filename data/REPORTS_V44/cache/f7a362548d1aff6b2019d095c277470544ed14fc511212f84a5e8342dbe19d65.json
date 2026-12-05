@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 76702,
+        "ns": 0,
+        "title": "Beeta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425008,
+        "length": 1484,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Beeta",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Beeta?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Beeta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beeta SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Monstre de la Baie du Pays des Wa",
+        "pageid": 616057,
+        "size": 2876,
+        "wordcount": 502,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:56:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Monstre de la Baie",
+        "pageid": 24961,
+        "size": 5272,
+        "wordcount": 854,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:56:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rois des Mers",
+        "pageid": 81261,
+        "size": 18462,
+        "wordcount": 3090,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:59:35Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 332446,
+        "ns": 6,
+        "title": "Fichier:Agent Chocolat Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 433453,
+            "width": 557,
+            "height": 557,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Agent_Chocolat_Portrait.png/revision/latest?cb=20170501132240&path-prefix=fr",
+            "thumbwidth": 557,
+            "thumbheight": 557,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Agent_Chocolat_Portrait.png/revision/latest?cb=20170501132240&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Agent_Chocolat_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=332446",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-05-01T13:22:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agent Chocolat Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 332451,
+        "ns": 6,
+        "title": "Fichier:Agent Chocolat Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 59374,
+            "width": 216,
+            "height": 492,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Agent_Chocolat_Manga_Infobox.png/revision/latest?cb=20220412082057&path-prefix=fr",
+            "thumbwidth": 216,
+            "thumbheight": 492,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/be/Agent_Chocolat_Manga_Infobox.png/revision/latest?cb=20220412082057&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Agent_Chocolat_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=332451",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-04-12T08:20:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agent Chocolat Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 382044,
+        "ns": 6,
+        "title": "Fichier:Agent Chocolat Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2715952,
+            "width": 1154,
+            "height": 2030,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/84/Agent_Chocolat_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20180904073520&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 1351,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/84/Agent_Chocolat_Anime_Infobox.png/revision/latest?cb=20180904073520&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Agent_Chocolat_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=382044",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-04T07:35:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agent Chocolat Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

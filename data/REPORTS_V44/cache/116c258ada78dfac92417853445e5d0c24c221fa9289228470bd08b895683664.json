@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kakashi Hatake",
+        "pageid": 1533,
+        "size": 148879,
+        "wordcount": 23865,
+        "snippet": "",
+        "timestamp": "2026-11-26T21:46:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kakashi Gaiden",
+        "pageid": 2672,
+        "size": 11374,
+        "wordcount": 1778,
+        "snippet": "",
+        "timestamp": "2025-12-06T23:48:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pain vs. Kakashi",
+        "pageid": 44246,
+        "size": 5112,
+        "wordcount": 807,
+        "snippet": "",
+        "timestamp": "2025-06-15T19:55:33Z"
+      }
+    ]
+  }
+}

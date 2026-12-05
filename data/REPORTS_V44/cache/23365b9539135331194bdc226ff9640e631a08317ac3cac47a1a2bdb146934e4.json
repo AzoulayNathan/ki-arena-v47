@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Oups ! Gedatsu au pays de la mer bleue",
+        "pageid": 16797,
+        "size": 8249,
+        "wordcount": 1255,
+        "snippet": "",
+        "timestamp": "2026-10-08T22:57:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mer de Nuages",
+        "pageid": 105171,
+        "size": 3746,
+        "wordcount": 579,
+        "snippet": "",
+        "timestamp": "2023-11-15T07:57:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marubenny",
+        "pageid": 620292,
+        "size": 4127,
+        "wordcount": 652,
+        "snippet": "",
+        "timestamp": "2026-10-09T21:34:58Z"
+      }
+    ]
+  }
+}

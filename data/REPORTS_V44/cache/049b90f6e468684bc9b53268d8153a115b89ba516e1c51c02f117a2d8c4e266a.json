@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329696,
+        "ns": 6,
+        "title": "File:Hara Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 128062,
+            "width": 239,
+            "height": 306,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Hara_Manga_Infobox.png/revision/latest?cb=20210710111423",
+            "thumbwidth": 239,
+            "thumbheight": 306,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Hara_Manga_Infobox.png/revision/latest?cb=20210710111423",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hara_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329696",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-10T11:14:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hara Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329697,
+        "ns": 6,
+        "title": "File:Hara Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 812767,
+            "width": 632,
+            "height": 1343,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/70/Hara_Anime_Infobox.png/revision/latest?cb=20210710111518",
+            "thumbwidth": 632,
+            "thumbheight": 1343,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/70/Hara_Anime_Infobox.png/revision/latest?cb=20210710111518",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hara_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329697",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-10T11:15:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hara Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

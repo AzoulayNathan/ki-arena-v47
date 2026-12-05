@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Michiro",
+        "pageid": 4800,
+        "size": 2550,
+        "wordcount": 336,
+        "snippet": "",
+        "timestamp": "2026-08-11T11:59:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 82 (1999)",
+        "pageid": 16070,
+        "size": 11636,
+        "wordcount": 1899,
+        "snippet": "",
+        "timestamp": "2025-09-01T18:41:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Radio Rat",
+        "pageid": 6440,
+        "size": 2150,
+        "wordcount": 324,
+        "snippet": "",
+        "timestamp": "2026-07-20T11:24:13Z"
+      }
+    ]
+  }
+}

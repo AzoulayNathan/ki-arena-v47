@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Clan Inuzuka",
+        "pageid": 251,
+        "size": 3360,
+        "wordcount": 501,
+        "snippet": "",
+        "timestamp": "2024-11-17T17:32:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tsume Inuzuka",
+        "pageid": 937,
+        "size": 2990,
+        "wordcount": 452,
+        "snippet": "",
+        "timestamp": "2024-05-29T15:31:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hana Inuzuka",
+        "pageid": 939,
+        "size": 10235,
+        "wordcount": 1664,
+        "snippet": "",
+        "timestamp": "2023-07-16T13:21:00Z"
+      }
+    ]
+  }
+}

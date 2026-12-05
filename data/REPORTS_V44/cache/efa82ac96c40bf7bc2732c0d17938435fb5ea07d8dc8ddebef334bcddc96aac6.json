@@ -1,0 +1,2776 @@
+[
+  {
+    "id": "01776fb4-3593-44f6-9686-56716aa669f7",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Human-Human Fruit",
+      "jp": "ヒトヒトの実",
+      "romaji": "Hito Hito no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "e4990ff3-5448-4c72-8ff6-bed2665ae117",
+        "name": {
+          "en": "Tony Tony Chopper",
+          "jp": "トニートニー・チョッパー",
+          "romaji": "Tonī Tonī Choppā"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tony-tony-chopper.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "0f596ef8-865a-4088-9514-85a13210363b",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dog-Dog Fruit",
+      "jp": "イヌイヌの実 モデル たぬき",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Tanuki",
+      "romaji": "Tanuki"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "a61bb027-5d9d-4280-9fea-58c773a1ee75",
+        "name": {
+          "en": "Bunbuku",
+          "jp": "ぶんぶく君",
+          "romaji": "Bunbuku-kun"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "1418ceba-3960-4f54-84a0-ede7529652ce",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "String-String Fruit",
+      "jp": "イトイトの実",
+      "romaji": "Ito Ito no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "76328c3f-7cb8-4ecf-9682-6b16e9c43535",
+        "name": {
+          "en": "Donquixote Doflamingo",
+          "jp": "ドンキホーテ・ドフラミンゴ",
+          "romaji": "Donkihōte Dofuramingo"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/donquixote-doflamingo.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "20ce0c04-88af-4f50-9051-2e6322b124aa",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル プテラノドン",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Pteranodon",
+      "romaji": "Pteranodon"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "a86ec37a-94d6-4a00-8795-ba277de333ab",
+        "name": {
+          "en": "King",
+          "jp": "キング",
+          "romaji": "Kingu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/king.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "2c8e2754-b2ef-484f-a2f4-388f46375cbe",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Cat-Cat Fruit",
+      "jp": "ネコネコの実 モデル サーベルタイガー",
+      "romaji": "Neko Neko no Mi"
+    },
+    "model": {
+      "en": "Saber-Toothed Tiger",
+      "romaji": "Saber Tiger"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "d0488653-38ff-4896-bd6d-4040a21fd8de",
+        "name": {
+          "en": "Who's-Who",
+          "jp": "フーズ・フー",
+          "romaji": "Fūzu Fū"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/whos-who.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "339f7942-c345-43a6-888d-3d27b15c10e6",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Human-Human Fruit",
+      "jp": "ヒトヒトの実 モデル“大入道”",
+      "romaji": "Hito Hito no Mi"
+    },
+    "model": {
+      "en": "Onyudo",
+      "romaji": "Onyudo"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "5ea6f22a-3e4a-4e81-85a3-766c879421e1",
+        "name": {
+          "en": "Onimaru",
+          "jp": "オニ丸",
+          "romaji": "Onimaru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/onimaru.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3b3faa47-77f4-495a-81ad-df659d88dead",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Squirrel-Squirrel Fruit",
+      "jp": "リスリスの実 モデル氷リス",
+      "romaji": "Risu Risu no Mi"
+    },
+    "model": {
+      "en": "Ratatoskr",
+      "romaji": "Ratatoskr"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "cbe51057-6e3c-4d5f-b5ff-41e2f6c9981f",
+        "name": {
+          "en": "Ragnir",
+          "jp": "鉄雷",
+          "romaji": "Raguniru"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3ed39efd-4c6e-4784-bf41-7e60e4d6dc9a",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Pile-Pile Fruit",
+      "jp": "ゴチャゴチャの実",
+      "romaji": "Gocha Gocha no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "a763467d-e4f6-463c-b70c-d6872af51022",
+        "name": {
+          "en": "Charlotte Newshi",
+          "jp": "シャーロット・ニューシ",
+          "romaji": "Shārotto Nyūshi"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3ed67f0c-9778-45ad-a605-3a0084b78bbd",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル パキケファロサウルス",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Pachycephalosaurus",
+      "romaji": "Pachycephalosaurus"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "558f6c02-240d-4ab6-8ede-6c0e72307315",
+        "name": {
+          "en": "Ulti",
+          "jp": "うるティ",
+          "romaji": "Uruti"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/ulti.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "407ae384-b23b-4817-8950-f6f8be0c6fdd",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Logia",
+    "name": {
+      "en": "Dark-Dark Fruit",
+      "jp": "ヤミヤミの実",
+      "romaji": "Yami Yami no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-logia.webp",
+    "users": [
+      {
+        "id": "478a2ba5-14d1-4db4-952a-11bb441b11f2",
+        "name": {
+          "en": "Marshall D. Teach",
+          "jp": "マーシャル・ディー・ティーチ",
+          "romaji": "Māsharu Dī Tīchi"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/marshall-d-teach.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4f6a14b3-e7b0-4310-bde2-2738b3e39f1a",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Heal-Heal Fruit",
+      "jp": "チユチユの実",
+      "romaji": "Chiyu Chiyu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "9f5170f9-fc78-4575-bfd7-b9019575b1a1",
+        "name": {
+          "en": "Mansherry",
+          "jp": "マンシェリー",
+          "romaji": "Mansherī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/mansherry.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "5072221c-44be-42d8-9c5d-d569f29763c6",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Age-Age Fruit",
+      "jp": "トシトシの実",
+      "romaji": "Toshi Toshi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "08f896e9-9e4a-40d6-a366-25aea1cd5575",
+        "name": {
+          "en": "Jewelry Bonney",
+          "jp": "ジュエリー・ボニー",
+          "romaji": "Juerī Bonī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/jewelry-bonney.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "529f3bee-2673-4138-81ad-7509b21deac7",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Logia",
+    "name": {
+      "en": "Sand-Sand Fruit",
+      "jp": "スナスナの実",
+      "romaji": "Suna Suna no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-logia.webp",
+    "users": [
+      {
+        "id": "40d5626b-ae8d-4ce3-92b6-46e2d72a20a2",
+        "name": {
+          "en": "Crocodile",
+          "jp": "クロコダイル",
+          "romaji": "Kurokodairu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/crocodile.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "59d35fe6-59dd-4d01-ac2c-9deebc91189b",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dog-Dog Fruit",
+      "jp": "イヌイヌの実 モデル 大口真神",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Okuchi no Makami",
+      "romaji": "Okuchi no Makami"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "ca275aa6-40e5-47e0-9c47-d75a8a2ab48a",
+        "name": {
+          "en": "Yamato",
+          "jp": "ヤマト",
+          "romaji": "Yamato"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/yamato.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "5ed786f5-dc5f-419a-9e08-a5e5622cf317",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Float-Float Fruit",
+      "jp": "フワフワの実",
+      "romaji": "Fuwa Fuwa no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "f2282bdf-c445-4cb0-a633-92e2ad898d4b",
+        "name": {
+          "en": "Shiki",
+          "jp": "シキ"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shiki.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6342bf76-fae5-493f-9f6a-cf84a67ecdfc",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Grow-Grow Fruit",
+      "jp": "イクイクの実",
+      "romaji": "Iku Iku no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "f4dfe14f-4248-4e2e-a54e-34a9d436cc82",
+        "name": {
+          "en": "Biblo",
+          "jp": "ビブロ",
+          "romaji": "Biburo"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "672a7769-1703-484a-9f67-11a1d8d69d48",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Op-Op Fruit",
+      "jp": "オペオペの実",
+      "romaji": "Ope Ope no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "d97d1d19-0873-4c48-8014-2a4578344895",
+        "name": {
+          "en": "Trafalgar D. Water Law",
+          "jp": "トラファルガー・ディー・ワーテル・ロー",
+          "romaji": "Torafarugā Dī Wāteru Rō"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/trafalgar-d-water-law.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6c96d12f-95b2-4e49-95e1-7ae1ff00dfd0",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル アロサウルス",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Allosaurus",
+      "romaji": "Allosaurus"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "8b3898ff-e718-4ba9-bb81-4bf3cb1d1ffd",
+        "name": {
+          "en": "X. Drake",
+          "jp": "ディエス・ドレーク",
+          "romaji": "Diesu Dorēku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/x-drake.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "8354bb8f-0c4d-4a46-90c0-064692b5abe2",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Sala-Sala Fruit",
+      "jp": "サラサラの実 モデル\"アホロートル\"",
+      "romaji": "Sara Sara no Mi"
+    },
+    "model": {
+      "en": "Axolotl",
+      "romaji": "Axolotl"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "56fb01bf-8702-4e4b-a10c-397278aff33e",
+        "name": {
+          "en": "Smiley",
+          "jp": "スマイリー",
+          "romaji": "Sumairī"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "85cfd4f6-30fa-4300-bfbe-ddbcb6a8ec46",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Stone-Stone Fruit",
+      "jp": "イシイシの実",
+      "romaji": "Ishi Ishi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "87169f2c-bcb5-486d-8ea8-602515c8f8d3",
+        "name": {
+          "en": "Pica",
+          "jp": "ピーカ",
+          "romaji": "Pīka"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/pica.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "882fbe6f-1e0f-488a-b56b-1060cd960357",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Logia",
+    "name": {
+      "en": "Swamp-Swamp Fruit",
+      "jp": "ヌマヌマの実",
+      "romaji": "Numa Numa no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-logia.webp",
+    "users": [
+      {
+        "id": "79496b3a-3573-4e6f-9f41-eb982d64f1c1",
+        "name": {
+          "en": "Caribou",
+          "jp": "カリブー",
+          "romaji": "Karibū"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/caribou.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "897808df-7584-4212-890d-43430d3206a4",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Straw-Straw Fruit",
+      "jp": "ワラワラの実",
+      "romaji": "Wara Wara no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "6249f734-5603-42df-a0fc-cd5be8988df7",
+        "name": {
+          "en": "Basil Hawkins",
+          "jp": "バジル・ホーキンス",
+          "romaji": "Bajiru Hōkinsu"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/basil-hawkins.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "8a834f42-603e-4095-ab4d-3e15b2a56d53",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Revive-Revive Fruit",
+      "jp": "ヨミヨミの実",
+      "romaji": "Yomi Yomi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "baae92a0-0b52-4e4e-a679-dd695e280664",
+        "name": {
+          "en": "Brook",
+          "jp": "ブルック",
+          "romaji": "Burukku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/brook.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "8b84d55d-4899-4984-9568-7ed6c0f26ee8",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Munch-Munch Fruit",
+      "jp": "バクバクの実",
+      "romaji": "Baku Baku no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "9a8c536f-e34b-4f93-80b0-1849d8d33979",
+        "name": {
+          "en": "Wapol",
+          "jp": "Waporu",
+          "romaji": "ワポル"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wapol.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "9883bb0f-9b47-43ea-a8e5-b936435b2543",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル トリケラトプス",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Triceratops",
+      "romaji": "Triceratops"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "7e7b0234-81f2-4cc4-9b0c-988d75b4c9b6",
+        "name": {
+          "en": "Sasaki",
+          "jp": "ササキ",
+          "romaji": "Sasaki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/sasaki.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b185f2cf-5990-47f0-8841-36298069cf2f",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Spider-Spider Fruit",
+      "jp": "クモクモの実 モデル ロサミガレ・グラウボゲリィ",
+      "romaji": "Kumo Kumo no Mi"
+    },
+    "model": {
+      "en": "Rosamygale Grauvogeli",
+      "romaji": "Rosamygale Grauvogeli"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "6715b3df-c414-4a00-b627-283f206d6246",
+        "name": {
+          "en": "Black Maria",
+          "jp": "ブラックマリア",
+          "romaji": "Burakkumaria"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/black-maria.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "bb5f5c0d-d867-47c7-b47d-c9805423510a",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dog-Dog Fruit",
+      "jp": "イヌイヌの実 モデル 猟犬",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Hound",
+      "romaji": "Hound"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "b1cd665a-77a0-4251-a429-5c28a11d414f",
+        "name": {
+          "en": "Hound",
+          "jp": "ハウンド",
+          "romaji": "Haundo"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/hound.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "bba65519-44a6-40f8-a77d-47738fb9842d",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル スピノサウルス",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Spinosaurus",
+      "romaji": "Spinosaurus"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "048559e0-4533-49e9-91f5-f14facb3aa5f",
+        "name": {
+          "en": "Page One",
+          "jp": "ページワン",
+          "romaji": "Pējiwan"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/page-one.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c05b523a-5d56-46fd-b8bc-042720a07d99",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Tweet-Tweet Fruit",
+      "jp": "トリトリの実 モデル 不死鳥",
+      "romaji": "Tori Tori no Mi"
+    },
+    "model": {
+      "en": "Phoenix",
+      "romaji": "Phoenix"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "be240ba1-d62b-4ff4-a3b7-7e151ed1faef",
+        "name": {
+          "en": "Polo Marco",
+          "jp": "ポーロ・マルコ",
+          "romaji": "Pōro Maruko"
+        },
+        "status": "Alive",
+        "image_url": null,
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c93a5820-c5ff-45d7-a2ad-073dbd92d425",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Mochi-Mochi Fruit",
+      "jp": "モチモチの実",
+      "romaji": "Mochi Mochi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "e7461381-f3bc-4d85-9585-990a82b927bc",
+        "name": {
+          "en": "Charlotte Katakuri",
+          "jp": "シャーロット・カタクリ",
+          "romaji": "Shārotto Katakuri"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-katakuri.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "cbc1200a-42ab-4b1b-aed7-36cd4a24c33d",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Hana-Hana Fruit",
+      "jp": "ハナハナの実",
+      "romaji": "Hana Hana no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "a90303a5-0e88-4934-9cf2-012ed5af7183",
+        "name": {
+          "en": "Nico Robin",
+          "jp": "ニコ・ロビン",
+          "romaji": "Niko Robin"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nico-robin.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d8e814f5-c34e-43fb-b352-179eafb061b6",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Magnet-Magnet Fruit",
+      "jp": "ジキジキの実",
+      "romaji": "Jiki Jiki no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "38e2ed23-1c1d-4e49-a0ed-04ffa9cb57c2",
+        "name": {
+          "en": "Eustass Kid",
+          "jp": "ユースタス・キッド",
+          "romaji": "Yūsutasu Kiddo"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/eustass-kid.webp",
+        "is_active": true
+      },
+      {
+        "id": "3de38c9c-d094-49bb-b65d-6bbb7aeead7c",
+        "name": {
+          "en": "John",
+          "jp": "ジョン",
+          "romaji": "Jon"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/john.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "ddf38d6b-87fe-4238-b6a3-a2a29dd56366",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Elephant-Elephant Fruit",
+      "jp": "ゾウゾウの実 モデル \"マンモス\"",
+      "romaji": "Zou Zou no Mi"
+    },
+    "model": {
+      "en": "Mammoth",
+      "romaji": "Mammoth"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "deb96982-ffc9-441e-8d12-b98a207aabda",
+        "name": {
+          "en": "Jack",
+          "jp": "ジャック",
+          "romaji": "Jakku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/jack.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f231fe11-adae-4781-bfec-5ee2b9b6af09",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル ニーズホッグ",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Nidhoggr",
+      "romaji": "Nidhöggr"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "456509c8-1adb-478c-8287-6e0be9ead641",
+        "name": {
+          "en": "Loki",
+          "jp": "ロキ",
+          "romaji": "Roki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/loki.webp",
+        "is_active": true
+      },
+      {
+        "id": "db7772b3-d8cc-4d35-930b-d3f4181e78bb",
+        "name": {
+          "en": "Warrior God",
+          "jp": "戦神",
+          "romaji": "Ikusagami"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "f4ba7f34-f157-40a2-9e5d-a0c4c66299a0",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル ブラキオサウルス",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Brachiosaurus",
+      "romaji": "Brachiosaurus"
+    },
+    "sub_type": "Ancient",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "845137f4-c5ef-4aa6-8b20-8c9c2e0898c3",
+        "name": {
+          "en": "Queen",
+          "jp": "クイーン",
+          "romaji": "Kuīn"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/queen.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f7b4472a-cb35-41f7-b13c-f7abb93d0e37",
+    "created_at": "2026-11-26T16:17:37.231951+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Wring-Wring Fruit",
+      "jp": "シボシボの実",
+      "romaji": "Shibo Shibo no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "33cbf20e-f5b1-4680-a817-97edab1a4580",
+        "name": {
+          "en": "Charlotte Smoothie",
+          "jp": "シャーロット・スムージー",
+          "romaji": "Shārotto Sumūjī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-smoothie.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "9eab721d-7985-45c8-a6fa-c26bf1b013f9",
+    "created_at": "2026-09-13T00:46:29.838009+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Mutt-Mutt Fruit",
+      "jp": "イヌイヌの実 モデル「ダックスフント」",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Dachshund",
+      "romaji": "Dakkusufunto"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "19c18585-ce63-4071-90af-d96c2dc92411",
+        "name": {
+          "en": "Lassoo",
+          "jp": "ラッスー",
+          "romaji": "Rassū"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/lassoo.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b6d3fb66-052a-457b-89fb-aaf1dddb6687",
+    "created_at": "2026-09-13T00:46:29.838009+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Soul-Soul Fruit",
+      "jp": "ソルソルの実",
+      "romaji": "Soru Soru no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "84ea09d9-6e55-408d-81f7-f5901c86510c",
+        "name": {
+          "en": "Charlotte Linlin",
+          "jp": "シャーロット・リンリン",
+          "romaji": "Shārotto Rinrin"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-linlin.webp",
+        "is_active": true
+      },
+      {
+        "id": "52e4de44-749c-4fc2-a324-486303da6d57",
+        "name": {
+          "en": "Carmel",
+          "jp": "カルメル",
+          "romaji": "Karumeru"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/carmel.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "08bc5802-fcb9-40b5-af54-1a5a55ad9de7",
+    "created_at": "2026-09-12T23:37:31.614754+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Barrel-Barrel Fruit",
+      "jp": "ツツツツの実",
+      "romaji": "Tsutsu Tsutsu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "d73cab6b-5957-42a0-8881-40c9c1d4df9c",
+        "name": {
+          "en": "Urban",
+          "jp": "ウルバン",
+          "romaji": "Uruban"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/urban.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "457d3735-3641-4f3a-9c4a-d0fafc419d79",
+    "created_at": "2026-09-12T23:37:31.614754+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Berry-Berry Fruit",
+      "jp": "ベリベリの実",
+      "romaji": "Beri Beri no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "58aa6c35-7f3e-4499-893e-c1eb7f9b09bb",
+        "name": {
+          "en": "Very Good",
+          "jp": "ベリーグッド",
+          "romaji": "Berīguddo"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/very-good.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "9a44430a-63f7-490e-b2a8-8bf1c3be19cb",
+    "created_at": "2026-09-12T23:37:31.614754+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Wheel-Wheel Fruit",
+      "jp": "シャリシャリの実",
+      "romaji": "Shari Shari no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "f66fef16-5494-4b8d-9bde-37c1cf12e8c2",
+        "name": {
+          "en": "Sharinguru",
+          "jp": "シャリングル",
+          "romaji": "Sharinguru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/sharinguru.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "9b293bb6-1d6a-4924-9d25-decc4770a23a",
+    "created_at": "2026-09-12T23:37:31.614754+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Ride-Ride Fruit",
+      "jp": "ノリノリの実",
+      "romaji": "Nori Nori no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "bca61964-756a-4721-a725-c9b8b5184572",
+        "name": {
+          "en": "Bluegrass",
+          "jp": "ブルーグラス",
+          "romaji": "Burūgurasu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bluegrass.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b0a41752-d164-4cf2-83fa-99f064b4ec49",
+    "created_at": "2026-09-12T23:37:31.614754+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Rust-Rust Fruit",
+      "jp": "サビサビの実",
+      "romaji": "Sabi Sabi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "dfb2f135-1faf-40c6-8f7b-1102dd75dd9c",
+        "name": {
+          "en": "Shu",
+          "jp": "シュウ",
+          "romaji": "Shū"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shu.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c148522c-6ac9-49a2-9d0e-e269c306c83b",
+    "created_at": "2026-09-12T23:37:31.614754+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Ott-Ott Fruit",
+      "jp": "ラコラコの実",
+      "romaji": "Rako Rako no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "0dfdeba5-6dc8-4acb-8976-c7b1e479e77e",
+        "name": {
+          "en": "Pomsky",
+          "jp": "ポンスキー",
+          "romaji": "Ponsukī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/pomsky.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "0a6ce45a-6250-40ab-8ca4-c1b1d811c21a",
+    "created_at": "2026-09-12T21:49:37.90148+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Horse-Horse Fruit",
+      "jp": "ウマウマの実 モデル ペガサス",
+      "romaji": "Uma Uma no Mi"
+    },
+    "model": {
+      "en": "Pegasus",
+      "romaji": "Pegasus"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "84869e47-594d-4475-8235-6975037cd640",
+        "name": {
+          "en": "Pierre",
+          "jp": "ピエール",
+          "romaji": "Piēru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/pierre.webp",
+        "is_active": true
+      },
+      {
+        "id": "ae9adc27-9ca7-4a10-8004-75bcfade50ad",
+        "name": {
+          "en": "Stronger",
+          "jp": "ストロンガー",
+          "romaji": "Sutorongā"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/stronger.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b12f569f-ab9f-49a8-9882-22a9e56d52c3",
+    "created_at": "2026-09-12T21:49:37.90148+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Sing-Sing Fruit",
+      "jp": "ウタウタの実",
+      "romaji": "Uta Uta no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/sing-sing-fruit.webp",
+    "users": [
+      {
+        "id": "be8aa780-ebaa-45f9-85d5-b16fc467a64d",
+        "name": {
+          "en": "Uta",
+          "jp": "ウタ",
+          "romaji": null
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/uta.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "09d3a8f3-c701-48e4-83c0-3cbfecdec3c8",
+    "created_at": "2026-09-12T20:43:05.998995+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Bug-Bug Fruit",
+      "jp": "ムシムシの実 モデルスズメバチ",
+      "romaji": "Mushi Mushi no Mi"
+    },
+    "model": {
+      "en": "Hornet",
+      "romaji": "Suzumebachi"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "eee88a78-5e47-4503-b1e1-1bb77a2f9ad3",
+        "name": {
+          "en": "Bian",
+          "jp": "ビアン",
+          "romaji": null
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bian.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f542206d-635a-434e-b1ce-a7bec28eb200",
+    "created_at": "2026-09-12T20:43:05.998995+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Bug-Bug Fruit",
+      "jp": "ムシムシの実 モデルカブトムシ",
+      "romaji": "Mushi Mushi no Mi"
+    },
+    "model": {
+      "en": "Rhinoceros Beetle",
+      "romaji": "Kabutomushi"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "c1482cb5-11c5-4ab0-ae5a-92880a3b1a3c",
+        "name": {
+          "en": "Kabu",
+          "jp": "カブ",
+          "romaji": null
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kabu.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6d6efc43-14f0-411c-8213-d13772c16ce6",
+    "created_at": "2026-09-12T20:38:58.495481+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Elephant-Elephant Fruit",
+      "jp": "ゾウゾウの実",
+      "romaji": "Zou Zou no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "d7c83df4-4878-4eff-8d03-a04da658f7da",
+        "name": {
+          "en": "Funkfreed",
+          "jp": "ファンクフリード",
+          "romaji": "Fankufurīdo"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/funkfreed.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "89f994d9-0d27-4eda-af68-ef8bf6e1b894",
+    "created_at": "2026-09-12T20:38:58.495481+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Arrow-Arrow Fruit",
+      "jp": "アロアロの実",
+      "romaji": "Aro Aro no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "1e2ed2da-2eb1-4645-98e5-e6b417ee8f2e",
+        "name": {
+          "en": "Saint Manmayer Gunko",
+          "jp": "マンマイヤー・軍子宮",
+          "romaji": "Manmaiyā Gunko Gū"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/manmayer-gunko.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4d8f7f0a-c2c5-474c-aab5-6e7425ad6210",
+    "created_at": "2026-09-12T20:29:23.992252+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Thorn-Thorn Fruit",
+      "jp": "イバイバの実",
+      "romaji": "Iba Iba no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "89480411-0398-4fff-b5aa-5acf58e782ca",
+        "name": {
+          "en": "Saint Shepherd Sommers",
+          "jp": "シェパード・ソマーズ聖",
+          "romaji": "Shepādo Somāzu Sei"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shepherd-sommers.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "075a6130-ebee-4042-a35a-07602cd20312",
+    "created_at": "2026-09-12T20:22:42.765881+00:00",
+    "type": "Unknown",
+    "name": {
+      "en": "Glorp-Glorp Fruit",
+      "jp": "グニョグニョの実",
+      "romaji": "Gunyo Gunyo no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-unknown.webp",
+    "users": [
+      {
+        "id": "a91e7d70-5f41-446b-89ec-82e2d8aa100a",
+        "name": {
+          "en": "Prince Grus",
+          "jp": "プリンス・グルス",
+          "romaji": "Purinsu Gurusu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/prince-grus.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "11a15f85-a888-4d7e-af6d-6ce1d1eceefc",
+    "created_at": "2026-09-12T20:22:42.765881+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Whip-Whip Fruit",
+      "jp": "ムチムチの実",
+      "romaji": "Muchi Muchi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "9f30a669-4d08-4efe-b7b7-6f687c39f58b",
+        "name": {
+          "en": "Kujaku",
+          "jp": "孔雀",
+          "romaji": "Kujaku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kujaku.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "7667a638-ccaf-4267-ab03-d5881a4d65ad",
+    "created_at": "2026-09-12T20:22:42.765881+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dragon-Dragon Fruit",
+      "jp": "リュウリュウの実 モデル麒麟",
+      "romaji": "Ryu Ryu no Mi"
+    },
+    "model": {
+      "en": "Kirin",
+      "romaji": "Kirin"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "9e9f12cd-cf49-4960-aa77-8780b50f790f",
+        "name": {
+          "en": "Saint Rimoshifu Killingham",
+          "jp": "リモシフ・キリンガム聖",
+          "romaji": "Rimoshifu Kiringamu Sei"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/rimoshifu-killingham.webp",
+        "is_active": true
+      },
+      {
+        "id": "db7772b3-d8cc-4d35-930b-d3f4181e78bb",
+        "name": {
+          "en": "Warrior God",
+          "jp": "戦神",
+          "romaji": "Ikusagami"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "b051d3a5-baf2-43d5-add5-529dcd293fa8",
+    "created_at": "2026-09-12T18:58:53.354759+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Boom-Boom Fruit",
+      "jp": "ボムボムの実",
+      "romaji": "Bomu Bomu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/bomu-bomu-no-mi.webp",
+    "users": [
+      {
+        "id": "4baef525-b10a-486f-8de9-3c887854a862",
+        "name": {
+          "en": "Gem",
+          "jp": "ジェム",
+          "romaji": "Jemu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/gem.webp",
+        "is_active": true
+      },
+      {
+        "id": "d876d99b-73a4-4f5c-9a6f-d443f3aebba5",
+        "name": {
+          "en": "Ganzui",
+          "jp": "ガンズイ",
+          "romaji": "Ganzui"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "c1545f32-debd-41dd-9942-51db7e14df79",
+    "created_at": "2026-09-12T18:58:53.354759+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Ox-Ox Fruit",
+      "jp": "ウシウシの実 モデル 野牛",
+      "romaji": "Ushi Ushi no Mi"
+    },
+    "model": {
+      "en": "Bison",
+      "romaji": "Bison"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/ushi-ushi-no-mi-bison.webp",
+    "users": [
+      {
+        "id": "b96ba706-421e-4c3d-bd86-a4f4ade3b607",
+        "name": {
+          "en": "Dalton",
+          "jp": "ドルトン",
+          "romaji": "Doruton"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/dalton.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "5fba2ee5-f953-4358-8e5a-b0c58cb050f7",
+    "created_at": "2026-07-27T00:08:20.284798+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Jacket-Jacket Fruit",
+      "jp": "ジャケジャケの実",
+      "romaji": "Jake Jake no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "70d67819-7cbe-459d-bd79-4c97174a1aed",
+        "name": {
+          "en": "Kelly Funk",
+          "jp": "ケリー・ファンク",
+          "romaji": "Kerī Fanku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kelly-funk.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4c38bb14-a5a9-43b1-a1df-63fea14fb1ef",
+    "created_at": "2026-07-25T13:32:07.044705+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Ripe-Ripe Fruit",
+      "jp": "ジュクジュクの実",
+      "romaji": "Juku Juku no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "6765a4bf-1ba3-4405-8263-66c29dbc5cf4",
+        "name": {
+          "en": "Shinobu",
+          "jp": "しのぶ",
+          "romaji": "Shinobu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shinobu.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "593a407a-c7cf-4824-8c40-48da3ed11e01",
+    "created_at": "2026-07-25T13:32:07.044705+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Swim-Swim Fruit",
+      "jp": "スイスイの実",
+      "romaji": "Sui Sui no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "45eaf914-b933-4dc7-9d23-86099ba36a00",
+        "name": {
+          "en": "Senor Pink",
+          "jp": "セニョール・ピンク",
+          "romaji": "Senyōru Pinku"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/senor-pink.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "a24ba66b-9307-4acf-897a-f29db7257fe5",
+    "created_at": "2026-07-25T13:32:07.044705+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Bind-Bind Fruit",
+      "jp": "オリオリの実",
+      "romaji": "Ori Ori no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "6ff708d1-976a-4cfe-9996-dc6e36ea226d",
+        "name": {
+          "en": "Hina",
+          "jp": "ヒナ",
+          "romaji": "Hina"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/hina.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "ba092061-01ff-4d1c-81c8-fd9bdf6f1756",
+    "created_at": "2026-07-25T13:32:07.044705+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Sew-Sew Fruit",
+      "jp": "ヌイヌイの実",
+      "romaji": "Nui Nui no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/nui-nui-no-mi.webp",
+    "users": [
+      {
+        "id": "5ec2113f-2622-4f80-b288-8dd15cfbc614",
+        "name": {
+          "en": "Leo",
+          "jp": "レオ",
+          "romaji": "Reo"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/leo.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "c60b66ea-e188-4178-9a5b-e03cbd6dc809",
+    "created_at": "2026-07-25T13:32:07.044705+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Calm-Calm Fruit",
+      "jp": "ナギナギの実",
+      "romaji": "Nagi Nagi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "20093942-c014-4e33-9c2c-55277aa0a78b",
+        "name": {
+          "en": "Donquixote Rosinante",
+          "jp": "ドンキホーテ・ロシナンテ",
+          "romaji": "Donkihōte Roshinante"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/donquixote-rosinante.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "226f37d6-12bc-4422-8786-c7ee613c5bf9",
+    "created_at": "2026-07-25T13:18:33.088224+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Spin-Spin Fruit",
+      "jp": "グルグルの実",
+      "romaji": "Guru Guru no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "5ff41420-7b50-4a6c-a9d6-9ec64f774b6a",
+        "name": {
+          "en": "Buffalo",
+          "jp": "バッファロー",
+          "romaji": "Baffarō"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/buffalo.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "dffd66f5-f701-47ea-909b-e1f354d2ccd1",
+    "created_at": "2026-07-25T13:18:33.088224+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Millet-Millet Fruit",
+      "jp": "キビキビの実",
+      "romaji": "Kibi Kibi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "04a5553e-7fa8-4163-add8-3a515aabe2d8",
+        "name": {
+          "en": "Kurozumi Tama",
+          "jp": "黒炭玉",
+          "romaji": "Kurozumi Tama"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kurozumi-tama.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "242ab959-6efc-4a34-bb67-16cf0d9518f1",
+    "created_at": "2026-07-25T13:14:12.121767+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Mole-Mole Fruit",
+      "jp": "モグモグの実",
+      "romaji": "Mogu Mogu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "31292986-4bba-4ecb-abdb-07888d41e8b6",
+        "name": {
+          "en": "Drophy",
+          "jp": "ドロフィー",
+          "romaji": "Dorofī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/drophy.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "57f6b8fc-29ba-4353-aa67-d1fdffa8cb29",
+    "created_at": "2026-07-25T13:14:12.121767+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Kilo-Kilo Fruit",
+      "jp": "キロキロの実",
+      "romaji": "Kiro Kiro no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/kiro-kiro-no-mi.webp",
+    "users": [
+      {
+        "id": "26d1e775-2e2a-4533-9d86-84febe32378d",
+        "name": {
+          "en": "Mikita",
+          "jp": "ミキータ",
+          "romaji": "Mikīta"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/mikita.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "b3731d43-4f67-45d8-b2a2-faaa5d9bd1e3",
+    "created_at": "2026-07-25T13:14:12.121767+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Pop-Pop Fruit",
+      "jp": "パムパムの実",
+      "romaji": "Pamu Pamu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "783ba55d-7721-487f-9a22-9c6f49d853a3",
+        "name": {
+          "en": "Gladius",
+          "jp": "グラディウス",
+          "romaji": "Guradiusu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/gladius.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d4074031-5356-4027-a5be-435bd86f4264",
+    "created_at": "2026-07-25T13:14:12.121767+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Glare-Glare Fruit",
+      "jp": "ギロギロの実",
+      "romaji": "Giro Giro no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "2bc21eae-3879-4399-807f-7b35a9f03bf6",
+        "name": {
+          "en": "Viola",
+          "jp": "ヴィオラ",
+          "romaji": "Viora"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/viola.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f968a685-4e3c-4786-894a-7dc1e035ccbf",
+    "created_at": "2026-07-25T13:14:12.121767+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Ton-Ton Fruit",
+      "jp": "トントンの実",
+      "romaji": "Ton Ton no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "0daa862b-ed81-48ae-a593-571e73c09927",
+        "name": {
+          "en": "Machvise",
+          "jp": "マッハバイス",
+          "romaji": "Mahhabaisu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/machvise.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "fb6d2616-0e73-42cc-b376-b47cac5f4c03",
+    "created_at": "2026-07-25T13:14:12.121767+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Art-Art Fruit",
+      "jp": "アトアトの実",
+      "romaji": "Ato Ato no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "ea71911c-4f9a-4202-b263-cf6a4f981ab9",
+        "name": {
+          "en": "Giolla",
+          "jp": "ジョーラ",
+          "romaji": "Jōra"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/giolla.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "225484f8-a341-4797-9651-0e053de6cb68",
+    "created_at": "2026-07-21T02:43:09.699336+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Pump-Pump Fruit",
+      "jp": "コブコブの実",
+      "romaji": "Kobu Kobu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "0e137862-314a-4765-a003-566134053136",
+        "name": {
+          "en": "Belo Betty",
+          "jp": "ベロ・ベティ",
+          "romaji": "Bero Beti"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/belo-betty.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "472ee81b-6b37-4663-8849-53807b219d89",
+    "created_at": "2026-07-21T02:43:09.699336+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Push-Push Fruit",
+      "jp": "オシオシの実",
+      "romaji": "Oshi Oshi no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "5dbd4b9a-b154-4953-b4c2-a78363f0f925",
+        "name": {
+          "en": "Morley",
+          "jp": "モーリー",
+          "romaji": "Mōrī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/morley.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "308d1cab-a600-4c0e-8e1b-bddf2d34a6c0",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Cream-Cream Fruit",
+      "jp": "クリクリの実",
+      "romaji": "Kuri Kuri no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "0c03b37c-71c9-4e4b-ae18-c4aa1a050315",
+        "name": {
+          "en": "Charlotte Opera",
+          "jp": "シャーロット・オペラ",
+          "romaji": "Shārotto Opera"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-opera.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3915e4cf-f6fb-4b34-ab96-19a1a5e1997f",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Glug-Glug Fruit",
+      "jp": "ガブガブの実",
+      "romaji": "Gabu Gabu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "a3013b62-3d1f-4b72-aa8d-3a1c7b390cb0",
+        "name": {
+          "en": "Vasco Shot",
+          "jp": "バスコ・ショット",
+          "romaji": "Basuko Shotto"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/vasco-shot.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "3ee9d3a9-d957-45df-9da6-22cb2ceb09ee",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Huge-Huge Fruit",
+      "jp": "デカデカの実",
+      "romaji": "Deka Deka no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "dca8fa19-c1cf-43da-936d-4323a0adf1bd",
+        "name": {
+          "en": "Sanjuan Wolf",
+          "jp": "サンファン・ウルフ",
+          "romaji": "Sanfan Urufu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/sanjuan-wolf.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4561000a-6a9e-48f7-9869-3290c2213e7c",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Pocket-Pocket Fruit",
+      "jp": "ポケポケの実",
+      "romaji": "Poke Poke no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "3172af50-07e5-456f-9196-84f4dfaf4422",
+        "name": {
+          "en": "Blamenco",
+          "jp": "ブラメンコ",
+          "romaji": "Buramenko"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/blamenco.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4a61680a-347f-4d12-b76d-0450c87b9eed",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dog-Dog Fruit",
+      "jp": "イヌイヌの実 モデル九尾の狐",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Nine Tailed Fox",
+      "romaji": "Kyubi no Kitsune"
+    },
+    "sub_type": "Mythical",
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "1838ee04-f987-4f4b-b7bf-48e48fe55118",
+        "name": {
+          "en": "Catarina Devon",
+          "jp": "カタリーナ・デボン",
+          "romaji": "Katarīna Debon"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/catarina-devon.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6add68c6-b361-48e1-9bb0-c06ec00323db",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Isle-Isle Fruit",
+      "jp": "シマシマの実",
+      "romaji": "Shima Shima no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "803bd16e-26aa-4c26-b907-8cfd716a9a16",
+        "name": {
+          "en": "Avalo Pizarro",
+          "jp": "アバロ・ピサロ",
+          "romaji": "Abaro Pisaro"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/avalo-pizarro.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "8beb4bb4-2e51-4dff-ad16-75caa754532a",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Book-Book Fruit",
+      "jp": "ブクブクの実",
+      "romaji": "Buku Buku no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "a496d998-fa7b-47d4-a9ad-92c6e2b31701",
+        "name": {
+          "en": "Charlotte Mont-d'Or",
+          "jp": "シャーロット・モンドール",
+          "romaji": "Shārotto Mondōru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-mont-dor.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "94f066cb-0efe-4336-8790-21f6dba9bca2",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Mirror-Mirror Fruit",
+      "jp": "ミラミラの実",
+      "romaji": "Mira Mira no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "10291642-1464-4a31-969d-1a5001803ac7",
+        "name": {
+          "en": "Charlotte Brûlée",
+          "jp": "シャーロット・ブリュレ",
+          "romaji": "Shārotto Buryure"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-br-l-e.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "ad7f27c6-74c0-45dc-9f48-ec44969bf1d9",
+    "created_at": "2026-07-21T01:59:59.743844+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Slow-Slow Fruit",
+      "jp": "ノロノロの実",
+      "romaji": "Noro Noro no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "a3348406-7f4f-47ac-8af9-76582c16f370",
+        "name": {
+          "en": "Foxy",
+          "jp": "フォクシー",
+          "romaji": "Fokushī"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/foxy.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "4fd8cee4-b70b-4d48-bcd2-3b5ee020bc17",
+    "created_at": "2026-07-21T01:43:09.13824+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Butter-Butter Fruit",
+      "jp": "バタバタの実",
+      "romaji": "Bata Bata no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "626f7b37-0af9-4e2f-b998-209c6cad1c76",
+        "name": {
+          "en": "Charlotte Galette",
+          "jp": "シャーロット・ガレット",
+          "romaji": "Shārotto Garetto"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/charlotte-galette.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "023cfed0-3899-4ab6-a7c9-8ca5f93fbb3f",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Snake-Snake Fruit",
+      "jp": "ヘビヘビの実 モデル キングコブラ",
+      "romaji": "Hebi Hebi no Mi"
+    },
+    "model": {
+      "en": "King Cobra",
+      "romaji": "King Cobra"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "e7c0a507-fd32-4879-9e36-4cb9cd34a09a",
+        "name": {
+          "en": "Boa Marigold",
+          "jp": "ボア・マリーゴールド",
+          "romaji": "Boa Marīgōrudo"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/boa-marigold.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "09d05065-53d7-4e53-a0fb-238b753d0a75",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Spike-Spike Fruit",
+      "jp": "トゲトゲの実",
+      "romaji": "Toge Toge no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "296ee79b-332e-410b-94a9-6dc5920504c4",
+        "name": {
+          "en": "Zala",
+          "jp": "ザラ",
+          "romaji": "Zara"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/zala.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "0e61f3be-2feb-42ad-9f07-212a200dfa54",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Tweet-Tweet Fruit",
+      "jp": "トリトリの実 モデル “隼”",
+      "romaji": "Tori Tori no Mi"
+    },
+    "model": {
+      "en": "Falcon",
+      "romaji": "Falcon"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "aad4d7af-fd1f-4bcf-9716-a9e34300755d",
+        "name": {
+          "en": "Pell",
+          "jp": "ペル",
+          "romaji": "Peru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/pell.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "17ae7774-ca56-4710-8756-262837df3d8a",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Logia",
+    "name": {
+      "en": "Rumble-Rumble Fruit",
+      "jp": "ゴロゴロの実",
+      "romaji": "Goro Goro no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/goro-goro-no-mi.webp",
+    "users": [
+      {
+        "id": "2cb6530f-bdb0-4889-bb2a-b7cfa57c3f14",
+        "name": {
+          "en": "Enel",
+          "jp": "エネル",
+          "romaji": "Eneru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/enel.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "21175b9b-c0e4-4586-b495-2472185badf4",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Batto Batto no Mi",
+      "jp": "バットバットの実",
+      "romaji": "Batto Batto no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "f57c09d8-73d9-4a7d-9d80-bcdd57b7035a",
+        "name": {
+          "en": "Stussy",
+          "jp": "ステューシー",
+          "romaji": "Sutyūshī"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/stussy.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "6cd16d32-1d93-460b-8985-d3afc0250e7b",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Mutt-Mutt Fruit",
+      "jp": "イヌイヌの実 モデル「狼」",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Wolf",
+      "romaji": "Wolf"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "1e6f1688-4c5a-46b5-bc31-781659a8c96b",
+        "name": {
+          "en": "Jabra",
+          "jp": "ジャブラ",
+          "romaji": "Jabura"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/jabra.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "7358f15d-8dff-4042-b67d-211e24a9439f",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Venom-Venom Fruit",
+      "jp": "ドクドクの実",
+      "romaji": "Doku Doku no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "65ef4307-d8d5-4966-ac32-67c3fbe9e06d",
+        "name": {
+          "en": "Magellan",
+          "jp": "マゼラン",
+          "romaji": "Mazeran"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/magellan.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "8362989f-d1e8-4699-9d51-cac6c4f1edb6",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Turtle-Turtle Fruit",
+      "jp": "カメカメの実",
+      "romaji": "Kame Kame no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "b14417f7-7402-449a-97d2-3427bdcc07f9",
+        "name": {
+          "en": "Pekoms",
+          "jp": "ペコムズ",
+          "romaji": "Pekomuzu"
+        },
+        "status": "Unknown",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/pekoms.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "99db60a6-e30d-48a5-8ded-61f572a6d0bb",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Dice-Dice Fruit",
+      "jp": "スパスパの実",
+      "romaji": "Supa Supa no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/supa-supa-no-mi.webp",
+    "users": [
+      {
+        "id": "8b28d074-5feb-4292-8dbb-d69a5081a5f0",
+        "name": {
+          "en": "Daz Bonez",
+          "jp": "ダズ・ボーネス",
+          "romaji": "Dazu Bōnesu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/daz-bonez.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "aa1d4d10-0542-467f-bfec-0a89d4042147",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Logia",
+    "name": {
+      "en": "Snow-Snow Fruit",
+      "jp": "ユキユキの実",
+      "romaji": "Yuki Yuki no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-logia.webp",
+    "users": [
+      {
+        "id": "a8bdd71d-9437-4695-826e-c7b500130a2a",
+        "name": {
+          "en": "Monet",
+          "jp": "モネ",
+          "romaji": "Mone"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/monet.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "be8e3041-c44a-4fd1-8b9d-9179126f382c",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Dog-Dog Fruit",
+      "jp": "イヌイヌの実 モデル「ジャッカル」",
+      "romaji": "Inu Inu no Mi"
+    },
+    "model": {
+      "en": "Jackal",
+      "romaji": "Jackal"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "ce5f7508-e694-4848-a49c-5ae77085d25c",
+        "name": {
+          "en": "Chaka",
+          "jp": "チャカ",
+          "romaji": "Chaka"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/chaka.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "bfb7e539-d510-4bb9-af9c-83a55ac724f1",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Wax-Wax Fruit",
+      "jp": "ドルドルの実",
+      "romaji": "Doru Doru no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/doru-doru-no-mi.webp",
+    "users": [
+      {
+        "id": "b769c8cb-d96b-4d7a-9174-eed8f487a059",
+        "name": {
+          "en": "Galdino",
+          "jp": "ギャルディーノ",
+          "romaji": "Gyarudīno"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/galdino.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "d1ff4758-0fd2-4ccc-9f57-04f4ec107f61",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Cook-Cook Fruit",
+      "jp": "ククククの実",
+      "romaji": "Kuku Kuku no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "efe2da2c-c05c-4b4b-a6d2-b0d2ad5902a6",
+        "name": {
+          "en": "Streusen",
+          "jp": "シュトロイゼン",
+          "romaji": "Shutoroizen"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/streusen.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "e8a21f0c-fccb-49d8-b281-b91c66585a08",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Clone-Clone Fruit",
+      "jp": "マネマネの実",
+      "romaji": "Mane Mane no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/mane-mane-no-mi.webp",
+    "users": [
+      {
+        "id": "cc884bb1-a069-4f1c-a8e7-1b321cd24881",
+        "name": {
+          "en": "Bentham",
+          "jp": "ベンサム",
+          "romaji": "Bensamu"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/bentham.webp",
+        "is_active": true
+      },
+      {
+        "id": "37b010b8-ca54-40d4-bf24-5e38400b9672",
+        "name": {
+          "en": "Kurozumi Higurashi",
+          "jp": "黒炭ひぐらし",
+          "romaji": "Kurozumi Higurashi"
+        },
+        "status": "Deceased",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kurozumi-higurashi.webp",
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "ecfb0654-997f-440c-81ca-428dbd1020fb",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Zoan",
+    "name": {
+      "en": "Snake-Snake Fruit",
+      "jp": "ヘビヘビの実 モデル アナコンダ",
+      "romaji": "Hebi Hebi no Mi"
+    },
+    "model": {
+      "en": "Anaconda",
+      "romaji": "Anaconda"
+    },
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-zoan.webp",
+    "users": [
+      {
+        "id": "252e8ab7-46d5-46a7-a7ee-2556846356fd",
+        "name": {
+          "en": "Boa Sandersonia",
+          "jp": "ボア・サンダーソニア",
+          "romaji": "Boa Sandāsonia"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/boa-sandersonia.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "f66edf69-31f8-4719-a087-537970973c8d",
+    "created_at": "2026-07-21T00:57:54.189319+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Wash-Wash Fruit",
+      "jp": "ウォシュウォシュの実",
+      "romaji": "Woshu Woshu no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-paramecia.webp",
+    "users": [
+      {
+        "id": "0b607d61-c669-4554-9214-56be790329a8",
+        "name": {
+          "en": "Tsuru",
+          "jp": "つる",
+          "romaji": "Tsuru"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/tsuru.webp",
+        "is_active": true
+      }
+    ]
+  },
+  {
+    "id": "28f09ef2-5a83-4260-9dc9-6814ea2f0f2b",
+    "created_at": "2026-07-21T00:49:00.206456+00:00",
+    "type": "Paramecia",
+    "name": {
+      "en": "Hollow-Hollow Fruit",
+      "jp": "ホロホロの実",
+      "romaji": "Horo Horo no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/horo-horo-no-mi.webp",
+    "users": [
+      {
+        "id": "6b4fda94-f5a2-4153-9143-ebf7f9b889c8",
+        "name": {
+          "en": "Perona",
+          "jp": "ペローナ",
+          "romaji": "Perōna"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/perona.webp",
+        "is_active": true
+      },
+      {
+        "id": "fdcc3582-bdcf-488f-99bb-7e4dd6217150",
+        "name": {
+          "en": "Gill Bastar",
+          "jp": "ギル・バスター",
+          "romaji": "Giru Basutā"
+        },
+        "status": "Deceased",
+        "image_url": null,
+        "is_active": false
+      }
+    ]
+  },
+  {
+    "id": "326d197c-4211-4f82-a254-32329a8487a8",
+    "created_at": "2026-07-21T00:49:00.206456+00:00",
+    "type": "Logia",
+    "name": {
+      "en": "Woods-Woods Fruit",
+      "jp": "モリモリの実",
+      "romaji": "Mori Mori no Mi"
+    },
+    "model": null,
+    "sub_type": null,
+    "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/devil-fruits/fruit/generic-logia.webp",
+    "users": [
+      {
+        "id": "f287633c-0c25-45cf-bbab-c7520504849c",
+        "name": {
+          "en": "Aramaki",
+          "jp": "アラマキ",
+          "romaji": "Aramaki"
+        },
+        "status": "Alive",
+        "image_url": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/aramaki.webp",
+        "is_active": true
+      }
+    ]
+  }
+]

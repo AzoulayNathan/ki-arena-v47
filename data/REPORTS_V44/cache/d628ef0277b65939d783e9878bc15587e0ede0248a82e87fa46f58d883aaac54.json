@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Géants Antiques",
+        "pageid": 616285,
+        "size": 7286,
+        "wordcount": 1096,
+        "snippet": "",
+        "timestamp": "2026-03-28T10:25:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killkhan",
+        "pageid": 623111,
+        "size": 3838,
+        "wordcount": 542,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:41:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hogan",
+        "pageid": 622990,
+        "size": 3876,
+        "wordcount": 574,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:40:05Z"
+      }
+    ]
+  }
+}

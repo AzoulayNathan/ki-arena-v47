@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nen",
+        "pageid": 1966,
+        "size": 143871,
+        "wordcount": 21911,
+        "snippet": "",
+        "timestamp": "2026-11-24T01:01:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 47",
+        "pageid": 10069,
+        "size": 7145,
+        "wordcount": 1169,
+        "snippet": "",
+        "timestamp": "2022-11-25T21:55:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Guardian Spirit Beast",
+        "pageid": 67105,
+        "size": 27885,
+        "wordcount": 4353,
+        "snippet": "",
+        "timestamp": "2026-10-01T09:49:56Z"
+      }
+    ]
+  }
+}

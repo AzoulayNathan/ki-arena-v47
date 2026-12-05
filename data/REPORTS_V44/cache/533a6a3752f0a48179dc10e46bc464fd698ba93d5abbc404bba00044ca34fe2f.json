@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Équipage de Big Mom",
+        "pageid": 8682,
+        "size": 69865,
+        "wordcount": 11633,
+        "snippet": "",
+        "timestamp": "2026-11-07T00:01:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armored Knight",
+        "pageid": 622564,
+        "size": 3747,
+        "wordcount": 584,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:20:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Queen Mama Chanter",
+        "pageid": 295664,
+        "size": 4997,
+        "wordcount": 774,
+        "snippet": "",
+        "timestamp": "2026-11-04T20:10:27Z"
+      }
+    ]
+  }
+}

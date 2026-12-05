@@ -1,0 +1,729 @@
+{
+  "continue": {
+    "imcontinue": "631|Piccolo_vs.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Cell Jr.",
+        "to": "Cell Jr"
+      },
+      {
+        "from": "Kahseral",
+        "to": "Casserale"
+      },
+      {
+        "from": "Roi Cold",
+        "to": "Grand Roi Cold"
+      },
+      {
+        "from": "Bardock",
+        "to": "Bardack"
+      },
+      {
+        "from": "Grand Roi Cold",
+        "to": "Grand roi Cold"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Fuwa",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Fuwa",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Fuwa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Fuwa"
+      },
+      {
+        "ns": 0,
+        "title": "Kibito Shin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kibito_Shin",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kibito_Shin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kibito_Shin"
+      },
+      {
+        "ns": 0,
+        "title": "Kaioshin de l'Est",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kaioshin_de_l%27Est",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kaioshin_de_l%27Est?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kaioshin_de_l%27Est"
+      },
+      {
+        "pageid": 399,
+        "ns": 0,
+        "title": "Bardack",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T15:29:21Z",
+        "lastrevid": 118935,
+        "length": 21168,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Bardack",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Bardack?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Bardack",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:49858435 999619056914098 3216180679565342770 n.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:BardackCapture.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack (Broly - Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack (Singe Géant) (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack (Super Saiyan) (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack (Super Saiyan 2) (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack dans le film DBS Broly.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack vainc Gas.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardack épargne Muesli et Granola.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock (Dokkan Battle - Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock (Super Saiyan 3).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock en Super Saiyan 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock episode- -2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock fin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock furieux.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock minus.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock tvfilm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bardock vs les hommes de Dodoria.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbspecialbardock.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EOB 12.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gine et Bardock 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Image.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mp4.mp4 snapshot 00.52 2018.10.04 17.08.26.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakatsuru-large.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Snapshot20090906124334.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h04m00s45.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h04m57s112.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h05m59s214.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h19m15s244.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h21m18s193.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h23m26s187.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-19-20h25m57s160.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:W1080 960.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 564,
+        "ns": 0,
+        "title": "Grand roi Cold",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-14T11:37:51Z",
+        "lastrevid": 116599,
+        "length": 8903,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Grand_roi_Cold",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Grand_roi_Cold?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Grand_roi_Cold",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:1292932362-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:3011030657 1 5 1N5Jobfm-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cell mort.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ColdSon&Father-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DXRD Caption of V-Jump's Dragon Ball SD version of Resurrection 'F' - 1st form Frieza displeased while King Cold scolds Sorbet, Perfect Cell & Kid Buu behind-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HNI 0073.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KingColdandFreezainHell-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:King Cold.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RecoomeGuldoBabidiOthersGT-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roi Cold (Artwork - Broly).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h05m48s251.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h06m43s32.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h06m50s114.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h07m45s144.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h07m54s241.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h08m11s158.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h08m59s117.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h09m51s131.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h10m24s204.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h10m40s105.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h10m48s194.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h11m08s129.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h11m39s182.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h11m47s3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-02-01-13h12m12s1.png"
+          }
+        ]
+      },
+      {
+        "pageid": 631,
+        "ns": 0,
+        "title": "Piccolo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 119000,
+        "length": 40452,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Piccolo",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Piccolo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Piccolo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:7-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Awi1zNVCIAAlHd5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Beerus vs Piccolo ten et C-18.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs piccolo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs piccolo 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs piccolo 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs piccolo 4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbs piccolo 5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EX Prilin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginyu Tagoma vs Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GokuVsPiccolo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Goku et Piccolo dans GT.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Goku vs. Piccolo (BoG Director's Cut).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Orange Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PiccoloVsAndroid17NV.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (Artwork DBS Broly).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (Dragon Ball Online).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (Potentiel Libéré).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (Super Hero) (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (Super Hero) (Artwork) 02.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (ado).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo (enfant).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo accablé par Gotenks.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo affaiblit par dieu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo assimilé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo en renfort contre Freezer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo et Babidi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo et Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo et Kaioshi et Kibito.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo et goku face à raditz.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo et son rival.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo meurt sur terre.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo protège Son Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo robots soldats.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo sacrifice.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo saga Garlic Jr1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piccolo tué par C-18.png"
+          }
+        ]
+      },
+      {
+        "pageid": 643,
+        "ns": 0,
+        "title": "Trunks",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 119102,
+        "length": 25210,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Trunks",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Trunks?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Trunks"
+      },
+      {
+        "pageid": 1621,
+        "ns": 0,
+        "title": "Ginyu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T15:31:07Z",
+        "lastrevid": 119796,
+        "length": 13741,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ginyu",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ginyu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ginyu"
+      },
+      {
+        "pageid": 3984,
+        "ns": 0,
+        "title": "C-18",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 116228,
+        "length": 24502,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/C-18",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/C-18?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/C-18"
+      },
+      {
+        "pageid": 4977,
+        "ns": 0,
+        "title": "Dabra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-23T12:59:44Z",
+        "lastrevid": 114466,
+        "length": 8498,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Dabra",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Dabra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Dabra"
+      },
+      {
+        "pageid": 13425,
+        "ns": 0,
+        "title": "Cell Jr",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T13:22:01Z",
+        "lastrevid": 116846,
+        "length": 6641,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Cell_Jr",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Cell_Jr?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Cell_Jr"
+      },
+      {
+        "pageid": 17092,
+        "ns": 0,
+        "title": "Zamasu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T13:57:29Z",
+        "lastrevid": 118278,
+        "length": 13858,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Zamasu",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Zamasu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Zamasu"
+      },
+      {
+        "pageid": 20027,
+        "ns": 0,
+        "title": "Basil",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:06:37Z",
+        "lastrevid": 113559,
+        "length": 4720,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Basil",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Basil?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Basil"
+      },
+      {
+        "pageid": 20032,
+        "ns": 0,
+        "title": "Lavender",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:06:37Z",
+        "lastrevid": 116930,
+        "length": 4676,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Lavender",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Lavender?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Lavender"
+      },
+      {
+        "pageid": 21098,
+        "ns": 0,
+        "title": "Casserale",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:35Z",
+        "lastrevid": 117140,
+        "length": 3354,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Casserale",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Casserale?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Casserale"
+      },
+      {
+        "pageid": 21474,
+        "ns": 0,
+        "title": "Caulifla",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T08:20:03Z",
+        "lastrevid": 119015,
+        "length": 15686,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Caulifla",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Caulifla?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Caulifla"
+      },
+      {
+        "pageid": 21593,
+        "ns": 0,
+        "title": "Kale",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:40Z",
+        "lastrevid": 117578,
+        "length": 12234,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kale",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kale?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kale"
+      },
+      {
+        "pageid": 22210,
+        "ns": 0,
+        "title": "Ganos",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:45Z",
+        "lastrevid": 113594,
+        "length": 8131,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ganos",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ganos?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ganos"
+      },
+      {
+        "pageid": 25527,
+        "ns": 0,
+        "title": "Saonel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T08:20:07Z",
+        "lastrevid": 119017,
+        "length": 6510,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Saonel",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Saonel?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Saonel"
+      },
+      {
+        "pageid": 25533,
+        "ns": 0,
+        "title": "Pilina",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T08:20:09Z",
+        "lastrevid": 119018,
+        "length": 5999,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Pilina",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Pilina?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Pilina"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lance de Dabra",
+        "pageid": 3272,
+        "size": 682,
+        "wordcount": 112,
+        "snippet": "",
+        "timestamp": "2026-09-22T15:45:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball épisode 16",
+        "pageid": 12622,
+        "size": 1451,
+        "wordcount": 205,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:54:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Z épisode 52",
+        "pageid": 6134,
+        "size": 1853,
+        "wordcount": 267,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:21:04Z"
+      }
+    ]
+  }
+}

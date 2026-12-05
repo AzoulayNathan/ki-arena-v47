@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Risky Dice (G.I card)",
+        "pageid": 19182,
+        "size": 4871,
+        "wordcount": 692,
+        "snippet": "",
+        "timestamp": "2026-07-02T23:16:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Risky Dice",
+        "pageid": 84475,
+        "size": 3747,
+        "wordcount": 594,
+        "snippet": "",
+        "timestamp": "2026-11-20T10:18:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Risky Dice/Image Gallery",
+        "pageid": 84539,
+        "size": 3875,
+        "wordcount": 498,
+        "snippet": "",
+        "timestamp": "2026-08-21T22:10:40Z"
+      }
+    ]
+  }
+}

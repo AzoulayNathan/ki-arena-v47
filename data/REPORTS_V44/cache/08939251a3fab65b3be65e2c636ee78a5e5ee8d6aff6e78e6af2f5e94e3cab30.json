@@ -1,0 +1,722 @@
+{
+  "continue": {
+    "imcontinue": "2220|Bardock_-_The_Father_of_Goku_-_Saibamen_confront_Vegeta.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Saibaiman",
+        "to": "Saibamen"
+      },
+      {
+        "from": "Draculaman",
+        "to": "Fangs the Vampire"
+      },
+      {
+        "from": "Mister Popo",
+        "to": "Mr. Popo"
+      },
+      {
+        "from": "Mummy",
+        "to": "Bandages the Mummy"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Yajirobé du futur",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Yajirob%C3%A9_du_futur",
+        "editurl": "https://dragonball.fandom.com/wiki/Yajirob%C3%A9_du_futur?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yajirob%C3%A9_du_futur"
+      },
+      {
+        "ns": 0,
+        "title": "Oni Guide",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Oni_Guide",
+        "editurl": "https://dragonball.fandom.com/wiki/Oni_Guide?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Oni_Guide"
+      },
+      {
+        "ns": 0,
+        "title": "Conseiller Black",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Conseiller_Black",
+        "editurl": "https://dragonball.fandom.com/wiki/Conseiller_Black?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Conseiller_Black"
+      },
+      {
+        "ns": 0,
+        "title": "Roi Gyumao",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Roi_Gyumao",
+        "editurl": "https://dragonball.fandom.com/wiki/Roi_Gyumao?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roi_Gyumao"
+      },
+      {
+        "pageid": 1458,
+        "ns": 0,
+        "title": "Goku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T17:40:07Z",
+        "lastrevid": 2280880,
+        "length": 46498,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goku",
+        "editurl": "https://dragonball.fandom.com/wiki/Goku?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Firstdraftgoku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GP Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku's Appearances (Supplemental Daizenshuu).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku arrives colored.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku universalcreationsaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wears armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Universe Mission Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 2152,
+        "ns": 0,
+        "title": "Mr. Popo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2249551,
+        "length": 36067,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mr._Popo",
+        "editurl": "https://dragonball.fandom.com/wiki/Mr._Popo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mr._Popo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga - EP63 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:2023.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Abridged Popo in Super.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Mr. Popo (DBZ Kai CW censor).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BulmaFrightenedByMrPopo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buu's fury Mr. Popo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBD Ep 2 - Mini Mr. Popo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ - 224 -(by dbzf.ten.lt) 20120303-15142229.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ - 224 -(by dbzf.ten.lt) 20120303-15150176.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima - Mini Mr. Popo design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz245(for dbzf.ten.lt) 20120418-17202106.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dende and Mr. Popo watching Super Buu's Human Extinction Attack.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dendepopo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Energy Web 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep-125-(4).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fenyo N - Goku is struggling with a weighted boot while training under Kami and Mr. Popo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanAndMr.Popo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goten attacks Mr Popo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Mr. Popo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:KamiAndMrPopo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:KamiMr.PopoNamekSaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mahakala.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MiniPopo2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr.PopoImperfectCellSaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr.PopoLookOut02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr.PopoS5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr.PopoVsGokuEp131.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo about to catch Goku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo about to escape from Garlic Jr..png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo about to throw a walnut at Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo closing door to Hyperbolic Time Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo uses a stick to train Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo uses a stick to train Goku 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo uses a stick to train Goku 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo watering plants.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo with the Dragon Balls.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo without turban.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MrPopoGrabsTrunks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MrPopoInPTES.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MrPopoPunchesGokuAgain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MrPopo kicks Goku in the head.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr popo and future trunks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr popo wish to shenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mrpopo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OKLS - Possessed Dende Popo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PimpPopo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Popo-manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Popo.Ep.130.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Popo2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoAndBulma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoDesign(Daiz4).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoEatsGokusKamehameha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoKiBlast.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoRepairingTheDragon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoVsYamcha1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoVsYamcha2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PopoVsYamcha3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Popopoppingballoon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wa226.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zen-Oh Popo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2220,
+        "ns": 0,
+        "title": "Saibamen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2275116,
+        "length": 66740,
+        "fullurl": "https://dragonball.fandom.com/wiki/Saibamen",
+        "editurl": "https://dragonball.fandom.com/wiki/Saibamen?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Saibamen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:23-1.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:23-2.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:23-6.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Attack of the Saiyans - C. Sai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Attack of the Saiyans - K. Sai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Attack of the Saiyans - Saibamen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Attack of the Saiyans - T. Sai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTK1-10.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTK1-103.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTK1-104.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTK1-12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTK1-8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTK1-9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Galick Beam.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Saibaman rushes at Vegeta.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2796,
+        "ns": 0,
+        "title": "Bubbles",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2275463,
+        "length": 14465,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bubbles",
+        "editurl": "https://dragonball.fandom.com/wiki/Bubbles?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bubbles"
+      },
+      {
+        "pageid": 2802,
+        "ns": 0,
+        "title": "Bibidi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2274412,
+        "length": 11355,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bibidi",
+        "editurl": "https://dragonball.fandom.com/wiki/Bibidi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bibidi"
+      },
+      {
+        "pageid": 3330,
+        "ns": 0,
+        "title": "Ninja Murasaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2271926,
+        "length": 27230,
+        "fullurl": "https://dragonball.fandom.com/wiki/Ninja_Murasaki",
+        "editurl": "https://dragonball.fandom.com/wiki/Ninja_Murasaki?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ninja_Murasaki"
+      },
+      {
+        "pageid": 3723,
+        "ns": 0,
+        "title": "Fangs the Vampire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2200750,
+        "length": 6571,
+        "fullurl": "https://dragonball.fandom.com/wiki/Fangs_the_Vampire",
+        "editurl": "https://dragonball.fandom.com/wiki/Fangs_the_Vampire?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Fangs_the_Vampire"
+      },
+      {
+        "pageid": 4109,
+        "ns": 0,
+        "title": "Pamput",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2240376,
+        "length": 6633,
+        "fullurl": "https://dragonball.fandom.com/wiki/Pamput",
+        "editurl": "https://dragonball.fandom.com/wiki/Pamput?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Pamput"
+      },
+      {
+        "pageid": 5528,
+        "ns": 0,
+        "title": "Bandages the Mummy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2274144,
+        "length": 8146,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bandages_the_Mummy",
+        "editurl": "https://dragonball.fandom.com/wiki/Bandages_the_Mummy?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bandages_the_Mummy"
+      },
+      {
+        "pageid": 534549,
+        "ns": 0,
+        "title": "Monaka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:22:57Z",
+        "lastrevid": 2258355,
+        "length": 16201,
+        "fullurl": "https://dragonball.fandom.com/wiki/Monaka",
+        "editurl": "https://dragonball.fandom.com/wiki/Monaka?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Monaka"
+      },
+      {
+        "pageid": 553695,
+        "ns": 0,
+        "title": "Potage",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-20T15:15:03Z",
+        "lastrevid": 2110730,
+        "length": 9166,
+        "fullurl": "https://dragonball.fandom.com/wiki/Potage",
+        "editurl": "https://dragonball.fandom.com/wiki/Potage?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Potage"
+      },
+      {
+        "pageid": 590119,
+        "ns": 0,
+        "title": "Rabanra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:22:59Z",
+        "lastrevid": 2239447,
+        "length": 12077,
+        "fullurl": "https://dragonball.fandom.com/wiki/Rabanra",
+        "editurl": "https://dragonball.fandom.com/wiki/Rabanra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Rabanra"
+      },
+      {
+        "pageid": 590123,
+        "ns": 0,
+        "title": "Hyssop",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2244842,
+        "length": 6310,
+        "fullurl": "https://dragonball.fandom.com/wiki/Hyssop",
+        "editurl": "https://dragonball.fandom.com/wiki/Hyssop?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Hyssop"
+      },
+      {
+        "pageid": 590863,
+        "ns": 0,
+        "title": "Hop",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2244845,
+        "length": 8695,
+        "fullurl": "https://dragonball.fandom.com/wiki/Hop",
+        "editurl": "https://dragonball.fandom.com/wiki/Hop?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Hop"
+      },
+      {
+        "pageid": 590876,
+        "ns": 0,
+        "title": "Chappil",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-31T11:09:25Z",
+        "lastrevid": 2274945,
+        "length": 4738,
+        "fullurl": "https://dragonball.fandom.com/wiki/Chappil",
+        "editurl": "https://dragonball.fandom.com/wiki/Chappil?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Chappil"
+      },
+      {
+        "pageid": 594218,
+        "ns": 0,
+        "title": "Catopesra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:38:00Z",
+        "lastrevid": 2278962,
+        "length": 16559,
+        "fullurl": "https://dragonball.fandom.com/wiki/Catopesra",
+        "editurl": "https://dragonball.fandom.com/wiki/Catopesra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Catopesra"
+      }
+    ]
+  }
+}

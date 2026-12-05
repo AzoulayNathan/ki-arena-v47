@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "God of Destruction Beerus Saga",
+        "pageid": 525061,
+        "size": 62564,
+        "wordcount": 10675,
+        "snippet": "",
+        "timestamp": "2026-12-02T17:05:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beerus/Biography",
+        "pageid": 669926,
+        "size": 114876,
+        "wordcount": 19165,
+        "snippet": "",
+        "timestamp": "2026-11-16T02:10:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beerus' race",
+        "pageid": 579588,
+        "size": 2085,
+        "wordcount": 302,
+        "snippet": "",
+        "timestamp": "2026-06-20T00:16:42Z"
+      }
+    ]
+  }
+}

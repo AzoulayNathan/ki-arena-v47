@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 578203,
+        "ns": 0,
+        "title": "Ogma",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-12T21:21:46Z",
+        "lastrevid": 2245698,
+        "length": 4841,
+        "fullurl": "https://dragonball.fandom.com/wiki/Ogma",
+        "editurl": "https://dragonball.fandom.com/wiki/Ogma?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ogma",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS Volume 14 chapter guide.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ogma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ogma (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ogma artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:U5 99.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Universe5DB112.png"
+          }
+        ]
+      }
+    ]
+  }
+}

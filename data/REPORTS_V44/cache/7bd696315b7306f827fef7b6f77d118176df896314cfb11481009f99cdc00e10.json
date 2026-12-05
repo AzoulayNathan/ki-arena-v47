@@ -1,0 +1,609 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Gin Rummy",
+        "to": "Ginrummy"
+      },
+      {
+        "from": "Jagger",
+        "to": "Jaguar"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Morning",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Morning",
+        "editurl": "https://onepiece.fandom.com/wiki/Morning?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Morning"
+      },
+      {
+        "ns": 0,
+        "title": "Ginney",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Ginney",
+        "editurl": "https://onepiece.fandom.com/wiki/Ginney?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ginney"
+      },
+      {
+        "ns": 0,
+        "title": "Luven",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Luven",
+        "editurl": "https://onepiece.fandom.com/wiki/Luven?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Luven"
+      },
+      {
+        "ns": 0,
+        "title": "Homme à la cicatrice de feu",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Homme_%C3%A0_la_cicatrice_de_feu",
+        "editurl": "https://onepiece.fandom.com/wiki/Homme_%C3%A0_la_cicatrice_de_feu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Homme_%C3%A0_la_cicatrice_de_feu"
+      },
+      {
+        "pageid": 2186,
+        "ns": 0,
+        "title": "Chessmarimo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122972,
+        "length": 6889,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chessmarimo",
+        "editurl": "https://onepiece.fandom.com/wiki/Chessmarimo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chessmarimo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chessmarimo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chessmarimo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Grand Line Team Going Baseball.png"
+          }
+        ]
+      },
+      {
+        "pageid": 16717,
+        "ns": 0,
+        "title": "D.R.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2131991,
+        "length": 5016,
+        "fullurl": "https://onepiece.fandom.com/wiki/D.R.",
+        "editurl": "https://onepiece.fandom.com/wiki/D.R.?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/D.R.",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R.'s Wanted Poster From Movie 9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. 7 Years Ago Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. 7 Years Ago Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Oda's Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Wanted Poster Episode 48.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:D.R. Wanted Poster Episode 66.png"
+          }
+        ]
+      },
+      {
+        "pageid": 46162,
+        "ns": 0,
+        "title": "Bizarre",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100328,
+        "length": 5586,
+        "fullurl": "https://onepiece.fandom.com/wiki/Bizarre",
+        "editurl": "https://onepiece.fandom.com/wiki/Bizarre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bizarre",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bizarre's Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bizarre Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bizarre Battle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bizarre Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bizarre Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bizarre full appearance.png"
+          }
+        ]
+      },
+      {
+        "pageid": 53932,
+        "ns": 0,
+        "title": "Sleepy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108368,
+        "length": 2484,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sleepy",
+        "editurl": "https://onepiece.fandom.com/wiki/Sleepy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sleepy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sleepy Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 53938,
+        "ns": 0,
+        "title": "Forliewbs",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108367,
+        "length": 3658,
+        "fullurl": "https://onepiece.fandom.com/wiki/Forliewbs",
+        "editurl": "https://onepiece.fandom.com/wiki/Forliewbs?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Forliewbs",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Forliewbs Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Forliewbs Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Forliewbs Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 140711,
+        "ns": 0,
+        "title": "Lulis",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2114102,
+        "length": 3795,
+        "fullurl": "https://onepiece.fandom.com/wiki/Lulis",
+        "editurl": "https://onepiece.fandom.com/wiki/Lulis?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lulis",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Lulis Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulis Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulis and Seira Say Goodbye.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulis without Snorkel.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141329,
+        "ns": 0,
+        "title": "Chesskippa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2092550,
+        "length": 2586,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chesskippa",
+        "editurl": "https://onepiece.fandom.com/wiki/Chesskippa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chesskippa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chesskippa Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chesskippa Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 221391,
+        "ns": 0,
+        "title": "Milo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2126845,
+        "length": 3777,
+        "fullurl": "https://onepiece.fandom.com/wiki/Milo",
+        "editurl": "https://onepiece.fandom.com/wiki/Milo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Milo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Milo's Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Milo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Milo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Onepoco.png"
+          }
+        ]
+      },
+      {
+        "pageid": 279393,
+        "ns": 0,
+        "title": "Ginrummy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2048902,
+        "length": 7452,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ginrummy",
+        "editurl": "https://onepiece.fandom.com/wiki/Ginrummy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ginrummy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ginrummy Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginrummy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginrummy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sheepshead Chases Tristan.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301756,
+        "ns": 0,
+        "title": "Cornelia",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107944,
+        "length": 4866,
+        "fullurl": "https://onepiece.fandom.com/wiki/Cornelia",
+        "editurl": "https://onepiece.fandom.com/wiki/Cornelia?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cornelia",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Cornelia Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cornelia Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cornelia concept art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310842,
+        "ns": 0,
+        "title": "Charlotte Mondée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126106,
+        "length": 6179,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Mond%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Mond%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Mond%C3%A9e",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Big Mom Pirates Convene.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Mondée Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Mondée Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 314083,
+        "ns": 0,
+        "title": "Minatomo (Wano)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137807,
+        "length": 4234,
+        "fullurl": "https://onepiece.fandom.com/wiki/Minatomo_(Wano)",
+        "editurl": "https://onepiece.fandom.com/wiki/Minatomo_(Wano)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Minatomo_(Wano)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Minatomo (Wano) Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minatomo (Wano) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minatomo (Wano) Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 326603,
+        "ns": 0,
+        "title": "Mizerka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122899,
+        "length": 5273,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mizerka",
+        "editurl": "https://onepiece.fandom.com/wiki/Mizerka?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mizerka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mizerka Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mizerka Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mizerka Initial Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mizerka Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mizerka OP x Where's Wally.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329349,
+        "ns": 0,
+        "title": "Aruyutayan V",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137559,
+        "length": 5762,
+        "fullurl": "https://onepiece.fandom.com/wiki/Aruyutayan_V",
+        "editurl": "https://onepiece.fandom.com/wiki/Aruyutayan_V?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Aruyutayan_V",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Aruyutayan V Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aruyutayan V Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Liar Noland Book 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Liar Noland Truth 5.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329735,
+        "ns": 0,
+        "title": "Jujiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104809,
+        "length": 5410,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jujiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Jujiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jujiro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jujiro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jujiro Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jujiro Eyes Open.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jujiro Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Omasa fighting with two nameless samurai.png"
+          }
+        ]
+      },
+      {
+        "pageid": 333386,
+        "ns": 0,
+        "title": "Jaguar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2043874,
+        "length": 2327,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jaguar",
+        "editurl": "https://onepiece.fandom.com/wiki/Jaguar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jaguar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jaguar Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaguar Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaguar Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaguar Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

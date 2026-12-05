@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Épisode 634",
+        "pageid": 102499,
+        "size": 8180,
+        "wordcount": 1308,
+        "snippet": "",
+        "timestamp": "2026-06-25T21:50:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 705",
+        "pageid": 25675,
+        "size": 6646,
+        "wordcount": 978,
+        "snippet": "",
+        "timestamp": "2026-05-28T05:46:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hippie",
+        "pageid": 614706,
+        "size": 2225,
+        "wordcount": 304,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:59:38Z"
+      }
+    ]
+  }
+}

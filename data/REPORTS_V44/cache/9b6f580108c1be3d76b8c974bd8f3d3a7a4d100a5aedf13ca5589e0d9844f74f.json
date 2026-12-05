@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bourbon",
+        "pageid": 2613,
+        "size": 4761,
+        "wordcount": 703,
+        "snippet": "",
+        "timestamp": "2026-08-23T15:12:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bourbon/Image Gallery",
+        "pageid": 26806,
+        "size": 4395,
+        "wordcount": 523,
+        "snippet": "",
+        "timestamp": "2025-09-05T18:47:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 25 (1999)",
+        "pageid": 10507,
+        "size": 8450,
+        "wordcount": 1358,
+        "snippet": "",
+        "timestamp": "2025-06-21T07:17:46Z"
+      }
+    ]
+  }
+}

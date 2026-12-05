@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Richard Hackett",
+        "pageid": 4939,
+        "size": 2461,
+        "wordcount": 322,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:15:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Radio Rat",
+        "pageid": 6440,
+        "size": 2150,
+        "wordcount": 324,
+        "snippet": "",
+        "timestamp": "2026-07-20T11:24:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cyclops",
+        "pageid": 6412,
+        "size": 2467,
+        "wordcount": 358,
+        "snippet": "",
+        "timestamp": "2026-07-26T16:26:26Z"
+      }
+    ]
+  }
+}

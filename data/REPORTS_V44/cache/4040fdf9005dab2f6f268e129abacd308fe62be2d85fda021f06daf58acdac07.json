@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mink Tribe",
+        "pageid": 9067,
+        "size": 18345,
+        "wordcount": 2814,
+        "snippet": "",
+        "timestamp": "2026-09-08T20:37:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ninja-Pirate-Mink-Samurai Alliance",
+        "pageid": 284690,
+        "size": 30078,
+        "wordcount": 4451,
+        "snippet": "",
+        "timestamp": "2026-08-10T19:30:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sulong",
+        "pageid": 305910,
+        "size": 12238,
+        "wordcount": 1848,
+        "snippet": "",
+        "timestamp": "2026-04-15T02:48:23Z"
+      }
+    ]
+  }
+}

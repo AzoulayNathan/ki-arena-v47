@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616263,
+        "ns": 6,
+        "title": "Fichier:La Mâchoire Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 134645,
+            "width": 340,
+            "height": 495,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c3/La_M%C3%A2choire_Manga_Infobox.png/revision/latest?cb=20250215004655&path-prefix=fr",
+            "thumbwidth": 340,
+            "thumbheight": 495,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c3/La_M%C3%A2choire_Manga_Infobox.png/revision/latest?cb=20250215004655&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:La_M%C3%A2choire_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616263",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T00:46:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "La Mâchoire Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616264,
+        "ns": 6,
+        "title": "Fichier:La Mâchoire Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1309178,
+            "width": 1061,
+            "height": 880,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2c/La_M%C3%A2choire_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20250215004909&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 637,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2c/La_M%C3%A2choire_Anime_Infobox.png/revision/latest?cb=20250215004909&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:La_M%C3%A2choire_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616264",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T00:49:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "La Mâchoire Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616281,
+        "ns": 6,
+        "title": "Fichier:La Mâchoire Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 658440,
+            "width": 693,
+            "height": 693,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/24/La_M%C3%A2choire_Portrait.png/revision/latest?cb=20250215161148&path-prefix=fr",
+            "thumbwidth": 693,
+            "thumbheight": 693,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/24/La_M%C3%A2choire_Portrait.png/revision/latest?cb=20250215161148&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:La_M%C3%A2choire_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616281",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T16:11:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "La Mâchoire Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616291,
+        "ns": 6,
+        "title": "Fichier:La Mâchoire Corps Complet.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 51188,
+            "width": 278,
+            "height": 151,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/bf/La_M%C3%A2choire_Corps_Complet.png/revision/latest?cb=20250217191031&path-prefix=fr",
+            "thumbwidth": 278,
+            "thumbheight": 151,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/bf/La_M%C3%A2choire_Corps_Complet.png/revision/latest?cb=20250217191031&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:La_M%C3%A2choire_Corps_Complet.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616291",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-17T19:10:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "La Mâchoire Corps Complet",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

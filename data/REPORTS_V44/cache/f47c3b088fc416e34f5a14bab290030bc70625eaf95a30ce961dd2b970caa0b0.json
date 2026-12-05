@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 599166,
+        "ns": 6,
+        "title": "File:Borareta.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 160709,
+            "width": 470,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/d8/Borareta.png/revision/latest?cb=20171014062340",
+            "thumbwidth": 470,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/d8/Borareta.png/revision/latest?cb=20171014062340",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Borareta.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=599166",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-10-14T06:23:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Borareta",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 599859,
+        "ns": 6,
+        "title": "File:Borareta01.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1074351,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e3/Borareta01.png/revision/latest/scale-to-width-down/768?cb=20171023034714",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e3/Borareta01.png/revision/latest?cb=20171023034714",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Borareta01.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=599859",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-10-23T03:47:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Borareta01",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 604450,
+        "ns": 6,
+        "title": "File:Borareta4.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1486978,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/de/Borareta4.png/revision/latest/scale-to-width-down/768?cb=20171219024705",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/de/Borareta4.png/revision/latest?cb=20171219024705",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Borareta4.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=604450",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-12-19T02:47:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Borareta4",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 604462,
+        "ns": 6,
+        "title": "File:Borareta23.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1565468,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/26/Borareta23.png/revision/latest/scale-to-width-down/768?cb=20171219031245",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/26/Borareta23.png/revision/latest?cb=20171219031245",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Borareta23.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=604462",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-12-19T03:12:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Borareta23",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 673735,
+        "ns": 6,
+        "title": "File:Borareta manga.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 36814,
+            "width": 245,
+            "height": 287,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/09/Borareta_manga.jpg/revision/latest?cb=20240815140213",
+            "thumbwidth": 245,
+            "thumbheight": 287,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/09/Borareta_manga.jpg/revision/latest?cb=20240815140213",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Borareta_manga.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=673735",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-15T14:02:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Borareta manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

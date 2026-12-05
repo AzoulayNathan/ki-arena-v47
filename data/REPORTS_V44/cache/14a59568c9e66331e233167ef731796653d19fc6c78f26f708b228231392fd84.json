@@ -1,0 +1,62 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 6,
+        "title": "Fichier:C-18 vs Vegeta.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:Portrait C-18.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:C-18 aborbéé.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:C-18.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "pageid": 4457,
+        "ns": 6,
+        "title": "Fichier:18&Satan.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 646707,
+            "width": 1277,
+            "height": 725,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f3/18%26Satan.png/revision/latest/scale-to-width-down/768?cb=20130809110604&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 436,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f3/18%26Satan.png/revision/latest?cb=20130809110604&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:18%26Satan.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=4457",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-08-09T11:06:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "18&Satan",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

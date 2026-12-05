@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Baital",
+        "pageid": 75926,
+        "size": 4342,
+        "wordcount": 615,
+        "snippet": "",
+        "timestamp": "2026-08-23T16:05:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baital/Image Gallery",
+        "pageid": 78041,
+        "size": 896,
+        "wordcount": 113,
+        "snippet": "",
+        "timestamp": "2023-08-13T19:59:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Goran",
+        "pageid": 75928,
+        "size": 2251,
+        "wordcount": 294,
+        "snippet": "",
+        "timestamp": "2026-12-03T14:06:27Z"
+      }
+    ]
+  }
+}

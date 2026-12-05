@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chaozu (futur)",
+        "pageid": 15511,
+        "size": 2542,
+        "wordcount": 397,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:32:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chaozu",
+        "pageid": 3164,
+        "size": 11438,
+        "wordcount": 1870,
+        "snippet": "",
+        "timestamp": "2026-10-23T12:39:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Z épisode 24",
+        "pageid": 6070,
+        "size": 2300,
+        "wordcount": 351,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:19:37Z"
+      }
+    ]
+  }
+}

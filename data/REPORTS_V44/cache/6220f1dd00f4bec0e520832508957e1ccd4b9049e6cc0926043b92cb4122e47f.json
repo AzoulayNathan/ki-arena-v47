@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fourtricks",
+        "pageid": 326176,
+        "size": 4621,
+        "wordcount": 644,
+        "snippet": "",
+        "timestamp": "2025-01-11T19:14:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Carnival Tricks",
+        "pageid": 6003,
+        "size": 6320,
+        "wordcount": 853,
+        "snippet": "",
+        "timestamp": "2025-02-09T05:14:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hamlet",
+        "pageid": 326175,
+        "size": 6622,
+        "wordcount": 940,
+        "snippet": "",
+        "timestamp": "2026-07-21T20:40:10Z"
+      }
+    ]
+  }
+}

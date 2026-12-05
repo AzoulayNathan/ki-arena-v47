@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77885,
+        "ns": 0,
+        "title": "Fukataki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424815,
+        "length": 6024,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Fukataki",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Fukataki?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Fukataki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fukataki SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

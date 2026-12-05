@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 600292,
+        "ns": 0,
+        "title": "Four Tricks",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477141,
+        "length": 4013,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Four_Tricks",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Four_Tricks?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Four_Tricks",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Four Tricks Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Four Tricks Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Four Tricks Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

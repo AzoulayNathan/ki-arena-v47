@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dials",
+        "pageid": 1598,
+        "size": 24596,
+        "wordcount": 3916,
+        "snippet": "",
+        "timestamp": "2026-09-01T17:42:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dial Boat",
+        "pageid": 53911,
+        "size": 1756,
+        "wordcount": 261,
+        "snippet": "",
+        "timestamp": "2026-03-19T22:46:13Z"
+      }
+    ]
+  }
+}

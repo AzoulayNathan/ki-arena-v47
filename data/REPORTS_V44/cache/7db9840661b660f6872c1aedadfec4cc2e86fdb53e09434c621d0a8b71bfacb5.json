@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Grand Minister",
+        "pageid": 560670,
+        "size": 28418,
+        "wordcount": 4560,
+        "snippet": "",
+        "timestamp": "2026-09-18T23:37:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Objects",
+        "pageid": 4068,
+        "size": 6274,
+        "wordcount": 833,
+        "snippet": "",
+        "timestamp": "2026-04-18T22:07:03Z"
+      }
+    ]
+  }
+}

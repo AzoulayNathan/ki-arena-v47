@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Trunks",
+        "pageid": 643,
+        "size": 25210,
+        "wordcount": 4084,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:35:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baby Trunks",
+        "pageid": 29003,
+        "size": 3965,
+        "wordcount": 614,
+        "snippet": "",
+        "timestamp": "2026-10-24T07:13:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gotenks",
+        "pageid": 913,
+        "size": 10995,
+        "wordcount": 1737,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:47:13Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mc Guy",
+        "pageid": 6409,
+        "size": 6623,
+        "wordcount": 1010,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:31:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Luffy's Great Adventure",
+        "pageid": 626276,
+        "size": 5737,
+        "wordcount": 671,
+        "snippet": "",
+        "timestamp": "2026-11-30T09:11:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Happygun",
+        "pageid": 17288,
+        "size": 2595,
+        "wordcount": 359,
+        "snippet": "",
+        "timestamp": "2025-06-21T19:33:16Z"
+      }
+    ]
+  }
+}

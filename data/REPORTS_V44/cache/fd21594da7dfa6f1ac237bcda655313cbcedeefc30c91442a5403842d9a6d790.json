@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rickert",
+        "pageid": 1920,
+        "size": 13662,
+        "wordcount": 2215,
+        "snippet": "",
+        "timestamp": "2026-01-04T09:05:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Flamethrower Pump",
+        "pageid": 24512,
+        "size": 2273,
+        "wordcount": 359,
+        "snippet": "",
+        "timestamp": "2026-08-15T13:51:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Rickert",
+        "pageid": 5854,
+        "size": 7198,
+        "wordcount": 1093,
+        "snippet": "",
+        "timestamp": "2026-09-05T03:34:44Z"
+      }
+    ]
+  }
+}

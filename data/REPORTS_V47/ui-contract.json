@@ -1,0 +1,137 @@
+[
+  {
+    "page": "home",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "worlds",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "modes",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "setup",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "collection",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "packs",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "profile",
+    "phase": "",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "draft",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "map",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "prepare",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "combat",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "event",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "event",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "event",
+    "ok": true
+  },
+  {
+    "page": "run",
+    "phase": "event",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "draft",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "auto5",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "tournament",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "duel",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "rank",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "pairs",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "intruder",
+    "ok": true
+  },
+  {
+    "page": "mini",
+    "phase": "relay",
+    "ok": true
+  },
+  {
+    "page": "party",
+    "phase": "auction",
+    "ok": true
+  },
+  {
+    "page": "party",
+    "phase": "cup",
+    "ok": true
+  },
+  {
+    "page": "party",
+    "phase": "keep",
+    "ok": true
+  },
+  {
+    "page": "party",
+    "phase": "preferences",
+    "ok": true
+  }
+]

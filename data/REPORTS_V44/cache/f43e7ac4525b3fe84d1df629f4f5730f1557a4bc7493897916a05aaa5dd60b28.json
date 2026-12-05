@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Techniques de Nen",
+        "pageid": 1671,
+        "size": 44380,
+        "wordcount": 6533,
+        "snippet": "",
+        "timestamp": "2022-12-20T23:32:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chain Jail",
+        "pageid": 16563,
+        "size": 970,
+        "wordcount": 163,
+        "snippet": "",
+        "timestamp": "2022-05-30T14:15:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chaînes",
+        "pageid": 1629,
+        "size": 581,
+        "wordcount": 101,
+        "snippet": "",
+        "timestamp": "2021-03-25T23:58:13Z"
+      }
+    ]
+  }
+}

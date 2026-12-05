@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 492357,
+        "ns": 6,
+        "title": "Fichier:Robin choquée.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1380094,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Robin_choqu%C3%A9e.png/revision/latest/scale-to-width-down/768?cb=20200914183000&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Robin_choqu%C3%A9e.png/revision/latest?cb=20200914183000&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Robin_choqu%C3%A9e.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=492357",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-14T18:30:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Robin choquée",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616400,
+        "ns": 6,
+        "title": "Fichier:Wolff Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 657955,
+            "width": 807,
+            "height": 646,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/db/Wolff_Manga_Infobox.png/revision/latest/scale-to-width-down/768?cb=20250309151855&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 615,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/db/Wolff_Manga_Infobox.png/revision/latest?cb=20250309151855&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Wolff_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616400",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-09T15:18:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wolff Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616402,
+        "ns": 6,
+        "title": "Fichier:Wolff Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 63885,
+            "width": 191,
+            "height": 191,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Wolff_Portrait.png/revision/latest?cb=20260802180322&path-prefix=fr",
+            "thumbwidth": 191,
+            "thumbheight": 191,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Wolff_Portrait.png/revision/latest?cb=20260802180322&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Wolff_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616402",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-02T18:03:22Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wolff Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 622934,
+        "ns": 6,
+        "title": "Fichier:Wolff Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 418072,
+            "width": 596,
+            "height": 599,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/db/Wolff_Anime_Infobox.png/revision/latest?cb=20260802180240&path-prefix=fr",
+            "thumbwidth": 596,
+            "thumbheight": 599,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/db/Wolff_Anime_Infobox.png/revision/latest?cb=20260802180240&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Wolff_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=622934",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-02T18:02:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wolff Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

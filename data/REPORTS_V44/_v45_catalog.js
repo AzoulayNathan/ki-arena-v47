@@ -1,0 +1,6 @@
+export function catalog(worlds=WORLDS){const ws=WORLDS.filter(w=>worlds.includes(w)),key=ws.join('+');if(!ws.length)throw Error('Choisis au moins un univers.');if(cache.has(key))return cache.get(key);const c=registry25(ws);const heroes=c.heroes.map(h=>({...h,legacyRarity:h.rarity,rarity:h.rarity7,portrait:PORTRAITS40[h.id]?.path||h.portrait,artStatus:PORTRAITS40[h.id]?.status||h.portraitStatus,effects:h.rarity7==='common'?minor(h):h.effects.map(e=>({...e})),effectCount:h.effectSlots7}));const items=c.items.map(g=>withGearStats({...g,legacyRarity:g.rarity,rarity:g.rarity7,effects:g.effects.map(e=>({...e}))}));const relics=RELICS25.filter(x=>ws.includes(x.universe));const result={worlds:ws,heroes,items,relics,N:heroes.length,byId:new Map([...heroes,...items,...relics].map(x=>[x.id,x]))};cache.set(key,result);return result;}
+export const all=()=>catalog();
+export const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+export function random(r){r.draws=(r.draws||0)+1;return seededRandom(r.seed+':'+r.draws)();}
+export const take=(r,a)=>a[Math.min(a.length-1,Math.floor(random(r)*a.length))];
+export function shuffle(r,a){const b=[...a]

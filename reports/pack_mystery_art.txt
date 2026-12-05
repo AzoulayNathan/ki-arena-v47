@@ -1,0 +1,161 @@
+openingPacks: [1400, 60553, 65350, 78947, 79215, 80056]
+open-packs: [35691, 35802, 78931, 79274]
+pack47: [61606, 61687, 61875, 61907, 62042, 79459, 79648, 79737]
+function runPack: []
+pack-spot: [36337]
+big-pack: [36430]
+reveal: [1471, 1483, 1757, 1786, 9413, 9420, 35578, 36888]
+
+=== open-packs handler ===
+a==='open-packs'){if(openingPacks)return;const ps=pendingPacks().filter(p=>p.worlds.includes(packWorld)).slice(0,Number(el.dataset.count));if(!ps.length)return;clearTimeout(packAutoTimer);packCards=ps.flatMap(p=>openPack(p.id).cards);S.opened+=ps.length;revealed=new Set();persistPack47();openingPacks=true;document.querySelectorAll('[data-action="open-packs"]').forEach(b=>b.disabled=true);const rank=Math.max(0,...packCards.map(o=>rankOf(o.rarity||ALL.byId.get(o.id)?.rarity))),stage=document.createElement('div');stage.className='pack47-stage';stage.style.setProperty('--pack-color',packColors[rank]);stage.setAttribute('role','dialog');stage.setAttribute('aria-label','Ouverture du pack');stage.innerHTML=`<div class="pack47-halo"></div><img src="assets/worlds/db/pack-closed.webp?v=p4" alt=""><span class="pack47-quality">BOOSTER · ${['I','II','III','IV','V','VI','VII'][rank]}</span><h2>${esc(E.NAMES[packWorld])}</h2><button class="button outline">Passer l’animation</button>`;document.body.append(stage);cue('pack');let ended=false,timeout;const finish=()=>{if(ended)return;ended=true;clearTimeout(timeout);stage.remove();openingPacks=false;if(S.page==='packs'){render();$('.pack-results')?.scrollIntoView({behavior:S.settings.motion?'smooth':'auto',block:'center'});schedulePackAutoReveal()}};stage.querySelector('button').onclick=finish;setTimeout(()=>{if(!ended){stage.querySelector('img').src=`assets/worlds/${worldSlug(packWorld)}/pack-open.webp?v=p4`;cue('reveal'+rank)}},S.settings.motion?800:0);timeout=setTimeout(finish,S.settings.motion?1600:40);return}
+if(a==='pack-reveal'){const i=Number(el.dataset.index);if(!packCards?.[i])return;if(revealed.has(i)){const o=packCards[i];showInspect(o.id,o.finish)}else{revealed.add(i);persistPack47();cue('reveal'+rankOf(packCards[i].rarity));el.classList.add('revealed');el.setAttribute('aria-label','Examiner la carte '+(i+1))}return}
+if(a==='reveal-all'){if(!packCards)return;clearTimeout(packAutoTimer);revealed=new Set(packCards.map((_,i)=>i));persistPack47();cue('reveal'+Math.max(0,...packCards.map(o=>rankOf(o.rarity))));document.querySelectorAll('.pack-result').forEach((el,i)=>setTimeout(()=>{el.classList.add('revealed');el.setAttribute('aria-label','Examiner la carte '+(i+1))},S.settings.motion?i*45:0));return}
+if(a==='settings'){modal={type:'settings'};render();return}if(a==='close'){if(inventoryReturn&&modal?.type==='inspect'){modal={type:'inventory'};inventoryReturn=false;pendingEquip=null;render();return}inventoryReturn=f
+
+=== pack47 ===
+render()},S.settings.motion?2300:650)}
+function showInspect(id,finish='black',unit=null){modal={type:'inspect',id,finish,unit};render()}
+function showPackAcquired(w,count){if(document.querySelector('.pack47-stage'))return;const stage=document.createElement('div');stage.className='pack47-stage acquired';stage.style.setProperty('--pack-color','#e5b97c');stage.setAttribute('role','dialog');stage.setAttribute('aria-label','Booster obtenu');stage.innerHTML=`<div class="pack47-halo"></div><span class="pack47-quality">BUTIN D’EXPÉDITION</span><img src="assets/worlds/db/pack-closed.webp?v=p4" alt=""><h2>${esc(E.NAMES[w])}</h2><p class="pack47-copy">${count} booster${count>1?'s':''} obtenu${count>1?'s':''}</p><div class="actions"><button class="button primary" data-pack-open>Ouvrir les packs</button><button class="button outline" data-pack-close>Plus tard</button></div>`;document.body.append(stage);cue('reward');stage.querySelector('[data-pack-close]').onclick=()=>stage.remove();stage.querySelector('[data-pack-open]').onclick=()=>{stage.remove();packWorld=w;navigate('packs')};stage.querySelector('[data-pack-close]').focus();}
+function finishRun(){const r=R();if(!r||r.phase!=='end'||S.records.some(x=>x.id===r.id))return;const x=E.summary(r);delete x.replay;S.records.push(x);S.records=S.records.slice(-30);S.wins+=x.wins;{const current=collectionState();const packs=!r.history.length||current.claims.some(p=>p.runId===r.id)?[]:grantCreatorPacks(1,r.worlds);const collection=collectionState();for(const pack of collection.claims)if(packs.some(p=>p.id===pack.id)){pack.creator=false;pack.runId=r.id}localStorage.setItem('kiarena:personal-collection:v191',JSON.stringify(collection));if(packs.length){const w=r.worlds[0];queueMicrotask(()=>showPackAcquired(w,packs.length));}}if(r.history.length)for(const u of [...r.units,...r.dead]){const h=ALL.byId.get(u.cardId);unlockCard({id:h.id,finish:u.finish,rarity:h.rarity,universe:h.universe,seed:r.seed})}save()}
+function perform(fn){if(lock||reveal)return false;lock=true;const before=structuredClone(S);try{const ok=fn();if(ok===false){toast('Cette action n’est pas disponible.');return false}if(R()?.phase==='end')finishRun();save();render();r
+
+=== v14-mystery uses ===
+=''}={}){if(!h)return '';if(hidden)return `<div class="v44-card-shell a-mystery v14-mystery ${cls}" data-face="v14-mystery" role="img" aria-label="Proposition mystère"><div class="v14-mystery-orbit"><span>?</spa
+
+=== card hidden ===
+if(hidden)return `<div class="v44-card-shell a-mystery v14-mystery ${cls}" data-face="v14-mystery" role="img" aria-label="Proposition mystère"><div class="v14-mystery-orbit"><span>?</span></div><small>UN DESTIN INCONNU</small><h2>Le choix du mystère</h2><p>Il attend ta décision pour se révéler.</p><strong>Choisir le mystère →</strong></div>`;const skin=['black','white','gold'].includes(finish)?finish:'black';const wrapInspect=inspect?` data-action="inspect" data-id="${esc(h.id)}" data-finish="${skin}" role="button" tabindex="0" aria-label="Voir ${esc(h.name)}"`:'';const level=unit?.level?`<span class="card-level">Niv. ${unit.level}</span>`:'';return `<div class="v44-card-shell ${compact?'compact':''} ${cls}" data-face="cinema47"${wrapInspect}>${cinemaCard(h,{finish:skin,unit,art:art(h),effects:effectList(h),compact})}${level}</div>`}
+
+function face(h){return `<img src="${esc(art(h))}" al
+draft key draft-choose: 2
+draft key mystery: 5
+draft key hidden:true: 0
+draft key hidden:!0: 0
+draft key a-mystery: 1
+
+=== draft area ===
+function draft(){const r=R(),c=E.catalog(r.worlds),o=r.offers[selected]||r.offers[0],h=c.byId.get(o?.id);return `${hud()}<div class="draft-heading"><div><span class="eyebrow">${r.draftStep<5?'RECRUTEMENT':'ÉQUIPEMENT'} · CHOIX ${r.draftStep+1}/7</span><h1>${r.draftStep<5?'Choisis ton allié.':'Choisis ton arme.'}</h1></div><div class="draft-progress">${Array.from({length:7},(_,i)=>`<i class="${i<=r.draftStep?'on':''}"></i>`).join('')}</div></div><div class="draft-layout"><aside class="panel team-panel"><h3>${icon('profile')} Équipe actuelle (${r.units.length}/5)</h3>${roster(r)}<div class="team-power"><span>${icon('sword')} Puissance <b>${r.units.reduce((n,u)=>n+(u.attack||0),0)}</b></span><span>${icon('heart')} Vitalité <b>${r.units.reduce((n,u)=>n+(u.hp||u.maxHp||0),0)}</b></span></div><small>${r.items.length} équipement(s) acquis</small></aside><div class="draft-offers">${r.offers.map((of,i)=>`<section class="offer ${selected===i?'selected':''}"><button class="card-hit" data-action="offer" data-index="${i}" aria-pressed="${selected===i}">${card(c.byId.get(of.id),{finish:of.finish,inspect:false,hidden:of.hidden})}</button></section>`).join('')}</div><aside class="panel draft-details">${o?.hidden?`<h2>Le destin garde son secret.</h2><p>Le personnage sera révélé après ton choix.</p><div class="mystery-emblem">?</div>`:details(h)}</aside></div><div class="draft-bottom panel">${button(o?.hidden?'Tenter le destin':'Choisir','draft-choose','','primary')}</div>`}
+const NODE={normal
+
+=== art ===
+function art(h){if(!h)return '';if(h.category||h.params){const p=gearSvg({...h,category:h.category||'relique'});if(p&&!String(p).includes('missing-object'))return p;return h.portrait||p||'assets/v43/missing-object.webp'}return h.portrait||''}
+function effectList(h){return h?.params?relicCardEffects36(h):(h?.effects||[])}
+function effectIconFor(e={}){const raw=(e.op||e.type||'').toLowerCase();if(['
+portrait refs: 10
+
+=== cinemaCard art ===
+export function cinemaCard(h,{finish='black',unit=null,art='',effects=[],compact=false}={}){
+ const rank=Math.max(0,RANKS.indexOf(h.rarity7||h.rarity)),f=finish==='gold'?'gold':finish==='white'?'white':'black',gear=!!(h.category||h.params),mul=f==='gold'?1.1:1;
+ const b=h.baseBoosts||{},bm=f==='gold'?1.12:f==='white'?1.04:1;
+ const boost=k=>b[k]?`+${Math.round(b[k]*bm)}%`:'—';
+ const vals=gear?[boost('atk'),boost('hp'),boost('speed')]:[unit?.attack??Math.round((h.attack||0)*mul),unit?.hp??Math.round((h.maxHp||0)*mul),unit?.speed??Math.round((h.speed||0)*mul)];
+ const stat=(k,v,label)=>`<span class="cin47-stat s-${k}" title="${label}"><i>${icon(k)}</i><b data-stat="${k}">${escape(v)}</b></span>`;
+ const sub=gear?'':h.form&& !/^(base|source)$/i.test(h.form)?h.form:'';
+ const fx=effects.map(e
+
+src/v19/polish.css: height:44px}.v19-app .v14-draft-offer.a-mystery{justify-content:center!important;gap:17px}.v19-app .v14-draft-offer.a-mystery .v14-mystery-orbit{margin:20px auto!important;width:110px;height:110px}.v19-app .a-draft-headi
+
+src/v19/polish.css: app .v16-draft-stage .v14-draft-offer.a-mystery{min-height:416px!important}.v19-app .a-draft-heading h1{font-size:34px}.v19-app .a-draft-roster{padding:12px!important}.v19-app .a-map-scene{grid-template-columns:1fr;grid-
+
+src/v19/polish.css: ind{color:#536c63!important}.v19-app .a-mystery .v16-offer-kind{color:#f1deb5!important}.v19-app .a-inspect-card>.v19-face{width:min(100%,340px);margin:auto}.v19-app .a-inspect-card>img[hidden]{display:none!important}.v1
+
+src/v19/polish.css: .v20-mystery .v14-mystery-orbit{width:120px;height:120px;margin:40px auto 12px;border:2px solid #9fd0ff66;box-shadow:0 0 40px #5eb0ff44;animation:v20-card-float 2.4s ease-in-out infinite}
+
+src/v19/polish.css: ){.v20-draft-float .v20-float-card,.v20-mystery .v14-mystery-orbit{animation:none}}
+
+src/v19/polish.css: tage.v20-draft-float .v14-draft-offer.a-mystery.v20-locked-mystery{width:100%!important;max-width:clamp(195px,20vw,260px)!important;aspect-ratio:2/3!important;min-height:0!important;margin:0 auto!important;padding:16px 1
+
+src/v19/polish.css: tage.v20-draft-float .v14-draft-offer.a-mystery.v20-locked-mystery:hover{animation-duration:1.35s}
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery .v16-offer-kind{display:block!important;font-size:8px!important;letter-spacing:.13em!important;color:#f1deb5!important;padding:0!important;text-align:cen
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery .v14-mystery-orbit{width:96px!important;height:122px!important;border-radius:14px!important;border:2px solid #f4dba3!important;background:linear-gradient
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery:hover .v14-mystery-orbit{animation-duration:1.1s!important}
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery .v14-mystery-orbit>span{font:700 68px var(--a-display)!important;color:#f3d999!important;transform:rotate(5deg)!important;line-height:1;text-shadow:0 0 1
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery small{font-size:8px!important;letter-spacing:1.6px!important;color:#e8cc91!important}
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery h2{font:700 clamp(18px,2.2vw,26px)/1.08 var(--a-display)!important;color:#fff2d1!important;margin:2px 0!important;text-align:center}
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery p{display:none!important}
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery strong{font-size:11px!important;color:#fff0c7!important;border-bottom:1px solid #dfca9188;padding-bottom:4px;margin:0!important}
+
+src/v19/polish.css: tage.v20-draft-float .v14-draft-offer.a-mystery.v20-locked-mystery{max-width:142px!important;padding:10px 6px!important}.v19-app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery .v14-mystery-orbit{width:56p
+
+src/v19/polish.css: app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery .v14-mystery-orbit>span{font-size:40px!important}.v19-app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery h2{font-size:15px!important}.v19
+
+src/v19/polish.css: raft-float .a-mystery.v20-locked-mystery .v16-offer-kind{font-size:6.5px!important}.v19-app .v16-draft-stage.v20-draft-float .a-mystery.v20-locked-mystery strong{font-size:9px!important}}
+
+src/v19/polish.css: .v20-mystery .v14-mystery-orbit{width:120px;height:120px;margin:28px auto 12px;border:2px solid #9fd0ff66;box-shadow:0 0 40px #5eb0ff44;animation:v20-card-float 2.4s ease-in-out infinite}
+
+src/v19/polish.css: draft-stage.v20-draft-float .v20-locked-mystery,.v19-app .v16-draft-stage.v20-draft-float .v14-mystery-orbit{animation:none!important}}
+
+src/v19/polish.css: v20-draft-float .v20-float-offer:not(.a-mystery){background:transparent!important;border:0!important;box-shadow:none!important}
+
+src/v22/refonte.css: 22-app.v21-app.arena-v10.arena-v11 .v22-mystery-face .v14-mystery-orbit{width:96px;height:122px;border-radius:14px;border:2px solid #f4dba3;background:linear-gradient(135deg,#d7ba7a44,transparent);transform:rotate(-5deg)
+
+src/v22/refonte.css: 22-app.v21-app.arena-v10.arena-v11 .v22-mystery-face .v14-mystery-orbit>span{font:700 68px 'Arena Display',serif;color:#f3d999;transform:rotate(5deg);line-height:1;text-shadow:0 0 18px #e7c98688}
+
+src/v22/refonte.css: .arena-v10.arena-v11 .v22-card-pick.v22-mystery,body.v22-app.v21-app.arena-v10.arena-v11 .v22-mystery-face .v14-mystery-orbit{animation:none!important}}
+
+src/v16/ui.css: a-display)}.v16-app .v16-draft-stage .a-mystery{background:linear-gradient(145deg,#193641ed,#16393bf7);border:1px solid #efd2a77d;color:#fff2d1;align-self:stretch;min-height:380px}.v16-app .v16-draft-stage .a-mystery .v1
+
+src/v16/ui.css: .v16-app .v16-draft-stage .a-mystery h2{font:600 32px/1.1 var(--a-display);color:#fff2d1}.v16-app .v16-draft-stage .a-mystery p{font-size:12px;line-height:1.9;color:#e4d9bb}.v16-app .v16-draft-stage .a-mystery strong{fon
+
+src/v16/ui.css: g:12px 0}.v16-app .v16-draft-stage .v14-mystery-orbit{margin:28px 0 5px}.v16-app .v16-weapon-offer>.a-item{background:transparent;display:flex;flex-direction:column;text-align:center;align-items:center;border:0;padding:2
+
+src/v16/ui.css: idth:205px}.v16-app .v16-draft-stage .a-mystery{min-height:440px}.v16-app .v16-draft-stage .v14-mystery-orbit{margin:48px 0 20px}.v16-app .v16-draft-roster{margin-top:13px;padding:15px;gap:10px;flex-wrap:wrap}.v16-app .v
+
+src/v44/cards.css: .v28-mystery{
+
+src/v44/cards.css: .v28-mystery .v14-mystery-orbit{
+
+src/v44/cards.css: .v28-mystery small{letter-spacing:.14em;opacity:.7;font-size:.68rem}
+
+src/v44/cards.css: .v28-mystery strong{font-family:var(--ki-font-name,Georgia,serif);font-size:1rem}
+
+src/v44/cards.css: .v28-mystery em{font-style:normal;opacity:.65;font-size:.78rem;max-width:16ch}
+
+src/v44/cards.css: .a-mystery.v28-mystery{
+
+src/v44/cards.css: .a-mystery .v14-mystery-orbit{
+
+src/v44/cards.css: .a-mystery .mystery-title,
+
+src/v44/cards.css: .a-mystery h2{
+
+src/v44/cards.css: .a-mystery .mystery-text{margin:0;font-size:clamp(10px,3.6cqw,13px);opacity:.85;max-width:18ch}
+
+src/v44/cards.css: .a-mystery small{letter-spacing:.14em;font-size:clamp(8px,3cqw,11px);opacity:.75}
+
+src/v44/cards.css: .v28-mystery{
+
+src/v44/cards.css: .v28-mystery-bg{
+
+src/v44/cards.css: .v14-mystery-orbit{
+
+src/v44/cards.css: .v14-mystery-orbit span{
+
+src/v44/cards.css: .v14-mystery-orbit i{
+
+src/v44/cards.css: .v14-mystery-orbit i:nth-child(1){top:-3px;left:50%;transform:translateX(-50%)}
+
+src/v44/cards.css: .v14-mystery-orbit i:nth-child(2){bottom:8px;left:8px}
+
+src/v44/cards.css: .v14-mystery-orbit i:nth-child(3){bottom:8px;right:8px}
+
+src/v44/cards.css: .v14-mystery, .a-mystery.v14-mystery{
+
+src/v44/cards.css: .v14-mystery .v14-mystery-orbit{
+
+src/v44/cards.css: .v14-mystery .v14-mystery-orbit span{
+
+src/v44/cards.css: .v14-mystery small{letter-spacing:.18em;font-size:9px;color:#d8c18a}
+
+src/v44/cards.css: .v14-mystery h2{font:italic 800 18px/1.2 serif;margin:0;color:#fff1c9}
+
+src/v44/cards.css: .v14-mystery p{font-size:11px;opacity:.85;max-width:16ch}
+
+src/v44/cards.css: .v14-mystery strong{color:#f0d48a;font-size:12px;margin-top:6px}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fœtus",
+        "pageid": 2833,
+        "size": 339,
+        "wordcount": 63,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:42:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Magie orientale",
+        "pageid": 2835,
+        "size": 206,
+        "wordcount": 36,
+        "snippet": "",
+        "timestamp": "2025-09-08T17:52:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Talisman",
+        "pageid": 2822,
+        "size": 253,
+        "wordcount": 40,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:22:11Z"
+      }
+    ]
+  }
+}

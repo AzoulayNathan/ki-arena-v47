@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Thousand Sunny",
+        "pageid": 2309,
+        "size": 98588,
+        "wordcount": 16134,
+        "snippet": "",
+        "timestamp": "2026-12-03T07:57:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Cool~! Pirate Ship of Dreams Thousand Sunny",
+        "pageid": 172776,
+        "size": 1941,
+        "wordcount": 257,
+        "snippet": "",
+        "timestamp": "2018-12-13T22:03:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Ship Collection",
+        "pageid": 139087,
+        "size": 20191,
+        "wordcount": 2421,
+        "snippet": "",
+        "timestamp": "2026-09-14T14:36:26Z"
+      }
+    ]
+  }
+}

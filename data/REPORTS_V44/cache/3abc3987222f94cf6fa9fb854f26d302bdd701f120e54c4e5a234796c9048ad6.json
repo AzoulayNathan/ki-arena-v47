@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Toshi Toshi no Mi",
+        "pageid": 344019,
+        "size": 20478,
+        "wordcount": 3174,
+        "snippet": "",
+        "timestamp": "2026-09-24T13:50:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tohu",
+        "pageid": 356316,
+        "size": 4007,
+        "wordcount": 574,
+        "snippet": "",
+        "timestamp": "2026-10-05T10:35:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chao",
+        "pageid": 252427,
+        "size": 6441,
+        "wordcount": 988,
+        "snippet": "",
+        "timestamp": "2026-01-19T22:54:35Z"
+      }
+    ]
+  }
+}

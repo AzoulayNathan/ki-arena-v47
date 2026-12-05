@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 180212,
+        "ns": 6,
+        "title": "Fichier:Enfant de Makino Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 44340,
+            "width": 180,
+            "height": 180,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Enfant_de_Makino_Portrait.png/revision/latest?cb=20250409005542&path-prefix=fr",
+            "thumbwidth": 180,
+            "thumbheight": 180,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Enfant_de_Makino_Portrait.png/revision/latest?cb=20250409005542&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Enfant_de_Makino_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=180212",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-04-09T00:55:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Enfant de Makino Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 614974,
+        "ns": 6,
+        "title": "Fichier:Enfant de Makino Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 166591,
+            "width": 317,
+            "height": 438,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Enfant_de_Makino_Anime_Infobox.png/revision/latest?cb=20240913174252&path-prefix=fr",
+            "thumbwidth": 317,
+            "thumbheight": 438,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Enfant_de_Makino_Anime_Infobox.png/revision/latest?cb=20240913174252&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Enfant_de_Makino_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=614974",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-13T17:42:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Enfant de Makino Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 614975,
+        "ns": 6,
+        "title": "Fichier:Enfant de Makino Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 115609,
+            "width": 265,
+            "height": 302,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/05/Enfant_de_Makino_Manga_Infobox.png/revision/latest?cb=20240913174432&path-prefix=fr",
+            "thumbwidth": 265,
+            "thumbheight": 302,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/05/Enfant_de_Makino_Manga_Infobox.png/revision/latest?cb=20240913174432&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Enfant_de_Makino_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=614975",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-13T17:44:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Enfant de Makino Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

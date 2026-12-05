@@ -1,0 +1,1 @@
+.world-detail{padding:10px;overflow:hidden}.world-landscape{width:100%;height:210px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}.world-description{padding:20px 13px}.world-description p{margin-top:12px;font-style:italic}.facts{display:flex;flex-direction:column;gap:9px;margin:22px 0}.facts>span{padding:10px 12px;background:#1423

@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 596727,
+        "ns": 6,
+        "title": "File:Harmira.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 513869,
+            "width": 1331,
+            "height": 1997,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/55/Harmira.jpg/revision/latest/scale-to-width-down/768?cb=20170903170904",
+            "thumbwidth": 768,
+            "thumbheight": 1152,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/55/Harmira.jpg/revision/latest?cb=20170903170904",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Harmira.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596727",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-09-03T17:09:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Harmira",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 598559,
+        "ns": 6,
+        "title": "File:U02 hamira.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 138442,
+            "width": 340,
+            "height": 661,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/ff/U02_hamira.png/revision/latest?cb=20171007001430",
+            "thumbwidth": 340,
+            "thumbheight": 661,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/ff/U02_hamira.png/revision/latest?cb=20171007001430",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:U02_hamira.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=598559",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-10-07T00:14:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "U02 hamira",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 610095,
+        "ns": 6,
+        "title": "File:Harmira vs. Shosa (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37146,
+            "width": 224,
+            "height": 198,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/91/Harmira_vs._Shosa_%28manga%29.png/revision/latest?cb=20180218185928",
+            "thumbwidth": 224,
+            "thumbheight": 198,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/91/Harmira_vs._Shosa_%28manga%29.png/revision/latest?cb=20180218185928",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Harmira_vs._Shosa_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=610095",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-02-18T18:59:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Harmira vs. Shosa (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 617723,
+        "ns": 6,
+        "title": "File:Harmira (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 89317,
+            "width": 166,
+            "height": 527,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/91/Harmira_%28manga%29.png/revision/latest?cb=20180527072457",
+            "thumbwidth": 166,
+            "thumbheight": 527,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/91/Harmira_%28manga%29.png/revision/latest?cb=20180527072457",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Harmira_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=617723",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T07:24:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Harmira (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 617724,
+        "ns": 6,
+        "title": "File:Hermila.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 51251,
+            "width": 157,
+            "height": 258,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/d4/Hermila.PNG/revision/latest?cb=20180527072530",
+            "thumbwidth": 157,
+            "thumbheight": 258,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/d4/Hermila.PNG/revision/latest?cb=20180527072530",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Hermila.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=617724",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T07:25:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hermila",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

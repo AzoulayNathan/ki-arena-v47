@@ -1,0 +1,1 @@
+import {assertFresh23 as originalAssert,runIsStale23 as originalStale}from'../v23/save-guard.js';const compatible=r=>['24.0.0','25.0.0'].includes(r?.releaseVersion)?{...r,releaseVersion:'23.0.0'}:r;export function assertFresh23(n,p){return originalAssert(compatible(n),p);}export function runIsStale23(n,p){return originalStale(compatible(n),p);}

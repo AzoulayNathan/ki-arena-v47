@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Geretta",
+        "pageid": 2612,
+        "size": 7272,
+        "wordcount": 1085,
+        "snippet": "",
+        "timestamp": "2026-08-22T14:20:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Geretta/Image Gallery",
+        "pageid": 20711,
+        "size": 7826,
+        "wordcount": 987,
+        "snippet": "",
+        "timestamp": "2024-07-07T01:22:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 28",
+        "pageid": 7251,
+        "size": 5221,
+        "wordcount": 816,
+        "snippet": "",
+        "timestamp": "2025-08-29T04:25:46Z"
+      }
+    ]
+  }
+}

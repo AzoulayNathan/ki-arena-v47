@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tashigi",
+        "pageid": 1684,
+        "size": 63299,
+        "wordcount": 9999,
+        "snippet": "",
+        "timestamp": "2026-11-21T23:33:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shigure",
+        "pageid": 3234,
+        "size": 8713,
+        "wordcount": 1285,
+        "snippet": "",
+        "timestamp": "2026-11-01T19:10:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 687",
+        "pageid": 176708,
+        "size": 3897,
+        "wordcount": 626,
+        "snippet": "",
+        "timestamp": "2026-02-09T04:32:40Z"
+      }
+    ]
+  }
+}

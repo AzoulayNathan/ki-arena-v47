@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Contract Seal",
+        "pageid": 50706,
+        "size": 1359,
+        "wordcount": 202,
+        "snippet": "",
+        "timestamp": "2023-12-07T23:33:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eight Branches Technique",
+        "pageid": 5216,
+        "size": 2866,
+        "wordcount": 420,
+        "snippet": "",
+        "timestamp": "2026-01-05T00:43:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Summoning Technique",
+        "pageid": 2468,
+        "size": 10459,
+        "wordcount": 1550,
+        "snippet": "",
+        "timestamp": "2026-11-18T11:53:03Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dercori",
+        "pageid": 594193,
+        "size": 8276,
+        "wordcount": 1235,
+        "snippet": "",
+        "timestamp": "2026-11-04T10:19:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mystic Talisman",
+        "pageid": 597466,
+        "size": 1804,
+        "wordcount": 264,
+        "snippet": "",
+        "timestamp": "2023-03-08T00:52:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "A Valiant Fight! Master Roshi's Blaze of Glory!",
+        "pageid": 594473,
+        "size": 10039,
+        "wordcount": 1524,
+        "snippet": "",
+        "timestamp": "2026-10-16T02:10:16Z"
+      }
+    ]
+  }
+}

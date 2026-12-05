@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 21025,
+        "ns": 6,
+        "title": "File:Manga E274 Ganishka True Form.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 273173,
+            "width": 396,
+            "height": 489,
+            "thumburl": "https://static.wikia.nocookie.net/berserk/images/5/52/Manga_E274_Ganishka_True_Form.png/revision/latest?cb=20180527174349",
+            "thumbwidth": 396,
+            "thumbheight": 489,
+            "url": "https://static.wikia.nocookie.net/berserk/images/5/52/Manga_E274_Ganishka_True_Form.png/revision/latest?cb=20180527174349",
+            "descriptionurl": "https://berserk.fandom.com/wiki/File:Manga_E274_Ganishka_True_Form.png",
+            "descriptionshorturl": "https://berserk.fandom.com/index.php?curid=21025",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T17:43:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Manga E274 Ganishka True Form",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 21060,
+        "ns": 6,
+        "title": "File:Manga E274 Ganishka Lightning.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 151058,
+            "width": 500,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/berserk/images/8/84/Manga_E274_Ganishka_Lightning.png/revision/latest?cb=20180530065053",
+            "thumbwidth": 500,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/berserk/images/8/84/Manga_E274_Ganishka_Lightning.png/revision/latest?cb=20180530065053",
+            "descriptionurl": "https://berserk.fandom.com/wiki/File:Manga_E274_Ganishka_Lightning.png",
+            "descriptionshorturl": "https://berserk.fandom.com/index.php?curid=21060",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-30T06:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Manga E274 Ganishka Lightning",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

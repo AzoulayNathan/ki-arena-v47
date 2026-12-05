@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Capone Bege",
+        "pageid": 8548,
+        "size": 67030,
+        "wordcount": 10917,
+        "snippet": "",
+        "timestamp": "2026-07-16T05:21:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nostra Castello",
+        "pageid": 303215,
+        "size": 4989,
+        "wordcount": 763,
+        "snippet": "",
+        "timestamp": "2025-09-18T17:52:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 828",
+        "pageid": 305727,
+        "size": 7971,
+        "wordcount": 1179,
+        "snippet": "",
+        "timestamp": "2026-09-16T16:50:14Z"
+      }
+    ]
+  }
+}

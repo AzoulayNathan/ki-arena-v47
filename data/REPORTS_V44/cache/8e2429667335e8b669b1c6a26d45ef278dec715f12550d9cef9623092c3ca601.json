@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bulma",
+        "pageid": 354,
+        "size": 24577,
+        "wordcount": 4216,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:20:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Time Machine de Bulma",
+        "pageid": 2966,
+        "size": 1274,
+        "wordcount": 215,
+        "snippet": "",
+        "timestamp": "2025-01-17T09:55:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bulma (Ginyu)",
+        "pageid": 14060,
+        "size": 3452,
+        "wordcount": 545,
+        "snippet": "",
+        "timestamp": "2026-04-17T10:57:35Z"
+      }
+    ]
+  }
+}

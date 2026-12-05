@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Van Augur",
+        "pageid": 1992,
+        "size": 25844,
+        "wordcount": 4017,
+        "snippet": "",
+        "timestamp": "2026-11-05T20:23:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Senriku",
+        "pageid": 20756,
+        "size": 4550,
+        "wordcount": 658,
+        "snippet": "",
+        "timestamp": "2024-09-27T00:55:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wapu Wapu no Mi",
+        "pageid": 337482,
+        "size": 3849,
+        "wordcount": 576,
+        "snippet": "",
+        "timestamp": "2026-06-21T10:04:15Z"
+      }
+    ]
+  }
+}

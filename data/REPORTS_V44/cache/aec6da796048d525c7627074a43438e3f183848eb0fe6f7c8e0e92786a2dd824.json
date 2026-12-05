@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dials",
+        "pageid": 1714,
+        "size": 28114,
+        "wordcount": 4292,
+        "snippet": "",
+        "timestamp": "2026-10-14T13:08:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bateau à Dials",
+        "pageid": 28411,
+        "size": 1527,
+        "wordcount": 214,
+        "snippet": "",
+        "timestamp": "2026-03-19T23:59:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dance Powder",
+        "pageid": 769,
+        "size": 5165,
+        "wordcount": 832,
+        "snippet": "",
+        "timestamp": "2026-01-13T06:58:09Z"
+      }
+    ]
+  }
+}

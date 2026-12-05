@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Wafers",
+        "pageid": 310857,
+        "size": 2400,
+        "wordcount": 317,
+        "snippet": "",
+        "timestamp": "2026-07-16T09:00:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Niformation One Piece Great Pirate Seal Wafers",
+        "pageid": 335870,
+        "size": 43062,
+        "wordcount": 4903,
+        "snippet": "",
+        "timestamp": "2026-11-28T22:07:51Z"
+      }
+    ]
+  }
+}

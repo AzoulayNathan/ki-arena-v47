@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dog",
+        "pageid": 92429,
+        "size": 4761,
+        "wordcount": 704,
+        "snippet": "",
+        "timestamp": "2026-11-13T13:31:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eight-legged dog",
+        "pageid": 18495,
+        "size": 1071,
+        "wordcount": 145,
+        "snippet": "",
+        "timestamp": "2023-06-06T02:17:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rabid Dog",
+        "pageid": 2603,
+        "size": 9875,
+        "wordcount": 1476,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:35:39Z"
+      }
+    ]
+  }
+}

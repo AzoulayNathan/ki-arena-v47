@@ -1,0 +1,489 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Hiluluk",
+        "to": "Hiriluk"
+      },
+      {
+        "from": "Muchaner",
+        "to": "Muchana"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Smoothie (Centaure)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Smoothie_(Centaure)",
+        "editurl": "https://onepiece.fandom.com/wiki/Smoothie_(Centaure)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Smoothie_(Centaure)"
+      },
+      {
+        "ns": 0,
+        "title": "Saint Limoshiv Killingham",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Saint_Limoshiv_Killingham",
+        "editurl": "https://onepiece.fandom.com/wiki/Saint_Limoshiv_Killingham?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saint_Limoshiv_Killingham"
+      },
+      {
+        "ns": 0,
+        "title": "Polo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Polo",
+        "editurl": "https://onepiece.fandom.com/wiki/Polo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Polo"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Nyûji",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBji",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBji?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBji"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Mapple",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Mapple",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Mapple?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Mapple"
+      },
+      {
+        "ns": 0,
+        "title": "Sheep's Head",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sheep%27s_Head",
+        "editurl": "https://onepiece.fandom.com/wiki/Sheep%27s_Head?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sheep%27s_Head"
+      },
+      {
+        "ns": 0,
+        "title": "Octo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Octo",
+        "editurl": "https://onepiece.fandom.com/wiki/Octo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Octo"
+      },
+      {
+        "ns": 0,
+        "title": "Glutton Bunny",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Glutton_Bunny",
+        "editurl": "https://onepiece.fandom.com/wiki/Glutton_Bunny?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Glutton_Bunny"
+      },
+      {
+        "pageid": 1584,
+        "ns": 0,
+        "title": "Nami",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:29:58Z",
+        "lastrevid": 2139141,
+        "length": 29630,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nami",
+        "editurl": "https://onepiece.fandom.com/wiki/Nami?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nami",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1717,
+        "ns": 0,
+        "title": "Hiriluk",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135543,
+        "length": 23124,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hiriluk",
+        "editurl": "https://onepiece.fandom.com/wiki/Hiriluk?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hiriluk",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hiriluk's Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Celebrates Life.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Hugs Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk Shoots Wife.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiriluk with Research.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lego Hiriluk.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8065,
+        "ns": 0,
+        "title": "Yurikah",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2005661,
+        "length": 3716,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yurikah",
+        "editurl": "https://onepiece.fandom.com/wiki/Yurikah?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yurikah",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Yurikah Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yurikah Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8676,
+        "ns": 0,
+        "title": "Marilyn",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135856,
+        "length": 1353,
+        "fullurl": "https://onepiece.fandom.com/wiki/Marilyn",
+        "editurl": "https://onepiece.fandom.com/wiki/Marilyn?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Marilyn",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Marilyn Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marilyn Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 46164,
+        "ns": 0,
+        "title": "Blondie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108355,
+        "length": 3949,
+        "fullurl": "https://onepiece.fandom.com/wiki/Blondie",
+        "editurl": "https://onepiece.fandom.com/wiki/Blondie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Blondie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Blondie's Khopesh.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blondie Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blondie Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blondie Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blondie Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 231644,
+        "ns": 0,
+        "title": "George Mach",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107815,
+        "length": 2763,
+        "fullurl": "https://onepiece.fandom.com/wiki/George_Mach",
+        "editurl": "https://onepiece.fandom.com/wiki/George_Mach?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/George_Mach",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:George Mach Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:George Mach in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:George Mach in the Digitally Colored Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 302300,
+        "ns": 0,
+        "title": "Draw",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121724,
+        "length": 5163,
+        "fullurl": "https://onepiece.fandom.com/wiki/Draw",
+        "editurl": "https://onepiece.fandom.com/wiki/Draw?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Draw",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 315274,
+        "ns": 0,
+        "title": "Muchana",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1980156,
+        "length": 2453,
+        "fullurl": "https://onepiece.fandom.com/wiki/Muchana",
+        "editurl": "https://onepiece.fandom.com/wiki/Muchana?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Muchana",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Muchana Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Muchana Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316143,
+        "ns": 0,
+        "title": "Potaufeu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111975,
+        "length": 2774,
+        "fullurl": "https://onepiece.fandom.com/wiki/Potaufeu",
+        "editurl": "https://onepiece.fandom.com/wiki/Potaufeu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Potaufeu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Potaufeu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Potaufeu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 317349,
+        "ns": 0,
+        "title": "Yatappe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2087218,
+        "length": 5488,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yatappe",
+        "editurl": "https://onepiece.fandom.com/wiki/Yatappe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yatappe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Yatappe Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yatappe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yatappe Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yatappe Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yatappe Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 340067,
+        "ns": 0,
+        "title": "Roronoa Arashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2125824,
+        "length": 2209,
+        "fullurl": "https://onepiece.fandom.com/wiki/Roronoa_Arashi",
+        "editurl": "https://onepiece.fandom.com/wiki/Roronoa_Arashi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Roronoa_Arashi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Roronoa Arashi Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348890,
+        "ns": 0,
+        "title": "Tomatito",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2136461,
+        "length": 2285,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tomatito",
+        "editurl": "https://onepiece.fandom.com/wiki/Tomatito?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tomatito",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tomatito Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomatito Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

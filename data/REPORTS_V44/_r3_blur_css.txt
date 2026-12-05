@@ -1,0 +1,111 @@
+sans-serif;text-align:center}
+.v21-card-top{position:absolute;top:8px;left:9px;right:8px;display:flex;justify-content:space-between;align-items:start;gap:5px;z-index:2}
+.v21-card-top>b{font:italic 900 clamp(9px,5cqw,15px) 'Arena D
+---
+tems:start;gap:5px;z-index:2}
+.v21-card-top>b{font:italic 900 clamp(9px,5cqw,15px) 'Arena Display';color:white;text-shadow:0 1px 3px #10222d}
+.v21-card-top>span{font:850 clamp(7px,3.3cqw,10px)/1.2 'Arena Text',sans-serif;backgroun
+---
+ext-shadow:0 1px 3px #10222d}
+.v21-card-top>span{font:850 clamp(7px,3.3cqw,10px)/1.2 'Arena Text',sans-serif;background:var(--rarity);color:#102736;padding:3px 5px;border-radius:3px;max-width:55%;text-align:center}
+.v21-card-copy{
+---
+mb .v21-card-copy, .v14-thumb .v21-card-top, .v14-thumb .v21-art-note, .v14-thumb .v21-reflection{display:none!important}
+.a-combat-team .v21-card-form, .a-combat-team .v21-signature, .a-combat-team .v21-art-note{display:none!impo
+---
+544!important}
+.a-combat-team .v21-card-top, .a-combat-team .v21-speed, .a-combat-team .v21-atk{display:none!important}
+.a-combat-team .v21-card-copy{padding:30% 3px 5px!important}
+.a-combat-team .v21-card-copy>strong{font-size:12
+---
+oil .8s ease-out 1}
+.v21-face .v21-card-top>span{font-size:clamp(9px,4cqw,12px)!important}
+.v21-face .v21-signature{font-size:clamp(10px,4.2cqw,13px)!important}
+.v21-face.rarity-legendary .v21-card-form, .v21-face.rarity-epic .v21
+---
+{display:none}
+.a-combat-team .v21-card-top, .a-combat-team .v21-special-mark{display:none!important}
+.a-combat-team .v21-card-copy>strong{font-size:clamp(15px,8.5cqw,26px)!important}
+.a-combat-team .v21-face .v21-card-art{filter:
+---
+ter 40%!important;}
+.v21-face .v21-card-top{z-index:5;}
+.v21-face, .v21-face .v21-card-art img{transition:none!important}
+.v21-face:hover .v21-card-art img{transform:none!important}
+.v21-face::after{animation:none!important}
+
+/* -
+---
+0px rgba(0,0,0,.2)}
+.v21-face .v21-card-top{backdrop-filter:blur(10px)}
+
+/* ---- from src/v30-ultimate/visual.css ---- */
+.v21-face:hover{box-shadow:0 18px 36px #0007,0 0 18px #efd19544!important}
+.v21-card-art img{object-fit:cove
+---
+,.2)}
+.v21-face .v21-card-top{backdrop-filter:blur(10px)}
+
+/* ---- from src/v30-ultimate/visual.css ---- */
+.v21-face:hover{box-shadow:0 18px 36px #0007,0 0 18px #efd19544!important}
+.v21-card-art img{object-fit:cover;object-posit
+---
+1-face .v21-card-top{backdrop-filter:blur(10px)}
+
+/* ---- from src/v30-ultimate/visual.css ---- */
+.v21-face:hover{box-shadow:0 18px 36px #0007,0 0 18px #efd19544!important}
+.v21-card-art img{object-fit:cover;object-position:cente
+---
+style:normal;font-size:.65em}
+.v21-reflection{position:absolute;inset:0;background:radial-gradient(circle at var(--shine-x) var(--shine-y),#fff8,transparent 46%);opacity:.2;z-index:4;pointer-events:none;mix-blend-mode:screen}
+.v21
+---
+umb .v21-art-note, .v14-thumb .v21-reflection{display:none!important}
+.a-combat-team .v21-card-form, .a-combat-team .v21-signature, .a-combat-team .v21-art-note{display:none!important}
+.a-combat-team .v21-card-copy>strong{margin-b
+---
+ace{transform:none!important}
+.v21-reflection{display:none!important}
+.v19-reward-card>.v21-face{width:205px!important;max-width:90%!important;height:auto!important;margin:auto!important}
+.a-memory-card>.v21-face{display:block!imp
+---
+}
+.v21-face.finish-gold:hover .v21-reflection, .v192-reveal-card.v22-pack-unique-holo .v21-reflection, .v192-reveal-card.revealed[data-special="1"] .v21-reflection{background:linear-gradient(110deg,transparent 35%,#fff2bd55 48%,tr
+---
+eal-card.v22-pack-unique-holo .v21-reflection, .v192-reveal-card.revealed[data-special="1"] .v21-reflection{background:linear-gradient(110deg,transparent 35%,#fff2bd55 48%,transparent 62%);animation:v22-foil .8s ease-out 1}
+.v21-f
+---
+rd.revealed[data-special="1"] .v21-reflection{background:linear-gradient(110deg,transparent 35%,#fff2bd55 48%,transparent 62%);animation:v22-foil .8s ease-out 1}
+.v21-face .v21-card-top>span{font-size:clamp(9px,4cqw,12px)!importan
+---
+portant;opacity:1!important}
+.v21-art-placeholder{display:none}
+.v21-card-art.missing .v21-art-placeholder, .v21-card-art:not(:has(img)) .v21-art-placeholder{display:grid;position:absolute;inset:0;place-items:center;background:rad
+---
+:none}
+.v21-card-art.missing .v21-art-placeholder, .v21-card-art:not(:has(img)) .v21-art-placeholder{display:grid;position:absolute;inset:0;place-items:center;background:radial-gradient(at 30% 20%,#45677a,#142d3d);font:900 24px 'A
+---
+.v21-card-art:not(:has(img)) .v21-art-placeholder{display:grid;position:absolute;inset:0;place-items:center;background:radial-gradient(at 30% 20%,#45677a,#142d3d);font:900 24px 'Arena Display';text-align:center;padding:12px}
+.v21-
+---
+t-align:center;padding:12px}
+.v21-art-note{position:absolute;top:16%;left:8px;right:8px;padding:4px;background:#143448dd;color:#fff6e6;font:700 10px sans-serif;text-align:center}
+.v21-card-top{position:absolute;top:8px;left:9px;ri
+---
+adding:10% 8% 28%!important}
+.v21-art-note, .v21-signature, .v25-gear-meta{display:none!important}
+.v21-equipment .v21-card-copy>strong{font-size:clamp(15px,11cqw,34px)!important}
+.v14-thumb .v21-face{border-width:1px!important;bo
+---
+mb .v21-card-top, .v14-thumb .v21-art-note, .v14-thumb .v21-reflection{display:none!important}
+.a-combat-team .v21-card-form, .a-combat-team .v21-signature, .a-combat-team .v21-art-note{display:none!important}
+.a-combat-team .v21-
+---
+21-signature, .a-combat-team .v21-art-note{display:none!important}
+.a-combat-team .v21-card-copy>strong{margin-bottom:9px!important}
+.v192-card-front>.v21-face{width:100%!important;height:auto!important}
+.a-combat-team .v21-face{b
+---
+m src/v25/polish.css ---- */
+.v21-art-note,.v25-app .v21-art-note,.v25-app .v25-gear-meta,.v25-app .v21-signature{display:none!important}
+.v21-equipment .v21-equip-photo{object-fit:cover!important;object-position:50% 28%!important

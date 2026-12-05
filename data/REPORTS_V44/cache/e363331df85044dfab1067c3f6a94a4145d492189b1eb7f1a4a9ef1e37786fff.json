@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 8747,
+        "ns": 0,
+        "title": "Frères Risky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1451017,
+        "length": 3636,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Fr%C3%A8res_Risky",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Fr%C3%A8res_Risky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Fr%C3%A8res_Risky",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frères Risky Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frères Risky Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frères Risky Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mariage de Gotti et Laura.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thriller Bark Jolly Roger.png"
+          }
+        ]
+      }
+    ]
+  }
+}

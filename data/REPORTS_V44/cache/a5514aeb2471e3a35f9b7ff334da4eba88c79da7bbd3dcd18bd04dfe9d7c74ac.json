@@ -1,0 +1,700 @@
+{
+  "continue": {
+    "imcontinue": "1955|Ébauche.svg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Ukon",
+        "to": "Sakon et Ukon"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Shisui Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Shisui_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Shisui_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Shisui_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Mū",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/M%C5%AB",
+        "editurl": "https://naruto.fandom.com/fr/wiki/M%C5%AB?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/M%C5%AB"
+      },
+      {
+        "ns": 0,
+        "title": "Mei Terumī",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Mei_Terum%C4%AB",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Mei_Terum%C4%AB?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Mei_Terum%C4%AB"
+      },
+      {
+        "ns": 0,
+        "title": "Rōshi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/R%C5%8Dshi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/R%C5%8Dshi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/R%C5%8Dshi"
+      },
+      {
+        "ns": 0,
+        "title": "Hanzō",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Hanz%C5%8D",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Hanz%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Hanz%C5%8D"
+      },
+      {
+        "ns": 0,
+        "title": "Kokuō",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Koku%C5%8D",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Koku%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Koku%C5%8D"
+      },
+      {
+        "ns": 0,
+        "title": "Chōmei",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dmei",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dmei?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dmei"
+      },
+      {
+        "ns": 0,
+        "title": "Dodai",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Dodai",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Dodai?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Dodai"
+      },
+      {
+        "ns": 0,
+        "title": "Zetsu noir",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Zetsu_noir",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Zetsu_noir?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Zetsu_noir"
+      },
+      {
+        "ns": 0,
+        "title": "Hiashi Hyūga",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Hiashi_Hy%C5%ABga",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Hiashi_Hy%C5%ABga?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Hiashi_Hy%C5%ABga"
+      },
+      {
+        "pageid": 675,
+        "ns": 0,
+        "title": "Hiruzen Sarutobi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 220427,
+        "length": 34807,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Hiruzen_Sarutobi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Hiruzen_Sarutobi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Hiruzen_Sarutobi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Aquarius.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bâton d'Adamantine.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton - Mur de Terre.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enma le Roi des Singes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hiruzen Entier.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hiruzen Sarutobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hiruzen devenant le nouveau Hokage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hiruzen découvre le secret d'Orochimaru.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hokage reincarnés.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Inton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le groupe de Hiruzen vs Kurama.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les Hokage arrivent.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mort de Sarutobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sarutobi Hiruzen.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sarutobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shiki Fûjin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stats-Hiruzen Sarutobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tobirama attaque Hiruzen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yôton (Yang) Symbole.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 849,
+        "ns": 0,
+        "title": "Yugito Nii",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-03-03T23:08:56Z",
+        "lastrevid": 221151,
+        "length": 16407,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Yugito_Nii",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Yugito_Nii?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Yugito_Nii",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Affrontement des jinchûriki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Akatsuki vs Matatabi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Apparence de Yugito.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Leo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Edo Yugito.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kumo Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Akatsuki extrayant Matatabi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les Jinchûriki ramenés à la vie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nekozume.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nezumi Kedama Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ongle de Chat.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Seishin Sekai.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Transformation des Bijûs.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yugito.png"
+          }
+        ]
+      },
+      {
+        "pageid": 881,
+        "ns": 0,
+        "title": "Sakon et Ukon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-07T23:08:44Z",
+        "lastrevid": 221312,
+        "length": 29829,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Sakon_et_Ukon",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Sakon_et_Ukon?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Sakon_et_Ukon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Gemini.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Grêle de Poings.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kekkei Genkai de Sakon et Ukon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kiba versus Ukon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Morsure du Loup.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oto Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Quartet du Son Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Quartet du Son en combat.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Quartet du Son et Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sakon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sakon et Ukon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sakon et Ukon Marque Maudite Niveau 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sakon niveau 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Transformation en Loup Bicéphale2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Transmission Étrange de l'Ombre Distante.png"
+          }
+        ]
+      },
+      {
+        "pageid": 932,
+        "ns": 0,
+        "title": "Inoichi Yamanaka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 215994,
+        "length": 5665,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Inoichi_Yamanaka",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Inoichi_Yamanaka?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Inoichi_Yamanaka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Aquarius.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Inoichi Yamanaka.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yamanaka Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ébauche.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1565,
+        "ns": 0,
+        "title": "Pakura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 214635,
+        "length": 6204,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Pakura",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Pakura?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Pakura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Aries.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kunoichi Inconnue Film 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pakura anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pakura morte.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shakuton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suna Symbole.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1787,
+        "ns": 0,
+        "title": "Ishikawa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 212339,
+        "length": 4559,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ishikawa",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ishikawa?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ishikawa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Taurus.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Iwa Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kamizuru Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Monument de pierre (Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shodai Tsuchikage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ébauche.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1955,
+        "ns": 0,
+        "title": "Jinpachi Munashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-05-28T17:03:33Z",
+        "lastrevid": 223351,
+        "length": 2975,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Jinpachi_Munashi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Jinpachi_Munashi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Jinpachi_Munashi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jinpachi Munashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jinpachi et Shibuki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kiri Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les 7 épéistes légendaires de Kiri Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1956,
+        "ns": 0,
+        "title": "Jinin Akebino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-14T00:18:18Z",
+        "lastrevid": 222437,
+        "length": 3474,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Jinin_Akebino",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Jinin_Akebino?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Jinin_Akebino"
+      },
+      {
+        "pageid": 2057,
+        "ns": 0,
+        "title": "Kinkaku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 201416,
+        "length": 5578,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kinkaku",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kinkaku?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kinkaku"
+      },
+      {
+        "pageid": 3440,
+        "ns": 0,
+        "title": "Gamakichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-11-30T13:39:47Z",
+        "lastrevid": 214456,
+        "length": 10701,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Gamakichi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Gamakichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Gamakichi"
+      }
+    ]
+  }
+}

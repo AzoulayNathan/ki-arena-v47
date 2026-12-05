@@ -1,0 +1,11 @@
+.play-xl,
+button.primary.play-xl{
+  min-width:min(380px,92vw)!important;
+  font-size:1.4rem!important;
+  padding:18px 40px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  display:inline-flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+}

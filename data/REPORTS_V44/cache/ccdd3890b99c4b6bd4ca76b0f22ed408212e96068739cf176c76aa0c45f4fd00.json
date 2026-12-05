@@ -1,0 +1,527 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Nyon",
+        "to": "Gloriosa"
+      },
+      {
+        "from": "Fighting Bull",
+        "to": "Ucy"
+      },
+      {
+        "from": "MAX Marks",
+        "to": "MAX Marx"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Ratatosk",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Ratatosk",
+        "editurl": "https://onepiece.fandom.com/wiki/Ratatosk?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ratatosk"
+      },
+      {
+        "ns": 0,
+        "title": "Hoo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Hoo",
+        "editurl": "https://onepiece.fandom.com/wiki/Hoo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hoo"
+      },
+      {
+        "ns": 0,
+        "title": "Murlon",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Murlon",
+        "editurl": "https://onepiece.fandom.com/wiki/Murlon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Murlon"
+      },
+      {
+        "ns": 0,
+        "title": "Mc Guy",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mc_Guy",
+        "editurl": "https://onepiece.fandom.com/wiki/Mc_Guy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mc_Guy"
+      },
+      {
+        "ns": 0,
+        "title": "Frères Mizuta",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Mizuta",
+        "editurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Mizuta?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Mizuta"
+      },
+      {
+        "ns": 0,
+        "title": "Poppy et Pansy",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Poppy_et_Pansy",
+        "editurl": "https://onepiece.fandom.com/wiki/Poppy_et_Pansy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Poppy_et_Pansy"
+      },
+      {
+        "pageid": 8357,
+        "ns": 0,
+        "title": "Mr. Love",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100490,
+        "length": 3470,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mr._Love",
+        "editurl": "https://onepiece.fandom.com/wiki/Mr._Love?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mr._Love",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mr. Love Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Love Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Love Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8862,
+        "ns": 0,
+        "title": "Motobaro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2128718,
+        "length": 3948,
+        "fullurl": "https://onepiece.fandom.com/wiki/Motobaro",
+        "editurl": "https://onepiece.fandom.com/wiki/Motobaro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Motobaro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Motobaro's Gear.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Motobaro's Gear Upgraded by Franky in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Motobaro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Motobaro Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 10264,
+        "ns": 0,
+        "title": "Gloriosa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138884,
+        "length": 27884,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gloriosa",
+        "editurl": "https://onepiece.fandom.com/wiki/Gloriosa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gloriosa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gloriosa 44 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Falls Ill.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa God Valley.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Sprite.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa Young Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gloriosa blue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kuja Pirates Pick Up Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rayleigh Meets With Sandersonia, Marigold and Gloriosa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rocks Pirates Prepare To Invade.png"
+          }
+        ]
+      },
+      {
+        "pageid": 33320,
+        "ns": 0,
+        "title": "Busshiri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2037966,
+        "length": 2204,
+        "fullurl": "https://onepiece.fandom.com/wiki/Busshiri",
+        "editurl": "https://onepiece.fandom.com/wiki/Busshiri?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Busshiri",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Busshiri Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Busshiri Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 203508,
+        "ns": 0,
+        "title": "Ucy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2129931,
+        "length": 8825,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ucy",
+        "editurl": "https://onepiece.fandom.com/wiki/Ucy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ucy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Luffy and the Corrida Colosseum Gladiators Going After Doflamingo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ucy's Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ucy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ucy Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ucy Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ucy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ucy Super Grand Battle X.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316144,
+        "ns": 0,
+        "title": "Samosa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111978,
+        "length": 3013,
+        "fullurl": "https://onepiece.fandom.com/wiki/Samosa",
+        "editurl": "https://onepiece.fandom.com/wiki/Samosa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Samosa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Samosa Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samosa Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 322715,
+        "ns": 0,
+        "title": "MAX Marx",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131061,
+        "length": 3686,
+        "fullurl": "https://onepiece.fandom.com/wiki/MAX_Marx",
+        "editurl": "https://onepiece.fandom.com/wiki/MAX_Marx?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/MAX_Marx",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:MAX Marks Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MAX Marx Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MAX Marx Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329658,
+        "ns": 0,
+        "title": "Ginnosuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104792,
+        "length": 1658,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ginnosuke",
+        "editurl": "https://onepiece.fandom.com/wiki/Ginnosuke?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ginnosuke",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ginnosuke Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginnosuke Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329714,
+        "ns": 0,
+        "title": "Atagoyama",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104785,
+        "length": 1476,
+        "fullurl": "https://onepiece.fandom.com/wiki/Atagoyama",
+        "editurl": "https://onepiece.fandom.com/wiki/Atagoyama?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Atagoyama",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Atagoyama Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atagoyama Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329959,
+        "ns": 0,
+        "title": "Nure-Onna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2117538,
+        "length": 5393,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nure-Onna",
+        "editurl": "https://onepiece.fandom.com/wiki/Nure-Onna?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nure-Onna",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Nure-Onna Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nure-Onna Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Phrase d'armes Orchestra.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330556,
+        "ns": 0,
+        "title": "Azuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2112077,
+        "length": 3313,
+        "fullurl": "https://onepiece.fandom.com/wiki/Azuki",
+        "editurl": "https://onepiece.fandom.com/wiki/Azuki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Azuki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Azuki Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Azuki Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330569,
+        "ns": 0,
+        "title": "Noriko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104833,
+        "length": 1495,
+        "fullurl": "https://onepiece.fandom.com/wiki/Noriko",
+        "editurl": "https://onepiece.fandom.com/wiki/Noriko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Noriko",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Noriko Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noriko Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 341109,
+        "ns": 0,
+        "title": "Jiron",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137095,
+        "length": 3658,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jiron",
+        "editurl": "https://onepiece.fandom.com/wiki/Jiron?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jiron",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jiron Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jiron Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jiron Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348927,
+        "ns": 0,
+        "title": "Mouthto Mouthyan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104870,
+        "length": 1514,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mouthto_Mouthyan",
+        "editurl": "https://onepiece.fandom.com/wiki/Mouthto_Mouthyan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mouthto_Mouthyan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mouthto Mouthyan Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

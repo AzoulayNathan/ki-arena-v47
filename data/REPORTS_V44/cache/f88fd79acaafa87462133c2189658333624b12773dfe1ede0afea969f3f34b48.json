@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sulong",
+        "pageid": 579069,
+        "size": 10692,
+        "wordcount": 1582,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:47:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tribu des Minks",
+        "pageid": 96838,
+        "size": 6617,
+        "wordcount": 989,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:40:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shishilian",
+        "pageid": 296744,
+        "size": 10864,
+        "wordcount": 1633,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:57:58Z"
+      }
+    ]
+  }
+}

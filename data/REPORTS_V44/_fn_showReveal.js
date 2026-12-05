@@ -1,0 +1,1 @@
+function showReveal(h,finish='black',label='CARTE OBTENUE'){if(!h)return;reveal={h,finish,label};render();cue('reward');clearTimeout(revealTimer);revealTimer=setTimeout(()=>{reveal=null;render()},S.settings.motion?2300:650)}

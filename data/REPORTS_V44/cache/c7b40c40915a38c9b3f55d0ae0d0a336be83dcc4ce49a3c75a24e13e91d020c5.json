@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 265234,
+        "ns": 6,
+        "title": "File:Kirintauros Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 285668,
+            "width": 481,
+            "height": 481,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/0d/Kirintauros_Portrait.png/revision/latest?cb=20181229013348",
+            "thumbwidth": 481,
+            "thumbheight": 481,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/0d/Kirintauros_Portrait.png/revision/latest?cb=20181229013348",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kirintauros_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=265234",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-12-29T01:33:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kirintauros Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 328057,
+        "ns": 6,
+        "title": "File:Kirintauros Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39824,
+            "width": 350,
+            "height": 82,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/df/Kirintauros_Manga_Infobox.png/revision/latest?cb=20210227140939",
+            "thumbwidth": 350,
+            "thumbheight": 82,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/df/Kirintauros_Manga_Infobox.png/revision/latest?cb=20210227140939",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kirintauros_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328057",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-02-27T14:09:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kirintauros Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 328059,
+        "ns": 6,
+        "title": "File:Kirintauros Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 951012,
+            "width": 1314,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/02/Kirintauros_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210227140943",
+            "thumbwidth": 768,
+            "thumbheight": 449,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/02/Kirintauros_Anime_Infobox.png/revision/latest?cb=20210227140943",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kirintauros_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328059",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-02-27T14:09:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kirintauros Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

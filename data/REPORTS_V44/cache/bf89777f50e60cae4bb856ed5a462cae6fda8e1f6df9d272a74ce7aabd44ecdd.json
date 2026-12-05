@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16363,
+        "ns": 0,
+        "title": "Smoothie (Centaure)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1453581,
+        "length": 3881,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Smoothie_(Centaure)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Smoothie_(Centaure)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Smoothie_(Centaure)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Smoothie-2-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Smoothie Anime Infobox-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Smoothie Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

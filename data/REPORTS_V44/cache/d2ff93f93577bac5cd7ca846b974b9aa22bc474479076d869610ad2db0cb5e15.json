@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Famille Zoldik",
+        "pageid": 746,
+        "size": 40788,
+        "wordcount": 6734,
+        "snippet": "",
+        "timestamp": "2026-10-03T08:39:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Parisuton Hill",
+        "pageid": 2027,
+        "size": 30485,
+        "wordcount": 4917,
+        "snippet": "",
+        "timestamp": "2024-12-10T22:16:52Z"
+      }
+    ]
+  }
+}

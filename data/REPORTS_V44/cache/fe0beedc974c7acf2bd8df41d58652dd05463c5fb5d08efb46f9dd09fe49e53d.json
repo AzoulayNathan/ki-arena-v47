@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348094,
+        "ns": 6,
+        "title": "File:Jugemu Jugemuko Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 652151,
+            "width": 529,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Jugemu_Jugemuko_Anime_Infobox.png/revision/latest?cb=20240911050805",
+            "thumbwidth": 529,
+            "thumbheight": 1080,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Jugemu_Jugemuko_Anime_Infobox.png/revision/latest?cb=20240911050805",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Jugemu_Jugemuko_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348094",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-11T05:08:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jugemu Jugemuko Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348095,
+        "ns": 6,
+        "title": "File:Jugemu Jugemuko Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 91551,
+            "width": 135,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Jugemu_Jugemuko_Manga_Infobox.png/revision/latest?cb=20240911050806",
+            "thumbwidth": 135,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Jugemu_Jugemuko_Manga_Infobox.png/revision/latest?cb=20240911050806",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Jugemu_Jugemuko_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348095",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-11T05:08:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jugemu Jugemuko Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

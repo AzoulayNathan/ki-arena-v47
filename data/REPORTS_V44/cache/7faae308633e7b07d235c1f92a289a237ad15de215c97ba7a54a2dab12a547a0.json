@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 354605,
+        "ns": 0,
+        "title": "Gantonio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2121642,
+        "length": 2942,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gantonio",
+        "editurl": "https://onepiece.fandom.com/wiki/Gantonio?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gantonio",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gantonio Cut Down.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gantonio Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

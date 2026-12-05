@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hignori",
+        "pageid": 77873,
+        "size": 4463,
+        "wordcount": 657,
+        "snippet": "",
+        "timestamp": "2026-08-20T11:08:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Have-Nots",
+        "pageid": 84352,
+        "size": 6732,
+        "wordcount": 987,
+        "snippet": "",
+        "timestamp": "2026-11-27T20:52:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nadaasu",
+        "pageid": 82640,
+        "size": 914,
+        "wordcount": 115,
+        "snippet": "",
+        "timestamp": "2024-11-26T23:31:08Z"
+      }
+    ]
+  }
+}

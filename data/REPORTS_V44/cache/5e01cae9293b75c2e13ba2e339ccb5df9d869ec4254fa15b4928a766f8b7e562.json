@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 328105,
+        "ns": 6,
+        "title": "File:Caimanlady Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 47192,
+            "width": 205,
+            "height": 205,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/0a/Caimanlady_Manga_Infobox.png/revision/latest?cb=20210228223625",
+            "thumbwidth": 205,
+            "thumbheight": 205,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/0a/Caimanlady_Manga_Infobox.png/revision/latest?cb=20210228223625",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Caimanlady_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328105",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-02-28T22:36:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caimanlady Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 328106,
+        "ns": 6,
+        "title": "File:Caimanlady Full Body.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 38036,
+            "width": 180,
+            "height": 224,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9b/Caimanlady_Full_Body.png/revision/latest?cb=20210228184317",
+            "thumbwidth": 180,
+            "thumbheight": 224,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9b/Caimanlady_Full_Body.png/revision/latest?cb=20210228184317",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Caimanlady_Full_Body.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328106",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-02-28T18:43:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caimanlady Full Body",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 334256,
+        "ns": 6,
+        "title": "File:Caimanlady Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 513083,
+            "width": 630,
+            "height": 1062,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Caimanlady_Anime_Infobox.png/revision/latest?cb=20220530200304",
+            "thumbwidth": 630,
+            "thumbheight": 1062,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/49/Caimanlady_Anime_Infobox.png/revision/latest?cb=20220530200304",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Caimanlady_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=334256",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-05-30T20:03:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caimanlady Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

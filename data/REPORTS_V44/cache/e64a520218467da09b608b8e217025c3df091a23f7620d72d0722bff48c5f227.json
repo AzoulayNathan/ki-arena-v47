@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Techniques de la Jambe Noire/Jambe à l'Ifrit",
+        "pageid": 603122,
+        "size": 5570,
+        "wordcount": 891,
+        "snippet": "",
+        "timestamp": "2023-05-22T22:21:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1034",
+        "pageid": 603067,
+        "size": 6728,
+        "wordcount": 1022,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:17:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Facteur de lignage",
+        "pageid": 603651,
+        "size": 10576,
+        "wordcount": 1595,
+        "snippet": "",
+        "timestamp": "2026-07-17T19:17:35Z"
+      }
+    ]
+  }
+}

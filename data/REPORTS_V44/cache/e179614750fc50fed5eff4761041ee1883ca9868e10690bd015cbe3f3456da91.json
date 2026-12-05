@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Artefact Sylvain",
+        "pageid": 2309,
+        "size": 1643,
+        "wordcount": 278,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:28:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Protection de sylphide",
+        "pageid": 2702,
+        "size": 182,
+        "wordcount": 30,
+        "snippet": "",
+        "timestamp": "2025-09-08T06:28:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sylphide",
+        "pageid": 2385,
+        "size": 337,
+        "wordcount": 58,
+        "snippet": "",
+        "timestamp": "2026-01-16T16:21:34Z"
+      }
+    ]
+  }
+}

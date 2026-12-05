@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "CP-AIGIS0",
+        "pageid": 25902,
+        "size": 18245,
+        "wordcount": 2891,
+        "snippet": "",
+        "timestamp": "2026-11-09T23:39:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cipher Pol",
+        "pageid": 1380,
+        "size": 11581,
+        "wordcount": 1822,
+        "snippet": "",
+        "timestamp": "2026-11-09T23:16:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Stussy",
+        "pageid": 375180,
+        "size": 19944,
+        "wordcount": 3170,
+        "snippet": "",
+        "timestamp": "2026-12-03T07:46:57Z"
+      }
+    ]
+  }
+}

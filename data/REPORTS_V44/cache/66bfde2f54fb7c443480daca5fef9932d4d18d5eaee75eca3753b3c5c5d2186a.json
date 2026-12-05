@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Krilin",
+        "pageid": 1127,
+        "size": 42404,
+        "wordcount": 7118,
+        "snippet": "",
+        "timestamp": "2026-11-18T15:27:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saga de Namek",
+        "pageid": 1090,
+        "size": 12751,
+        "wordcount": 1973,
+        "snippet": "",
+        "timestamp": "2026-12-01T15:30:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tout-Puissant",
+        "pageid": 10803,
+        "size": 13649,
+        "wordcount": 2216,
+        "snippet": "",
+        "timestamp": "2026-11-15T07:13:40Z"
+      }
+    ]
+  }
+}

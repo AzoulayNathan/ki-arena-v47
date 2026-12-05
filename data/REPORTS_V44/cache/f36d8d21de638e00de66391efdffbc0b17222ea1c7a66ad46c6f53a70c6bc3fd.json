@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rakshas",
+        "pageid": 2728,
+        "size": 428,
+        "wordcount": 67,
+        "snippet": "",
+        "timestamp": "2026-03-17T10:00:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cotte de mailles en argent",
+        "pageid": 2699,
+        "size": 248,
+        "wordcount": 33,
+        "snippet": "",
+        "timestamp": "2025-11-12T14:59:59Z"
+      }
+    ]
+  }
+}

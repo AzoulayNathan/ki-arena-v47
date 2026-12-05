@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cross Guild",
+        "pageid": 605664,
+        "size": 8935,
+        "wordcount": 1379,
+        "snippet": "",
+        "timestamp": "2026-11-07T16:31:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baggy",
+        "pageid": 303,
+        "size": 59560,
+        "wordcount": 9881,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:15:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1056",
+        "pageid": 605673,
+        "size": 8022,
+        "wordcount": 1163,
+        "snippet": "",
+        "timestamp": "2026-09-08T06:39:24Z"
+      }
+    ]
+  }
+}

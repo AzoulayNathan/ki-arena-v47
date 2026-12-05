@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ackman",
+        "pageid": 1650,
+        "size": 6368,
+        "wordcount": 1009,
+        "snippet": "",
+        "timestamp": "2026-10-28T18:02:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ackman (Go! Go! Ackman)",
+        "pageid": 33312,
+        "size": 1631,
+        "wordcount": 251,
+        "snippet": "",
+        "timestamp": "2023-04-24T12:20:47Z"
+      }
+    ]
+  }
+}

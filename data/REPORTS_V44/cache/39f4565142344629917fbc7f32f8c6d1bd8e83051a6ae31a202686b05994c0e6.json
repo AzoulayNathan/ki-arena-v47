@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kujas",
+        "pageid": 1677,
+        "size": 11197,
+        "wordcount": 1825,
+        "snippet": "",
+        "timestamp": "2026-11-05T17:43:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kikyo",
+        "pageid": 5712,
+        "size": 5664,
+        "wordcount": 862,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:15:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kiku (Kuja)",
+        "pageid": 77765,
+        "size": 1685,
+        "wordcount": 238,
+        "snippet": "",
+        "timestamp": "2026-05-21T08:48:07Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+SFX
+SFX_WAV={click:'tap',menu:'tap',map:'tap',tap:'tap',punch:'impact',hit:'impact',slash:'impact',critical:'impact',counter:'impact',multi:'impact',blast:'impact',dot:'whoosh',control:'charge',buff:'charge',aura:'ultimate',beam:'energy',heal:'heal',revive:'heal',shield:'shield',ko:'ko',low:'tap',combat:'whoosh',boss:'ultimate',event:'whoosh',reward:'ultimate',pack:'whoosh',ultimate:'ultimate',status:'charge',skill:'energy',skill_hit:'energy',counter_hit:'impact',phase:'ultimate',cleanse:'heal',dodge:'whoosh',reveal0:'energy',reveal1:'energy',reveal2:'energy',reveal3:'charge',reveal4:'charge',reveal5:'ultimate',reveal6:'ultimate',rest:'heal'};
+const sfxPool=new Map();
+function playWav(name,vol=.24){try{let a=sfxPool.get(name);if(!a){a=new Audio(`assets/sfx/${name}.wav`);sfxPool.set(name,a)}const s=a.cloneNode();s.volume=vol;s.play().catch(()=>{});return true}catch{return false}}
+function cue(type){if(!S.settings.sound)return;const wav=SFX_WAV[type];if(wav){const heavy=type==='ko'||type==='
+
+HANDLER
+addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled||reveal)return;const a=el.dataset.action;if(a==='modal-background'&&e.target!==el)return;if(e.detail>1&&!['party-bid'].includes(a))return;cue('click');try{if(a==='preview-fx'){const fam=t.dataset.fx||'punch';const fake={type:fam==='ko'?'ko':fam==='heal'?'heal':fam==='shield'?'shield':fam==='revive'?'revive':fam==='critical'?'critical':fam==='counter'?'counter_hit':fam==='buff'?'buff':fam==='control'?'status':fam==='dot'?'dot':fam==='aura'?'ultimate':fam==='beam'||fam==='blast'||fam==='multi'||fam==='slash'?'skill_hit':'hit',message:'Galerie · '+fam,damage:fam==='heal'||fam==='shield'?0:120,tactic:fam,effect:fam};const profile=attackProfile(fake,{universe:S.world,rarity7:'rare'});cue(fam);const host=
+
+FIGHT
+function fightUnit(f){const h=ALL.byId.get(f.cardId);return `<div class="fighter ${!f.alive?'fallen ko-out':''} ${f.team==='B'?'enemy':''}" data-unit="${f.uid}">${card(h,{unit:{attack:f.atk,maxHp:f.maxHp,hp:f.hp,speed:f.speed},compact:true,inspect:false})}${!f.alive?'<span class="ko-stamp" aria-hidden="true">K.O.</span>':''}<div class="battle-hp"><i style="width:${f.hp/f.maxHp*100}%"></i></div><div class="fighter-meta"><span class="hp-number">${f.hp}/${f.maxHp}</span><span class="shield-number">${f.shield?'⬡ '+f.shield:''}</span></div><div class="status-list">${(f.statuses||[]).slice(0,5).map(
+
+CLICK
+addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled||reveal)return;const a=el.dataset.action;if(a==='modal-background'&&e.target!==el)return;if(e.detail>1&&!['party-bid'].includes(a))return;cue('click');try{if(a==='preview-fx'){const fam=t.dataset.fx||'punch';const fake={type:fam==='ko'?'ko':fam==='heal'?'heal':fam==='shield'?'shield':fam==='revive'?'revive':fam==='critical'?'critical':fam==='counter'?'counter_hit':fam==='buff'?'buff':fam==='control'?'status':fam==='dot'?'dot':fam==='aura'?'ultimate':fam==='beam'||fam==='blast'||fam==='multi'||fam==='slash'?'skill_hit':'hit',message:'Galerie · '+fam,damage:fam==='heal'||fam==='shield'?0:120,tactic:fam,effect:fam};const profile=attackProfile(fake,{universe:S.world,rarity7:'rare'});cue(fam);const host=
+
+ART
+function art(h){if(!h)return '';if(h.category||h.params){const p=gearSvg({...h,category:h.category||'relique'});if(p&&!String(p).includes('missing-object'))return p;return h.portrait||p||'assets/v43/missing-object.webp'}return h.portrait||''}
+function effectList(h){return h?.params?relicCardEffects36(h):(h?.effects||[])}
+function effectIconFor(e={}
+
+KO refs count 4
+
+object paths total=0 ok=0 miss=0
+miss sample: []
+ok sample: []
+assets/v43: 1859 files
+
+CSS punchlist CTA=True KO=True FX=True

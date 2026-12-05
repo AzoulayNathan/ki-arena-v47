@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wiper",
+        "pageid": 387,
+        "size": 20419,
+        "wordcount": 3335,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:01:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage Eraser",
+        "pageid": 602600,
+        "size": 2034,
+        "wordcount": 284,
+        "snippet": "",
+        "timestamp": "2026-11-08T14:47:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 256",
+        "pageid": 747,
+        "size": 9077,
+        "wordcount": 1482,
+        "snippet": "",
+        "timestamp": "2026-02-16T12:36:34Z"
+      }
+    ]
+  }
+}

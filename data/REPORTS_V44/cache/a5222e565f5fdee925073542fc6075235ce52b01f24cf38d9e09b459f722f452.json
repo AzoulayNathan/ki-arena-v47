@@ -1,0 +1,442 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Gryphon",
+        "to": "Griffon"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Hache de Edward",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hache_de_Edward",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hache_de_Edward?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hache_de_Edward"
+      },
+      {
+        "ns": 0,
+        "title": "Griffes de Mink",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Griffes_de_Mink",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Griffes_de_Mink?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Griffes_de_Mink"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil de Yasopp",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Fusil_de_Yasopp",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Fusil_de_Yasopp?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Fusil_de_Yasopp"
+      },
+      {
+        "ns": 0,
+        "title": "Bambou de Vergo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Bambou_de_Vergo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Bambou_de_Vergo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Bambou_de_Vergo"
+      },
+      {
+        "ns": 0,
+        "title": "Sling de Usopp",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sling_de_Usopp",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sling_de_Usopp?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sling_de_Usopp"
+      },
+      {
+        "ns": 0,
+        "title": "Nitoryu d'Oden",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Nitoryu_d%27Oden",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Nitoryu_d%27Oden?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Nitoryu_d%27Oden"
+      },
+      {
+        "ns": 0,
+        "title": "Kabuto d'Usopp",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kabuto_d%27Usopp",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kabuto_d%27Usopp?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kabuto_d%27Usopp"
+      },
+      {
+        "ns": 0,
+        "title": "Jitte de Vergo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Jitte_de_Vergo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Jitte_de_Vergo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Jitte_de_Vergo"
+      },
+      {
+        "ns": 0,
+        "title": "Épées de Hachi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/%C3%89p%C3%A9es_de_Hachi",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/%C3%89p%C3%A9es_de_Hachi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/%C3%89p%C3%A9es_de_Hachi"
+      },
+      {
+        "ns": 0,
+        "title": "Kirin (fusil)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kirin_(fusil)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kirin_(fusil)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kirin_(fusil)"
+      },
+      {
+        "ns": 0,
+        "title": "Sabre de CP0",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sabre_de_CP0",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sabre_de_CP0?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sabre_de_CP0"
+      },
+      {
+        "ns": 0,
+        "title": "Radical Beam",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Radical_Beam",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Radical_Beam?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Radical_Beam"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil de Izo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Fusil_de_Izo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Fusil_de_Izo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Fusil_de_Izo"
+      },
+      {
+        "ns": 0,
+        "title": "Bâton d'Enel",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/B%C3%A2ton_d%27Enel",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/B%C3%A2ton_d%27Enel?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/B%C3%A2ton_d%27Enel"
+      },
+      {
+        "ns": 0,
+        "title": "Ace (sabre)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ace_(sabre)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ace_(sabre)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ace_(sabre)"
+      },
+      {
+        "pageid": 367468,
+        "ns": 0,
+        "title": "Napoléon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475937,
+        "length": 17083,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Napol%C3%A9on",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Napol%C3%A9on?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Napol%C3%A9on",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Attaque le Sunny.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cognac.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Forme Épée Napoléon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lame Destructrice.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napoléon Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napoléon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napoléon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napoléon Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napoléon Tome 87.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napoléon attaque Brook (Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pistolet Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sabre Impérial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sabre Maser.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Térébration.png"
+          }
+        ]
+      },
+      {
+        "pageid": 416027,
+        "ns": 0,
+        "title": "Griffon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T05:00:04Z",
+        "lastrevid": 1372464,
+        "length": 1726,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Griffon",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Griffon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Griffon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ER.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Griffon Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pistolet Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SBS 94 Chapitre 951 Griffon forme humaine.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:刀-Sceau.svg.png"
+          }
+        ]
+      },
+      {
+        "pageid": 492110,
+        "ns": 0,
+        "title": "Raiu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1360283,
+        "length": 2356,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Raiu",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Raiu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Raiu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Emblème Gouvernement Mondial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImpelRfl.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lequipage de Barbe Noire.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pistolet Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiu Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:刀-Sceau.svg.png"
+          }
+        ]
+      },
+      {
+        "pageid": 525434,
+        "ns": 0,
+        "title": "Soto Muso",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477257,
+        "length": 1419,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Soto_Muso",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Soto_Muso?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Soto_Muso",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Pistolet Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Soto Muso Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:刀-Sceau.svg.png"
+          }
+        ]
+      },
+      {
+        "pageid": 530537,
+        "ns": 0,
+        "title": "Enma",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473163,
+        "length": 7491,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Enma",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Enma?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Enma",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:BE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EC.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enma Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enma Fourreau.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enma Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PRE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pistolet Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:刀-Sceau.svg.png"
+          }
+        ]
+      }
+    ]
+  }
+}

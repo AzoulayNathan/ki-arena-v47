@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114521,
+        "ns": 6,
+        "title": "File:406 - Love Dial 6700.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 163474,
+            "width": 605,
+            "height": 315,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/03/406_-_Love_Dial_6700.png/revision/latest?cb=20241110233959",
+            "thumbwidth": 605,
+            "thumbheight": 315,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/03/406_-_Love_Dial_6700.png/revision/latest?cb=20241110233959",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:406_-_Love_Dial_6700.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114521",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-10T23:39:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "406 - Love Dial 6700",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114535,
+        "ns": 6,
+        "title": "File:Narumi McGait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 189119,
+            "width": 395,
+            "height": 380,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/4/42/Narumi_McGait.png/revision/latest?cb=20241114142501",
+            "thumbwidth": 395,
+            "thumbheight": 380,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/4/42/Narumi_McGait.png/revision/latest?cb=20241114142501",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Narumi_McGait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114535",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-14T14:25:01Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Narumi McGait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

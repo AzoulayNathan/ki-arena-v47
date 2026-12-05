@@ -1,0 +1,69 @@
+{
+  "version": "V38",
+  "cards_audited": 4867,
+  "image_file_validation": {
+    "OK": 4867
+  },
+  "source_fidelity_classification_V36": {
+    "FALLBACK_ART_V27_NON_CANON": 162,
+    "REVIEW": 2917,
+    "ORIGINAL_ILLUSTRATION_V27": 15,
+    "ILLUSTRATION_ORIGINALE_V32_NON_CANON": 8,
+    "ORIGINAL_ILLUSTRATION_V30": 16,
+    "EXACT_FORM_REVIEWED": 4,
+    "CHARACTER_REFERENCE_REVIEWED": 4,
+    "ORIGINAL_ILLUSTRATION_V31": 1,
+    "ORIGINAL_ILLUSTRATION_V28": 9,
+    "ASSET_PRESENT_CANON_UNVERIFIED": 1731
+  },
+  "file_missing_or_corrupt": [],
+  "portrait_canonical_validation": "NON ACHEVEE — un fichier techniquement valide ne prouve pas une attribution correcte au personnage",
+  "visual_browser_coverage": "Composants réels rendus isolément dans Chromium (home/modes/collection/draft/cartes), navigation complète du jeu non validée",
+  "gameplay_coverage": "74 tests Node réussis sur catalogues, combattants, raretés, modes, packs, créateur, actions",
+  "known_issues": [
+    "Images héritées non revues individuellement",
+    "PNJ/Berserk: illustrations de secours non canoniques",
+    "Certaines correspondances portraits/époques/transformations encore à valider",
+    "Animations et parcours complets non évalués manuellement dans un navigateur"
+  ],
+  "smoke_test_local_server_4388": {
+    "/": {
+      "status": 200,
+      "bytes": 2590
+    },
+    "/src/v38/complete.css": {
+      "status": 200,
+      "bytes": 33440
+    },
+    "/src/v19/ui.js": {
+      "status": 200,
+      "bytes": 95598
+    },
+    "/assets/v36/hero-goku-approved.png": {
+      "status": 200,
+      "bytes": 571417
+    },
+    "/assets/v36/approved-world-JOJO.webp": {
+      "status": 200,
+      "bytes": 16840
+    },
+    "/assets/v33/packs/closed/JOJO_closed.webp": {
+      "status": 200,
+      "bytes": 58072
+    },
+    "/assets/v36/night-collection.webp": {
+      "status": 200,
+      "bytes": 74466
+    }
+  },
+  "test_count": 74,
+  "rendered_component_previews": [
+    "01_DRAFT_DESKTOP.png",
+    "03_CARTES_7_RARETES.png",
+    "02_DRAFT_MOBILE.png",
+    "05_MODES_ACTUAL_COMPONENTS.png",
+    "04_ACCUEIL_ACTUAL_COMPONENTS.png",
+    "06_COLLECTION_ACTUAL_COMPONENTS.png"
+  ],
+  "target_artwork_count": 5
+}

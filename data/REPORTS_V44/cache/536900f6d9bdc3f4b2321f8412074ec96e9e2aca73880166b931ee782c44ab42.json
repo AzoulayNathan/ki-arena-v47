@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4924,
+        "ns": 0,
+        "title": "Pongo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T20:48:32Z",
+        "lastrevid": 424159,
+        "length": 2127,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Pongo",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Pongo?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Pongo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pongo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pongo11.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bazooka",
+        "pageid": 192255,
+        "size": 4336,
+        "wordcount": 658,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:29:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Battle Franky/BF-37",
+        "pageid": 65955,
+        "size": 12911,
+        "wordcount": 1880,
+        "snippet": "",
+        "timestamp": "2026-10-09T17:18:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Battle Franky/BF-38",
+        "pageid": 68556,
+        "size": 11496,
+        "wordcount": 1698,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:07:17Z"
+      }
+    ]
+  }
+}

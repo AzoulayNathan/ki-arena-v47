@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 54
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dio Brando/fr",
+        "pageid": 121532,
+        "size": 96410,
+        "wordcount": 15480,
+        "snippet": "manieur <span class=\"searchmatch\">de</span> Stand et rassemble autour <span class=\"searchmatch\">de</span> lui des dizaines <span class=\"searchmatch\">de</span> servants. Il est responsable <span class=\"searchmatch\">de</span> nombreux évènements majeurs <span class=\"searchmatch\">de</span> la série comme la mort <span class=\"searchmatch\">de</span> Jonathan",
+        "timestamp": "2026-11-23T19:02:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tonpetty/fr",
+        "pageid": 157215,
+        "size": 16645,
+        "wordcount": 1910,
+        "snippet": "manière typique <span class=\"searchmatch\">de</span> s&#039;habiller comprend un vêtement <span class=\"searchmatch\">de</span> moine <span class=\"searchmatch\">de</span> couleur claire avec des épaulières plus sombres. Dans le premier flashback <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Zeppeli</span>, il porte",
+        "timestamp": "2026-11-20T01:26:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wang Chan/fr",
+        "pageid": 156135,
+        "size": 23433,
+        "wordcount": 2510,
+        "snippet": "dressent fermement vers le haut, avec la ligne <span class=\"searchmatch\">de</span> cheveux en forme <span class=\"searchmatch\">de</span> V. Il a <span class=\"searchmatch\">de</span> très longs sourcils, un petit grain <span class=\"searchmatch\">de</span> beauté sous l&#039;œil droit et une moustache",
+        "timestamp": "2026-11-20T01:31:20Z"
+      }
+    ]
+  }
+}

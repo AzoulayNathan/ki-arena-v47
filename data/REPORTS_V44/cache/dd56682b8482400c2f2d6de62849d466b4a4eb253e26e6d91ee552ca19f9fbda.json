@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348957,
+        "ns": 6,
+        "title": "File:Nakaiwa Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 75140,
+            "width": 324,
+            "height": 332,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/66/Nakaiwa_Manga_Infobox.png/revision/latest?cb=20241102022536",
+            "thumbwidth": 324,
+            "thumbheight": 332,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/66/Nakaiwa_Manga_Infobox.png/revision/latest?cb=20241102022536",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nakaiwa_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348957",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-02T02:25:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nakaiwa Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348960,
+        "ns": 6,
+        "title": "File:Nakaiwa Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 816794,
+            "width": 935,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/cb/Nakaiwa_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20241102022141",
+            "thumbwidth": 768,
+            "thumbheight": 887,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/cb/Nakaiwa_Anime_Infobox.png/revision/latest?cb=20241102022141",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nakaiwa_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348960",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-02T02:21:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nakaiwa Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 350172,
+        "ns": 6,
+        "title": "File:Nakaiwa Digitally Colored Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 192330,
+            "width": 244,
+            "height": 493,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Nakaiwa_Digitally_Colored_Manga.png/revision/latest?cb=20250212225532",
+            "thumbwidth": 244,
+            "thumbheight": 493,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Nakaiwa_Digitally_Colored_Manga.png/revision/latest?cb=20250212225532",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nakaiwa_Digitally_Colored_Manga.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=350172",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-12T22:55:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nakaiwa Digitally Colored Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

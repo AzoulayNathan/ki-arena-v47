@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 21556,
+        "ns": 0,
+        "title": "Sara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T11:44:08Z",
+        "lastrevid": 424069,
+        "length": 1707,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Sara",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Sara?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Sara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sarah.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sarahair1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saramanga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

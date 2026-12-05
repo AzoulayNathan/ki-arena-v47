@@ -1,0 +1,738 @@
+{
+  "continue": {
+    "imcontinue": "322112|Momonosuke_as_the_Shogun.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Kotori",
+        "to": "Hotori and Kotori"
+      },
+      {
+        "from": "Kaicho Pinky",
+        "to": "Pinky"
+      },
+      {
+        "from": "Wiper",
+        "to": "Wyper"
+      },
+      {
+        "from": "Icebarg",
+        "to": "Iceburg"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Charlotte Laura",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Laura",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Laura?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Laura"
+      },
+      {
+        "ns": 0,
+        "title": "Tapis-Ours",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Tapis-Ours",
+        "editurl": "https://onepiece.fandom.com/wiki/Tapis-Ours?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tapis-Ours"
+      },
+      {
+        "ns": 0,
+        "title": "O-Taka",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/O-Taka",
+        "editurl": "https://onepiece.fandom.com/wiki/O-Taka?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/O-Taka"
+      },
+      {
+        "ns": 0,
+        "title": "Macro (Automate)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Macro_(Automate)",
+        "editurl": "https://onepiece.fandom.com/wiki/Macro_(Automate)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Macro_(Automate)"
+      },
+      {
+        "pageid": 1959,
+        "ns": 0,
+        "title": "Franky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2130787,
+        "length": 12811,
+        "fullurl": "https://onepiece.fandom.com/wiki/Franky",
+        "editurl": "https://onepiece.fandom.com/wiki/Franky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Franky",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Franky Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Franky Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Franky Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Franky Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2545,
+        "ns": 0,
+        "title": "Iceburg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132595,
+        "length": 29882,
+        "fullurl": "https://onepiece.fandom.com/wiki/Iceburg",
+        "editurl": "https://onepiece.fandom.com/wiki/Iceburg?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Iceburg",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Auditions for a New Iceburg's Secretary in the Newspaper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Carefree Iceburg.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chopper Saves Iceburg And Paulie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early Iceburg.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Icebarg Sign.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg's Ten-Year-Old Secretary.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg At Age 30.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg At Age 34.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Boss Luffy Historical Special.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Episode of Merry Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Finds Going Merry.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg First Egghead Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Interrogated By CP9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Later Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Meets With Franky.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Nightwear.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Post Enies Lobby.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Post Timeskip.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Rise To Prominence.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Sprite.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg at Age 14.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Threatening Iceburg.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Thousand Sunny Being Constructed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tom's Workers Finish Sea Train.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2688,
+        "ns": 0,
+        "title": "Hotori and Kotori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2113278,
+        "length": 7986,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori",
+        "editurl": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami and Gan Fall vs. Hotori and Kotori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Skypiea Going Baseball.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3104,
+        "ns": 0,
+        "title": "Wyper",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2133680,
+        "length": 32659,
+        "fullurl": "https://onepiece.fandom.com/wiki/Wyper",
+        "editurl": "https://onepiece.fandom.com/wiki/Wyper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wyper",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Battle of Ordeal of Iron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Final 5 Deny Enel's Invitation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:God's Guards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Masked Wyper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Reject Dial.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper's Burn Bazooka.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper's Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper And His Warriors Resting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Attacks the Going Merry.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Eight Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Hears Golden Bell.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Pirate Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Sees His Home Being Devastated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wyper Young.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8305,
+        "ns": 0,
+        "title": "Pinky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2115609,
+        "length": 3321,
+        "fullurl": "https://onepiece.fandom.com/wiki/Pinky",
+        "editurl": "https://onepiece.fandom.com/wiki/Pinky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pinky",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Pinky Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinky Bon Bon Journey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinky Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinky Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 53927,
+        "ns": 0,
+        "title": "Happygun",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100350,
+        "length": 3658,
+        "fullurl": "https://onepiece.fandom.com/wiki/Happygun",
+        "editurl": "https://onepiece.fandom.com/wiki/Happygun?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Happygun",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Happygun Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Happygun Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Happygun Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Happygun Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 140706,
+        "ns": 0,
+        "title": "Adele",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2114100,
+        "length": 4521,
+        "fullurl": "https://onepiece.fandom.com/wiki/Adele",
+        "editurl": "https://onepiece.fandom.com/wiki/Adele?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Adele",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Adele Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adele Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adele in Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mermaids Say Goodbye.png"
+          }
+        ]
+      },
+      {
+        "pageid": 199911,
+        "ns": 0,
+        "title": "Bobby Funk",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2127641,
+        "length": 10342,
+        "fullurl": "https://onepiece.fandom.com/wiki/Bobby_Funk",
+        "editurl": "https://onepiece.fandom.com/wiki/Bobby_Funk?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bobby_Funk",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bobby Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bobby Funk Anime Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bobby Funk Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bobby Funk Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bobby Funk Toy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kelly Funk and Bobby Funk Combined.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kelly and Bobby Combo After Colosseum.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rarara Rambo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sai Defeats the Funk Brothers.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301730,
+        "ns": 0,
+        "title": "Wallace",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2063427,
+        "length": 4648,
+        "fullurl": "https://onepiece.fandom.com/wiki/Wallace",
+        "editurl": "https://onepiece.fandom.com/wiki/Wallace?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wallace",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wallace Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wallace Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316139,
+        "ns": 0,
+        "title": "Seki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135951,
+        "length": 6384,
+        "fullurl": "https://onepiece.fandom.com/wiki/Seki",
+        "editurl": "https://onepiece.fandom.com/wiki/Seki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Seki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:King Seki is deposed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seki's Fangs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seki Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seki Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seki Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seki Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 322112,
+        "ns": 0,
+        "title": "Yamato",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2136558,
+        "length": 75799,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yamato",
+        "editurl": "https://onepiece.fandom.com/wiki/Yamato?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yamato",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Aramaki overwhelms warriors of Wano.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bombs frozen by Yamato.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Inu Inu no Mi, Model Okuchi no Makami Human-Beast Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Log Yamato.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329391,
+        "ns": 0,
+        "title": "Kagero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2113164,
+        "length": 4925,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kagero",
+        "editurl": "https://onepiece.fandom.com/wiki/Kagero?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kagero"
+      },
+      {
+        "pageid": 329451,
+        "ns": 0,
+        "title": "Pudos",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104800,
+        "length": 3047,
+        "fullurl": "https://onepiece.fandom.com/wiki/Pudos",
+        "editurl": "https://onepiece.fandom.com/wiki/Pudos?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pudos"
+      },
+      {
+        "pageid": 341183,
+        "ns": 0,
+        "title": "Pluming",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2112827,
+        "length": 2579,
+        "fullurl": "https://onepiece.fandom.com/wiki/Pluming",
+        "editurl": "https://onepiece.fandom.com/wiki/Pluming?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pluming"
+      },
+      {
+        "pageid": 346953,
+        "ns": 0,
+        "title": "Hanafuda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2139211,
+        "length": 5642,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hanafuda",
+        "editurl": "https://onepiece.fandom.com/wiki/Hanafuda?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hanafuda"
+      },
+      {
+        "pageid": 354151,
+        "ns": 0,
+        "title": "Magnolia",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2109033,
+        "length": 3242,
+        "fullurl": "https://onepiece.fandom.com/wiki/Magnolia",
+        "editurl": "https://onepiece.fandom.com/wiki/Magnolia?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Magnolia"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nakoh",
+        "pageid": 5003,
+        "size": 4709,
+        "wordcount": 695,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:42:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maladie des écailles de saphir",
+        "pageid": 612273,
+        "size": 5589,
+        "wordcount": 874,
+        "snippet": "",
+        "timestamp": "2026-10-10T08:12:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pescatore Island",
+        "pageid": 620632,
+        "size": 1821,
+        "wordcount": 285,
+        "snippet": "",
+        "timestamp": "2026-04-29T23:26:22Z"
+      }
+    ]
+  }
+}

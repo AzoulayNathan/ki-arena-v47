@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dance Powder",
+        "pageid": 769,
+        "size": 5165,
+        "wordcount": 832,
+        "snippet": "",
+        "timestamp": "2026-01-13T06:58:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece : Unlimited Cruise 1 : Le Trésor sous les Flots/Chimie",
+        "pageid": 534217,
+        "size": 1985,
+        "wordcount": 273,
+        "snippet": "",
+        "timestamp": "2025-11-08T20:53:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kanpo Kenpo",
+        "pageid": 170556,
+        "size": 4757,
+        "wordcount": 694,
+        "snippet": "",
+        "timestamp": "2023-05-22T22:33:11Z"
+      }
+    ]
+  }
+}

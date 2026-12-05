@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kamehameha",
+        "pageid": 1711,
+        "size": 52880,
+        "wordcount": 8349,
+        "snippet": "",
+        "timestamp": "2026-11-28T22:50:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Greatest Kamehameha",
+        "pageid": 620551,
+        "size": 3542,
+        "wordcount": 528,
+        "snippet": "",
+        "timestamp": "2026-09-20T01:34:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "True Kamehameha",
+        "pageid": 22803,
+        "size": 7669,
+        "wordcount": 1152,
+        "snippet": "",
+        "timestamp": "2026-11-24T05:36:11Z"
+      }
+    ]
+  }
+}

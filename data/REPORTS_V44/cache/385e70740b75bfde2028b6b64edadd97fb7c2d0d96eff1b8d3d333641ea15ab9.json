@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Konohagakure",
+        "pageid": 1558,
+        "size": 17163,
+        "wordcount": 2510,
+        "snippet": "",
+        "timestamp": "2026-11-29T01:53:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Konoha Cemetery",
+        "pageid": 64526,
+        "size": 2247,
+        "wordcount": 304,
+        "snippet": "",
+        "timestamp": "2021-09-12T11:49:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Konoha Shinobi…!!",
+        "pageid": 47841,
+        "size": 1556,
+        "wordcount": 231,
+        "snippet": "",
+        "timestamp": "2024-01-13T16:16:12Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+if(a==='reveal-all'){revealed=new Set(packCards.map((_,i)=>i));cue('reward');document.querySelectorAll('.pack-result').forEach((el,i)=>setTimeout(()=>el.classList.add('revealed'),S.settings.motion?i*45:0));return}

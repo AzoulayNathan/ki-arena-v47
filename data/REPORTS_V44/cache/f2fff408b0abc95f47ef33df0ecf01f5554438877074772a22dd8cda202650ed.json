@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 99204,
+        "ns": 6,
+        "title": "Fichier:Zombie 193 Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 26592,
+            "width": 120,
+            "height": 120,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9e/Zombie_193_Portrait.png/revision/latest?cb=20140201203457&path-prefix=fr",
+            "thumbwidth": 120,
+            "thumbheight": 120,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9e/Zombie_193_Portrait.png/revision/latest?cb=20140201203457&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Zombie_193_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=99204",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-02-01T20:34:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zombie 193 Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 126315,
+        "ns": 6,
+        "title": "Fichier:Chat Zombie infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 215577,
+            "width": 452,
+            "height": 307,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/96/Chat_Zombie_infobox.png/revision/latest?cb=20140507034706&path-prefix=fr",
+            "thumbwidth": 452,
+            "thumbheight": 307,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/96/Chat_Zombie_infobox.png/revision/latest?cb=20140507034706&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Chat_Zombie_infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=126315",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-07T03:47:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chat Zombie infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 193763,
+        "ns": 6,
+        "title": "Fichier:Thriller Bark Jolly Roger.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 35001,
+            "width": 642,
+            "height": 642,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/19/Thriller_Bark_Jolly_Roger.png/revision/latest?cb=20141114001335&path-prefix=fr",
+            "thumbwidth": 642,
+            "thumbheight": 642,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/19/Thriller_Bark_Jolly_Roger.png/revision/latest?cb=20141114001335&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Thriller_Bark_Jolly_Roger.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=193763",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-11-14T00:13:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Thriller Bark Jolly Roger",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 66703,
+        "ns": 6,
+        "title": "File:Duazul.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 57643,
+            "width": 156,
+            "height": 388,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d1/Duazul.png/revision/latest?cb=20231231010410",
+            "thumbwidth": 156,
+            "thumbheight": 388,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d1/Duazul.png/revision/latest?cb=20231231010410",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Duazul.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=66703",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-12-31T01:04:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Duazul",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 66842,
+        "ns": 6,
+        "title": "File:Chap 366 - Sad Duazul.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 27743,
+            "width": 371,
+            "height": 343,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a5/Chap_366_-_Sad_Duazul.png/revision/latest?cb=20170728120257",
+            "thumbwidth": 371,
+            "thumbheight": 343,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a5/Chap_366_-_Sad_Duazul.png/revision/latest?cb=20170728120257",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_366_-_Sad_Duazul.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=66842",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-28T12:02:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 366 - Sad Duazul",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 78268,
+        "ns": 6,
+        "title": "File:Duazul Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 49039,
+            "width": 309,
+            "height": 291,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/ba/Duazul_Manga.png/revision/latest?cb=20200825075102",
+            "thumbwidth": 309,
+            "thumbheight": 291,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/ba/Duazul_Manga.png/revision/latest?cb=20200825075102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Duazul_Manga.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=78268",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-08-25T07:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Duazul Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

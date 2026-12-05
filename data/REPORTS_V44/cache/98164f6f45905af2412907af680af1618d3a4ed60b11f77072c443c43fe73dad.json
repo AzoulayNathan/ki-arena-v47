@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1080,
+        "ns": 0,
+        "title": "Saga de Baba la voyante",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T18:59:30Z",
+        "lastrevid": 120430,
+        "length": 5857,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Saga_de_Baba_la_voyante",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Saga_de_Baba_la_voyante?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Saga_de_Baba_la_voyante",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Abandon suke.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ackman Portrait.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ackman Technique.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db uranai baba.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pilaf abandonne.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Son Goku vs Son Gohan (grand père).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sucer le sang.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

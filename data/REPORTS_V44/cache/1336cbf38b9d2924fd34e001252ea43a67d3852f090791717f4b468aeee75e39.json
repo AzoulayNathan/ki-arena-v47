@@ -1,0 +1,734 @@
+{
+  "continue": {
+    "imcontinue": "382|PPP_BugEaten_Win.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Stroheim",
+        "to": "Rudol von Stroheim"
+      },
+      {
+        "from": "Jack l'Éventreur",
+        "to": "Jack the Ripper"
+      },
+      {
+        "from": "Emporio Alniño",
+        "to": "Emporio Alnino"
+      },
+      {
+        "from": "Domenico Pucci",
+        "to": "Weather Report"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 171,
+        "ns": 0,
+        "title": "Anakiss",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1358569,
+        "length": 6268,
+        "fullurl": "https://jojowiki.com/Anakiss",
+        "editurl": "https://jojowiki.com/index.php?title=Anakiss&action=edit",
+        "canonicalurl": "https://jojowiki.com/Anakiss",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:AnaWINPOSE(A).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnakissAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anakiss Closeup Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anakiss First Appearance Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anakiss Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anakiss Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anakiss Irene Hand.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anakiss Storm Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnasuiAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anasui Special A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaIreneAnakiss.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Irene Anakiss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Irene Anakiss Holding Hands Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Irene and Anakiss Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:KvpVH.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop AFSO Scene Badge vol2 7.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PTN Anakiss Render.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SOSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          }
+        ]
+      },
+      {
+        "pageid": 227,
+        "ns": 0,
+        "title": "Atroe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359178,
+        "length": 9132,
+        "fullurl": "https://jojowiki.com/Atroe",
+        "editurl": "https://jojowiki.com/index.php?title=Atroe&action=edit",
+        "canonicalurl": "https://jojowiki.com/Atroe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Atroe Blows Up Anime.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe First Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe First Appearance Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe blows up.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe doesn't know.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Atroe doesn't know Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ermes asking Atroe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ermes asking Atroe Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ff allies.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of France.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:FooFightersAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 6 Atroe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Quote.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO-OP (18).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SOSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SOSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO 6 of them.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO 6 of them Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 28 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 28 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          }
+        ]
+      },
+      {
+        "pageid": 382,
+        "ns": 0,
+        "title": "Bug-Eaten",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1355541,
+        "length": 10262,
+        "fullurl": "https://jojowiki.com/Bug-Eaten",
+        "editurl": "https://jojowiki.com/index.php?title=Bug-Eaten&action=edit",
+        "canonicalurl": "https://jojowiki.com/Bug-Eaten",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bug-Eaten's death.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEaten-MS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEatenClean-MS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEatenDeathAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEatenPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEatenPPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEatenPiercedManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEatenTapeManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEaten KeyArt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BugEaten Render.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bug Eaten being created.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bug eaten shot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CNBT-23.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaBugEaten.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chase-Josuke Okuyasu Koichi & Bug Eaten Walking.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIUSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIUSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR 4 BugEatenAndUnnamedRat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR BugEaten Boss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DUSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of France.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Italy.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Spain.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Sweden.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:IWY-4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IWY-6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IWY5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IchibanKuji DUStandRush StickerCollection4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-381.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-417.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJo hanafuda morioh23.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJorama2A.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jojo × Graniph Stand Users Shirt 1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU Acrylic Diorama Stand 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU Mini Photo Card vol1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mushikui's death .png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mushikui Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mushikui Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP2020letsgohunting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP2020yearoftheratcard.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP2020yearoftheratchallenges.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPPSpecial28.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP BugEaten Attack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP BugEaten Meat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP BugEaten PreAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP BugEaten Ratt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP BugEaten Walk.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1569,
+        "ns": 0,
+        "title": "Donovan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1358955,
+        "length": 10018,
+        "fullurl": "https://jojowiki.com/Donovan",
+        "editurl": "https://jojowiki.com/index.php?title=Donovan&action=edit",
+        "canonicalurl": "https://jojowiki.com/Donovan"
+      },
+      {
+        "pageid": 1570,
+        "ns": 0,
+        "title": "Doobie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1366553,
+        "length": 10919,
+        "fullurl": "https://jojowiki.com/Doobie",
+        "editurl": "https://jojowiki.com/index.php?title=Doobie&action=edit",
+        "canonicalurl": "https://jojowiki.com/Doobie"
+      },
+      {
+        "pageid": 1609,
+        "ns": 0,
+        "title": "Emporio Alnino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1364208,
+        "length": 38536,
+        "fullurl": "https://jojowiki.com/Emporio_Alnino",
+        "editurl": "https://jojowiki.com/index.php?title=Emporio_Alnino&action=edit",
+        "canonicalurl": "https://jojowiki.com/Emporio_Alnino"
+      },
+      {
+        "pageid": 1897,
+        "ns": 0,
+        "title": "George Joestar II",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1358972,
+        "length": 11549,
+        "fullurl": "https://jojowiki.com/George_Joestar_II",
+        "editurl": "https://jojowiki.com/index.php?title=George_Joestar_II&action=edit",
+        "canonicalurl": "https://jojowiki.com/George_Joestar_II"
+      },
+      {
+        "pageid": 2211,
+        "ns": 0,
+        "title": "Irene",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1358988,
+        "length": 9044,
+        "fullurl": "https://jojowiki.com/Irene",
+        "editurl": "https://jojowiki.com/index.php?title=Irene&action=edit",
+        "canonicalurl": "https://jojowiki.com/Irene"
+      },
+      {
+        "pageid": 2370,
+        "ns": 0,
+        "title": "Jack the Ripper",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1365199,
+        "length": 16600,
+        "fullurl": "https://jojowiki.com/Jack_the_Ripper",
+        "editurl": "https://jojowiki.com/index.php?title=Jack_the_Ripper&action=edit",
+        "canonicalurl": "https://jojowiki.com/Jack_the_Ripper"
+      },
+      {
+        "pageid": 2653,
+        "ns": 0,
+        "title": "Joseph Joestar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1358996,
+        "length": 98262,
+        "fullurl": "https://jojowiki.com/Joseph_Joestar",
+        "editurl": "https://jojowiki.com/index.php?title=Joseph_Joestar&action=edit",
+        "canonicalurl": "https://jojowiki.com/Joseph_Joestar"
+      },
+      {
+        "pageid": 2782,
+        "ns": 0,
+        "title": "Kenny G.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363336,
+        "length": 10601,
+        "fullurl": "https://jojowiki.com/Kenny_G.",
+        "editurl": "https://jojowiki.com/index.php?title=Kenny_G.&action=edit",
+        "canonicalurl": "https://jojowiki.com/Kenny_G."
+      },
+      {
+        "pageid": 2787,
+        "ns": 0,
+        "title": "Khan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363354,
+        "length": 7704,
+        "fullurl": "https://jojowiki.com/Khan",
+        "editurl": "https://jojowiki.com/index.php?title=Khan&action=edit",
+        "canonicalurl": "https://jojowiki.com/Khan"
+      },
+      {
+        "pageid": 3199,
+        "ns": 0,
+        "title": "Nukesaku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363337,
+        "length": 17052,
+        "fullurl": "https://jojowiki.com/Nukesaku",
+        "editurl": "https://jojowiki.com/index.php?title=Nukesaku&action=edit",
+        "canonicalurl": "https://jojowiki.com/Nukesaku"
+      },
+      {
+        "pageid": 3211,
+        "ns": 0,
+        "title": "Oingo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363964,
+        "length": 26764,
+        "fullurl": "https://jojowiki.com/Oingo",
+        "editurl": "https://jojowiki.com/index.php?title=Oingo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Oingo"
+      },
+      {
+        "pageid": 3448,
+        "ns": 0,
+        "title": "Rudol von Stroheim",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1368434,
+        "length": 41683,
+        "fullurl": "https://jojowiki.com/Rudol_von_Stroheim",
+        "editurl": "https://jojowiki.com/index.php?title=Rudol_von_Stroheim&action=edit",
+        "canonicalurl": "https://jojowiki.com/Rudol_von_Stroheim"
+      },
+      {
+        "pageid": 3901,
+        "ns": 0,
+        "title": "Chérie Polnareff",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363326,
+        "length": 8546,
+        "fullurl": "https://jojowiki.com/Ch%C3%A9rie_Polnareff",
+        "editurl": "https://jojowiki.com/index.php?title=Ch%C3%A9rie_Polnareff&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ch%C3%A9rie_Polnareff"
+      },
+      {
+        "pageid": 4139,
+        "ns": 0,
+        "title": "Tama",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1355721,
+        "length": 13789,
+        "fullurl": "https://jojowiki.com/Tama",
+        "editurl": "https://jojowiki.com/index.php?title=Tama&action=edit",
+        "canonicalurl": "https://jojowiki.com/Tama"
+      },
+      {
+        "pageid": 4142,
+        "ns": 0,
+        "title": "Tamami Kobayashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363968,
+        "length": 26136,
+        "fullurl": "https://jojowiki.com/Tamami_Kobayashi",
+        "editurl": "https://jojowiki.com/index.php?title=Tamami_Kobayashi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Tamami_Kobayashi"
+      },
+      {
+        "pageid": 4809,
+        "ns": 0,
+        "title": "Weather Report",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1364683,
+        "length": 39767,
+        "fullurl": "https://jojowiki.com/Weather_Report",
+        "editurl": "https://jojowiki.com/index.php?title=Weather_Report&action=edit",
+        "canonicalurl": "https://jojowiki.com/Weather_Report"
+      },
+      {
+        "pageid": 4874,
+        "ns": 0,
+        "title": "Wired Beck",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1359107,
+        "length": 10394,
+        "fullurl": "https://jojowiki.com/Wired_Beck",
+        "editurl": "https://jojowiki.com/index.php?title=Wired_Beck&action=edit",
+        "canonicalurl": "https://jojowiki.com/Wired_Beck"
+      }
+    ]
+  }
+}

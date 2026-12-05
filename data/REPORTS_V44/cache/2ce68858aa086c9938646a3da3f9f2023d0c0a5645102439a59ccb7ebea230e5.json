@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Love",
+        "pageid": 354367,
+        "size": 3403,
+        "wordcount": 480,
+        "snippet": "",
+        "timestamp": "2026-10-20T22:59:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece in Love Volume 1",
+        "pageid": 332209,
+        "size": 8188,
+        "wordcount": 1279,
+        "snippet": "",
+        "timestamp": "2026-08-07T02:20:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece in Love",
+        "pageid": 312732,
+        "size": 97739,
+        "wordcount": 12392,
+        "snippet": "",
+        "timestamp": "2026-12-02T10:23:24Z"
+      }
+    ]
+  }
+}

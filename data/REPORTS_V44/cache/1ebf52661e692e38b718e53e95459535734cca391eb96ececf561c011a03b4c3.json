@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329695,
+        "ns": 0,
+        "title": "Hara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104794,
+        "length": 1979,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hara",
+        "editurl": "https://onepiece.fandom.com/wiki/Hara?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hara Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hara Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

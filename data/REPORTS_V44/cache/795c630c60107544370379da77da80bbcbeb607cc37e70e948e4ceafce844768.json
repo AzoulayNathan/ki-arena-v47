@@ -1,0 +1,411 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "List",
+        "to": "Rist"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Taragetter",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Taragetter",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Taragetter?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Taragetter"
+      },
+      {
+        "ns": 0,
+        "title": "Salkov",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Salkov",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Salkov?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Salkov"
+      },
+      {
+        "ns": 0,
+        "title": "Mosquito",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Mosquito",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Mosquito?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Mosquito"
+      },
+      {
+        "ns": 0,
+        "title": "Shihael",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Shihael",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Shihael?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Shihael"
+      },
+      {
+        "ns": 0,
+        "title": "Juhnde",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Juhnde",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Juhnde?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Juhnde"
+      },
+      {
+        "ns": 0,
+        "title": "Yasuda",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Yasuda",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Yasuda?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Yasuda"
+      },
+      {
+        "ns": 0,
+        "title": "Remora",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Remora",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Remora?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Remora"
+      },
+      {
+        "ns": 0,
+        "title": "Vice",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Vice",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Vice?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Vice"
+      },
+      {
+        "ns": 0,
+        "title": "Kosofftro",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Kosofftro",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Kosofftro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Kosofftro"
+      },
+      {
+        "ns": 0,
+        "title": "Michael",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Michael",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Michael?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Michael"
+      },
+      {
+        "ns": 0,
+        "title": "Tokharone",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Tokharone",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Tokharone?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Tokharone"
+      },
+      {
+        "pageid": 316,
+        "ns": 0,
+        "title": "Cherry",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-07-31T22:17:46Z",
+        "lastrevid": 52525,
+        "length": 3429,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Cherry",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Cherry?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Cherry",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Cherry.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cherry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cherry 1999.png"
+          }
+        ]
+      },
+      {
+        "pageid": 469,
+        "ns": 0,
+        "title": "Imori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-03-30T19:58:43Z",
+        "lastrevid": 52266,
+        "length": 3037,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Imori",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Imori?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Imori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Amori Brothers Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Imori.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImoriManga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Imori 2011 Design.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 582,
+        "ns": 0,
+        "title": "Rist",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-04-27T20:37:13Z",
+        "lastrevid": 52332,
+        "length": 5396,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Rist",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Rist?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Rist",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Lis G.I Design (2011 Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:List.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rist.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rist Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 682,
+        "ns": 0,
+        "title": "Zeho",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2015-12-31T09:07:06Z",
+        "lastrevid": 16263,
+        "length": 993,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Zeho",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Zeho?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Zeho",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Leolio.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Other zeho.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zeho.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zeho99.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 909,
+        "ns": 0,
+        "title": "Assam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2013-02-02T15:32:42Z",
+        "lastrevid": 8711,
+        "length": 600,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Assam",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Assam?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Assam",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Assam.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Char 69994 thumb.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Other assam.gif"
+          }
+        ]
+      },
+      {
+        "pageid": 938,
+        "ns": 0,
+        "title": "Mukanaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2014-01-31T15:26:35Z",
+        "lastrevid": 8041,
+        "length": 566,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Mukanaki",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Mukanaki?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Mukanaki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Mukanaki.png"
+          }
+        ]
+      },
+      {
+        "pageid": 970,
+        "ns": 0,
+        "title": "Amana",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-03-04T23:58:00Z",
+        "lastrevid": 52869,
+        "length": 4796,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Amana",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Amana?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Amana",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:180px-Asta In Meeting About The Bomber.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:250px-Amana 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Amana.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Amana99.png"
+          }
+        ]
+      },
+      {
+        "pageid": 13231,
+        "ns": 0,
+        "title": "Theta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2022-12-02T22:45:15Z",
+        "lastrevid": 41814,
+        "length": 7215,
+        "new": true,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Theta",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Theta?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Theta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chap 362 - Theta and Sacred Beast.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Theta.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 16949,
+        "ns": 0,
+        "title": "Abaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-26T21:46:44Z",
+        "lastrevid": 53208,
+        "length": 6635,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Abaki",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Abaki?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Abaki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Abaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abaki appearence.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abaki uses Ten.png"
+          }
+        ]
+      }
+    ]
+  }
+}

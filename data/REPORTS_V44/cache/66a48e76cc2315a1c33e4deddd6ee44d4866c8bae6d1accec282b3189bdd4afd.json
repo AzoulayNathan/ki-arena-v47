@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 29017,
+        "ns": 0,
+        "title": "Cerbère",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472393,
+        "length": 4339,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Cerb%C3%A8re",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Cerb%C3%A8re?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Cerb%C3%A8re",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Cerbère Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cerbère Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cerbère Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cerbère Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thriller Bark Jolly Roger.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armour of Sand",
+        "pageid": 1979,
+        "size": 1636,
+        "wordcount": 254,
+        "snippet": "",
+        "timestamp": "2026-05-12T20:17:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Infinite Armour",
+        "pageid": 22246,
+        "size": 2941,
+        "wordcount": 470,
+        "snippet": "",
+        "timestamp": "2026-06-06T00:03:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sunagakure",
+        "pageid": 1561,
+        "size": 10496,
+        "wordcount": 1606,
+        "snippet": "",
+        "timestamp": "2025-11-20T03:45:55Z"
+      }
+    ]
+  }
+}

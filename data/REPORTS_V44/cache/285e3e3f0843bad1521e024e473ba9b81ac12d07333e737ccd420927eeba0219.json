@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo",
+        "pageid": 2196,
+        "size": 72978,
+        "wordcount": 12385,
+        "snippet": "",
+        "timestamp": "2026-05-17T11:46:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dark Blue Moon (épisode)",
+        "pageid": 2250,
+        "size": 4531,
+        "wordcount": 729,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:40:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dark Blue Moon ②",
+        "pageid": 2782,
+        "size": 3049,
+        "wordcount": 491,
+        "snippet": "",
+        "timestamp": "2023-04-14T12:34:34Z"
+      }
+    ]
+  }
+}

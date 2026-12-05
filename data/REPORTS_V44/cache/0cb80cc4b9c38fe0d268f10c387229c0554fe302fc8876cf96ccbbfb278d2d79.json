@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 7806,
+        "ns": 6,
+        "title": "Fichier:Masque de pierre (anime).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 877001,
+            "width": 681,
+            "height": 1019,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/b/bd/Masque_de_pierre_%28anime%29.png/revision/latest?cb=20210706084314&path-prefix=fr",
+            "thumbwidth": 681,
+            "thumbheight": 1019,
+            "url": "https://static.wikia.nocookie.net/jjba/images/b/bd/Masque_de_pierre_%28anime%29.png/revision/latest?cb=20210706084314&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Masque_de_pierre_(anime).png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=7806",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-06T08:43:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Masque de pierre (anime)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

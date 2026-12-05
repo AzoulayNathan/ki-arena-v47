@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hunter × Hunter Original Soundtrack Vol.1",
+        "pageid": 4995,
+        "size": 6960,
+        "wordcount": 541,
+        "snippet": "",
+        "timestamp": "2023-06-02T23:45:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hunter × Hunter Original Soundtrack Vol.2",
+        "pageid": 5095,
+        "size": 6212,
+        "wordcount": 545,
+        "snippet": "",
+        "timestamp": "2023-06-02T23:49:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kurapika",
+        "pageid": 87212,
+        "size": 163616,
+        "wordcount": 26387,
+        "snippet": "",
+        "timestamp": "2026-11-24T17:26:32Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 33242,
+        "ns": 0,
+        "title": "Gorilla",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-23T21:13:09Z",
+        "lastrevid": 426153,
+        "length": 4219,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Gorilla",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Gorilla?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Gorilla",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:96 - Gorilla.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gorilla.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Phinx vs Gorilla.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

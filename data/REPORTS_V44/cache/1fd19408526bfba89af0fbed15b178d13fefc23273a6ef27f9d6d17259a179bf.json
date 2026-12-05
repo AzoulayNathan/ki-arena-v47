@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 16,
+      "suggestion": "cartes de passione",
+      "suggestionsnippet": "<em>cartes</em> de passione"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cannolo Murolo/fr",
+        "pageid": 182090,
+        "size": 16909,
+        "wordcount": 2511,
+        "snippet": "tente <span class=\"searchmatch\">de</span> demander quelque chose à Fugo avant <span class=\"searchmatch\">de</span> s&#039;arrêter. Murolo remarque le silence gênant et demande au pilote <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Passione</span> <span class=\"searchmatch\">de</span> baisser l&#039;altitude <span class=\"searchmatch\">de</span> l&#039;hélicoptère",
+        "timestamp": "2026-11-19T20:36:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sorbet and Gelato/fr",
+        "pageid": 170814,
+        "size": 10255,
+        "wordcount": 1102,
+        "snippet": "deux personnages posthumes <span class=\"searchmatch\">de</span> la cinquième partie <span class=\"searchmatch\">de</span> JoJo&#039;s Bizarre Adventure, Vento Aureo. Sorbet et Gelato sont deux membres <span class=\"searchmatch\">de</span> la Squadra Esecuzioni qui",
+        "timestamp": "2026-11-20T01:19:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sheila E./fr",
+        "pageid": 182089,
+        "size": 20022,
+        "wordcount": 3080,
+        "snippet": "désormais s&#039;assurer <span class=\"searchmatch\">de</span> la loyauté <span class=\"searchmatch\">de</span> Fugo et l&#039;ordonne d&#039;éliminer l&#039;équipe <span class=\"searchmatch\">de</span> narcotiques restante <span class=\"searchmatch\">de</span> l&#039;ancien <span class=\"searchmatch\">Passione</span> en compagnie <span class=\"searchmatch\">de</span> Sheila E. Fugo et",
+        "timestamp": "2026-11-20T01:17:47Z"
+      }
+    ]
+  }
+}

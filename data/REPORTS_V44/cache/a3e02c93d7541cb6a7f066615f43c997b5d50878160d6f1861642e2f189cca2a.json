@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sanji",
+        "pageid": 228,
+        "size": 6585,
+        "wordcount": 1021,
+        "snippet": "",
+        "timestamp": "2026-10-09T22:12:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sanji/Histoire",
+        "pageid": 42502,
+        "size": 127168,
+        "wordcount": 22082,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:52:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vinsmoke Judge",
+        "pageid": 338401,
+        "size": 39380,
+        "wordcount": 6565,
+        "snippet": "",
+        "timestamp": "2026-12-03T10:53:46Z"
+      }
+    ]
+  }
+}

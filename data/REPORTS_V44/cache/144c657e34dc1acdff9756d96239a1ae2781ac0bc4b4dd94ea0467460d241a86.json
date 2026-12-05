@@ -1,0 +1,41 @@
+{
+  "continue": {
+    "iistart": "2013-08-20T21:01:44Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 640,
+        "ns": 6,
+        "title": "Fichier:Marionnettes.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1425297,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/b/b6/Marionnettes.png/revision/latest/scale-to-width-down/768?cb=20160510171848&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/naruto/images/b/b6/Marionnettes.png/revision/latest?cb=20160510171848&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Marionnettes.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=640",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-05-10T17:18:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marionnettes",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

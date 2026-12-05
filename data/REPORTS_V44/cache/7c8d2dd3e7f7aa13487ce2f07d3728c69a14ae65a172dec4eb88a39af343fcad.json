@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 81729,
+        "ns": 6,
+        "title": "File:Borizoi.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 62180,
+            "width": 371,
+            "height": 364,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8f/Borizoi.png/revision/latest?cb=20190330183332",
+            "thumbwidth": 371,
+            "thumbheight": 364,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8f/Borizoi.png/revision/latest?cb=20190330183332",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Borizoi.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=81729",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-03-30T18:33:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Borizoi",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Champa",
+        "pageid": 524014,
+        "size": 41749,
+        "wordcount": 6846,
+        "snippet": "",
+        "timestamp": "2026-12-04T17:27:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Champa/Gallery",
+        "pageid": 602094,
+        "size": 2432,
+        "wordcount": 377,
+        "snippet": "",
+        "timestamp": "2026-09-14T03:43:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beerus and Champa",
+        "pageid": 531924,
+        "size": 5403,
+        "wordcount": 821,
+        "snippet": "",
+        "timestamp": "2026-10-28T09:28:48Z"
+      }
+    ]
+  }
+}

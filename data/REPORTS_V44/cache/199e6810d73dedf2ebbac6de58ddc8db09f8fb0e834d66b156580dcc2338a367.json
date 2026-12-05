@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nami/Aptitudes et Compétences",
+        "pageid": 19076,
+        "size": 8939,
+        "wordcount": 1406,
+        "snippet": "",
+        "timestamp": "2025-01-28T10:51:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Art de la Météo/Nouveau Climat-Tact",
+        "pageid": 326473,
+        "size": 8244,
+        "wordcount": 1206,
+        "snippet": "",
+        "timestamp": "2026-10-27T12:55:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Art de la Météo/Baguette Climatique Ultime",
+        "pageid": 101386,
+        "size": 10218,
+        "wordcount": 1463,
+        "snippet": "",
+        "timestamp": "2025-01-10T16:26:42Z"
+      }
+    ]
+  }
+}

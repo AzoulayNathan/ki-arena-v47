@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 97355,
+        "ns": 0,
+        "title": "Renko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424127,
+        "length": 4773,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Renko",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Renko?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Renko",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 397 - Renko.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 397 - The members saying goodbye.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unseen Ability.png"
+          }
+        ]
+      }
+    ]
+  }
+}

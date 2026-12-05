@@ -1,0 +1,14 @@
+/* Paths are relative to this CSS file. Only opt-in classes. */
+.ka-world-menu{position:relative;isolation:isolate;color:#fff;background:#121018 var(--world-bg) var(--world-position,center)/cover no-repeat;min-height:32rem}
+.ka-world-menu::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090911d9,transparent 85%)}
+.ka-world-menu[data-universe="JOJO"]{--world-bg:url("assets/worlds/jojo/menu-desktop.webp");--world-position:65% center;--world-accent:#f4d06b}
+.ka-world-menu[data-universe="BERSERK"]{--world-bg:url("assets/worlds/berserk/menu-desktop.webp");--world-position:65% center;--world-accent:#ef6269}
+.ka-world-choice{display:block;position:relative;overflow:hidden;border:1px solid #ffffff40;border-radius:24px;aspect-ratio:2/3;background:#121018;color:white;cursor:pointer}
+.ka-world-choice img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.ka-world-choice:hover img,.ka-world-choice:focus-visible img{transform:scale(1.025)}
+.ka-world-choice:focus-visible{outline:3px solid var(--world-accent,#f4d06b);outline-offset:5px}
+.ka-pack-art{width:min(70vw,22rem);height:auto;object-fit:contain;filter:drop-shadow(0 12px 24px #0008)}
+.ka-pack-opening{animation:ka-pack-open .38s ease-out both}
+@keyframes ka-pack-open{0%{transform:translateY(0) scale(1)}40%{transform:translateY(-8px) rotate(-2deg) scale(1.035)}100%{transform:translateY(0) scale(1)}}
+@media(max-width:600px){.ka-world-menu[data-universe="JOJO"]{--world-bg:url("assets/worlds/jojo/menu-mobile.webp");--world-position:center 35%}.ka-world-menu[data-universe="BERSERK"]{--world-bg:url("assets/worlds/berserk/menu-mobile.webp");--world-position:center 35%}}
+@media(prefers-reduced-motion:reduce){.ka-world-choice img{transition:none}.ka-pack-opening{animation:none}}

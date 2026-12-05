@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cartes à Sort",
+        "pageid": 11260,
+        "size": 11003,
+        "wordcount": 1820,
+        "snippet": "",
+        "timestamp": "2016-02-16T01:37:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cartes d'emplacement fixe",
+        "pageid": 11257,
+        "size": 25787,
+        "wordcount": 4392,
+        "snippet": "",
+        "timestamp": "2022-04-05T17:29:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Boutique d'échange",
+        "pageid": 1001,
+        "size": 1313,
+        "wordcount": 216,
+        "snippet": "",
+        "timestamp": "2012-10-04T09:35:39Z"
+      }
+    ]
+  }
+}

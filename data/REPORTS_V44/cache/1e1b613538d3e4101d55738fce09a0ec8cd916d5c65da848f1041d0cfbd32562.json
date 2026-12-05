@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hache",
+        "pageid": 15267,
+        "size": 6694,
+        "wordcount": 1071,
+        "snippet": "",
+        "timestamp": "2026-12-03T03:31:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hache du Cogneur",
+        "pageid": 16002,
+        "size": 2722,
+        "wordcount": 378,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:03:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Edward Weevil",
+        "pageid": 284460,
+        "size": 11411,
+        "wordcount": 1782,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:38:53Z"
+      }
+    ]
+  }
+}

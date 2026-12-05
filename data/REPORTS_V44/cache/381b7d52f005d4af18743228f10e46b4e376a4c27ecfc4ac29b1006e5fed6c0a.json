@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Parchemin",
+        "pageid": 20883,
+        "size": 3195,
+        "wordcount": 466,
+        "snippet": "",
+        "timestamp": "2025-11-09T21:59:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Parchemin Explosif",
+        "pageid": 1324,
+        "size": 2464,
+        "wordcount": 355,
+        "snippet": "",
+        "timestamp": "2023-05-12T11:32:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Parchemin de Scellement",
+        "pageid": 24953,
+        "size": 2323,
+        "wordcount": 349,
+        "snippet": "",
+        "timestamp": "2025-02-16T19:11:06Z"
+      }
+    ]
+  }
+}

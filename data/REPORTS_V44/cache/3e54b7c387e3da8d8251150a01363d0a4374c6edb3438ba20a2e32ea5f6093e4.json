@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Skypiea",
+        "pageid": 2133,
+        "size": 16089,
+        "wordcount": 2481,
+        "snippet": "",
+        "timestamp": "2026-11-23T09:28:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Skypiea Arc",
+        "pageid": 1551,
+        "size": 38721,
+        "wordcount": 6565,
+        "snippet": "",
+        "timestamp": "2026-10-24T14:32:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sky Island Saga",
+        "pageid": 1549,
+        "size": 2122,
+        "wordcount": 289,
+        "snippet": "",
+        "timestamp": "2026-11-22T23:24:32Z"
+      }
+    ]
+  }
+}

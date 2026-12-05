@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mighty Sweepin' Power Cleaners",
+        "pageid": 97211,
+        "size": 13187,
+        "wordcount": 2057,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:04:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Auctioneer",
+        "pageid": 26664,
+        "size": 4039,
+        "wordcount": 554,
+        "snippet": "",
+        "timestamp": "2026-11-30T21:12:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pokkle",
+        "pageid": 2055,
+        "size": 16317,
+        "wordcount": 2457,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:49:15Z"
+      }
+    ]
+  }
+}

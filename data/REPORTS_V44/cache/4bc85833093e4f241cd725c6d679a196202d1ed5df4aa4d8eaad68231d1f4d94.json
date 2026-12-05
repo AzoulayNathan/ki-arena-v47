@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Antidote",
+        "pageid": 67675,
+        "size": 4541,
+        "wordcount": 695,
+        "snippet": "",
+        "timestamp": "2025-07-28T03:04:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tsunade",
+        "pageid": 1532,
+        "size": 80425,
+        "wordcount": 12826,
+        "snippet": "",
+        "timestamp": "2026-10-14T16:14:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Search for Tsunade",
+        "pageid": 3156,
+        "size": 34250,
+        "wordcount": 5669,
+        "snippet": "",
+        "timestamp": "2026-07-07T20:51:41Z"
+      }
+    ]
+  }
+}

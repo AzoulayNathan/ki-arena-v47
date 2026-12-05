@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jeitsari",
+        "pageid": 4660,
+        "size": 3009,
+        "wordcount": 391,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:58:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jeitsari/Image Gallery",
+        "pageid": 76147,
+        "size": 972,
+        "wordcount": 109,
+        "snippet": "",
+        "timestamp": "2023-10-11T20:55:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 121",
+        "pageid": 16099,
+        "size": 5228,
+        "wordcount": 798,
+        "snippet": "",
+        "timestamp": "2025-09-01T04:14:20Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 346174,
+        "ns": 0,
+        "title": "Kyo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107377,
+        "length": 8893,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kyo",
+        "editurl": "https://onepiece.fandom.com/wiki/Kyo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kyo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kyo Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kyo Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kyo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kyo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Other Rocks Pirates Fighting God Valley.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rocks Pirates Prepare To Invade.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shiki's mocking sarcasm towards a furious Kyo.png"
+          }
+        ]
+      }
+    ]
+  }
+}

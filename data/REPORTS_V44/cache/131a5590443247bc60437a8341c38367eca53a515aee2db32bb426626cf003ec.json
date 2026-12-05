@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 31925,
+        "ns": 6,
+        "title": "Fichier:Roi Galactique (Artwork).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 372798,
+            "width": 1140,
+            "height": 1568,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/3e/Roi_Galactique_%28Artwork%29.png/revision/latest/scale-to-width-down/768?cb=20181202190142&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 1056,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/3e/Roi_Galactique_%28Artwork%29.png/revision/latest?cb=20181202190142&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Roi_Galactique_(Artwork).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=31925",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-12-02T19:01:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Roi Galactique (Artwork)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

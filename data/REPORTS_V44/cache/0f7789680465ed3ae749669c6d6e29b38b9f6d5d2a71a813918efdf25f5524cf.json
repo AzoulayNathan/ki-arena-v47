@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 409642,
+        "ns": 0,
+        "title": "Whis",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T15:36:21Z",
+        "lastrevid": 2280434,
+        "length": 10531,
+        "fullurl": "https://dragonball.fandom.com/wiki/Whis",
+        "editurl": "https://dragonball.fandom.com/wiki/Whis?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Whis",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whis (DBS ep67).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whis (Resurrection ‘F’ manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

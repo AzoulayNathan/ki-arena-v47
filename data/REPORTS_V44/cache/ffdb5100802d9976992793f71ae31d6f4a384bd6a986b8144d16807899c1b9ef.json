@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Emperor Pilaf",
+        "pageid": 2234,
+        "size": 48369,
+        "wordcount": 7902,
+        "snippet": "",
+        "timestamp": "2026-11-10T08:07:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pilaf Machine",
+        "pageid": 16497,
+        "size": 23272,
+        "wordcount": 3813,
+        "snippet": "",
+        "timestamp": "2026-10-14T06:01:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pilaf's Flying Base",
+        "pageid": 83965,
+        "size": 1752,
+        "wordcount": 254,
+        "snippet": "",
+        "timestamp": "2025-03-16T21:29:37Z"
+      }
+    ]
+  }
+}

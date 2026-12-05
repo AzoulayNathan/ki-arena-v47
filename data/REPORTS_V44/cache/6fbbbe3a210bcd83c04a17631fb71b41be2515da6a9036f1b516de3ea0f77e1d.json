@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wapol",
+        "pageid": 2095,
+        "size": 58323,
+        "wordcount": 9463,
+        "snippet": "",
+        "timestamp": "2026-10-11T22:29:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wapol's Omnivorous Hurrah",
+        "pageid": 7697,
+        "size": 8021,
+        "wordcount": 1258,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:52:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baku Baku no Mi",
+        "pageid": 2120,
+        "size": 16041,
+        "wordcount": 2494,
+        "snippet": "",
+        "timestamp": "2026-10-29T05:27:37Z"
+      }
+    ]
+  }
+}

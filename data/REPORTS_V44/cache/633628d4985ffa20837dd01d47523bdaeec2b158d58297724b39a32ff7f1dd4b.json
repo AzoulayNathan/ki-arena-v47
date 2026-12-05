@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armures de combat",
+        "pageid": 9966,
+        "size": 9868,
+        "wordcount": 1571,
+        "snippet": "",
+        "timestamp": "2026-12-01T15:29:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bardack",
+        "pageid": 399,
+        "size": 21168,
+        "wordcount": 3412,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:47:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bardack (Xeno)",
+        "pageid": 23440,
+        "size": 11574,
+        "wordcount": 1842,
+        "snippet": "",
+        "timestamp": "2026-09-12T12:38:18Z"
+      }
+    ]
+  }
+}

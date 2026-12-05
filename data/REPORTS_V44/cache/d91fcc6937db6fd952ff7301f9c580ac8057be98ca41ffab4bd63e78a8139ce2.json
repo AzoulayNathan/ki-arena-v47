@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tsubone",
+        "pageid": 4022,
+        "size": 16778,
+        "wordcount": 2553,
+        "snippet": "",
+        "timestamp": "2026-08-29T11:52:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Monta Yuras",
+        "pageid": 3932,
+        "size": 5664,
+        "wordcount": 841,
+        "snippet": "",
+        "timestamp": "2026-08-11T11:25:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gold Dust Girl Guard",
+        "pageid": 75158,
+        "size": 2058,
+        "wordcount": 314,
+        "snippet": "",
+        "timestamp": "2026-06-06T22:57:50Z"
+      }
+    ]
+  }
+}

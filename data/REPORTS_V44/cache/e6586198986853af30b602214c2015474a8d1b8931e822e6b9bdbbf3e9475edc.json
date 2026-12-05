@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347041,
+        "ns": 0,
+        "title": "Neoki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2115496,
+        "length": 2660,
+        "fullurl": "https://onepiece.fandom.com/wiki/Neoki",
+        "editurl": "https://onepiece.fandom.com/wiki/Neoki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Neoki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kawamatsu Defeats Waiters.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neoki Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neoki Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

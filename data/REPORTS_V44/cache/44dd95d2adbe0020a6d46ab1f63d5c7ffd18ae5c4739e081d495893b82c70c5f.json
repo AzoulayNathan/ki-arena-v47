@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shuriken de Papier",
+        "pageid": 11253,
+        "size": 1700,
+        "wordcount": 252,
+        "snippet": "",
+        "timestamp": "2021-11-14T15:30:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nature de Chakra",
+        "pageid": 137,
+        "size": 16052,
+        "wordcount": 2488,
+        "snippet": "",
+        "timestamp": "2025-01-28T02:03:24Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fûton - Ténèbres de Papier",
+        "pageid": 38170,
+        "size": 1418,
+        "wordcount": 209,
+        "snippet": "",
+        "timestamp": "2022-12-08T22:51:40Z"
+      }
+    ]
+  }
+}

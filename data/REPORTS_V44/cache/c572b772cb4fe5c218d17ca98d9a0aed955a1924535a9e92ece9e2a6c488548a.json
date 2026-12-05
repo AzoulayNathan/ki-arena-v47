@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gallery:Guts",
+        "pageid": 4853,
+        "size": 52668,
+        "wordcount": 8568,
+        "snippet": "",
+        "timestamp": "2026-08-30T08:38:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 0-16 (Manga)",
+        "pageid": 4111,
+        "size": 2104,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2025-10-20T23:38:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 0-9 (Manga)",
+        "pageid": 4098,
+        "size": 3383,
+        "wordcount": 558,
+        "snippet": "",
+        "timestamp": "2026-08-19T22:12:39Z"
+      }
+    ]
+  }
+}

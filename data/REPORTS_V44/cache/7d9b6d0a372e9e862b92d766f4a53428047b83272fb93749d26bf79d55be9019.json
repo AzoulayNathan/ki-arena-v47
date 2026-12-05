@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Anana",
+        "pageid": 291768,
+        "size": 4251,
+        "wordcount": 584,
+        "snippet": "",
+        "timestamp": "2026-07-16T13:08:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bara Bara no Mi",
+        "pageid": 2112,
+        "size": 23567,
+        "wordcount": 3779,
+        "snippet": "",
+        "timestamp": "2026-08-17T04:20:33Z"
+      }
+    ]
+  }
+}

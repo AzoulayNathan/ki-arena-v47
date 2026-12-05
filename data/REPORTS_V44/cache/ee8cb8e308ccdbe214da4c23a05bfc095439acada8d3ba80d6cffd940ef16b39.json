@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 324
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Made in Heaven",
+        "pageid": 2979,
+        "size": 19139,
+        "wordcount": 2503,
+        "snippet": "end of <span class=\"searchmatch\">Pucci&#039;s</span> GHA <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span> <span class=\"searchmatch\">in</span> a <span class=\"searchmatch\">Pucci&#039;s</span> victory outro <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span> Normal Concept art <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span> render <span class=\"searchmatch\">in</span> Eyes of <span class=\"searchmatch\">Heaven</span> <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span> in New",
+        "timestamp": "2026-12-03T14:08:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Enrico Pucci",
+        "pageid": 1625,
+        "size": 40125,
+        "wordcount": 6810,
+        "snippet": "Stone Ocean Chapter 149: <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span>, Part 1 Stone Ocean Chapter 150: <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span>, Part 2 Stone Ocean Chapter 151: <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span>, Part 3 Stone Ocean",
+        "timestamp": "2026-12-01T01:42:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Last Survivor",
+        "pageid": 2445,
+        "size": 17882,
+        "wordcount": 2383,
+        "snippet": "Report Weather Report Narciso Anasui Diver Down <span class=\"searchmatch\">Enrico</span> <span class=\"searchmatch\">Pucci</span> Whitesnake <span class=\"searchmatch\">Enrico</span> <span class=\"searchmatch\">Pucci</span> (Final) <span class=\"searchmatch\">Made</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">Heaven</span> Steel Ball Run Johnny Joestar Tusk ACT1 Gyro Zeppeli",
+        "timestamp": "2026-11-15T02:40:30Z"
+      }
+    ]
+  }
+}

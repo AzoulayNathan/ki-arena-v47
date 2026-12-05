@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 14503,
+        "ns": 0,
+        "title": "Sonier",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T15:59:44Z",
+        "lastrevid": 1472090,
+        "length": 2033,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sonier",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sonier?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sonier",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Foxy Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sonier Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sonier Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

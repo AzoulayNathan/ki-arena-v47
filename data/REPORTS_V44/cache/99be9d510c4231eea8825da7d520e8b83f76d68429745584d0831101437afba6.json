@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Alpagaman",
+        "pageid": 510823,
+        "size": 5024,
+        "wordcount": 719,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:44:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 935",
+        "pageid": 599897,
+        "size": 10623,
+        "wordcount": 1683,
+        "snippet": "",
+        "timestamp": "2025-08-24T17:15:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Sasaki",
+        "pageid": 605420,
+        "size": 1791,
+        "wordcount": 239,
+        "snippet": "",
+        "timestamp": "2026-11-08T14:34:42Z"
+      }
+    ]
+  }
+}

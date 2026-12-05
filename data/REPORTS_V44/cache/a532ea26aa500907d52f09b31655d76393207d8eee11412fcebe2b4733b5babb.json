@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Instant Transmission",
+        "pageid": 2955,
+        "size": 29914,
+        "wordcount": 4715,
+        "snippet": "",
+        "timestamp": "2026-11-04T02:56:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Instant Transmission Super Kamehameha",
+        "pageid": 7659,
+        "size": 1631,
+        "wordcount": 198,
+        "snippet": "",
+        "timestamp": "2024-11-30T20:12:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Instant Transmission From the Afterlife",
+        "pageid": 657989,
+        "size": 1285,
+        "wordcount": 180,
+        "snippet": "",
+        "timestamp": "2026-11-04T02:55:21Z"
+      }
+    ]
+  }
+}

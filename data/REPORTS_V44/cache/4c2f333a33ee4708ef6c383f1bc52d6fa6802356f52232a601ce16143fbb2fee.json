@@ -1,0 +1,757 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 66778,
+        "ns": 6,
+        "title": "File:Ridge SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 48018,
+            "width": 218,
+            "height": 218,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/c/c0/Ridge_SC_Portrait.png/revision/latest?cb=20260720153631",
+            "thumbwidth": 218,
+            "thumbheight": 218,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/c/c0/Ridge_SC_Portrait.png/revision/latest?cb=20260720153631",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Ridge_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=66778",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-07-20T15:36:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ridge SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 66788,
+        "ns": 6,
+        "title": "File:Moswana SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8127,
+            "width": 130,
+            "height": 130,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/68/Moswana_SC_Portrait.png/revision/latest?cb=20181116125611",
+            "thumbwidth": 130,
+            "thumbheight": 130,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/68/Moswana_SC_Portrait.png/revision/latest?cb=20181116125611",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Moswana_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=66788",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-16T12:56:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Moswana SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 66823,
+        "ns": 6,
+        "title": "File:Roccoli SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 16854,
+            "width": 110,
+            "height": 110,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/58/Roccoli_SC_Portrait.png/revision/latest?cb=20260629004939",
+            "thumbwidth": 110,
+            "thumbheight": 110,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/58/Roccoli_SC_Portrait.png/revision/latest?cb=20260629004939",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Roccoli_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=66823",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-06-29T00:49:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Roccoli SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 68280,
+        "ns": 6,
+        "title": "File:Ladiolus SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8662,
+            "width": 168,
+            "height": 168,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/de/Ladiolus_SC_Portrait.png/revision/latest?cb=20170824141926",
+            "thumbwidth": 168,
+            "thumbheight": 168,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/de/Ladiolus_SC_Portrait.png/revision/latest?cb=20170824141926",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Ladiolus_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=68280",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-24T14:19:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ladiolus SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 68582,
+        "ns": 6,
+        "title": "File:Chap 370 - Nen Course.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1850893,
+            "width": 2133,
+            "height": 1020,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/2b/Chap_370_-_Nen_Course.png/revision/latest/scale-to-width-down/768?cb=20240601031214",
+            "thumbwidth": 768,
+            "thumbheight": 367,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/2b/Chap_370_-_Nen_Course.png/revision/latest?cb=20240601031214",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_370_-_Nen_Course.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=68582",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-01T03:12:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 370 - Nen Course",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 68720,
+        "ns": 6,
+        "title": "File:Chap 368 - Sakata.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 62211,
+            "width": 167,
+            "height": 235,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/25/Chap_368_-_Sakata.png/revision/latest?cb=20240105162218",
+            "thumbwidth": 167,
+            "thumbheight": 235,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/25/Chap_368_-_Sakata.png/revision/latest?cb=20240105162218",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_368_-_Sakata.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=68720",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-01-05T16:22:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 368 - Sakata",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 69475,
+        "ns": 6,
+        "title": "File:Unknown.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 31183,
+            "width": 1268,
+            "height": 1270,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/dd/Unknown.png/revision/latest/scale-to-width-down/768?cb=20180325163626",
+            "thumbwidth": 768,
+            "thumbheight": 769,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/dd/Unknown.png/revision/latest?cb=20180325163626",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Unknown.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=69475",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-25T16:36:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unknown",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 72328,
+        "ns": 6,
+        "title": "File:Notre SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 26242,
+            "width": 130,
+            "height": 130,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/3/34/Notre_SC_Portrait.png/revision/latest?cb=20240321202550",
+            "thumbwidth": 130,
+            "thumbheight": 130,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/3/34/Notre_SC_Portrait.png/revision/latest?cb=20240321202550",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Notre_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=72328",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-03-21T20:25:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Notre SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73780,
+        "ns": 6,
+        "title": "File:China Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1523,
+            "width": 125,
+            "height": 83,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/69/China_Flag.png/revision/latest?cb=20180626124919",
+            "thumbwidth": 125,
+            "thumbheight": 83,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/69/China_Flag.png/revision/latest?cb=20180626124919",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:China_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73780",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:49:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "China Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73812,
+        "ns": 6,
+        "title": "File:The Arab world Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180924,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest/scale-to-width-down/768?cb=20180627061818",
+            "thumbwidth": 768,
+            "thumbheight": 512,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest?cb=20180627061818",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:The_Arab_world_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73812",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-27T06:18:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Arab world Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 76543,
+        "ns": 6,
+        "title": "File:Chap 383 - Basho's rap battle.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 97855,
+            "width": 859,
+            "height": 304,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/9b/Chap_383_-_Basho%27s_rap_battle.png/revision/latest/scale-to-width-down/768?cb=20181004165550",
+            "thumbwidth": 768,
+            "thumbheight": 272,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/9b/Chap_383_-_Basho%27s_rap_battle.png/revision/latest?cb=20181004165550",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_383_-_Basho%27s_rap_battle.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=76543",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-04T16:55:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 383 - Basho's rap battle",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 77292,
+        "ns": 6,
+        "title": "File:Famule SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8277,
+            "width": 141,
+            "height": 141,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/29/Famule_SC_Portrait.png/revision/latest?cb=20181026114043",
+            "thumbwidth": 141,
+            "thumbheight": 141,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/29/Famule_SC_Portrait.png/revision/latest?cb=20181026114043",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Famule_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=77292",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-26T11:40:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Famule SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 77392,
+        "ns": 6,
+        "title": "File:Chap 386 - Ladiolus and Kurapika.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 49916,
+            "width": 458,
+            "height": 466,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/0d/Chap_386_-_Ladiolus_and_Kurapika.png/revision/latest?cb=20181031025057",
+            "thumbwidth": 458,
+            "thumbheight": 466,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/0d/Chap_386_-_Ladiolus_and_Kurapika.png/revision/latest?cb=20181031025057",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_386_-_Ladiolus_and_Kurapika.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=77392",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-31T02:50:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 386 - Ladiolus and Kurapika",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 77667,
+        "ns": 6,
+        "title": "File:Halcyon.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15558,
+            "width": 337,
+            "height": 269,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/ed/Halcyon.png/revision/latest?cb=20181109182509",
+            "thumbwidth": 337,
+            "thumbheight": 269,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/ed/Halcyon.png/revision/latest?cb=20181109182509",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Halcyon.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=77667",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-09T18:25:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Halcyon",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 77900,
+        "ns": 6,
+        "title": "File:Kako SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7499,
+            "width": 130,
+            "height": 130,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/26/Kako_SC_Portrait.png/revision/latest?cb=20181116125050",
+            "thumbwidth": 130,
+            "thumbheight": 130,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/26/Kako_SC_Portrait.png/revision/latest?cb=20181116125050",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Kako_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=77900",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-16T12:50:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kako SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 77907,
+        "ns": 6,
+        "title": "File:Lisamsetta SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 10547,
+            "width": 136,
+            "height": 136,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/3/30/Lisamsetta_SC_Portrait.png/revision/latest?cb=20181216030757",
+            "thumbwidth": 136,
+            "thumbheight": 136,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/3/30/Lisamsetta_SC_Portrait.png/revision/latest?cb=20181216030757",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Lisamsetta_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=77907",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-12-16T03:07:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lisamsetta SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 82607,
+        "ns": 6,
+        "title": "File:Momiita SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 35147,
+            "width": 200,
+            "height": 200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/ba/Momiita_SC_Portrait.png/revision/latest?cb=20190629154339",
+            "thumbwidth": 200,
+            "thumbheight": 200,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/ba/Momiita_SC_Portrait.png/revision/latest?cb=20190629154339",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Momiita_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=82607",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-06-29T15:43:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Momiita SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 84351,
+        "ns": 6,
+        "title": "File:Unseen Ability.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19080,
+            "width": 250,
+            "height": 250,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Unseen_Ability.png/revision/latest?cb=20191021091005",
+            "thumbwidth": 250,
+            "thumbheight": 250,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Unseen_Ability.png/revision/latest?cb=20191021091005",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Unseen_Ability.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=84351",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-21T09:10:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unseen Ability",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 90980,
+        "ns": 6,
+        "title": "File:Chap 372 - Kurapika testing Yuhirai.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 340756,
+            "width": 948,
+            "height": 898,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1f/Chap_372_-_Kurapika_testing_Yuhirai.png/revision/latest/scale-to-width-down/768?cb=20220203002700",
+            "thumbwidth": 768,
+            "thumbheight": 727,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1f/Chap_372_-_Kurapika_testing_Yuhirai.png/revision/latest?cb=20220203002700",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_372_-_Kurapika_testing_Yuhirai.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=90980",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-02-03T00:27:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 372 - Kurapika testing Yuhirai",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 110021,
+        "ns": 6,
+        "title": "File:Chap 394 - Soufflé unable to remember the layout of the hideout.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 178068,
+            "width": 651,
+            "height": 376,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/f/fa/Chap_394_-_Souffl%C3%A9_unable_to_remember_the_layout_of_the_hideout.png/revision/latest?cb=20240322014816",
+            "thumbwidth": 651,
+            "thumbheight": 376,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/f/fa/Chap_394_-_Souffl%C3%A9_unable_to_remember_the_layout_of_the_hideout.png/revision/latest?cb=20240322014816",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_394_-_Souffl%C3%A9_unable_to_remember_the_layout_of_the_hideout.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=110021",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-03-22T01:48:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 394 - Soufflé unable to remember the layout of the hideout",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 110986,
+        "ns": 6,
+        "title": "File:Chap 376 - Kurapika and Sakata finding Myuhan's body.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 719795,
+            "width": 919,
+            "height": 657,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/22/Chap_376_-_Kurapika_and_Sakata_finding_Myuhan%27s_body.png/revision/latest/scale-to-width-down/768?cb=20240601051633",
+            "thumbwidth": 768,
+            "thumbheight": 549,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/22/Chap_376_-_Kurapika_and_Sakata_finding_Myuhan%27s_body.png/revision/latest?cb=20240601051633",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_376_-_Kurapika_and_Sakata_finding_Myuhan%27s_body.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=110986",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-01T05:16:33Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 376 - Kurapika and Sakata finding Myuhan's body",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116864,
+        "ns": 6,
+        "title": "File:Yomotsu Hegui.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3616319,
+            "width": 1370,
+            "height": 2000,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/ac/Yomotsu_Hegui.png/revision/latest/scale-to-width-down/768?cb=20261129054531",
+            "thumbwidth": 768,
+            "thumbheight": 1121,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/ac/Yomotsu_Hegui.png/revision/latest?cb=20261129054531",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Yomotsu_Hegui.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=116864",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-29T05:45:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yomotsu Hegui",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116865,
+        "ns": 6,
+        "title": "File:Chap 416 - Benjamin cursed by Yomotsu Hegui.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 991075,
+            "width": 1159,
+            "height": 642,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a3/Chap_416_-_Benjamin_cursed_by_Yomotsu_Hegui.png/revision/latest/scale-to-width-down/768?cb=20261129054602",
+            "thumbwidth": 768,
+            "thumbheight": 425,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a3/Chap_416_-_Benjamin_cursed_by_Yomotsu_Hegui.png/revision/latest?cb=20261129054602",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_416_-_Benjamin_cursed_by_Yomotsu_Hegui.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=116865",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-29T05:46:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 416 - Benjamin cursed by Yomotsu Hegui",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

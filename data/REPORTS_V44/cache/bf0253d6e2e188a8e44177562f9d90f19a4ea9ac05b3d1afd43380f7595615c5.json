@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fusil",
+        "pageid": 1630,
+        "size": 393,
+        "wordcount": 68,
+        "snippet": "",
+        "timestamp": "2014-04-30T18:48:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil sniper",
+        "pageid": 1531,
+        "size": 243,
+        "wordcount": 44,
+        "snippet": "",
+        "timestamp": "2014-04-30T18:06:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Supar",
+        "pageid": 818,
+        "size": 5188,
+        "wordcount": 851,
+        "snippet": "",
+        "timestamp": "2025-09-16T22:12:41Z"
+      }
+    ]
+  }
+}

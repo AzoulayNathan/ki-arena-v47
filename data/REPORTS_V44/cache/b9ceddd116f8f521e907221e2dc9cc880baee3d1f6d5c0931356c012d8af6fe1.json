@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4655,
+        "ns": 6,
+        "title": "File:Maenore.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45932,
+            "width": 233,
+            "height": 346,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/67/Maenore.png/revision/latest?cb=20210116234215",
+            "thumbwidth": 233,
+            "thumbheight": 346,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/67/Maenore.png/revision/latest?cb=20210116234215",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Maenore.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=4655",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-16T23:42:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Maenore",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 23910,
+        "ns": 6,
+        "title": "File:Maenole CA Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 277168,
+            "width": 504,
+            "height": 504,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d1/Maenole_CA_Portrait.png/revision/latest?cb=20190905092213",
+            "thumbwidth": 504,
+            "thumbheight": 504,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d1/Maenole_CA_Portrait.png/revision/latest?cb=20190905092213",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Maenole_CA_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=23910",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-09-05T09:22:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Maenole CA Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73786,
+        "ns": 6,
+        "title": "File:France Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:France_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:49:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "France Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73808,
+        "ns": 6,
+        "title": "File:Spain Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1950,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/89/Spain_Flag.png/revision/latest?cb=20180626125211",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/89/Spain_Flag.png/revision/latest?cb=20180626125211",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Spain_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73808",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:52:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spain Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

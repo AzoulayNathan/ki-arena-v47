@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 352131,
+        "ns": 0,
+        "title": "Marlon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2093560,
+        "length": 6610,
+        "fullurl": "https://onepiece.fandom.com/wiki/Marlon",
+        "editurl": "https://onepiece.fandom.com/wiki/Marlon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Marlon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Marlon's Head.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marlon Found Dead.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marlon Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marlon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marlon Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rocks Rob Federation.png"
+          }
+        ]
+      }
+    ]
+  }
+}

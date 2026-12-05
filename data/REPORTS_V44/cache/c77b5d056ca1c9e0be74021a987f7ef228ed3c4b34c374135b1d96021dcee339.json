@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Battle Armor",
+        "pageid": 24075,
+        "size": 50482,
+        "wordcount": 8277,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:43:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vegeta",
+        "pageid": 1525,
+        "size": 55863,
+        "wordcount": 9240,
+        "snippet": "",
+        "timestamp": "2026-11-24T20:20:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Xeno Vegeta",
+        "pageid": 609029,
+        "size": 48360,
+        "wordcount": 7968,
+        "snippet": "",
+        "timestamp": "2026-11-12T22:17:55Z"
+      }
+    ]
+  }
+}

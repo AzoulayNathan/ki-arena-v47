@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kami",
+        "pageid": 4554,
+        "size": 59357,
+        "wordcount": 9733,
+        "snippet": "",
+        "timestamp": "2026-11-03T15:48:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kami/Gallery",
+        "pageid": 627341,
+        "size": 3502,
+        "wordcount": 578,
+        "snippet": "",
+        "timestamp": "2025-08-17T22:36:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kami of the Previous Generation",
+        "pageid": 455145,
+        "size": 5893,
+        "wordcount": 897,
+        "snippet": "",
+        "timestamp": "2025-11-11T13:13:47Z"
+      }
+    ]
+  }
+}

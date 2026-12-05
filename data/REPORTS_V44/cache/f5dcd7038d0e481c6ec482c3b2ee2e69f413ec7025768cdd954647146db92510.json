@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wicca",
+        "pageid": 32450,
+        "size": 6521,
+        "wordcount": 990,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:05:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 711",
+        "pageid": 32426,
+        "size": 7303,
+        "wordcount": 1167,
+        "snippet": "",
+        "timestamp": "2026-05-31T07:59:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 722",
+        "pageid": 66155,
+        "size": 6264,
+        "wordcount": 887,
+        "snippet": "",
+        "timestamp": "2026-09-10T14:27:42Z"
+      }
+    ]
+  }
+}

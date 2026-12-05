@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Clan Aburame",
+        "pageid": 252,
+        "size": 5471,
+        "wordcount": 820,
+        "snippet": "",
+        "timestamp": "2026-06-16T22:20:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Torune Aburame",
+        "pageid": 977,
+        "size": 8115,
+        "wordcount": 1273,
+        "snippet": "",
+        "timestamp": "2024-05-31T13:26:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tatsuma Aburame",
+        "pageid": 25799,
+        "size": 2217,
+        "wordcount": 313,
+        "snippet": "",
+        "timestamp": "2020-08-24T16:33:57Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shishito",
+        "pageid": 4978,
+        "size": 2286,
+        "wordcount": 303,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:25:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shishito/Image Gallery",
+        "pageid": 48013,
+        "size": 1895,
+        "wordcount": 218,
+        "snippet": "",
+        "timestamp": "2024-06-17T20:08:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 14 (2011)",
+        "pageid": 6530,
+        "size": 11912,
+        "wordcount": 2005,
+        "snippet": "",
+        "timestamp": "2025-02-05T23:32:22Z"
+      }
+    ]
+  }
+}

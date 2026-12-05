@@ -1,0 +1,1 @@
+.inspect-layout{display:grid;grid-template-columns:290px 1fr;gap:40px;padding:10px}.inspect-layout h2{font-size:33px;margin:10px 0}.inspect-layout .effects b{font-size:14px}.inspect-layout .effects small{font-size:12px}.inspect-layout .detail-stats b{font-size:23px}.inventory-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:30px}.inventory-l

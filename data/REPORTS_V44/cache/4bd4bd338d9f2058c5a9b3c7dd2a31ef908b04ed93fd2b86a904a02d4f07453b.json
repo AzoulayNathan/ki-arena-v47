@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 33
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Forever/fr",
+        "pageid": 160944,
+        "size": 13110,
+        "wordcount": 1537,
+        "snippet": "arrêté par <span class=\"searchmatch\">Jotaro</span>, qui lui donne un coup <span class=\"searchmatch\">de</span> poing. Forever prend tout <span class=\"searchmatch\">de</span> même le contrôle <span class=\"searchmatch\">de</span> la situation en exploitant le fait que <span class=\"searchmatch\">Jotaro</span> et les autres",
+        "timestamp": "2026-11-19T21:16:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "SC Episode 27",
+        "pageid": 3609,
+        "size": 9986,
+        "wordcount": 1236,
+        "snippet": "and Polnareff see that <span class=\"searchmatch\">Jotaro</span> is not himself this day and then have a &quot;fun time&quot; by forcing &quot;<span class=\"searchmatch\">Jotaro</span>&quot; to swallow five lit <span class=\"searchmatch\">cigarettes</span> while drinking juice",
+        "timestamp": "2026-10-19T19:38:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo",
+        "pageid": 2708,
+        "size": 84513,
+        "wordcount": 15870,
+        "snippet": "indication that <span class=\"searchmatch\">Jotaro</span> holds a grudge against him for this. Holy Kujo: As <span class=\"searchmatch\">Jotaro&#039;s</span> mother, <span class=\"searchmatch\">Jotaro</span> greatly cares for her. In his childhood, <span class=\"searchmatch\">Jotaro</span> loved to play",
+        "timestamp": "2026-11-28T08:22:43Z"
+      }
+    ]
+  }
+}

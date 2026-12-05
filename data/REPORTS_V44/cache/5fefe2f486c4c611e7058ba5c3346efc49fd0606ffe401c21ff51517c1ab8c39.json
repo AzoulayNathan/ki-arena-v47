@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Esidisi",
+        "pageid": 2666,
+        "size": 11497,
+        "wordcount": 1821,
+        "snippet": "",
+        "timestamp": "2026-10-27T15:59:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Caesar Antonio Zeppeli",
+        "pageid": 1189,
+        "size": 29497,
+        "wordcount": 4902,
+        "snippet": "",
+        "timestamp": "2026-10-27T16:07:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "BLOODY STREAM",
+        "pageid": 1984,
+        "size": 6052,
+        "wordcount": 871,
+        "snippet": "",
+        "timestamp": "2024-05-11T16:29:30Z"
+      }
+    ]
+  }
+}

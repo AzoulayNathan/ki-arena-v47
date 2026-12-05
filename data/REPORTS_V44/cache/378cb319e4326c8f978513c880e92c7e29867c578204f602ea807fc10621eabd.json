@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Botamo",
+        "pageid": 537511,
+        "size": 15030,
+        "wordcount": 2372,
+        "snippet": "",
+        "timestamp": "2026-10-29T20:14:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Botamo's race",
+        "pageid": 639341,
+        "size": 946,
+        "wordcount": 138,
+        "snippet": "",
+        "timestamp": "2024-01-24T18:07:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Botamo Shield",
+        "pageid": 550275,
+        "size": 2273,
+        "wordcount": 353,
+        "snippet": "",
+        "timestamp": "2026-10-29T09:28:23Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Axe of the Gnomes",
+        "pageid": 2269,
+        "size": 2024,
+        "wordcount": 326,
+        "snippet": "",
+        "timestamp": "2026-11-09T19:30:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elemental",
+        "pageid": 2251,
+        "size": 7642,
+        "wordcount": 1185,
+        "snippet": "",
+        "timestamp": "2025-12-13T02:55:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sylph Sword",
+        "pageid": 2267,
+        "size": 2013,
+        "wordcount": 317,
+        "snippet": "",
+        "timestamp": "2025-12-29T22:35:52Z"
+      }
+    ]
+  }
+}

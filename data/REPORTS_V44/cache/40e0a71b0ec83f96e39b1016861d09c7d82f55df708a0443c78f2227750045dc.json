@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329490,
+        "ns": 6,
+        "title": "File:Cezar Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 110786,
+            "width": 228,
+            "height": 359,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/08/Cezar_Manga_Infobox.png/revision/latest?cb=20210701160949",
+            "thumbwidth": 228,
+            "thumbheight": 359,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/08/Cezar_Manga_Infobox.png/revision/latest?cb=20210701160949",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Cezar_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329490",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-01T16:09:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cezar Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329491,
+        "ns": 6,
+        "title": "File:Cezar Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 395529,
+            "width": 737,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/61/Cezar_Anime_Infobox.png/revision/latest?cb=20210701161051",
+            "thumbwidth": 737,
+            "thumbheight": 720,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/61/Cezar_Anime_Infobox.png/revision/latest?cb=20210701161051",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Cezar_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329491",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-01T16:10:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cezar Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

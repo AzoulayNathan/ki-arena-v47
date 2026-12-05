@@ -1,0 +1,64 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1126,
+        "ns": 0,
+        "title": "Meuh-Meuh",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1477341,
+        "length": 6595,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Meuh-Meuh",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Meuh-Meuh?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Meuh-Meuh",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Faux Equipage Chapeau de Paille Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meuh-Meuh Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meuh-Meuh Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meuh-Meuh Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meuh-Meuh Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nami reconnaissant Meuh-Meuh.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sanji essaye de nourrir Meuh-Meuh.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Super Deformed Figure 61.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipage Arlong Jolly Roger.png"
+          }
+        ]
+      }
+    ]
+  }
+}

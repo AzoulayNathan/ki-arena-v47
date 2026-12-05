@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 402890,
+        "ns": 0,
+        "title": "Pinnacle",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T15:50:15Z",
+        "lastrevid": 1477930,
+        "length": 5050,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Pinnacle",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Pinnacle?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Pinnacle",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:BE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept de Pinnacle.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:One Piece episode A Pinnacle.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pinnacle Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pinnacle Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pinnacle Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

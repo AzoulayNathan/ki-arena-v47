@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3072,
+        "ns": 6,
+        "title": "Fichier:Leolio.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 204121,
+            "width": 450,
+            "height": 450,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/01/Leolio.png/revision/latest?cb=20121109154807&path-prefix=fr",
+            "thumbwidth": 450,
+            "thumbheight": 450,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/01/Leolio.png/revision/latest?cb=20121109154807&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Leolio.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=3072",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-09T15:48:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Leolio",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348939,
+        "ns": 0,
+        "title": "Rakushitemo Terusubehainaika",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132704,
+        "length": 3122,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika",
+        "editurl": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Rakushitemo Terusubehainaika Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rakushitemo Terusubehanaika Digitally Colored Manga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

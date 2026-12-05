@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4658,
+        "ns": 0,
+        "title": "Taragetter",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:54:47Z",
+        "lastrevid": 423972,
+        "length": 2946,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Taragetter",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Taragetter?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Taragetter",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:106 - Taragette.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Taragetter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

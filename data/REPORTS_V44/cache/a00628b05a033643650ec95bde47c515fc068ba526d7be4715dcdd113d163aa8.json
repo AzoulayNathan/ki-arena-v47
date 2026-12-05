@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mule",
+        "pageid": 13398,
+        "size": 2808,
+        "wordcount": 411,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:40:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 1016",
+        "pageid": 606792,
+        "size": 952,
+        "wordcount": 126,
+        "snippet": "",
+        "timestamp": "2026-06-25T23:43:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maladie des écailles de saphir",
+        "pageid": 612273,
+        "size": 5589,
+        "wordcount": 874,
+        "snippet": "",
+        "timestamp": "2026-10-10T08:12:10Z"
+      }
+    ]
+  }
+}

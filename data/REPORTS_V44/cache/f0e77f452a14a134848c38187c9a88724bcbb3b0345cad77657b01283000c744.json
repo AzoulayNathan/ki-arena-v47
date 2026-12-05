@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "SBS Volume 104",
+        "pageid": 337861,
+        "size": 8212,
+        "wordcount": 1368,
+        "snippet": "",
+        "timestamp": "2026-08-16T23:26:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Figarland Garling",
+        "pageid": 341491,
+        "size": 30844,
+        "wordcount": 4795,
+        "snippet": "",
+        "timestamp": "2026-08-02T23:52:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Polearm",
+        "pageid": 85187,
+        "size": 17413,
+        "wordcount": 2775,
+        "snippet": "",
+        "timestamp": "2026-07-26T15:41:37Z"
+      }
+    ]
+  }
+}

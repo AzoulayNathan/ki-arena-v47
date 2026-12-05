@@ -1,0 +1,137 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 6,
+        "title": "Fichier:C-16 mecanical typeJ.jpg",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "pageid": 4728,
+        "ns": 6,
+        "title": "Fichier:272px-Android16BirdPeace.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 199075,
+            "width": 272,
+            "height": 479,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f1/272px-Android16BirdPeace.png/revision/latest?cb=20130824085502&path-prefix=fr",
+            "thumbwidth": 272,
+            "thumbheight": 479,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f1/272px-Android16BirdPeace.png/revision/latest?cb=20130824085502&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:272px-Android16BirdPeace.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=4728",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-08-24T08:55:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "272px-Android16BirdPeace",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 4731,
+        "ns": 6,
+        "title": "Fichier:Android16Ep184.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 327193,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/64/Android16Ep184.png/revision/latest?cb=20130824090615&path-prefix=fr",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/64/Android16Ep184.png/revision/latest?cb=20130824090615&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Android16Ep184.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=4731",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-08-24T09:06:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Android16Ep184",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 4732,
+        "ns": 6,
+        "title": "Fichier:N°16 mecanical typeJ.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 93107,
+            "width": 296,
+            "height": 640,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/95/N%C2%B016_mecanical_typeJ.jpg/revision/latest?cb=20130824092748&path-prefix=fr",
+            "thumbwidth": 296,
+            "thumbheight": 640,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/95/N%C2%B016_mecanical_typeJ.jpg/revision/latest?cb=20130824092748&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:N%C2%B016_mecanical_typeJ.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=4732",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-08-24T09:27:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "N°16 mecanical typeJ",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 5249,
+        "ns": 6,
+        "title": "Fichier:Vlcap-2013-11-23-19h34m55s6.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 44093,
+            "width": 768,
+            "height": 576,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/31/Vlcap-2013-11-23-19h34m55s6.jpg/revision/latest?cb=20131123184349&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/31/Vlcap-2013-11-23-19h34m55s6.jpg/revision/latest?cb=20131123184349&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Vlcap-2013-11-23-19h34m55s6.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=5249",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-11-23T18:43:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vlcap-2013-11-23-19h34m55s6",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

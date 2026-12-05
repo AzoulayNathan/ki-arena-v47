@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Haku",
+        "pageid": 1531,
+        "size": 27232,
+        "wordcount": 4276,
+        "snippet": "",
+        "timestamp": "2026-12-02T13:17:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Senbon",
+        "pageid": 4602,
+        "size": 2114,
+        "wordcount": 310,
+        "snippet": "",
+        "timestamp": "2024-12-14T13:28:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hair Needle Senbon",
+        "pageid": 64914,
+        "size": 1816,
+        "wordcount": 273,
+        "snippet": "",
+        "timestamp": "2024-10-21T13:55:35Z"
+      }
+    ]
+  }
+}

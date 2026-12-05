@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 96659,
+        "ns": 0,
+        "title": "Chiffon Toto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-16T08:11:18Z",
+        "lastrevid": 425620,
+        "length": 3456,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Chiffon_Toto",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Chiffon_Toto?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Chiffon_Toto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Heil-Ly disposal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chiffon Toto SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          }
+        ]
+      }
+    ]
+  }
+}

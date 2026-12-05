@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Famille Zoldik",
+        "pageid": 746,
+        "size": 40788,
+        "wordcount": 6734,
+        "snippet": "",
+        "timestamp": "2026-10-03T08:39:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Irumi Zoldik",
+        "pageid": 347,
+        "size": 41669,
+        "wordcount": 6751,
+        "snippet": "",
+        "timestamp": "2025-10-21T03:18:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "La famille zoldyck",
+        "pageid": 16043,
+        "size": 3217,
+        "wordcount": 552,
+        "snippet": "",
+        "timestamp": "2022-11-06T18:29:00Z"
+      }
+    ]
+  }
+}

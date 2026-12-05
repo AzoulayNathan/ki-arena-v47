@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Max Power",
+        "pageid": 565787,
+        "size": 6402,
+        "wordcount": 1035,
+        "snippet": "",
+        "timestamp": "2026-10-06T05:46:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "MAX Power Kamehameha",
+        "pageid": 9361,
+        "size": 9635,
+        "wordcount": 1492,
+        "snippet": "",
+        "timestamp": "2026-10-08T00:00:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Greatest Kamehameha",
+        "pageid": 620551,
+        "size": 3542,
+        "wordcount": 528,
+        "snippet": "",
+        "timestamp": "2026-09-20T01:34:32Z"
+      }
+    ]
+  }
+}

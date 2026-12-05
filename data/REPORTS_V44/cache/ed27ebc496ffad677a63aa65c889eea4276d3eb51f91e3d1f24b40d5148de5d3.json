@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Beeta",
+        "pageid": 76702,
+        "size": 1484,
+        "wordcount": 202,
+        "snippet": "",
+        "timestamp": "2026-08-23T15:45:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kitokattamu",
+        "pageid": 82614,
+        "size": 1108,
+        "wordcount": 127,
+        "snippet": "",
+        "timestamp": "2024-03-15T22:47:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nadaasu",
+        "pageid": 82640,
+        "size": 914,
+        "wordcount": 115,
+        "snippet": "",
+        "timestamp": "2024-11-26T23:31:08Z"
+      }
+    ]
+  }
+}

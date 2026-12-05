@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Empire de Kakin",
+        "pageid": 668,
+        "size": 19215,
+        "wordcount": 3171,
+        "snippet": "",
+        "timestamp": "2025-02-06T00:12:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hunter amateur",
+        "pageid": 987,
+        "size": 3198,
+        "wordcount": 480,
+        "snippet": "",
+        "timestamp": "2014-08-09T09:46:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kamiira Hoicoro",
+        "pageid": 6804,
+        "size": 3002,
+        "wordcount": 457,
+        "snippet": "",
+        "timestamp": "2022-11-02T08:11:21Z"
+      }
+    ]
+  }
+}

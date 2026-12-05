@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shigure",
+        "pageid": 7827,
+        "size": 4417,
+        "wordcount": 645,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:28:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tashigi",
+        "pageid": 4849,
+        "size": 29535,
+        "wordcount": 4620,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:22:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ippon Matsu",
+        "pageid": 10978,
+        "size": 6638,
+        "wordcount": 995,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:05:25Z"
+      }
+    ]
+  }
+}

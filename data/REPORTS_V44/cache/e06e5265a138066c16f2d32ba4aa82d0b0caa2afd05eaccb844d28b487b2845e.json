@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 34,
+      "suggestion": "soul de joseph",
+      "suggestionsnippet": "<em>soul</em> de joseph"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Holy Kujo/fr",
+        "pageid": 156648,
+        "size": 13924,
+        "wordcount": 1683,
+        "snippet": "gauche, près <span class=\"searchmatch\">de</span> son cou. La première tenue <span class=\"searchmatch\">de</span> Holy se compose d&#039;un manteau, d&#039;une jupe longue, <span class=\"searchmatch\">de</span> collants et <span class=\"searchmatch\">de</span> talons hauts. La deuxième tenue <span class=\"searchmatch\">de</span> Holy lorsqu&#039;elle",
+        "timestamp": "2026-11-20T01:05:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Erina Pendleton/fr",
+        "pageid": 155086,
+        "size": 56544,
+        "wordcount": 7767,
+        "snippet": "Cercueil <span class=\"searchmatch\">de</span> Dio, qui la protège <span class=\"searchmatch\">de</span> l&#039;explosion et agit comme un canot <span class=\"searchmatch\">de</span> fortune. Secourue près des îles Canaries, Erina a juré <span class=\"searchmatch\">de</span> raconter les actes <span class=\"searchmatch\">de</span> son",
+        "timestamp": "2026-11-19T21:15:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Straizo/fr",
+        "pageid": 156915,
+        "size": 37692,
+        "wordcount": 5023,
+        "snippet": "attendre avant <span class=\"searchmatch\">de</span> lui annoncer la nouvelle. Après la naissance <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Joseph</span>, Straits prend occasionnellement des nouvelles d&#039;Erina et <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Joseph</span> pour s&#039;assurer",
+        "timestamp": "2026-11-20T01:21:33Z"
+      }
+    ]
+  }
+}

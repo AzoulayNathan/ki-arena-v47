@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cross Guild",
+        "pageid": 335580,
+        "size": 12118,
+        "wordcount": 1764,
+        "snippet": "",
+        "timestamp": "2026-09-07T03:51:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Buggy",
+        "pageid": 319192,
+        "size": 77796,
+        "wordcount": 12778,
+        "snippet": "",
+        "timestamp": "2026-11-25T22:10:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hitsugibune",
+        "pageid": 17471,
+        "size": 3591,
+        "wordcount": 523,
+        "snippet": "",
+        "timestamp": "2024-08-28T01:12:24Z"
+      }
+    ]
+  }
+}

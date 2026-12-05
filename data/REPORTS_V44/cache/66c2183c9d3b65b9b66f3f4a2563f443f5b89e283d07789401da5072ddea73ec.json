@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Minotaurus",
+        "pageid": 11847,
+        "size": 7786,
+        "wordcount": 1140,
+        "snippet": "",
+        "timestamp": "2026-07-12T10:01:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jailer Beasts",
+        "pageid": 11923,
+        "size": 8266,
+        "wordcount": 1246,
+        "snippet": "",
+        "timestamp": "2026-11-29T16:30:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maki Maki no Mi",
+        "pageid": 325977,
+        "size": 6593,
+        "wordcount": 996,
+        "snippet": "",
+        "timestamp": "2025-02-09T02:55:02Z"
+      }
+    ]
+  }
+}

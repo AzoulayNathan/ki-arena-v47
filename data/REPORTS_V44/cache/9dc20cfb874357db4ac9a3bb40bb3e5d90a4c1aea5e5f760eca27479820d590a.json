@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fouquet",
+        "pageid": 17563,
+        "size": 1304,
+        "wordcount": 122,
+        "snippet": "",
+        "timestamp": "2024-10-27T20:24:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lady Vandimion",
+        "pageid": 3023,
+        "size": 6638,
+        "wordcount": 1024,
+        "snippet": "",
+        "timestamp": "2026-08-28T15:37:53Z"
+      }
+    ]
+  }
+}

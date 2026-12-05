@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Étui à Shuriken",
+        "pageid": 67,
+        "size": 327,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2020-08-14T14:14:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kunaï",
+        "pageid": 1618,
+        "size": 11214,
+        "wordcount": 1749,
+        "snippet": "",
+        "timestamp": "2026-07-13T12:39:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pochette",
+        "pageid": 66,
+        "size": 496,
+        "wordcount": 77,
+        "snippet": "",
+        "timestamp": "2020-09-28T12:23:19Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bian",
+        "pageid": 222467,
+        "size": 9742,
+        "wordcount": 1476,
+        "snippet": "",
+        "timestamp": "2025-01-18T20:29:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mushi Mushi no Mi, Model: Suzumebachi",
+        "pageid": 223243,
+        "size": 2333,
+        "wordcount": 307,
+        "snippet": "",
+        "timestamp": "2026-02-07T00:33:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zoan",
+        "pageid": 3033,
+        "size": 55577,
+        "wordcount": 8495,
+        "snippet": "",
+        "timestamp": "2026-11-30T17:01:58Z"
+      }
+    ]
+  }
+}

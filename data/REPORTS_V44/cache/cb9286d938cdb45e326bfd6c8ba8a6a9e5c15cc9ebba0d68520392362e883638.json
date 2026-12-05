@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25794,
+        "ns": 0,
+        "title": "Octopus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-01T18:21:47Z",
+        "lastrevid": 422177,
+        "length": 5548,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Octopus",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Octopus?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Octopus",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Epis 78 (2011) - Squadron Leaders -17.40-.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Octopus - Episode 92.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Octopus 2 - Episode 92.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Octopus Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

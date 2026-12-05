@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nara Clan",
+        "pageid": 3115,
+        "size": 4479,
+        "wordcount": 693,
+        "snippet": "",
+        "timestamp": "2026-03-14T00:02:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nara Clan Forest",
+        "pageid": 87802,
+        "size": 1143,
+        "wordcount": 182,
+        "snippet": "",
+        "timestamp": "2019-08-02T05:36:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yamanaka, Nara, and Akimichi Clan Memorial",
+        "pageid": 70576,
+        "size": 2193,
+        "wordcount": 333,
+        "snippet": "",
+        "timestamp": "2026-02-21T22:16:26Z"
+      }
+    ]
+  }
+}

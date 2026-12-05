@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 12779,
+        "ns": 0,
+        "title": "Lame de Chakra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-07T03:31:59Z",
+        "lastrevid": 217812,
+        "length": 4712,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Lame_de_Chakra",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Lame_de_Chakra?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Lame_de_Chakra",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Asuma avec sa Lame de Chakra.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lame de Chakra de Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lame de Chakra de Nowaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lame de chakra de Tenten.png"
+          }
+        ]
+      }
+    ]
+  }
+}

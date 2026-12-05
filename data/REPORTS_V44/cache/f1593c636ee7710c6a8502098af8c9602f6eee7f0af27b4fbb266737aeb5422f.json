@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 89410,
+        "ns": 0,
+        "title": "Arc Île des Hommes-Poissons",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T14:14:09Z",
+        "lastrevid": 1460588,
+        "length": 169030,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Arc_%C3%8Ele_des_Hommes-Poissons",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Arc_%C3%8Ele_des_Hommes-Poissons?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Arc_%C3%8Ele_des_Hommes-Poissons",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Emblème Gouvernement Mondial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fishman Island Arc.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImpelRfl.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MM.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nouveaux Hommes-Poissons Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pirates du Soleil Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipage Arlong Jolly Roger.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cross Guild",
+        "pageid": 335580,
+        "size": 12118,
+        "wordcount": 1764,
+        "snippet": "",
+        "timestamp": "2026-09-07T03:51:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 1056",
+        "pageid": 335460,
+        "size": 10889,
+        "wordcount": 1663,
+        "snippet": "",
+        "timestamp": "2025-10-05T15:43:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Crocodile/History",
+        "pageid": 324830,
+        "size": 45917,
+        "wordcount": 7575,
+        "snippet": "",
+        "timestamp": "2026-07-11T14:03:45Z"
+      }
+    ]
+  }
+}

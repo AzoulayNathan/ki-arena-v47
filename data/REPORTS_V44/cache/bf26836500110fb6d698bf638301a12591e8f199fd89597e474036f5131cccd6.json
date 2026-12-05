@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ray Gun",
+        "pageid": 19802,
+        "size": 24914,
+        "wordcount": 3990,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:43:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Omega Blaster",
+        "pageid": 6344,
+        "size": 14290,
+        "wordcount": 2231,
+        "snippet": "",
+        "timestamp": "2026-11-27T07:14:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elite Beam",
+        "pageid": 523560,
+        "size": 3892,
+        "wordcount": 589,
+        "snippet": "",
+        "timestamp": "2026-11-30T23:52:06Z"
+      }
+    ]
+  }
+}

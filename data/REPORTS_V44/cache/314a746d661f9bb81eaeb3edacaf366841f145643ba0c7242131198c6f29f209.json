@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "The Training of Kame-Sen'nin",
+        "pageid": 31503,
+        "size": 5974,
+        "wordcount": 897,
+        "snippet": "",
+        "timestamp": "2025-04-15T01:18:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Turtle School",
+        "pageid": 6098,
+        "size": 20395,
+        "wordcount": 3232,
+        "snippet": "",
+        "timestamp": "2026-08-04T20:55:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Teachings of Muten Roshi",
+        "pageid": 665768,
+        "size": 3041,
+        "wordcount": 331,
+        "snippet": "",
+        "timestamp": "2024-02-25T03:24:31Z"
+      }
+    ]
+  }
+}

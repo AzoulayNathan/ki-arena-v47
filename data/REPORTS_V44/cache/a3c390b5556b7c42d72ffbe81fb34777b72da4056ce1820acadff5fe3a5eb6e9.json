@@ -1,0 +1,87 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 6,
+        "title": "Fichier:Mort de C-17.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:Mort de Piccolo par C-18.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:C-18 du futur s'amuse.png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "pageid": 15464,
+        "ns": 6,
+        "title": "Fichier:N18 Futur.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 244980,
+            "width": 310,
+            "height": 479,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/57/N18_Futur.png/revision/latest?cb=20160206180911&path-prefix=fr",
+            "thumbwidth": 310,
+            "thumbheight": 479,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/57/N18_Futur.png/revision/latest?cb=20160206180911&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:N18_Futur.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=15464",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-02-06T18:09:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "N18 Futur",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 15848,
+        "ns": 6,
+        "title": "Fichier:Android 18 (5).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1430317,
+            "width": 1600,
+            "height": 900,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e5/Android_18_%285%29.png/revision/latest/scale-to-width-down/768?cb=20160222203351&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e5/Android_18_%285%29.png/revision/latest?cb=20160222203351&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Android_18_(5).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=15848",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-02-22T20:33:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Android 18 (5)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

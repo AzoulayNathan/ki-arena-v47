@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Comte",
+        "pageid": 2635,
+        "size": 232,
+        "wordcount": 37,
+        "snippet": "",
+        "timestamp": "2025-10-28T05:02:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dale",
+        "pageid": 2636,
+        "size": 179,
+        "wordcount": 32,
+        "snippet": "",
+        "timestamp": "2025-10-10T19:26:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Owen",
+        "pageid": 2732,
+        "size": 297,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2025-10-25T04:59:14Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Renso",
+        "pageid": 584060,
+        "size": 4285,
+        "wordcount": 613,
+        "snippet": "",
+        "timestamp": "2025-08-23T02:01:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sadala Army",
+        "pageid": 585741,
+        "size": 2410,
+        "wordcount": 347,
+        "snippet": "",
+        "timestamp": "2025-08-12T01:25:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gohan and Piccolo Master and Pupil Clash in Max Training!",
+        "pageid": 582431,
+        "size": 11019,
+        "wordcount": 1682,
+        "snippet": "",
+        "timestamp": "2026-10-01T02:35:53Z"
+      }
+    ]
+  }
+}

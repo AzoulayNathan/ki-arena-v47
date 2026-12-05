@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Troupe du Faucon",
+        "pageid": 2359,
+        "size": 2438,
+        "wordcount": 381,
+        "snippet": "",
+        "timestamp": "2026-02-15T01:56:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Troupe du Faucon/Seconde Bande du Faucon",
+        "pageid": 2370,
+        "size": 1308,
+        "wordcount": 193,
+        "snippet": "",
+        "timestamp": "2025-12-01T23:02:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Irvine",
+        "pageid": 2726,
+        "size": 334,
+        "wordcount": 49,
+        "snippet": "",
+        "timestamp": "2026-01-18T13:06:47Z"
+      }
+    ]
+  }
+}

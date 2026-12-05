@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 107537,
+        "ns": 6,
+        "title": "File:2011 EP101 Shark Chimera Ant.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3372646,
+            "width": 2600,
+            "height": 2160,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/6c/2011_EP101_Shark_Chimera_Ant.png/revision/latest/scale-to-width-down/768?cb=20230711180044",
+            "thumbwidth": 768,
+            "thumbheight": 638,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/6c/2011_EP101_Shark_Chimera_Ant.png/revision/latest?cb=20230711180044",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:2011_EP101_Shark_Chimera_Ant.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=107537",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-11T18:00:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "2011 EP101 Shark Chimera Ant",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 115008,
+        "ns": 6,
+        "title": "File:Chap 238 - Shark Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 392984,
+            "width": 1076,
+            "height": 572,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Chap_238_-_Shark_Manga.png/revision/latest/scale-to-width-down/768?cb=20250322010830",
+            "thumbwidth": 768,
+            "thumbheight": 408,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Chap_238_-_Shark_Manga.png/revision/latest?cb=20250322010830",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_238_-_Shark_Manga.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=115008",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-22T01:08:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 238 - Shark Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

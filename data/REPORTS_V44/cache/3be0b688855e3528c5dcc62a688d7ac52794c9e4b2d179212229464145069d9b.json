@@ -1,0 +1,722 @@
+{
+  "continue": {
+    "imcontinue": "2668|Male.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Shimano",
+        "to": "Shimanu"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Riakke",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Riakke",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Riakke?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Riakke"
+      },
+      {
+        "ns": 0,
+        "title": "Kurt (humain)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Kurt_(humain)",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Kurt_(humain)?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Kurt_(humain)"
+      },
+      {
+        "pageid": 2053,
+        "ns": 0,
+        "title": "Ponzu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T20:48:16Z",
+        "lastrevid": 424158,
+        "length": 15046,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Ponzu",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Ponzu?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Ponzu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:2011 EP18 Ponzu's bees.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:2011 EP78 Ponzu with her bees.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Greece Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP17 Ponzu in the cave.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu 1999 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu 2011 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu 30.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu At The 288th Hunter Exam.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu Takagi Comparison.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu death.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu en coche.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu nen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu nen2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ponzu ver1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Russia Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South Korea Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2159,
+        "ns": 0,
+        "title": "Neon Nostrade",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:56:07Z",
+        "lastrevid": 426954,
+        "length": 19122,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Neon_Nostrade",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Neon_Nostrade?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Neon_Nostrade",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:42 - Neon tantrum.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:49 - Neon sulking.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brazil Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chrollo observing Neon's fortune telling.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Greece Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP41 Dalzollene and Neon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP46 Nostrade bodyguards reporting to Neon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jenny Symbol 2011.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurapika looks at Neon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lovely Ghost Writer 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon-sama and Fake Scarlet eyes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NeonManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon 2011 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon Nostrade 1999 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon Nostrade HXH 1999 EP50.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon Nostrade Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon Nostrade main.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon and guards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neon pu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Russia Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South Korea Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2250,
+        "ns": 0,
+        "title": "Komugi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T22:25:13Z",
+        "lastrevid": 426834,
+        "length": 21639,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Komugi",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Komugi?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Komugi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:103 - Komugi collapses.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:104 - Komugi and Shaiapouf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:112 - Meruem and Komugi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:127 - The extermination team.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:148 - Meruem and Komugi holding hands.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Greece Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:King-Komugi 105.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Komugi 255.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Komugi 3 - 135.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Komugi CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Komugi Gungi Skill.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Komugi main.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Komugi playing Gungi Volume 30 Colored.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Meruem's death.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Meruem Komugi 108.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Meruem and Komugi - 135.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Palm runs while carrying Komugi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Russia Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2325,
+        "ns": 0,
+        "title": "Zebro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T21:49:30Z",
+        "lastrevid": 423888,
+        "length": 7959,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Zebro",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Zebro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Zebro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 39 - Zebro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gon, Kurapika, Leorio along with Zebro meets Mike.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South Korea Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zebro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zebro 1999 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zebro 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zebro 2011 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zebro attempts to open the Testing Gate.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2456,
+        "ns": 0,
+        "title": "Bodoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-23T15:16:23Z",
+        "lastrevid": 424967,
+        "length": 6433,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Bodoro",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Bodoro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Bodoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BodoroManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bodoro 2011.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bodoro 2011 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bodoro Gozu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bodoro fullbody 1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bodoro hisoka.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bodoro killed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH99 EP26 RM Bodoro IMG.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Russia Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South Korea Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2668,
+        "ns": 0,
+        "title": "Mamen Beans",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424364,
+        "length": 13502,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Mamen_Beans",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Mamen_Beans?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Mamen_Beans",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:137 - Ging instructs Beans.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beans.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beans 1999 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beans 2011 Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beans as a election chairman.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beans drawing a lot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP8 Beans Profile IMG.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH99 EP10 RM Beans IMG.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3538,
+        "ns": 0,
+        "title": "Ginta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424781,
+        "length": 10879,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Ginta",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Ginta?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Ginta"
+      },
+      {
+        "pageid": 3931,
+        "ns": 0,
+        "title": "Spinner Clow",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T21:12:41Z",
+        "lastrevid": 426828,
+        "length": 6748,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Spinner_Clow",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Spinner_Clow?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Spinner_Clow"
+      },
+      {
+        "pageid": 4055,
+        "ns": 0,
+        "title": "Eliza",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-22T19:32:32Z",
+        "lastrevid": 424831,
+        "length": 3725,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Eliza",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Eliza?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Eliza"
+      },
+      {
+        "pageid": 4056,
+        "ns": 0,
+        "title": "Squala",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T10:04:23Z",
+        "lastrevid": 424016,
+        "length": 17676,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Squala",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Squala?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Squala"
+      },
+      {
+        "pageid": 30297,
+        "ns": 0,
+        "title": "Momoze Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-01T17:01:22Z",
+        "lastrevid": 425702,
+        "length": 15619,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Momoze_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Momoze_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Momoze_Hui_Guo_Rou"
+      },
+      {
+        "pageid": 30452,
+        "ns": 0,
+        "title": "Zhang Lei Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:13:18Z",
+        "lastrevid": 424481,
+        "length": 40712,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Zhang_Lei_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Zhang_Lei_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Zhang_Lei_Hui_Guo_Rou"
+      },
+      {
+        "pageid": 33548,
+        "ns": 0,
+        "title": "Seiko Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424055,
+        "length": 13774,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Seiko_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Seiko_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Seiko_Hui_Guo_Rou"
+      },
+      {
+        "pageid": 33550,
+        "ns": 0,
+        "title": "Katrono Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-16T11:14:30Z",
+        "lastrevid": 425774,
+        "length": 4807,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Katrono_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Katrono_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Katrono_Hui_Guo_Rou"
+      },
+      {
+        "pageid": 33553,
+        "ns": 0,
+        "title": "Unma Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 423967,
+        "length": 9938,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Unma_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Unma_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Unma_Hui_Guo_Rou"
+      },
+      {
+        "pageid": 33554,
+        "ns": 0,
+        "title": "Tang Zhao Li Hui Guo Rou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 423973,
+        "length": 3969,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Tang_Zhao_Li_Hui_Guo_Rou",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Tang_Zhao_Li_Hui_Guo_Rou?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Tang_Zhao_Li_Hui_Guo_Rou"
+      },
+      {
+        "pageid": 65841,
+        "ns": 0,
+        "title": "Shimanu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424036,
+        "length": 9840,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Shimanu",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Shimanu?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Shimanu"
+      },
+      {
+        "pageid": 67273,
+        "ns": 0,
+        "title": "Nugui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424467,
+        "length": 6457,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Nugui",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Nugui?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Nugui"
+      }
+    ]
+  }
+}

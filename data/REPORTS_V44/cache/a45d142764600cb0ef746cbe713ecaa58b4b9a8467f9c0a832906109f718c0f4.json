@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Brook/Histoire",
+        "pageid": 19086,
+        "size": 118417,
+        "wordcount": 19912,
+        "snippet": "",
+        "timestamp": "2026-09-11T10:49:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soul Solid",
+        "pageid": 10990,
+        "size": 18294,
+        "wordcount": 2804,
+        "snippet": "",
+        "timestamp": "2026-05-08T16:46:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Brook/Divers",
+        "pageid": 19087,
+        "size": 17899,
+        "wordcount": 2922,
+        "snippet": "",
+        "timestamp": "2026-11-13T16:26:48Z"
+      }
+    ]
+  }
+}

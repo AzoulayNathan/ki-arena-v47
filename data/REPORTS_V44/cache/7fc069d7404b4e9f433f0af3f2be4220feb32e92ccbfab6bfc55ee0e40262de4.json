@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 95983,
+        "ns": 0,
+        "title": "Perigord",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424173,
+        "length": 7375,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Perigord",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Perigord?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Perigord",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 390 - Lynch's punches.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 390 - Perigord.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 390 - Perigord kicking Lynch.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 393 - Several Heil-Ly members.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 399 - Orarge stopping Hinrigh's knife.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

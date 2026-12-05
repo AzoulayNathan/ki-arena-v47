@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kamé Hamé Ha",
+        "pageid": 630,
+        "size": 8353,
+        "wordcount": 1298,
+        "snippet": "",
+        "timestamp": "2026-08-25T08:52:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kamé Hamé Ha Instantané",
+        "pageid": 3133,
+        "size": 2479,
+        "wordcount": 391,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:47:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Vol.2: Kamehameha",
+        "pageid": 18213,
+        "size": 2129,
+        "wordcount": 309,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:33:18Z"
+      }
+    ]
+  }
+}

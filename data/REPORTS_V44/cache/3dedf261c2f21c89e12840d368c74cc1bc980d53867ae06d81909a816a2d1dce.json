@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tao Pai Pai",
+        "pageid": 6983,
+        "size": 10714,
+        "wordcount": 1882,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:22:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tao Pai Pai X",
+        "pageid": 34602,
+        "size": 2947,
+        "wordcount": 495,
+        "snippet": "",
+        "timestamp": "2025-12-09T08:23:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Le tailleur de Tao Pai Pai",
+        "pageid": 17432,
+        "size": 2463,
+        "wordcount": 391,
+        "snippet": "",
+        "timestamp": "2026-10-20T10:17:35Z"
+      }
+    ]
+  }
+}

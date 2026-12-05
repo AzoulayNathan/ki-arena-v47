@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 10450,
+        "ns": 6,
+        "title": "Fichier:Sora (Sirène) Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 116582,
+            "width": 230,
+            "height": 230,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Sora_%28Sir%C3%A8ne%29_Portrait.png/revision/latest?cb=20160801121937&path-prefix=fr",
+            "thumbwidth": 230,
+            "thumbheight": 230,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Sora_%28Sir%C3%A8ne%29_Portrait.png/revision/latest?cb=20160801121937&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sora_(Sir%C3%A8ne)_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=10450",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-08-01T12:19:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sora (Sirène) Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 564036,
+        "ns": 6,
+        "title": "Fichier:Sora (Sirène) Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 222646,
+            "width": 240,
+            "height": 410,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Sora_%28Sir%C3%A8ne%29_Anime_Infobox.png/revision/latest?cb=20200411153848&path-prefix=fr",
+            "thumbwidth": 240,
+            "thumbheight": 410,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Sora_%28Sir%C3%A8ne%29_Anime_Infobox.png/revision/latest?cb=20200411153848&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sora_(Sir%C3%A8ne)_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=564036",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-11T15:38:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sora (Sirène) Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 564038,
+        "ns": 6,
+        "title": "Fichier:Sora (Sirène) Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37589,
+            "width": 225,
+            "height": 260,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/25/Sora_%28Sir%C3%A8ne%29_Manga_Infobox.png/revision/latest?cb=20200411153923&path-prefix=fr",
+            "thumbwidth": 225,
+            "thumbheight": 260,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/25/Sora_%28Sir%C3%A8ne%29_Manga_Infobox.png/revision/latest?cb=20200411153923&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sora_(Sir%C3%A8ne)_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=564038",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-11T15:39:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sora (Sirène) Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

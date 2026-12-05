@@ -1,0 +1,718 @@
+{
+  "continue": {
+    "imcontinue": "10901|Oolongtaureau.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Baba la voyante",
+        "to": "Baba la Voyante"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Bactérien",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Bact%C3%A9rien",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Bact%C3%A9rien?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Bact%C3%A9rien"
+      },
+      {
+        "ns": 0,
+        "title": "Panchy",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Panchy",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Panchy?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Panchy"
+      },
+      {
+        "ns": 0,
+        "title": "Lapin Carotte",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Lapin_Carotte",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Lapin_Carotte?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Lapin_Carotte"
+      },
+      {
+        "ns": 0,
+        "title": "Shantza",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Shantza",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Shantza?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Shantza"
+      },
+      {
+        "ns": 0,
+        "title": "Rylibeu",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Rylibeu",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Rylibeu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Rylibeu"
+      },
+      {
+        "ns": 0,
+        "title": "Plume",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Plume",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Plume?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Plume"
+      },
+      {
+        "pageid": 347,
+        "ns": 0,
+        "title": "Chichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 119041,
+        "length": 10544,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Chichi",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Chichi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Chichi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chi-jeune femme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ChichiDB.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ChichiDBGT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ChichiDBZBoo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chichi DBS.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chichi et Goku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chichi petite .jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball GT Chara Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Render Dragon Ball Chi-Chi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tori Bot 2.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1883,
+        "ns": 0,
+        "title": "Yajirobé",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 115191,
+        "length": 9761,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Yajirob%C3%A9",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Yajirob%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Yajirob%C3%A9",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:3150941258 1 16 55h4c3yn.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:5732837-8702688298-Yajir.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe Saga Majin Boo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe Saga de Majin Boo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe au Tenkai Ichi Budokai.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe film 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe film Metal Cooler.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe humains artificiels.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe vs Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobé.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobé vs Cymbale.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2412,
+        "ns": 0,
+        "title": "Angela",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-12T07:46:41Z",
+        "lastrevid": 115055,
+        "length": 1961,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Angela",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Angela?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Angela",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Angela.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2454,
+        "ns": 0,
+        "title": "Erasa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-04-25T08:19:22Z",
+        "lastrevid": 112545,
+        "length": 2145,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Erasa",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Erasa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Erasa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Erasa.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2607,
+        "ns": 0,
+        "title": "Maron",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T18:21:27Z",
+        "lastrevid": 115984,
+        "length": 1350,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Maron",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Maron?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Maron",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Maron.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2992,
+        "ns": 0,
+        "title": "Baba la Voyante",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 118146,
+        "length": 6923,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Baba_la_Voyante",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Baba_la_Voyante?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Baba_la_Voyante",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:500px-GokuKingKaiBaba.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baba-goku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baba.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:BabaBuuSaga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bulma watching the battle on babas crystal ball.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db uranai baba.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Episode-93-21-363x204.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-95-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fortuneteller-baba-in-cell-arc-200x151.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Navire de Uranai Baba.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tumblr ld6652Xr6t1qevixfo1 500.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tumblr m294xgJhrp1qggwgeo1 1280.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uranai Baba.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uranai Baba (Dragon Ball Online).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uranai Baba Trans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2017-01-22-09h35m08s489.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4062,
+        "ns": 0,
+        "title": "C-8",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 120426,
+        "length": 6049,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/C-8",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/C-8?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/C-8",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Android8.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Android8DragonBallNV03.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:C-8.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:C-8 furieux.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:C8.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cartoni bragon ball c8-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DB0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hacchan dans Z.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hacchan meurt.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hacchan movie04.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hatchan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Image 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedRibbonArmyFlag.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4376,
+        "ns": 0,
+        "title": "Ginger",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T14:22:27Z",
+        "lastrevid": 119064,
+        "length": 3273,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ginger",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ginger?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ginger",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:40810c9fc0ae451dfcb6fce7afea17e2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Attaque décisive de Ginger.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Coup de pied sur Ginger.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger Première apparition.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger agressif.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger en vient aux armes.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger fullpower.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger fullpower combat.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger fullpower vs Goku .jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger inquiet.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger perd son arme.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger vs Goku fin.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 4680,
+        "ns": 0,
+        "title": "Tambourine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T12:21:02Z",
+        "lastrevid": 115403,
+        "length": 6279,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Tambourine",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Tambourine?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Tambourine",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:159198.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pandereta by alexiscabo1-d9a2e4u.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-18h23m34s50.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-18h24m09s72.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-18h26m58s32.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-18h28m27s152.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-18h28m51s143.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-18h36m22s34.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h01m24s198.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h02m20s13.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h02m35s143.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h03m26s159.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h04m16s149.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h04m31s43.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h06m07s231.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h06m35s1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h07m46s192.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-08-19-19h21m42s98.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 10901,
+        "ns": 0,
+        "title": "Oolong",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 116918,
+        "length": 13808,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Oolong",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Oolong?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Oolong",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:20161124015031-7f50c876.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:980.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ConceptArtOolong.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oolong.Ep..png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oolong.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oolong3.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OolongBoo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OolongFryPan.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OolongJDO.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OolongVentre.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oolong in.png"
+          }
+        ]
+      },
+      {
+        "pageid": 15328,
+        "ns": 0,
+        "title": "Mutaito",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T14:50:29Z",
+        "lastrevid": 117802,
+        "length": 3392,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Mutaito",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Mutaito?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Mutaito"
+      },
+      {
+        "pageid": 16804,
+        "ns": 0,
+        "title": "Marron",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 116229,
+        "length": 2303,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Marron",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Marron?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Marron"
+      },
+      {
+        "pageid": 23594,
+        "ns": 0,
+        "title": "Oregano",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113904,
+        "length": 2520,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Oregano",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Oregano?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Oregano"
+      },
+      {
+        "pageid": 24708,
+        "ns": 0,
+        "title": "Comfrey",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113913,
+        "length": 2063,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Comfrey",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Comfrey?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Comfrey"
+      }
+    ]
+  }
+}

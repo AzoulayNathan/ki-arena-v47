@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "CP9",
+        "pageid": 1784,
+        "size": 20920,
+        "wordcount": 3308,
+        "snippet": "",
+        "timestamp": "2026-12-04T10:11:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "CP9's Independent Report",
+        "pageid": 10469,
+        "size": 7025,
+        "wordcount": 1028,
+        "snippet": "",
+        "timestamp": "2025-05-09T09:52:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Spandam",
+        "pageid": 2671,
+        "size": 35517,
+        "wordcount": 5867,
+        "snippet": "",
+        "timestamp": "2026-11-08T20:36:29Z"
+      }
+    ]
+  }
+}

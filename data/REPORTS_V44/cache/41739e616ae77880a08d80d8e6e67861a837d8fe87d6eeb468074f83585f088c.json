@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 331538,
+        "ns": 0,
+        "title": "Fugetsu Omusubi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121746,
+        "length": 6012,
+        "fullurl": "https://onepiece.fandom.com/wiki/Fugetsu_Omusubi",
+        "editurl": "https://onepiece.fandom.com/wiki/Fugetsu_Omusubi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fugetsu_Omusubi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Fugetsu Omusubi Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fugetsu Omusubi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fugetsu Omusubi Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samurai Cut Boulder.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato Concept Art.png"
+          }
+        ]
+      }
+    ]
+  }
+}

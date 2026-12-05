@@ -1,0 +1,661 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Nink",
+        "to": "Ninku"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Akkuman",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Akkuman",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Akkuman?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Akkuman"
+      },
+      {
+        "ns": 0,
+        "title": "Loup-garou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Loup-garou",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Loup-garou?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Loup-garou"
+      },
+      {
+        "ns": 0,
+        "title": "Suke-san",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Suke-san",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Suke-san?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Suke-san"
+      },
+      {
+        "ns": 0,
+        "title": "Nok",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Nok",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Nok?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Nok"
+      },
+      {
+        "ns": 0,
+        "title": "Apule",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Apule",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Apule?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Apule"
+      },
+      {
+        "ns": 0,
+        "title": "Colonel Yellow",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Yellow",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Yellow?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Yellow"
+      },
+      {
+        "ns": 0,
+        "title": "Cargo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Cargo",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Cargo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Cargo"
+      },
+      {
+        "ns": 0,
+        "title": "Roi galactique",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Roi_galactique",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Roi_galactique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Roi_galactique"
+      },
+      {
+        "ns": 0,
+        "title": "Ikose",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ikose",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ikose?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ikose"
+      },
+      {
+        "ns": 0,
+        "title": "Idasa",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Idasa",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Idasa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Idasa"
+      },
+      {
+        "ns": 0,
+        "title": "Ranfan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ranfan",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ranfan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ranfan"
+      },
+      {
+        "ns": 0,
+        "title": "Konkichi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Konkichi",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Konkichi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Konkichi"
+      },
+      {
+        "pageid": 2370,
+        "ns": 0,
+        "title": "Colonel Silver",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T21:39:14Z",
+        "lastrevid": 117329,
+        "length": 5436,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Silver",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Silver?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Silver",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:1428126745019-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:1461585 orig-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ColonelSilverEp32-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ColonelSilverLastMoments-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ColonelSilverS4-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Colonel Silver!-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db31-02-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db34-04-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DragonBall ColonelSilver w-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DragonBall RedRibon CdtBlue2-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImagesZ2KV2AMV.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedRibbonArmy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silver.Ep.034-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silver vs Boxer-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silver vs Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silver vs pilaf.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vitesse de silver.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-05-09-10h04m15s196.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-24-17h25m21s99.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-11-24-17h28m14s32.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 4372,
+        "ns": 0,
+        "title": "Nikky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-20T11:12:41Z",
+        "lastrevid": 117809,
+        "length": 3841,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Nikky",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Nikky?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Nikky",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Coup de coude sur Nikky.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mort de Nikky.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nicky5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nicky dragon ball z .png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky a terre.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky attaque avec son sabre.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky dans le monde de Gohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky et Sansho décochent un kikoha.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky et son sabre contré par le baton.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky fullpower.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky mange des pommes.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky met en garde Son Gohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky porte un coup de grace ? .jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky se présente.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky surpris par Gohan.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 7018,
+        "ns": 0,
+        "title": "Colonel Violet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T21:41:24Z",
+        "lastrevid": 116572,
+        "length": 5354,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Violet",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Violet?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Colonel_Violet",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:CV.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CV4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Colonel-Violet-cares-for-a-monkey-dragon-ball-females-33526681-500-366.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ColonelViolet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Coronel violet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db66-12-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db67-06-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PTPVioletPlane.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedRibbonArmyFlag.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:VioletMachineGun.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:VioletSteals.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h17m14s170.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h19m35s39.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h19m47s175.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h19m57s15.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h20m02s69.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h21m43s53.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h23m09s139.png"
+          }
+        ]
+      },
+      {
+        "pageid": 10043,
+        "ns": 0,
+        "title": "Tsuru Sennin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T18:58:07Z",
+        "lastrevid": 115678,
+        "length": 7409,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Tsuru_Sennin",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Tsuru_Sennin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Tsuru_Sennin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:2137043-roshi shen-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:2137047-tsurusennin.ep.091-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CLUb0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Db91-22.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MShen-2-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru-2-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru-Sen'nin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru-sennin-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:TsuruKick-2-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin et ses élèves.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin et son frère et son élève.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin et son rival.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin film.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin film 03.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tsuru Sennin furieux.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tumblr lxoifj4HCH1r5o59go8 500-2-.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 22911,
+        "ns": 0,
+        "title": "Napapa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113896,
+        "length": 3097,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Napapa",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Napapa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Napapa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:10-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napapa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napapa (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napapa vs Basil.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Napapa élminé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nappapa.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2017-07-15-08h55m58s540.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2017-07-15-08h56m13s612.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2017-07-27-19h23m35s381.png"
+          }
+        ]
+      },
+      {
+        "pageid": 22917,
+        "ns": 0,
+        "title": "Ninku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113897,
+        "length": 4370,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Ninku",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Ninku?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Ninku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Nink.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nink (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nink Hysspo shoulder bash.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Univers 4 (Symbole).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2017-07-02-17h26m16s832.png"
+          }
+        ]
+      },
+      {
+        "pageid": 24412,
+        "ns": 0,
+        "title": "Roselle",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113907,
+        "length": 3546,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Roselle",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Roselle?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Roselle",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:9-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-98-261.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-98-75.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-98-76.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-98-80.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon ball super roselle .jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roselle (Artwork).png"
+          }
+        ]
+      },
+      {
+        "pageid": 33298,
+        "ns": 0,
+        "title": "Sharpner",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-15T12:49:22Z",
+        "lastrevid": 115875,
+        "length": 3026,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Sharpner",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Sharpner?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Sharpner",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Sharpner.PNG"
+          }
+        ]
+      }
+    ]
+  }
+}

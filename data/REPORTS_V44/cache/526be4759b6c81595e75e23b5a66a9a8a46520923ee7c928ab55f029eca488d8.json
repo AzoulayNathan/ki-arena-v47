@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 6,
+      "suggestion": "soul de foo fighters",
+      "suggestionsnippet": "<em>soul</em> de foo fighters"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Miraschon/fr",
+        "pageid": 174159,
+        "size": 15351,
+        "wordcount": 2058,
+        "snippet": "et leur jeu <span class=\"searchmatch\">de</span> balle a aussi essayé <span class=\"searchmatch\">de</span> provoquer <span class=\"searchmatch\">Foo</span> <span class=\"searchmatch\">Fighters</span> en s&#039;asseyant près <span class=\"searchmatch\">de</span> son gobelet d&#039;eau, et a su leurrer Jolyne et <span class=\"searchmatch\">Foo</span> <span class=\"searchmatch\">Fighters</span> dans la salle",
+        "timestamp": "2026-11-20T01:24:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kiss/fr",
+        "pageid": 146102,
+        "size": 9299,
+        "wordcount": 1133,
+        "snippet": "bras. Il est équipé <span class=\"searchmatch\">de</span> petites épaulières, genouillères et <span class=\"searchmatch\">de</span> gants métalliques. Sur son torse, on peut voir une bande cloutée gravée <span class=\"searchmatch\">de</span> son nom &quot;Kiss&quot; et",
+        "timestamp": "2026-11-20T01:16:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Agents of DIO/fr",
+        "pageid": 124044,
+        "size": 22577,
+        "wordcount": 1807,
+        "snippet": "conséquence, <span class=\"searchmatch\">de</span> nombreux citoyens <span class=\"searchmatch\">de</span> Morioh ont gagné des Stands, y compris les fils des personnes susmentionnées. En raison <span class=\"searchmatch\">de</span> la mort <span class=\"searchmatch\">de</span> DIO, le germe <span class=\"searchmatch\">de</span> chair",
+        "timestamp": "2026-07-03T13:56:52Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 15,
+      "suggestion": "father styx part 1 ball",
+      "suggestionsnippet": "father styx part 1 <em>ball</em>"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mexico",
+        "pageid": 301943,
+        "size": 16412,
+        "wordcount": 3408,
+        "snippet": "Dio, <span class=\"searchmatch\">Part</span> 4, p.11 Battle Tendency Chapter <span class=\"searchmatch\">1</span> (45): Joseph Joestar of New York, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">1</span>, p.2 Battle Tendency Chapter 4 (48): Straizo vs. Joseph, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">1</span> Battle",
+        "timestamp": "2026-12-01T18:59:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ora Ora Overdrive",
+        "pageid": 246920,
+        "size": 34439,
+        "wordcount": 8614,
+        "snippet": "Brothers, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">1</span> (虹村兄弟 その<span class=\"searchmatch\">1</span>, Nijimura Kyōdai Sono <span class=\"searchmatch\">1</span>) The Nijimura Brothers, <span class=\"searchmatch\">Part</span> 2 (虹村兄弟 その2, Nijimura Kyōdai Sono 2) The Nijimura Brothers, <span class=\"searchmatch\">Part</span> 3 (虹村兄弟",
+        "timestamp": "2026-11-29T13:14:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Golden Spirit (Game)/Collectibles",
+        "pageid": 182741,
+        "size": 60851,
+        "wordcount": 5405,
+        "snippet": "Accessory <span class=\"searchmatch\">Father</span> <span class=\"searchmatch\">Styx&#039;s</span> Cross Date Added August 13, 2026 <span class=\"searchmatch\">Base</span> Attribute HP +15.4k Rarity Memory Backstory The cross pendant worn by <span class=\"searchmatch\">Father</span> <span class=\"searchmatch\">Styx</span>, a missionary",
+        "timestamp": "2026-10-27T18:07:40Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shikaku",
+        "pageid": 76299,
+        "size": 15103,
+        "wordcount": 2282,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:31:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shikaku/Image Gallery",
+        "pageid": 76300,
+        "size": 1329,
+        "wordcount": 173,
+        "snippet": "",
+        "timestamp": "2024-10-27T21:42:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sumidori",
+        "pageid": 77279,
+        "size": 9263,
+        "wordcount": 1449,
+        "snippet": "",
+        "timestamp": "2026-08-10T09:53:30Z"
+      }
+    ]
+  }
+}

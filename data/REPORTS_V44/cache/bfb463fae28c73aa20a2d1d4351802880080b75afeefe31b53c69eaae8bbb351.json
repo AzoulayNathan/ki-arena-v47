@@ -1,0 +1,726 @@
+{
+  "continue": {
+    "imcontinue": "229|Chopper_dans_le_corps_de_Sanji.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Karsee",
+        "to": "Kaashii"
+      },
+      {
+        "from": "Tony-Tony Chopper",
+        "to": "Tony Tony Chopper"
+      },
+      {
+        "from": "Charlotte Nyûgo",
+        "to": "Charlotte Décuplés"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 229,
+        "ns": 0,
+        "title": "Tony Tony Chopper",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1454222,
+        "length": 5889,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Tony_Tony_Chopper",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Tony_Tony_Chopper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Tony_Tony_Chopper",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:AttackMotions-Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:AttackMotions5-Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Autographe de Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Becoming a Hero - Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Brand New World - Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CharaColleCan-Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CharaColleCan2-Chopper & Long-Cils.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CharaColleCan Chopper & Hiluluk.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CharaColleCan Dr. Kureha & Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopaken.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Choparini.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Choppamori.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper's First Adventure of Nebulandia Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper's First Zou Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper's Zou Departure Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper-High-School-Omake.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper2 Figurine 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper3 Figurine 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ChopperUC.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Alabasta Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ambition de Z.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Boss Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Circus Time.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Color Walk 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Cross Epoch.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Detective Loomes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Deuxième Tenue Arc Wano Kuni.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Display Figures.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ed Sullivan Show.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Enies Lobby Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Episode of Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 10 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 10 Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 10 Tenue 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 11.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 12 Ending.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 12 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 12 Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 13 Tenue 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 14 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 14 Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 14 Tenue 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 15 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 3 Ending.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 3 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 6 Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Film 6 Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Foxy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Heart of Gold Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Heart of Gold Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Heart of Gold Tenue 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Kaze wo Sagashite.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Little East Blue.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Live-action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Lovely Land.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Marchen Time.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Marine Rookie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Model Pirate.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Model Pirate New World.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Model Pirates Ace.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Nouveau Né.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper OP Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Pirate Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Pirate Warriors 2 Post Skip.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Pirate Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Post Enies Lobby.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Post Punk Hazard.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Première Tenue Arc Egg Head.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Première Tenue Arc Wano Kuni.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Punk Hazard.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper RPG Time.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ready Made 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ready Made 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ready Made 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ready Made 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ready Made 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Ready Made 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Sans Chapeau Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Spa Island.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Space Time.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Sprite.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Tenue Zou Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Thriller Bark.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Totland Tenue 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Totland Tenue 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Troisième Tenue Arc Wano Kuni.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Vieilli Arc Egg Head.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper Wake up!.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chopper après avoir mangé le Hito Hito no Mi.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1118,
+        "ns": 0,
+        "title": "Piment",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478786,
+        "length": 7376,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Piment",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Piment?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Piment"
+      },
+      {
+        "pageid": 6832,
+        "ns": 0,
+        "title": "Kaashii",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1479627,
+        "length": 20851,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kaashii",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kaashii?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kaashii"
+      },
+      {
+        "pageid": 7839,
+        "ns": 0,
+        "title": "Gyoro, Nin et Bao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1473354,
+        "length": 4874,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Gyoro,_Nin_et_Bao",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Gyoro,_Nin_et_Bao?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Gyoro,_Nin_et_Bao"
+      },
+      {
+        "pageid": 12349,
+        "ns": 0,
+        "title": "Jenfétro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471225,
+        "length": 5640,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Jenf%C3%A9tro",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Jenf%C3%A9tro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Jenf%C3%A9tro"
+      },
+      {
+        "pageid": 52957,
+        "ns": 0,
+        "title": "Hack (Humain)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471091,
+        "length": 2874,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hack_(Humain)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hack_(Humain)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hack_(Humain)"
+      },
+      {
+        "pageid": 77821,
+        "ns": 0,
+        "title": "Sora (Sirène)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471851,
+        "length": 2149,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sora_(Sir%C3%A8ne)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sora_(Sir%C3%A8ne)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sora_(Sir%C3%A8ne)"
+      },
+      {
+        "pageid": 437635,
+        "ns": 0,
+        "title": "Charlotte Décuplés",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475883,
+        "length": 16176,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_D%C3%A9cupl%C3%A9s",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_D%C3%A9cupl%C3%A9s?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_D%C3%A9cupl%C3%A9s"
+      },
+      {
+        "pageid": 452854,
+        "ns": 0,
+        "title": "Charlotte Tablette",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478734,
+        "length": 7629,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Tablette",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Tablette?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Tablette"
+      },
+      {
+        "pageid": 459570,
+        "ns": 0,
+        "title": "Charlotte Broyée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475861,
+        "length": 6678,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Broy%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Broy%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Broy%C3%A9e"
+      },
+      {
+        "pageid": 463610,
+        "ns": 0,
+        "title": "Charlotte Agar-agar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475853,
+        "length": 4991,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Agar-agar",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Agar-agar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Agar-agar"
+      },
+      {
+        "pageid": 488725,
+        "ns": 0,
+        "title": "Charlotte Gaufrette",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475888,
+        "length": 2949,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Gaufrette",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Gaufrette?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Gaufrette"
+      },
+      {
+        "pageid": 547089,
+        "ns": 0,
+        "title": "Hitsughiskhan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1476559,
+        "length": 3563,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hitsughiskhan",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hitsughiskhan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hitsughiskhan"
+      },
+      {
+        "pageid": 600292,
+        "ns": 0,
+        "title": "Four Tricks",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477141,
+        "length": 4013,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Four_Tricks",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Four_Tricks?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Four_Tricks"
+      },
+      {
+        "pageid": 608890,
+        "ns": 0,
+        "title": "Shimotsuki Furiko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1445445,
+        "length": 1947,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Shimotsuki_Furiko",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Shimotsuki_Furiko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Shimotsuki_Furiko"
+      },
+      {
+        "pageid": 614881,
+        "ns": 0,
+        "title": "Horseman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477098,
+        "length": 3306,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Horseman",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Horseman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Horseman"
+      },
+      {
+        "pageid": 614929,
+        "ns": 0,
+        "title": "Caucasusman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481229,
+        "length": 5265,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Caucasusman",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Caucasusman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Caucasusman"
+      },
+      {
+        "pageid": 614976,
+        "ns": 0,
+        "title": "Enfant de Makino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473799,
+        "length": 3884,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Enfant_de_Makino",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Enfant_de_Makino?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Enfant_de_Makino"
+      },
+      {
+        "pageid": 615328,
+        "ns": 0,
+        "title": "Miaormio Miarmani",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1476563,
+        "length": 2411,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Miaormio_Miarmani",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Miaormio_Miarmani?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Miaormio_Miarmani"
+      },
+      {
+        "pageid": 615408,
+        "ns": 0,
+        "title": "Nakaiwa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471656,
+        "length": 3411,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Nakaiwa",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Nakaiwa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Nakaiwa"
+      }
+    ]
+  }
+}

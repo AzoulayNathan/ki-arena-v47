@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 116530,
+        "ns": 6,
+        "title": "File:MustardWeb.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1251057,
+            "width": 1280,
+            "height": 718,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/38/MustardWeb.png/revision/latest/scale-to-width-down/768?cb=20180422014205",
+            "thumbwidth": 768,
+            "thumbheight": 431,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/38/MustardWeb.png/revision/latest?cb=20180422014205",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:MustardWeb.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=116530",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-22T01:42:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "MustardWeb",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116603,
+        "ns": 6,
+        "title": "File:Mustard2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 818997,
+            "width": 1280,
+            "height": 719,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a8/Mustard2.png/revision/latest/scale-to-width-down/768?cb=20180423054354",
+            "thumbwidth": 768,
+            "thumbheight": 431,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a8/Mustard2.png/revision/latest?cb=20180423054354",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Mustard2.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=116603",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-23T05:43:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mustard2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116619,
+        "ns": 6,
+        "title": "File:Mustard3.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 640387,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/c/c7/Mustard3.png/revision/latest/scale-to-width-down/768?cb=20110706202550",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/c/c7/Mustard3.png/revision/latest?cb=20110706202550",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Mustard3.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=116619",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-07-06T20:25:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mustard3",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116620,
+        "ns": 6,
+        "title": "File:Mustard4.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 635343,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/2b/Mustard4.png/revision/latest/scale-to-width-down/768?cb=20110706202551",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/2b/Mustard4.png/revision/latest?cb=20110706202551",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Mustard4.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=116620",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-07-06T20:25:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mustard4",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 508534,
+        "ns": 6,
+        "title": "File:Mustard Salt Combined.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 995462,
+            "width": 1280,
+            "height": 719,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/26/Mustard_Salt_Combined.png/revision/latest/scale-to-width-down/768?cb=20180423061600",
+            "thumbwidth": 768,
+            "thumbheight": 431,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/26/Mustard_Salt_Combined.png/revision/latest?cb=20180423061600",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Mustard_Salt_Combined.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=508534",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-23T06:16:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mustard Salt Combined",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

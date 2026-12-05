@@ -1,0 +1,37 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 3
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Will Anthonio Zeppeli/fr",
+        "pageid": 125202,
+        "size": 42507,
+        "wordcount": 5250,
+        "snippet": "poivrer ses sandwichs, ou apporter une <span class=\"searchmatch\">bouteille</span> de vin sans un tire-bouchon pour finalement percer le fond de <span class=\"searchmatch\">bouteille</span> boire ledit vin. Après avoir étudié",
+        "timestamp": "2026-11-20T01:32:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Caesar Anthonio Zeppeli/fr",
+        "pageid": 125702,
+        "size": 43530,
+        "wordcount": 6258,
+        "snippet": "cible. Onde collante et onde repoussante(くっつく波紋とはじく波紋, Kuttsuku <span class=\"searchmatch\">Hamon</span> to Hajiku <span class=\"searchmatch\">Hamon</span>) Debut: Battle Tendency Chapter 30 (74): Ripple Teacher Lisa Lisa",
+        "timestamp": "2026-11-19T20:35:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/fr",
+        "pageid": 123006,
+        "size": 69670,
+        "wordcount": 12094,
+        "snippet": "Durant sa jeunesse, Joseph pouvait faire exploser une <span class=\"searchmatch\">bouteille</span> de soda et tirer la capsule de <span class=\"searchmatch\">bouteille</span> pour casser le doigt d&#039;un policier. Dans Stardust",
+        "timestamp": "2026-11-20T01:11:06Z"
+      }
+    ]
+  }
+}

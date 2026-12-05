@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 332454,
+        "ns": 0,
+        "title": "Agent Chocolat",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1475949,
+        "length": 2433,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Agent_Chocolat",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Agent_Chocolat?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Agent_Chocolat",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Agent Chocolat Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Agent Chocolat Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Agent Chocolat Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

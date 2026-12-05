@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Giuliano",
+        "pageid": 76558,
+        "size": 8570,
+        "wordcount": 1317,
+        "snippet": "",
+        "timestamp": "2026-08-22T14:12:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giuliano/Image Gallery",
+        "pageid": 76562,
+        "size": 987,
+        "wordcount": 127,
+        "snippet": "",
+        "timestamp": "2026-11-29T03:00:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Book of Tyson",
+        "pageid": 66870,
+        "size": 6101,
+        "wordcount": 983,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:02:13Z"
+      }
+    ]
+  }
+}

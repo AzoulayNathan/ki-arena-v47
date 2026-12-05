@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dyrasem",
+        "pageid": 594181,
+        "size": 5141,
+        "wordcount": 750,
+        "snippet": "",
+        "timestamp": "2026-11-09T08:53:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tournament of Power",
+        "pageid": 577658,
+        "size": 63077,
+        "wordcount": 9031,
+        "snippet": "",
+        "timestamp": "2026-10-04T02:02:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Universe Survival! The Tournament of Power Begins!! (volume)",
+        "pageid": 622106,
+        "size": 8403,
+        "wordcount": 1071,
+        "snippet": "",
+        "timestamp": "2025-12-03T01:49:39Z"
+      }
+    ]
+  }
+}

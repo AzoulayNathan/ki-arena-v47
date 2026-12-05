@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 578672,
+        "ns": 6,
+        "title": "File:Sidra1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 222996,
+            "width": 274,
+            "height": 420,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/90/Sidra1.png/revision/latest?cb=20170225094338",
+            "thumbwidth": 274,
+            "thumbheight": 420,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/90/Sidra1.png/revision/latest?cb=20170225094338",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Sidra1.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=578672",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-02-25T09:43:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sidra1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 588295,
+        "ns": 6,
+        "title": "File:Sidra hologram.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 144793,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/72/Sidra_hologram.jpg/revision/latest/scale-to-width-down/768?cb=20170618120241",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/72/Sidra_hologram.jpg/revision/latest?cb=20170618120241",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Sidra_hologram.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=588295",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-18T12:02:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sidra hologram",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 602196,
+        "ns": 6,
+        "title": "File:Sidra calculating.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 35909,
+            "width": 156,
+            "height": 496,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/99/Sidra_calculating.jpg/revision/latest?cb=20171119195129",
+            "thumbwidth": 156,
+            "thumbheight": 496,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/99/Sidra_calculating.jpg/revision/latest?cb=20171119195129",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Sidra_calculating.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=602196",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-19T19:51:29Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sidra calculating",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 614714,
+        "ns": 6,
+        "title": "File:Sidra Tori art.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 233580,
+            "width": 284,
+            "height": 490,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/ff/Sidra_Tori_art.PNG/revision/latest?cb=20180406104934",
+            "thumbwidth": 284,
+            "thumbheight": 490,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/ff/Sidra_Tori_art.PNG/revision/latest?cb=20180406104934",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Sidra_Tori_art.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=614714",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-06T10:49:34Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sidra Tori art",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 674356,
+        "ns": 6,
+        "title": "File:Sidra (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 497890,
+            "width": 556,
+            "height": 570,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/51/Sidra_%28manga%29.png/revision/latest?cb=20240910165246",
+            "thumbwidth": 556,
+            "thumbheight": 570,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/51/Sidra_%28manga%29.png/revision/latest?cb=20240910165246",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Sidra_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=674356",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-10T16:52:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sidra (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

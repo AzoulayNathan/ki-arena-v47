@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Onde",
+        "pageid": 1207,
+        "size": 24316,
+        "wordcount": 3651,
+        "snippet": "",
+        "timestamp": "2024-05-21T11:15:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "William Anthonio Zeppeli",
+        "pageid": 1864,
+        "size": 14413,
+        "wordcount": 2254,
+        "snippet": "",
+        "timestamp": "2023-09-29T15:13:58Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Barto Club",
+        "pageid": 27305,
+        "size": 8057,
+        "wordcount": 1214,
+        "snippet": "",
+        "timestamp": "2026-11-06T13:38:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand-Mère Barto-Club",
+        "pageid": 329273,
+        "size": 3666,
+        "wordcount": 566,
+        "snippet": "",
+        "timestamp": "2026-08-22T16:29:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alvero",
+        "pageid": 617622,
+        "size": 2885,
+        "wordcount": 426,
+        "snippet": "",
+        "timestamp": "2026-10-08T17:55:32Z"
+      }
+    ]
+  }
+}

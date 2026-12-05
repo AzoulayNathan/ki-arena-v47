@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shidore",
+        "pageid": 2696,
+        "size": 3683,
+        "wordcount": 536,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:34:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Reina",
+        "pageid": 4936,
+        "size": 3261,
+        "wordcount": 479,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:18:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Haruna",
+        "pageid": 5153,
+        "size": 2710,
+        "wordcount": 370,
+        "snippet": "",
+        "timestamp": "2026-10-16T08:38:14Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 145
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Illuso",
+        "pageid": 2198,
+        "size": 37161,
+        "wordcount": 4370,
+        "snippet": "Main article: <span class=\"searchmatch\">Man</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Mirror</span> <span class=\"searchmatch\">Illuso&#039;s</span> Stand is <span class=\"searchmatch\">Man</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Mirror</span>. It is a humanoid Stand of moderate bodily power, and with which <span class=\"searchmatch\">Illuso</span> may isolate opponents",
+        "timestamp": "2026-11-24T06:17:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Man in the Mirror",
+        "pageid": 2991,
+        "size": 14059,
+        "wordcount": 1674,
+        "snippet": "punching Fugo <span class=\"searchmatch\">Illuso</span> about to use <span class=\"searchmatch\">Man</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Mirror</span> to drag Abbacchio inside a <span class=\"searchmatch\">mirror</span> <span class=\"searchmatch\">Man</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Mirror&#039;s</span> stats <span class=\"searchmatch\">Man</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Mirror</span> near <span class=\"searchmatch\">the</span> bottom next to",
+        "timestamp": "2026-11-18T05:51:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pannacotta Fugo",
+        "pageid": 3244,
+        "size": 41948,
+        "wordcount": 6598,
+        "snippet": "right and that <span class=\"searchmatch\">the</span> numbers have been flipped backwards. <span class=\"searchmatch\">The</span> enemy Stand user reveals himself as <span class=\"searchmatch\">Illuso</span>, and his Stand <span class=\"searchmatch\">Man</span> <span class=\"searchmatch\">in</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Mirror</span> is able to access",
+        "timestamp": "2026-12-02T09:27:47Z"
+      }
+    ]
+  }
+}

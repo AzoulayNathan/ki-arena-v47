@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 81
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wang Chan",
+        "pageid": 4806,
+        "size": 23106,
+        "wordcount": 2904,
+        "snippet": "Stardust Shooters; Dio Brando &amp; <span class=\"searchmatch\">Wang</span> <span class=\"searchmatch\">Chan</span> <span class=\"searchmatch\">Wang</span> <span class=\"searchmatch\">Chan</span> Dio Brando &amp; <span class=\"searchmatch\">Wang</span> <span class=\"searchmatch\">Chan</span> (SP Campaign) Eastern <span class=\"searchmatch\">Poison</span> <span class=\"searchmatch\">Poison</span> trap <span class=\"searchmatch\">Wang</span> <span class=\"searchmatch\">Chan</span> Story missions Super SP Skill",
+        "timestamp": "2026-11-21T06:45:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ogre Street",
+        "pageid": 3208,
+        "size": 6895,
+        "wordcount": 1283,
+        "snippet": "Jonathan&#039;s naivety and nobility, Speedwagon offers to take Jonathan to <span class=\"searchmatch\">Wang</span> <span class=\"searchmatch\">Chan</span>, the <span class=\"searchmatch\">poison</span> seller he is looking for. Meanwhile, in a port town near the Joestar",
+        "timestamp": "2026-10-04T21:38:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Caineghis",
+        "pageid": 427,
+        "size": 7998,
+        "wordcount": 1098,
+        "snippet": "Rings challenge. Following Dio&#039;s orders, Winzaleo, Eijkman, Caineghis, and <span class=\"searchmatch\">Wang</span> <span class=\"searchmatch\">Chan</span> sneak aboard a ship headed to America. After Dio takes over Father Styx&#039;s",
+        "timestamp": "2026-11-18T05:49:50Z"
+      }
+    ]
+  }
+}

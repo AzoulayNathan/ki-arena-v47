@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Snake",
+        "pageid": 5946,
+        "size": 5313,
+        "wordcount": 799,
+        "snippet": "",
+        "timestamp": "2026-07-15T12:39:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giant Three-headed Snake",
+        "pageid": 84236,
+        "size": 1066,
+        "wordcount": 138,
+        "snippet": "",
+        "timestamp": "2023-02-16T00:25:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Snake/Image Gallery",
+        "pageid": 33240,
+        "size": 1363,
+        "wordcount": 162,
+        "snippet": "",
+        "timestamp": "2023-09-27T23:25:52Z"
+      }
+    ]
+  }
+}

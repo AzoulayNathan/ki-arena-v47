@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zarbuto",
+        "pageid": 594191,
+        "size": 7940,
+        "wordcount": 1164,
+        "snippet": "",
+        "timestamp": "2025-08-14T16:05:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rabanra",
+        "pageid": 590119,
+        "size": 12077,
+        "wordcount": 1864,
+        "snippet": "",
+        "timestamp": "2026-03-28T02:11:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 2",
+        "pageid": 578177,
+        "size": 5392,
+        "wordcount": 808,
+        "snippet": "",
+        "timestamp": "2025-08-14T14:43:55Z"
+      }
+    ]
+  }
+}

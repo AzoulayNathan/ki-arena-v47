@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gowasu",
+        "pageid": 558282,
+        "size": 28585,
+        "wordcount": 4640,
+        "snippet": "",
+        "timestamp": "2026-05-13T20:48:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Gowasu",
+        "pageid": 565850,
+        "size": 3126,
+        "wordcount": 423,
+        "snippet": "",
+        "timestamp": "2026-03-27T04:23:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Hand of Revelation",
+        "pageid": 572328,
+        "size": 2501,
+        "wordcount": 370,
+        "snippet": "",
+        "timestamp": "2023-09-20T13:08:24Z"
+      }
+    ]
+  }
+}

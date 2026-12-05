@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Marine",
+        "pageid": 299,
+        "size": 72333,
+        "wordcount": 11254,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:07:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Quartiers Généraux de la Marine/Marine Ford",
+        "pageid": 4735,
+        "size": 12984,
+        "wordcount": 2100,
+        "snippet": "",
+        "timestamp": "2026-10-09T14:11:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tribunal de la Marine",
+        "pageid": 221936,
+        "size": 2721,
+        "wordcount": 453,
+        "snippet": "",
+        "timestamp": "2026-11-09T19:43:56Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Topman Warcury",
+        "pageid": 341493,
+        "size": 35310,
+        "wordcount": 5597,
+        "snippet": "",
+        "timestamp": "2026-11-06T18:50:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Camael",
+        "pageid": 287426,
+        "size": 3888,
+        "wordcount": 589,
+        "snippet": "",
+        "timestamp": "2026-12-03T07:26:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jalmack",
+        "pageid": 35985,
+        "size": 4584,
+        "wordcount": 693,
+        "snippet": "",
+        "timestamp": "2026-06-04T19:21:39Z"
+      }
+    ]
+  }
+}

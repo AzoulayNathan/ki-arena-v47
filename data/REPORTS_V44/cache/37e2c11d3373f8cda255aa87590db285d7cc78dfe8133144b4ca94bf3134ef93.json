@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Laser",
+        "pageid": 557,
+        "size": 14009,
+        "wordcount": 2333,
+        "snippet": "",
+        "timestamp": "2025-01-30T13:05:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeno Zoldik",
+        "pageid": 560,
+        "size": 29899,
+        "wordcount": 4821,
+        "snippet": "",
+        "timestamp": "2026-01-08T00:59:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tsezugera",
+        "pageid": 581,
+        "size": 28993,
+        "wordcount": 4692,
+        "snippet": "",
+        "timestamp": "2025-09-27T22:43:17Z"
+      }
+    ]
+  }
+}

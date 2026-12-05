@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Innocent Buu",
+        "pageid": 1532,
+        "size": 64315,
+        "wordcount": 10634,
+        "snippet": "",
+        "timestamp": "2026-11-19T02:25:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Innocent Buu",
+        "pageid": 325275,
+        "size": 5224,
+        "wordcount": 760,
+        "snippet": "",
+        "timestamp": "2025-10-29T14:06:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Good Buu",
+        "pageid": 14262,
+        "size": 67387,
+        "wordcount": 11323,
+        "snippet": "",
+        "timestamp": "2026-11-06T19:12:19Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 14132,
+        "ns": 0,
+        "title": "Kaiô Shin de l'Ouest",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T13:57:29Z",
+        "lastrevid": 115594,
+        "length": 2359,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kai%C3%B4_Shin_de_l%27Ouest",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kai%C3%B4_Shin_de_l%27Ouest?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kai%C3%B4_Shin_de_l%27Ouest",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dieu kaio du Ouest.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:F7b4d6b8643917bc1649573dd3f35f29.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaioshin du nord et la kaioshin ouest.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaiô Shin de l'Ouest prépare une attaque.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Majin Boo vs Kaio shin de l'ouest.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Jarl",
+        "to": "Jarul"
+      },
+      {
+        "from": "Matryosuka",
+        "to": "Matryo Princesses"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Mr 6",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mr_6",
+        "editurl": "https://onepiece.fandom.com/wiki/Mr_6?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mr_6"
+      },
+      {
+        "ns": 0,
+        "title": "Nagi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Nagi",
+        "editurl": "https://onepiece.fandom.com/wiki/Nagi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nagi"
+      },
+      {
+        "ns": 0,
+        "title": "Maître des Eaux",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Ma%C3%AEtre_des_Eaux",
+        "editurl": "https://onepiece.fandom.com/wiki/Ma%C3%AEtre_des_Eaux?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ma%C3%AEtre_des_Eaux"
+      },
+      {
+        "ns": 0,
+        "title": "Frères Decalvan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Decalvan",
+        "editurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Decalvan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Decalvan"
+      },
+      {
+        "pageid": 1444,
+        "ns": 0,
+        "title": "Monkey D. Luffy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T02:20:26Z",
+        "lastrevid": 2139547,
+        "length": 33540,
+        "fullurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "editurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1630,
+        "ns": 0,
+        "title": "Usopp",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T03:44:56Z",
+        "lastrevid": 2132866,
+        "length": 8035,
+        "fullurl": "https://onepiece.fandom.com/wiki/Usopp",
+        "editurl": "https://onepiece.fandom.com/wiki/Usopp?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Usopp",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usopp Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usopp Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usopp Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usopp Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8674,
+        "ns": 0,
+        "title": "Kashigami",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116606,
+        "length": 5833,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kashigami",
+        "editurl": "https://onepiece.fandom.com/wiki/Kashigami?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kashigami",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Child of Kashigami.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kashigami Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kashigami Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kashigami Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51525,
+        "ns": 0,
+        "title": "Wallem",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108358,
+        "length": 3269,
+        "fullurl": "https://onepiece.fandom.com/wiki/Wallem",
+        "editurl": "https://onepiece.fandom.com/wiki/Wallem?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wallem",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Wallem Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wallem Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wallem Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wallem full.png"
+          }
+        ]
+      },
+      {
+        "pageid": 58984,
+        "ns": 0,
+        "title": "Hoe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135871,
+        "length": 5037,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hoe",
+        "editurl": "https://onepiece.fandom.com/wiki/Hoe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hoe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hoe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hoe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hoe Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hoe Escape.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hoe Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 88738,
+        "ns": 0,
+        "title": "Daidalos",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2114047,
+        "length": 2736,
+        "fullurl": "https://onepiece.fandom.com/wiki/Daidalos",
+        "editurl": "https://onepiece.fandom.com/wiki/Daidalos?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Daidalos",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Daidalos Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daidalos Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ikaros and Daidalos.png"
+          }
+        ]
+      },
+      {
+        "pageid": 198822,
+        "ns": 0,
+        "title": "Spartan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132724,
+        "length": 5527,
+        "fullurl": "https://onepiece.fandom.com/wiki/Spartan",
+        "editurl": "https://onepiece.fandom.com/wiki/Spartan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Spartan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Spartan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spartan Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spartan Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spartan Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spartan Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 297689,
+        "ns": 0,
+        "title": "Jarul",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2133924,
+        "length": 32256,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jarul",
+        "editurl": "https://onepiece.fandom.com/wiki/Jarul?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jarul",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Giants Stand Against Demons.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Harald Impaled.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Headsword Struck.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Issues Order.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jarul Stabbed.png"
+          }
+        ]
+      },
+      {
+        "pageid": 300510,
+        "ns": 0,
+        "title": "Masked Deuce",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2125782,
+        "length": 13204,
+        "fullurl": "https://onepiece.fandom.com/wiki/Masked_Deuce",
+        "editurl": "https://onepiece.fandom.com/wiki/Masked_Deuce?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Masked_Deuce",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Masked Deuce Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Masked Deuce Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Masked Deuce episode A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301754,
+        "ns": 0,
+        "title": "Kimel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1988163,
+        "length": 3948,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kimel",
+        "editurl": "https://onepiece.fandom.com/wiki/Kimel?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kimel",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kimel Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kimel Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 303558,
+        "ns": 0,
+        "title": "Nyasha",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:33Z",
+        "lastrevid": 2136074,
+        "length": 3043,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nyasha",
+        "editurl": "https://onepiece.fandom.com/wiki/Nyasha?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nyasha",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Nyasha Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nyasha Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nyasha Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 307643,
+        "ns": 0,
+        "title": "Matryo Princesses",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121787,
+        "length": 2663,
+        "fullurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses",
+        "editurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Matryo Princesses Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Matryo Princesses Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 327741,
+        "ns": 0,
+        "title": "Banzaburo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2097889,
+        "length": 4306,
+        "fullurl": "https://onepiece.fandom.com/wiki/Banzaburo",
+        "editurl": "https://onepiece.fandom.com/wiki/Banzaburo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Banzaburo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Banzaburo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Banzaburo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Older Banzaburo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 344520,
+        "ns": 0,
+        "title": "Potato",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:45:54Z",
+        "lastrevid": 2139695,
+        "length": 5901,
+        "fullurl": "https://onepiece.fandom.com/wiki/Potato",
+        "editurl": "https://onepiece.fandom.com/wiki/Potato?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Potato",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bonney Pirates.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Potato Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Potato Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Potato Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Potato and Potato.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Potato with Chef Hat.png"
+          }
+        ]
+      },
+      {
+        "pageid": 347914,
+        "ns": 0,
+        "title": "Dashiteyaro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104847,
+        "length": 2639,
+        "fullurl": "https://onepiece.fandom.com/wiki/Dashiteyaro",
+        "editurl": "https://onepiece.fandom.com/wiki/Dashiteyaro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dashiteyaro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Dashiteyaro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dashiteyaro Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dashiteyaro Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dashiteyaro Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348873,
+        "ns": 0,
+        "title": "Muti",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2113309,
+        "length": 1892,
+        "fullurl": "https://onepiece.fandom.com/wiki/Muti",
+        "editurl": "https://onepiece.fandom.com/wiki/Muti?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Muti",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Muti Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Muti Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

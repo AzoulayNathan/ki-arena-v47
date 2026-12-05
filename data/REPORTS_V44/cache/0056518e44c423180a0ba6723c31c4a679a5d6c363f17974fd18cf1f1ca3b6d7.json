@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jade Ormami",
+        "pageid": 321649,
+        "size": 2417,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:07:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Agathe Toulive",
+        "pageid": 321621,
+        "size": 2907,
+        "wordcount": 396,
+        "snippet": "",
+        "timestamp": "2026-10-08T17:30:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zonao",
+        "pageid": 609335,
+        "size": 3054,
+        "wordcount": 481,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:40:59Z"
+      }
+    ]
+  }
+}

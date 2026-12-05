@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 44027,
+        "ns": 0,
+        "title": "C-16 (futur)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T21:41:24Z",
+        "lastrevid": 111030,
+        "length": 1021,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/C-16_(futur)",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/C-16_(futur)?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/C-16_(futur)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:N°16 du Futur.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedRibbonArmyFlag.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tori Bot 2.png"
+          }
+        ]
+      }
+    ]
+  }
+}

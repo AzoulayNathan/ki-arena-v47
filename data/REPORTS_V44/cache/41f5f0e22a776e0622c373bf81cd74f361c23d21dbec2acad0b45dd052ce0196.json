@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 33330,
+        "ns": 0,
+        "title": "Longhorn Beetle",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-01T18:21:47Z",
+        "lastrevid": 422167,
+        "length": 4730,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Longhorn_Beetle",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Longhorn_Beetle?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Longhorn_Beetle",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Longhorn Beetle 2 - Episode 96.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Longhorn Beetle CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SRA1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SRAP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

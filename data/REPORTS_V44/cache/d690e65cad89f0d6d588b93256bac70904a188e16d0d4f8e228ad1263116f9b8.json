@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 65662,
+        "ns": 6,
+        "title": "File:Chap 363 - Tserriednich Nen.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 157791,
+            "width": 416,
+            "height": 251,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8b/Chap_363_-_Tserriednich_Nen.png/revision/latest?cb=20240418132152",
+            "thumbwidth": 416,
+            "thumbheight": 251,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8b/Chap_363_-_Tserriednich_Nen.png/revision/latest?cb=20240418132152",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_363_-_Tserriednich_Nen.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=65662",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-04-18T13:21:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 363 - Tserriednich Nen",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 108537,
+        "ns": 6,
+        "title": "File:Vantine.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 90961,
+            "width": 314,
+            "height": 336,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/ac/Vantine.png/revision/latest?cb=20231016050936",
+            "thumbwidth": 314,
+            "thumbheight": 336,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/ac/Vantine.png/revision/latest?cb=20231016050936",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Vantine.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=108537",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-10-16T05:09:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vantine",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116987,
+        "ns": 6,
+        "title": "File:Chap 418 - Tserriednich Shoots at Unaffected Vantine.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1539029,
+            "width": 1368,
+            "height": 1247,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/3/34/Chap_418_-_Tserriednich_Shoots_at_Unaffected_Vantine.png/revision/latest/scale-to-width-down/768?cb=20261129212144",
+            "thumbwidth": 768,
+            "thumbheight": 700,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/3/34/Chap_418_-_Tserriednich_Shoots_at_Unaffected_Vantine.png/revision/latest?cb=20261129212144",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_418_-_Tserriednich_Shoots_at_Unaffected_Vantine.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=116987",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-11-29T21:21:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 418 - Tserriednich Shoots at Unaffected Vantine",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

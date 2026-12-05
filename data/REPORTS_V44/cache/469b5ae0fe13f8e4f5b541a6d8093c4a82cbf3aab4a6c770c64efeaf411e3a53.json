@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "InoShikaCho",
+        "pageid": 4697,
+        "size": 4103,
+        "wordcount": 576,
+        "snippet": "",
+        "timestamp": "2026-02-06T04:54:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Rampage of InoShikaCho",
+        "pageid": 5701,
+        "size": 5348,
+        "wordcount": 737,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:10:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tanmen",
+        "pageid": 30752,
+        "size": 2291,
+        "wordcount": 309,
+        "snippet": "",
+        "timestamp": "2026-04-28T04:08:39Z"
+      }
+    ]
+  }
+}

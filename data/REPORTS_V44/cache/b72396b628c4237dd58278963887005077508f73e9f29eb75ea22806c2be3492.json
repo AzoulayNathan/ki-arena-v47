@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Samurai Sabre Technique",
+        "pageid": 23955,
+        "size": 2702,
+        "wordcount": 379,
+        "snippet": "",
+        "timestamp": "2025-04-24T22:56:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sword",
+        "pageid": 10991,
+        "size": 8276,
+        "wordcount": 1130,
+        "snippet": "",
+        "timestamp": "2026-10-23T03:46:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Samurai",
+        "pageid": 18390,
+        "size": 12514,
+        "wordcount": 1781,
+        "snippet": "",
+        "timestamp": "2026-09-27T20:12:34Z"
+      }
+    ]
+  }
+}

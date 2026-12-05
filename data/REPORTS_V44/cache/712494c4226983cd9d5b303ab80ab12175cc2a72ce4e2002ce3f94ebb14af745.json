@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4027,
+        "ns": 0,
+        "title": "Atom Heart Father",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-08-02T19:08:56Z",
+        "lastrevid": 27394,
+        "length": 6355,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Atom_Heart_Father",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Atom_Heart_Father?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Atom_Heart_Father",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:AtomHeartFatherAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:AtomHeartFatherstat.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

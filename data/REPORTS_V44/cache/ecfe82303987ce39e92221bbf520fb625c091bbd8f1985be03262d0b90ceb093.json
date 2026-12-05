@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vergo",
+        "pageid": 161463,
+        "size": 39320,
+        "wordcount": 6293,
+        "snippet": "",
+        "timestamp": "2026-10-16T02:24:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 606",
+        "pageid": 216094,
+        "size": 7772,
+        "wordcount": 1241,
+        "snippet": "",
+        "timestamp": "2024-11-02T03:11:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 680",
+        "pageid": 170146,
+        "size": 8113,
+        "wordcount": 1324,
+        "snippet": "",
+        "timestamp": "2026-02-09T04:32:28Z"
+      }
+    ]
+  }
+}

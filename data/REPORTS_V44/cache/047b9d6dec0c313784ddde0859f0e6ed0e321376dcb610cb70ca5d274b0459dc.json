@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329410,
+        "ns": 6,
+        "title": "File:Wakasa Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 456040,
+            "width": 469,
+            "height": 671,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/a1/Wakasa_Anime_Infobox.png/revision/latest?cb=20210628221827",
+            "thumbwidth": 469,
+            "thumbheight": 671,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/a1/Wakasa_Anime_Infobox.png/revision/latest?cb=20210628221827",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Wakasa_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329410",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-28T22:18:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wakasa Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329414,
+        "ns": 6,
+        "title": "File:Wakasa Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17346,
+            "width": 102,
+            "height": 113,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Wakasa_Manga_Infobox.png/revision/latest?cb=20210628222035",
+            "thumbwidth": 102,
+            "thumbheight": 113,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Wakasa_Manga_Infobox.png/revision/latest?cb=20210628222035",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Wakasa_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329414",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-28T22:20:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wakasa Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Marine Headquarters",
+        "pageid": 11050,
+        "size": 8900,
+        "wordcount": 1361,
+        "snippet": "",
+        "timestamp": "2026-07-30T07:19:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marines",
+        "pageid": 1524,
+        "size": 80002,
+        "wordcount": 12299,
+        "snippet": "",
+        "timestamp": "2026-11-25T17:57:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Captain (Marine Rank)",
+        "pageid": 33956,
+        "size": 4306,
+        "wordcount": 646,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:34:57Z"
+      }
+    ]
+  }
+}

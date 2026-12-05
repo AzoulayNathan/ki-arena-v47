@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Axe",
+        "pageid": 164823,
+        "size": 5714,
+        "wordcount": 889,
+        "snippet": "",
+        "timestamp": "2026-12-03T18:23:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Portgas D. Ace",
+        "pageid": 306850,
+        "size": 75160,
+        "wordcount": 12507,
+        "snippet": "",
+        "timestamp": "2026-11-30T03:11:15Z"
+      }
+    ]
+  }
+}

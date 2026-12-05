@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 15512,
+        "ns": 6,
+        "title": "Fichier:Yajirobe futur.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 324571,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/1/12/Yajirobe_futur.png/revision/latest?cb=20160206201150&path-prefix=fr",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/1/12/Yajirobe_futur.png/revision/latest?cb=20160206201150&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Yajirobe_futur.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=15512",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-02-06T20:11:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yajirobe futur",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 15513,
+        "ns": 6,
+        "title": "Fichier:Yajirobé lors du décès de goku.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 310850,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/3e/Yajirob%C3%A9_lors_du_d%C3%A9c%C3%A8s_de_goku.png/revision/latest?cb=20160206201440&path-prefix=fr",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/3e/Yajirob%C3%A9_lors_du_d%C3%A9c%C3%A8s_de_goku.png/revision/latest?cb=20160206201440&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Yajirob%C3%A9_lors_du_d%C3%A9c%C3%A8s_de_goku.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=15513",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-02-06T20:14:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yajirobé lors du décès de goku",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 18381,
+        "ns": 6,
+        "title": "Fichier:Yajirobe futur dbs.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1044849,
+            "width": 1552,
+            "height": 770,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a2/Yajirobe_futur_dbs.png/revision/latest/scale-to-width-down/768?cb=20160829075638&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 381,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a2/Yajirobe_futur_dbs.png/revision/latest?cb=20160829075638&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Yajirobe_futur_dbs.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=18381",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-08-29T07:56:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yajirobe futur dbs",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

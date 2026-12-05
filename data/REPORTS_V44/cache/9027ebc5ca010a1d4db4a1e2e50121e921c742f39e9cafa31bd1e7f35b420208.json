@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "West Kai",
+        "pageid": 3891,
+        "size": 10118,
+        "wordcount": 1646,
+        "snippet": "",
+        "timestamp": "2025-07-24T05:57:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kai",
+        "pageid": 3557,
+        "size": 8194,
+        "wordcount": 1325,
+        "snippet": "",
+        "timestamp": "2026-11-20T02:12:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Kai",
+        "pageid": 3305,
+        "size": 8369,
+        "wordcount": 1291,
+        "snippet": "",
+        "timestamp": "2026-11-20T02:12:48Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4888,
+        "ns": 0,
+        "title": "Noko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424225,
+        "length": 3178,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Noko",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Noko?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Noko",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noko.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noko 1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noko Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

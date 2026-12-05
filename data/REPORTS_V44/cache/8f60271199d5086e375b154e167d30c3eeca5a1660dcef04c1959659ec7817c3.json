@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zuno",
+        "pageid": 534570,
+        "size": 5145,
+        "wordcount": 744,
+        "snippet": "",
+        "timestamp": "2025-07-08T02:27:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zuno's Attendants",
+        "pageid": 606102,
+        "size": 2660,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2026-06-01T02:36:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zuno's Planet",
+        "pageid": 537200,
+        "size": 1757,
+        "wordcount": 252,
+        "snippet": "",
+        "timestamp": "2025-07-19T04:10:10Z"
+      }
+    ]
+  }
+}

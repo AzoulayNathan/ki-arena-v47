@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 13,
+      "suggestion": "bandai de jonathan",
+      "suggestionsnippet": "<em>bandai</em> de jonathan"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jonathan Joestar",
+        "pageid": 2632,
+        "size": 64493,
+        "wordcount": 10385,
+        "snippet": "な…何よりもエリナの名誉を取りもどすため戦わなくてはならない！Ka... kanawanai... <span class=\"searchmatch\">De</span>... demo make rarenai... moshi kono kenka <span class=\"searchmatch\">de</span> maketara korekara isshō Dio no kage <span class=\"searchmatch\">de</span> odōdo to seikatsu shinakute wa naranai",
+        "timestamp": "2026-11-29T07:15:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Erina Pendleton",
+        "pageid": 1741,
+        "size": 76210,
+        "wordcount": 10500,
+        "snippet": "reuniting with <span class=\"searchmatch\">Jonathan</span> Erina as a nurse Marrying with <span class=\"searchmatch\">Jonathan</span> Erina blushing On her honeymoon with <span class=\"searchmatch\">Jonathan</span> Erina&#039;s last kiss with <span class=\"searchmatch\">Jonathan</span> Erina holding",
+        "timestamp": "2026-11-28T12:28:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Stone Mask",
+        "pageid": 4054,
+        "size": 55054,
+        "wordcount": 5601,
+        "snippet": "Mask Banpresto Crane Game Ichiban Kuji LOGO <span class=\"searchmatch\">de</span> Collection Ichiban Kuji LOGO <span class=\"searchmatch\">de</span> Collection Ichiban Kuji LOGO <span class=\"searchmatch\">de</span> Collection Collection Figure Rich TAITO Mouse",
+        "timestamp": "2026-11-28T12:59:07Z"
+      }
+    ]
+  }
+}

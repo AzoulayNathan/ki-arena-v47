@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lisa Lisa",
+        "pageid": 2555,
+        "size": 17669,
+        "wordcount": 2815,
+        "snippet": "",
+        "timestamp": "2026-10-27T16:05:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "JoJo's Bizarre Adventure : All Star Battle",
+        "pageid": 354,
+        "size": 554944,
+        "wordcount": 83927,
+        "snippet": "",
+        "timestamp": "2023-04-17T09:15:14Z"
+      }
+    ]
+  }
+}

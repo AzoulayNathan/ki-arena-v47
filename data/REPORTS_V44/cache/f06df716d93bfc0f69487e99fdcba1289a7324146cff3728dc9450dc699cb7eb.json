@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Egg of the Perfect World",
+        "pageid": 2197,
+        "size": 10613,
+        "wordcount": 1691,
+        "snippet": "",
+        "timestamp": "2025-12-20T12:33:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 10 (2016 Anime)",
+        "pageid": 15551,
+        "size": 10319,
+        "wordcount": 1675,
+        "snippet": "",
+        "timestamp": "2024-10-27T20:11:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Apostle",
+        "pageid": 1901,
+        "size": 8352,
+        "wordcount": 1255,
+        "snippet": "",
+        "timestamp": "2025-12-26T23:12:33Z"
+      }
+    ]
+  }
+}

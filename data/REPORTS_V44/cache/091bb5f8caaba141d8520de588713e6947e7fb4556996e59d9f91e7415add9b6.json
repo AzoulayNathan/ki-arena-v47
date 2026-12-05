@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sukuwara",
+        "pageid": 572,
+        "size": 18831,
+        "wordcount": 3068,
+        "snippet": "",
+        "timestamp": "2024-07-31T22:01:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Longhi",
+        "pageid": 13239,
+        "size": 18380,
+        "wordcount": 3035,
+        "snippet": "",
+        "timestamp": "2025-02-07T21:51:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vezze",
+        "pageid": 429,
+        "size": 12188,
+        "wordcount": 1968,
+        "snippet": "",
+        "timestamp": "2025-09-17T19:29:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Adolf",
+        "pageid": 2781,
+        "size": 4425,
+        "wordcount": 704,
+        "snippet": "",
+        "timestamp": "2026-02-03T04:49:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Collette",
+        "pageid": 2772,
+        "size": 4553,
+        "wordcount": 714,
+        "snippet": "",
+        "timestamp": "2025-09-20T14:13:06Z"
+      }
+    ]
+  }
+}

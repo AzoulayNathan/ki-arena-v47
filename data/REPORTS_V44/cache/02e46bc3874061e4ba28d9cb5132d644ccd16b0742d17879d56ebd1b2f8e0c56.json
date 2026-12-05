@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pintar",
+        "pageid": 4115,
+        "size": 4883,
+        "wordcount": 716,
+        "snippet": "",
+        "timestamp": "2026-07-06T23:51:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Forfeit of Piccolo",
+        "pageid": 4943,
+        "size": 8088,
+        "wordcount": 1131,
+        "snippet": "",
+        "timestamp": "2026-09-29T01:02:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killa",
+        "pageid": 1572,
+        "size": 5594,
+        "wordcount": 820,
+        "snippet": "",
+        "timestamp": "2026-02-04T01:48:40Z"
+      }
+    ]
+  }
+}

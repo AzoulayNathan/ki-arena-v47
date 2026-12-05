@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kief",
+        "pageid": 19120,
+        "size": 3944,
+        "wordcount": 594,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:15:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage des Announcers",
+        "pageid": 600080,
+        "size": 2124,
+        "wordcount": 275,
+        "snippet": "",
+        "timestamp": "2026-11-08T23:39:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage d'Ippon Oubo",
+        "pageid": 600081,
+        "size": 1332,
+        "wordcount": 168,
+        "snippet": "",
+        "timestamp": "2026-11-08T23:38:44Z"
+      }
+    ]
+  }
+}

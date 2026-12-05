@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Germa 66",
+        "pageid": 282423,
+        "size": 27635,
+        "wordcount": 4207,
+        "snippet": "",
+        "timestamp": "2026-11-11T04:24:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Germa Kingdom",
+        "pageid": 287672,
+        "size": 25085,
+        "wordcount": 3859,
+        "snippet": "",
+        "timestamp": "2026-08-13T15:06:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Germa Cannon",
+        "pageid": 357536,
+        "size": 2226,
+        "wordcount": 320,
+        "snippet": "",
+        "timestamp": "2026-12-03T23:03:17Z"
+      }
+    ]
+  }
+}

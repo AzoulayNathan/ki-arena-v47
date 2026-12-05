@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Trish Una",
+        "pageid": 3699,
+        "size": 21480,
+        "wordcount": 3489,
+        "snippet": "",
+        "timestamp": "2025-08-26T20:42:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Spice Girl",
+        "pageid": 1497,
+        "size": 7992,
+        "wordcount": 1289,
+        "snippet": "",
+        "timestamp": "2025-03-25T13:29:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Diavolo",
+        "pageid": 2449,
+        "size": 32444,
+        "wordcount": 5339,
+        "snippet": "",
+        "timestamp": "2024-10-28T22:08:19Z"
+      }
+    ]
+  }
+}

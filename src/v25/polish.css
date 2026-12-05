@@ -1,0 +1,41 @@
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v25-object-art{display:none!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-art-note,.v25-app .v21-art-note,.v25-app .v25-gear-meta,.v25-app .v21-signature{display:none!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-equipment .v21-equip-photo{object-fit:cover!important;object-position:50% 28%!important;padding:0!important;filter:none!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-equipment .v21-card-copy>strong{font-size:clamp(15px,11cqw,34px)!important;margin-bottom:8px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-equipment .v21-card-copy{padding-top:18%!important}
+body.v25-app .v25-relic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:16px}
+body.v25-app .v25-relic-grid .c-entry .c-face{position:relative}
+body.v25-app .v25-relic-help{margin:0 0 12px;color:#52616a;font-size:14px}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v25-relic-toggle{margin:10px;min-height:44px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v15-world-pills{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v191-collection-switch select{min-height:44px;padding:8px;border:1px solid #b6c5ba;border-radius:7px;background:#fffaf0;color:#17333e}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v24-memory-caption h2{color:#fff4d9!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v24-memory-caption .a-eyebrow{color:#f7d49b!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v24-pantheon .a-pantheon-actions{background:transparent!important;box-shadow:none!important}
+@media(max-width:600px){body.v25-app .v15-world-pills{gap:4px!important}body.v25-app .v15-world-pills button{font-size:10px!important;padding:8px 4px!important}body.v25-app .v191-collection-switch{flex-wrap:wrap;gap:8px}}
+
+.v25-relic-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}.v25-relic-gallery details{background:#fffbf2;border:1px solid #c8bda2;border-radius:16px;padding:18px;color:#23303a}.v25-relic-gallery summary{display:flex;align-items:center;gap:16px;cursor:pointer;font-weight:800;font-size:17px;min-height:80px}.v25-relic-gallery img{width:64px;height:64px}.v25-relic-gallery small{display:block;font-weight:500;margin-top:8px;color:#52606b;font-size:13px}.v25-relic-gallery p{line-height:1.55;font-size:16px}.v25-relic-gallery button{margin-top:14px}.v191-kind-tabs{flex-wrap:wrap}
+
+body.v25-app .v25-gear-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;min-height:30px;font-size:13px}.v25-gear-meta b{border:1px solid #bca45b;border-radius:5px;padding:4px 7px;color:#efdfae}.finish-white .v25-gear-meta b{color:#27363b}.v25-gear-meta small{font-size:11px!important}.v25-app .v21-equipment .v21-art-note{font-size:10px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .a-modal.compact:has(.v20-inspect){width:min(960px,calc(100vw - 28px))!important;max-width:960px!important;max-height:calc(100dvh - 32px)!important;overflow:auto!important;padding:26px!important;border-radius:20px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect{padding:16px!important;background:transparent!important;width:100%!important;max-height:none!important;overflow:visible!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect-layout{display:grid!important;grid-template-columns:minmax(0,340px) minmax(0,1fr)!important;gap:30px!important;align-items:center!important;width:100%!important;min-height:490px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect-copy{padding:0!important;background:transparent!important;max-height:none!important;overflow:visible!important;min-width:0!important;color:#24343d!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect .a-inspect-card{margin:0 auto!important;align-self:center!important;width:100%!important;max-width:320px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect .a-inspect-techs{display:grid!important;gap:12px!important;margin:0!important;padding:0!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect .v20-tech{background:#eee9dc!important;border:1px solid #d9d0b9!important;padding:15px 18px!important;border-radius:12px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect .v20-tech b{display:block!important;color:#183340!important;font-size:19px!important;line-height:1.22!important;margin-bottom:7px!important}
+body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect .v20-tech span{color:#3b4b50!important;font-size:15px!important;line-height:1.5!important}
+@media(max-width:700px){body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect-layout{grid-template-columns:minmax(0,1fr)!important;gap:20px!important;min-height:0!important}body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .a-modal.compact:has(.v20-inspect){padding:14px!important}body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect .a-inspect-card{max-width:240px!important}body.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect{padding:22px 0 0!important}}
+
+body.v25-app .v22-loot-cards{scrollbar-width:thin;scrollbar-color:#78999c transparent}body.v25-app .v22-loot-cards::-webkit-scrollbar{height:4px}body.v25-app .v22-loot-cards::-webkit-scrollbar-thumb{background:#78999c;border-radius:8px}.v25-origin{font-size:13px!important;line-height:1.5;color:#52616a!important}
+
+
+/* Berserk / JoJo world select + record on setup */
+.v25-world-card{position:relative;overflow:hidden;isolation:isolate;}
+.v25-world-card .a-world-art{position:absolute;inset:0;background:var(--world-art) center/cover no-repeat;opacity:.35;z-index:0;pointer-events:none;}
+.v25-world-card > *:not(.a-world-art){position:relative;z-index:1;}
+.v23-record-chip{display:inline-flex;align-items:center;gap:.35rem;margin-top:.35rem;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;}
+.v23-record-chip .v23-record-label{opacity:.75;font-weight:600;}
+.v23-record-chip .v23-record-num{font-size:1rem;}
+.v23-record-chip.is-empty{opacity:.45;}

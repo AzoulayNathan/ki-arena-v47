@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Barbe Rose",
+        "pageid": 457706,
+        "size": 4449,
+        "wordcount": 657,
+        "snippet": "",
+        "timestamp": "2026-11-07T18:25:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Barbe Rose",
+        "pageid": 610496,
+        "size": 2995,
+        "wordcount": 435,
+        "snippet": "",
+        "timestamp": "2026-11-06T16:18:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Moda",
+        "pageid": 11169,
+        "size": 6508,
+        "wordcount": 1029,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:36:18Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 32,
+      "suggestion": "chérie polnareff part 3 ball",
+      "suggestionsnippet": "chérie polnareff part 3 <em>ball</em>"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Stardust Crusaders",
+        "pageid": 4026,
+        "size": 66114,
+        "wordcount": 7963,
+        "snippet": "Original &quot;The End&quot; page for <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">3</span>: Joseph, Jotaro and <span class=\"searchmatch\">Polnareff</span> return to their respective countries Current &quot;The End&quot; page for <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">3</span>: Joseph and Jotaro on",
+        "timestamp": "2026-10-08T07:47:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "SC Episode 16",
+        "pageid": 3597,
+        "size": 8507,
+        "wordcount": 1258,
+        "snippet": "Joseph Joestar Jean Pierre <span class=\"searchmatch\">Polnareff</span> Enya the Hag (Death) Noriaki Kakyoin Steely Dan (Debut)First appearance <span class=\"searchmatch\">Chérie</span> <span class=\"searchmatch\">Polnareff</span> (Mentioned)Mentioned only",
+        "timestamp": "2026-10-19T19:39:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Diamond Records",
+        "pageid": 2433,
+        "size": 54871,
+        "wordcount": 7453,
+        "snippet": "and VFX Files <span class=\"searchmatch\">3</span>☆ Dire <span class=\"searchmatch\">3</span>☆, 4☆, and 6☆ Straizo <span class=\"searchmatch\">3</span>☆, 4☆, and Alternate 6☆ Dio Brando (Phantom Blood) <span class=\"searchmatch\">3</span>☆ and 4☆ Wang Chan <span class=\"searchmatch\">3</span>☆ and 4☆ Bruford <span class=\"searchmatch\">3</span>☆ Tarkus 6☆ Caesar",
+        "timestamp": "2026-07-13T22:35:17Z"
+      }
+    ]
+  }
+}

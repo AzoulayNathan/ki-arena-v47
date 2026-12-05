@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Flower Angel",
+        "pageid": 614532,
+        "size": 4810,
+        "wordcount": 696,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:40:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Navires de la Marine",
+        "pageid": 84604,
+        "size": 7773,
+        "wordcount": 1278,
+        "snippet": "",
+        "timestamp": "2026-10-26T11:55:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1087",
+        "pageid": 610308,
+        "size": 5774,
+        "wordcount": 914,
+        "snippet": "",
+        "timestamp": "2026-10-05T16:05:44Z"
+      }
+    ]
+  }
+}

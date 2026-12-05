@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 11834,
+        "ns": 0,
+        "title": "Ministre sénestre",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471511,
+        "length": 4392,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ministre_s%C3%A9nestre",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ministre_s%C3%A9nestre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ministre_s%C3%A9nestre",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Ministre sénestre Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ministre sénestre Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ministre sénestre Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ministre sénestre Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ministre sénestre à 46 ans.png"
+          }
+        ]
+      }
+    ]
+  }
+}

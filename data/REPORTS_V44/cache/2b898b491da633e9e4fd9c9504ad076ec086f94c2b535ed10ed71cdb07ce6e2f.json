@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2022-08-02T11:13:43Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 335494,
+        "ns": 6,
+        "title": "File:Fukumi Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 24344,
+            "width": 241,
+            "height": 271,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Fukumi_Manga_Infobox.png/revision/latest?cb=20240623184303",
+            "thumbwidth": 241,
+            "thumbheight": 271,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Fukumi_Manga_Infobox.png/revision/latest?cb=20240623184303",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Fukumi_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=335494",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-23T18:43:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Fukumi Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

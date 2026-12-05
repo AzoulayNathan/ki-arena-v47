@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2018-03-25T15:24:37Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 69475,
+        "ns": 6,
+        "title": "File:Unknown.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 31183,
+            "width": 1268,
+            "height": 1270,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/dd/Unknown.png/revision/latest/scale-to-width-down/768?cb=20180325163626",
+            "thumbwidth": 768,
+            "thumbheight": 769,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/dd/Unknown.png/revision/latest?cb=20180325163626",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Unknown.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=69475",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-25T16:36:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unknown",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

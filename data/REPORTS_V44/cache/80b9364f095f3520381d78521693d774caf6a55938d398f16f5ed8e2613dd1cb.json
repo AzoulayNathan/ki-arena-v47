@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kin'emon",
+        "pageid": 324999,
+        "size": 55039,
+        "wordcount": 8695,
+        "snippet": "",
+        "timestamp": "2026-09-27T00:38:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kin'emon/History",
+        "pageid": 324998,
+        "size": 66920,
+        "wordcount": 10949,
+        "snippet": "",
+        "timestamp": "2025-11-09T23:29:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nine Red Scabbards",
+        "pageid": 313649,
+        "size": 37216,
+        "wordcount": 5829,
+        "snippet": "",
+        "timestamp": "2026-07-30T05:02:54Z"
+      }
+    ]
+  }
+}

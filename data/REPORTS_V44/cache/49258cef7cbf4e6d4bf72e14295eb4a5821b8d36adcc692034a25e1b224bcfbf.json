@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dogman",
+        "pageid": 96642,
+        "size": 6652,
+        "wordcount": 1006,
+        "snippet": "",
+        "timestamp": "2026-08-22T20:04:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dogman/Image Gallery",
+        "pageid": 114541,
+        "size": 522,
+        "wordcount": 65,
+        "snippet": "",
+        "timestamp": "2024-11-17T20:33:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sodom",
+        "pageid": 96660,
+        "size": 4405,
+        "wordcount": 693,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:17:22Z"
+      }
+    ]
+  }
+}

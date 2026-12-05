@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 29474,
+        "ns": 0,
+        "title": "Juhnde",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424639,
+        "length": 1528,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Juhnde",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Juhnde?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Juhnde",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yunde.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3561,
+        "ns": 0,
+        "title": "Mez",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-20T02:30:54Z",
+        "lastrevid": 2279319,
+        "length": 5486,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mez",
+        "editurl": "https://dragonball.fandom.com/wiki/Mez?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mez",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GTGozMez.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goz&Mez(BuuSaga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goz and Mez2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goz and Mez begging for mercy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goz and Mez fall out of the bushes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goz and Mez talk to Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mez.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mez1.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:MezDBZ.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MezLOG.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mez artwork.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mezcensored.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

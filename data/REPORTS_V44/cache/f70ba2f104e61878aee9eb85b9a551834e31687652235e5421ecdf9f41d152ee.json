@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Son Goku",
+        "pageid": 532,
+        "size": 153244,
+        "wordcount": 25021,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:35:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Son Goku Jr.",
+        "pageid": 2684,
+        "size": 5965,
+        "wordcount": 980,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:31:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Saiyan Divin",
+        "pageid": 1361,
+        "size": 9832,
+        "wordcount": 1561,
+        "snippet": "",
+        "timestamp": "2026-09-27T17:35:22Z"
+      }
+    ]
+  }
+}

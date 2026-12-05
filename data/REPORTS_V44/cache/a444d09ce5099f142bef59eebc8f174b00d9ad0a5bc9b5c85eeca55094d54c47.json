@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "King Furry",
+        "pageid": 4116,
+        "size": 9102,
+        "wordcount": 1363,
+        "snippet": "",
+        "timestamp": "2026-10-30T20:43:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Master Roshi",
+        "pageid": 1835,
+        "size": 15618,
+        "wordcount": 2493,
+        "snippet": "",
+        "timestamp": "2026-10-21T18:02:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Castilian Spanish dub",
+        "pageid": 646065,
+        "size": 37149,
+        "wordcount": 5882,
+        "snippet": "",
+        "timestamp": "2026-11-22T06:32:54Z"
+      }
+    ]
+  }
+}

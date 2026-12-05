@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3164,
+        "ns": 0,
+        "title": "Chaozu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 116869,
+        "length": 11438,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Chaozu",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Chaozu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Chaozu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:20161123225510-65835645-me.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:381px-Chiaotzu23WMAT.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:640px-Chiaotzu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chaoz Saga Cell.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chiaotzu (1).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chiaotzu alt outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2013-09-11-21h00m40s95.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2010-03-15-07h32m20s119.png"
+          }
+        ]
+      }
+    ]
+  }
+}

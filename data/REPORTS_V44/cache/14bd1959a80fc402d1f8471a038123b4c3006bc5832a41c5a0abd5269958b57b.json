@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Thousand Sunny",
+        "pageid": 377,
+        "size": 23180,
+        "wordcount": 3813,
+        "snippet": "",
+        "timestamp": "2026-12-03T17:03:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece - Le Thousand Sunny",
+        "pageid": 616242,
+        "size": 34669,
+        "wordcount": 4600,
+        "snippet": "",
+        "timestamp": "2026-11-29T15:06:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shiro Mokuba I",
+        "pageid": 1760,
+        "size": 4268,
+        "wordcount": 672,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:33:08Z"
+      }
+    ]
+  }
+}

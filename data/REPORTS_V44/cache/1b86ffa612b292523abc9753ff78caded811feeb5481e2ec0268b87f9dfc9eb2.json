@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348983,
+        "ns": 0,
+        "title": "Taka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2083025,
+        "length": 2139,
+        "fullurl": "https://onepiece.fandom.com/wiki/Taka",
+        "editurl": "https://onepiece.fandom.com/wiki/Taka?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Taka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Taka Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Taka Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

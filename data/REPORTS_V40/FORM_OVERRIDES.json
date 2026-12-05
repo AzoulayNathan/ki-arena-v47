@@ -1,0 +1,38 @@
+{
+  "DB:db-freezer-premiere-forme": {
+    "path": "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+    "status": "FORM_SOURCE_GALLERY",
+    "source_page": "https://dragonball.fandom.com/wiki/Frieza/Power%20and%20Abilities",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/1/11/First_Form_Frieza_render_%28Resurrection_%E2%80%98F%E2%80%99%29.png/revision/latest?cb=20150312135557"
+  },
+  "DB:db-freezer-troisieme-forme": {
+    "path": "assets/v40/portraits/form-db-freezer-troisieme-forme.webp",
+    "status": "FORM_SOURCE_GALLERY",
+    "source_page": "https://dragonball.fandom.com/wiki/Frieza/Power%20and%20Abilities",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/5/5c/FriezaThirdFormNV.png/revision/latest?cb=20250317210622"
+  },
+  "DB:db-freezer-forme-finale": {
+    "path": "assets/v40/portraits/form-db-freezer-forme-finale.webp",
+    "status": "FORM_SOURCE_GALLERY",
+    "source_page": "https://dragonball.fandom.com/wiki/Frieza/Power%20and%20Abilities",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/0/00/FriezaFinalFormEp84.png/revision/latest?cb=20110906132107"
+  },
+  "DB:db-freezer-mecha-freezer": {
+    "path": "assets/v40/portraits/form-db-freezer-mecha-freezer.webp",
+    "status": "FORM_SOURCE_GALLERY",
+    "source_page": "https://dragonball.fandom.com/wiki/Frieza/Power%20and%20Abilities",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/6/68/Cyborg_Frieza1.PNG/revision/latest?cb=20140411075922"
+  },
+  "DB:db-freezer-golden-freezer": {
+    "path": "assets/v40/portraits/form-db-freezer-golden-freezer.webp",
+    "status": "FORM_SOURCE_GALLERY",
+    "source_page": "https://dragonball.fandom.com/wiki/Frieza/Power%20and%20Abilities",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/1/1b/Golden_Frieza_full.png/revision/latest?cb=20170403224005"
+  },
+  "DB:db-freezer-black-freezer": {
+    "path": "assets/v40/portraits/form-db-freezer-black-freezer.webp",
+    "status": "FORM_SOURCE_GALLERY",
+    "source_page": "https://dragonball.fandom.com/wiki/Frieza/Power%20and%20Abilities",
+    "image": "https://static.wikia.nocookie.net/dragonball/images/a/a1/Black_Frieza_Render.png/revision/latest?cb=20230602003426"
+  }
+}

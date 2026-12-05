@@ -1,0 +1,660 @@
+{
+  "continue": {
+    "imcontinue": "3466|FriezaSoldierNV01.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Cellule de régénération",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Cellule_de_r%C3%A9g%C3%A9n%C3%A9ration",
+        "editurl": "https://dragonball.fandom.com/wiki/Cellule_de_r%C3%A9g%C3%A9n%C3%A9ration?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cellule_de_r%C3%A9g%C3%A9n%C3%A9ration"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule d'observation",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Capsule_d%27observation",
+        "editurl": "https://dragonball.fandom.com/wiki/Capsule_d%27observation?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Capsule_d%27observation"
+      },
+      {
+        "ns": 0,
+        "title": "Amplificateur de ki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Amplificateur_de_ki",
+        "editurl": "https://dragonball.fandom.com/wiki/Amplificateur_de_ki?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Amplificateur_de_ki"
+      },
+      {
+        "ns": 0,
+        "title": "Satellite de Pilaf",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Satellite_de_Pilaf",
+        "editurl": "https://dragonball.fandom.com/wiki/Satellite_de_Pilaf?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Satellite_de_Pilaf"
+      },
+      {
+        "ns": 0,
+        "title": "Machine de gravité",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Machine_de_gravit%C3%A9",
+        "editurl": "https://dragonball.fandom.com/wiki/Machine_de_gravit%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Machine_de_gravit%C3%A9"
+      },
+      {
+        "ns": 0,
+        "title": "Module de gravité",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Module_de_gravit%C3%A9",
+        "editurl": "https://dragonball.fandom.com/wiki/Module_de_gravit%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Module_de_gravit%C3%A9"
+      },
+      {
+        "ns": 0,
+        "title": "Bracelet de Bulma",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Bracelet_de_Bulma",
+        "editurl": "https://dragonball.fandom.com/wiki/Bracelet_de_Bulma?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bracelet_de_Bulma"
+      },
+      {
+        "ns": 0,
+        "title": "Boussole des Kaio",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Boussole_des_Kaio",
+        "editurl": "https://dragonball.fandom.com/wiki/Boussole_des_Kaio?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Boussole_des_Kaio"
+      },
+      {
+        "ns": 0,
+        "title": "Balise de riposte",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Balise_de_riposte",
+        "editurl": "https://dragonball.fandom.com/wiki/Balise_de_riposte?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Balise_de_riposte"
+      },
+      {
+        "ns": 0,
+        "title": "Scouter d'élite",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Scouter_d%27%C3%A9lite",
+        "editurl": "https://dragonball.fandom.com/wiki/Scouter_d%27%C3%A9lite?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Scouter_d%27%C3%A9lite"
+      },
+      {
+        "ns": 0,
+        "title": "Sceau du Mafūba",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Sceau_du_Maf%C5%ABba",
+        "editurl": "https://dragonball.fandom.com/wiki/Sceau_du_Maf%C5%ABba?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Sceau_du_Maf%C5%ABba"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule Hoï-Poï",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Capsule_Ho%C3%AF-Po%C3%AF",
+        "editurl": "https://dragonball.fandom.com/wiki/Capsule_Ho%C3%AF-Po%C3%AF?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Capsule_Ho%C3%AF-Po%C3%AF"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule de moto",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Capsule_de_moto",
+        "editurl": "https://dragonball.fandom.com/wiki/Capsule_de_moto?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Capsule_de_moto"
+      },
+      {
+        "ns": 0,
+        "title": "Balise de Namek",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Balise_de_Namek",
+        "editurl": "https://dragonball.fandom.com/wiki/Balise_de_Namek?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Balise_de_Namek"
+      },
+      {
+        "ns": 0,
+        "title": "Anneau du temps",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Anneau_du_temps",
+        "editurl": "https://dragonball.fandom.com/wiki/Anneau_du_temps?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Anneau_du_temps"
+      },
+      {
+        "ns": 0,
+        "title": "Carapace d'entraînement de Kamé Sennin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Carapace_d%27entra%C3%AEnement_de_Kam%C3%A9_Sennin",
+        "editurl": "https://dragonball.fandom.com/wiki/Carapace_d%27entra%C3%AEnement_de_Kam%C3%A9_Sennin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Carapace_d%27entra%C3%AEnement_de_Kam%C3%A9_Sennin"
+      },
+      {
+        "ns": 0,
+        "title": "Gilet de la Patrouille Galactique",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Gilet_de_la_Patrouille_Galactique",
+        "editurl": "https://dragonball.fandom.com/wiki/Gilet_de_la_Patrouille_Galactique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gilet_de_la_Patrouille_Galactique"
+      },
+      {
+        "ns": 0,
+        "title": "Armure de l'armée du Ruban Rouge",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_de_l%27arm%C3%A9e_du_Ruban_Rouge",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_de_l%27arm%C3%A9e_du_Ruban_Rouge?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_de_l%27arm%C3%A9e_du_Ruban_Rouge"
+      },
+      {
+        "pageid": 3437,
+        "ns": 0,
+        "title": "Dragon Radar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-09T04:18:44Z",
+        "lastrevid": 2277247,
+        "length": 19363,
+        "fullurl": "https://dragonball.fandom.com/wiki/Dragon_Radar",
+        "editurl": "https://dragonball.fandom.com/wiki/Dragon_Radar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dragon_Radar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BlueWithDragonRadar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bulma tracking Gohan's Dragon Ball with Dragon Radar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bulma tracking Gohan's Dragon Ball with Dragon Radar 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bulma using the Dragon Radar (EP1).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Curse of the Blood Rubies - Bulma checking the Dragon Radar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBLocationsOnNamek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBSep29 - Bulma with the Dragon Radar.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ - 224 -(by dbzf.ten.lt) 20120303-15121056.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions Timespace Radar CCFD49 Ziku (Opening Cutscene).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DOufus Dragonall.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbzmovie10 050.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Dragon Radar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonRadar(PtP).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonRadar.Ep.056.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Radar - The World's Strongest - 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Radar - Tree of Might - 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GiruRadar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koreandragonradar.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Radar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Red Ribbon Army DB Ep 68 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Rader and Dragon Radar.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Dragon Radar (Evolution).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The World's Strongest - Oolong recalls when he stole the Dragon Radar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Turbo6(DB).PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xeno Dragon Radar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xeno Dragon Radar sideview.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 3466,
+        "ns": 0,
+        "title": "Scouter",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2277991,
+        "length": 85978,
+        "fullurl": "https://dragonball.fandom.com/wiki/Scouter",
+        "editurl": "https://dragonball.fandom.com/wiki/Scouter?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Scouter",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:3DSScouter1(DBHUM).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:3DSScouter2(DBHUM).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:3DSScouter4(DBHUM).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:3DSScouter5(DBHUM).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AbokadoScouter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Android19Scouter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AoS - Scouter Vegeta mugshot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arm Blaster.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BarcodeBattlerZ2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Bardock's scouter detects his crew.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Tora trying to reach for his scouter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beat CG.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Hawk scanned by Scouter (Dragon Ball Z - Attack Of The Saiyans).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brennan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BulmaScooter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bulma using Raditz's scouter to read Goku's power.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter5.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter6.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterChecksGoku.Ep.66.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterJeice.Ep.67.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Butterman.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buu's fury Mr. Popo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CHIAOTZU LEGACY OF GOKU II SCOUTER DATA.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Calum.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CaptainGinyuGreenScouter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Captain Ginyu's BP after Z-Battle (Super Sonic Warriors).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charles.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cheelai and Lemo.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cheelai art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdJeece&Commannder&Kanazian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdSurvivor1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdVegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cooler's Revenge - Neiz's scouter detects Krillin's energy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cooler's Revenge - Salza's scouter breaks.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cooler's Revenge - Salza walking to the cave Goku's in.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CuiNamekNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBC205 01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH - Beat wearing Scouter gameplay.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH - Masked Saiyan's power level.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH - Masked Saiyan's power level 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH God Mission 1 (GDM1) Beat's Capsule Corp Scouter reading Resurrected Frieza's Power Level (GDM1 Trailer - Resurrection 'F').png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH God Mission 1 (GDM1) Xeno Trunks' Capsule Corp Scouter (GDM1 Trailer - Resurrection F).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBOPTO1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 80 06.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV2 A Desperate History Saga Future Warrior (Female Saiyan) Scroll of Eternity (Alternate ''Future'' Timeline, Age 780).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV2 Artwork (Loading Screen) Artwork 28 (Saiyan Future Warrior riding Flying Nimbus with Goku (Final DBZ Gi) & Majuub (Kid Outfit) flying alongside).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZSSWVictory.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ episode 8 storyboard.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions - Turtz.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz buu's fury.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz buu's fury2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz buu's fury3.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz buu's fury4.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DodoScout2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dodoria, Captain Ginyu and Recoome grin at King Vegeta bowing to Frieza.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle - Android 16's power level.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonBallJumpSpecial200834.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Soul - Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonballZ-Episode001ws 89.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep47cap3.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eyrias.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Final Form Frieza wearing a new line Scouter (Promotional clip for DBS - Broly).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Final Form Frieza wearing a new line Scouter (Promotional clip for DBS - Broly) 04.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fisshi2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza's Subordinates charge at Future Trunks (manga).png"
+          }
+        ]
+      }
+    ]
+  }
+}

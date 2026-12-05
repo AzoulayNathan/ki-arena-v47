@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 30,
+      "suggestion": "liste de boingo",
+      "suggestionsnippet": "<em>liste</em> de boingo"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Boingo/fr",
+        "pageid": 163030,
+        "size": 28831,
+        "wordcount": 4085,
+        "snippet": "adressé à <span class=\"searchmatch\">Boingo</span>. Thoth a remercié <span class=\"searchmatch\">Boingo</span> <span class=\"searchmatch\">de</span> l&#039;avoir lu tout ce temps et lui a dit <span class=\"searchmatch\">de</span> se séparer du <span class=\"searchmatch\">livre</span> pour un temps afin qu&#039;il se libère <span class=\"searchmatch\">de</span> l&#039;emprise",
+        "timestamp": "2026-11-19T20:32:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryoko Kakyoin/fr",
+        "pageid": 232021,
+        "size": 29421,
+        "wordcount": 4192,
+        "snippet": "le deuil <span class=\"searchmatch\">de</span> son cousin avant le début <span class=\"searchmatch\">de</span> l&#039;année d&#039;étude. Après le décès <span class=\"searchmatch\">de</span> Noriaki, Ryoko a essayé <span class=\"searchmatch\">de</span> rechercher les circonstances exactes <span class=\"searchmatch\">de</span> sa mort,",
+        "timestamp": "2026-11-20T01:15:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tohth/fr",
+        "pageid": 141594,
+        "size": 11422,
+        "wordcount": 1657,
+        "snippet": "s&#039;adresser directement à <span class=\"searchmatch\">Boingo</span>, le remerciant <span class=\"searchmatch\">de</span> l&#039;avoir toujours lu, et Thoth instruit <span class=\"searchmatch\">Boingo</span> <span class=\"searchmatch\">de</span> se séparer du <span class=\"searchmatch\">livre</span>. <span class=\"searchmatch\">Boingo</span> dit d&#039;ailleurs que Thoth",
+        "timestamp": "2026-11-20T01:26:13Z"
+      }
+    ]
+  }
+}

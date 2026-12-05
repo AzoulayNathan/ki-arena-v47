@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Scopper Gaban",
+        "pageid": 140382,
+        "size": 55641,
+        "wordcount": 9129,
+        "snippet": "",
+        "timestamp": "2026-12-04T19:25:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yamabiko and Kamakiri",
+        "pageid": 357510,
+        "size": 6543,
+        "wordcount": 957,
+        "snippet": "",
+        "timestamp": "2026-12-04T21:05:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Colon",
+        "pageid": 349442,
+        "size": 19663,
+        "wordcount": 3211,
+        "snippet": "",
+        "timestamp": "2026-11-29T15:20:15Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Galactic Patrol",
+        "pageid": 474322,
+        "size": 31390,
+        "wordcount": 4944,
+        "snippet": "",
+        "timestamp": "2026-11-30T23:52:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Police",
+        "pageid": 18525,
+        "size": 29764,
+        "wordcount": 4711,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:44:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Time Patroller Suit",
+        "pageid": 520786,
+        "size": 7036,
+        "wordcount": 1099,
+        "snippet": "",
+        "timestamp": "2026-12-02T23:48:55Z"
+      }
+    ]
+  }
+}

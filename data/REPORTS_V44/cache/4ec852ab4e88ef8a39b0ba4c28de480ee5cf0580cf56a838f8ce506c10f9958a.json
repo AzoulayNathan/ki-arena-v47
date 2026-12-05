@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Capsule Corporation",
+        "pageid": 4016,
+        "size": 18544,
+        "wordcount": 2895,
+        "snippet": "",
+        "timestamp": "2026-11-24T21:05:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule Corporation Spaceship",
+        "pageid": 71994,
+        "size": 8583,
+        "wordcount": 1335,
+        "snippet": "",
+        "timestamp": "2026-10-30T06:48:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule",
+        "pageid": 4404,
+        "size": 27205,
+        "wordcount": 4204,
+        "snippet": "",
+        "timestamp": "2026-10-30T06:22:46Z"
+      }
+    ]
+  }
+}

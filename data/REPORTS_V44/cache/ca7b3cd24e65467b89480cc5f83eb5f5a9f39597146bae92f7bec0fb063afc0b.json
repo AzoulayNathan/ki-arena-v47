@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lunch",
+        "pageid": 10977,
+        "size": 11922,
+        "wordcount": 1981,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:18:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball épisode 15",
+        "pageid": 12615,
+        "size": 1164,
+        "wordcount": 151,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:54:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bazooka",
+        "pageid": 28872,
+        "size": 1660,
+        "wordcount": 254,
+        "snippet": "",
+        "timestamp": "2026-11-26T17:47:08Z"
+      }
+    ]
+  }
+}

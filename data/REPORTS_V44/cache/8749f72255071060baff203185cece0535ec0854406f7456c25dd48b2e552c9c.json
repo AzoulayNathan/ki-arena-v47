@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 340476,
+        "ns": 0,
+        "title": "Capone Pets",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T13:10:04Z",
+        "lastrevid": 1470718,
+        "length": 5505,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Capone_Pets",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Capone_Pets?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Capone_Pets",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Capone Pets Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Capone Pets Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Capone Pets Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Capone Pez Anime Première Apparition.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pets Tome 86.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 78132,
+        "ns": 0,
+        "title": "Zakuro Custard",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425242,
+        "length": 12068,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Zakuro_Custard",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Zakuro_Custard?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Zakuro_Custard",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 390 - Zakuro's blood.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 390 - Zakuro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 393 - Zakuro and Lynch.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zakuro.png"
+          }
+        ]
+      }
+    ]
+  }
+}

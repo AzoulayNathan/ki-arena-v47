@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kozuki Oden",
+        "pageid": 313904,
+        "size": 45775,
+        "wordcount": 7660,
+        "snippet": "",
+        "timestamp": "2026-11-15T00:21:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Samouraï",
+        "pageid": 20466,
+        "size": 4294,
+        "wordcount": 652,
+        "snippet": "",
+        "timestamp": "2025-07-04T03:09:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nitôryû d'Oden",
+        "pageid": 599983,
+        "size": 4882,
+        "wordcount": 681,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:16:19Z"
+      }
+    ]
+  }
+}

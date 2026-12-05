@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wiper",
+        "pageid": 387,
+        "size": 20419,
+        "wordcount": 3335,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:01:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kamakiri",
+        "pageid": 19503,
+        "size": 6927,
+        "wordcount": 1068,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:01:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 256",
+        "pageid": 747,
+        "size": 9077,
+        "wordcount": 1482,
+        "snippet": "",
+        "timestamp": "2026-02-16T12:36:34Z"
+      }
+    ]
+  }
+}

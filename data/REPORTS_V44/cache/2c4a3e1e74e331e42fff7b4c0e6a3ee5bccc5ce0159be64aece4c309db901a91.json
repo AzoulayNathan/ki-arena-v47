@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hanafuda",
+        "pageid": 346953,
+        "size": 5642,
+        "wordcount": 846,
+        "snippet": "",
+        "timestamp": "2026-12-02T19:12:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eyecatchers",
+        "pageid": 97968,
+        "size": 55130,
+        "wordcount": 8096,
+        "snippet": "",
+        "timestamp": "2026-08-16T20:19:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ulti",
+        "pageid": 321783,
+        "size": 43520,
+        "wordcount": 6840,
+        "snippet": "",
+        "timestamp": "2026-08-28T07:33:30Z"
+      }
+    ]
+  }
+}

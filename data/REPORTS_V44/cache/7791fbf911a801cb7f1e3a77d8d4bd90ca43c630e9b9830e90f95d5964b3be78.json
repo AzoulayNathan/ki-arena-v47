@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 605452,
+        "ns": 0,
+        "title": "Mangeur d'Ile",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472470,
+        "length": 3521,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Mangeur_d%27Ile",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Mangeur_d%27Ile?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Mangeur_d%27Ile",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Brogy and Dorry Slay Island Eater.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Island Eater Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Island Eater Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mangeur d'Ile Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mangeur d'Ile Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

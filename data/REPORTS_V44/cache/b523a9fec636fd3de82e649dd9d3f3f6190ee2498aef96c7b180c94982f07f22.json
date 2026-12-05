@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 104631,
+        "ns": 0,
+        "title": "Vantine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T22:43:28Z",
+        "lastrevid": 426796,
+        "length": 7606,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Vantine",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Vantine?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Vantine",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 363 - Tserriednich Nen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 418 - Tserriednich Shoots at Unaffected Vantine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vantine.png"
+          }
+        ]
+      }
+    ]
+  }
+}

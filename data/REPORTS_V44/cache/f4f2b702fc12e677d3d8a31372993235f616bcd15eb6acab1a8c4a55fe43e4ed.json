@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Elbaph",
+        "pageid": 4520,
+        "size": 44627,
+        "wordcount": 7184,
+        "snippet": "",
+        "timestamp": "2026-12-02T03:16:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elbaph Arc",
+        "pageid": 348250,
+        "size": 106150,
+        "wordcount": 17891,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:39:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Colon",
+        "pageid": 349442,
+        "size": 19663,
+        "wordcount": 3211,
+        "snippet": "",
+        "timestamp": "2026-11-29T15:20:15Z"
+      }
+    ]
+  }
+}

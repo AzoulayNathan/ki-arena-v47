@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71489,
+        "ns": 6,
+        "title": "File:Chap 373 - Camilla shoots the guards.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 446278,
+            "width": 1040,
+            "height": 507,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/3/3c/Chap_373_-_Camilla_shoots_the_guards.png/revision/latest/scale-to-width-down/768?cb=20221224201721",
+            "thumbwidth": 768,
+            "thumbheight": 374,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/3/3c/Chap_373_-_Camilla_shoots_the_guards.png/revision/latest?cb=20221224201721",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_373_-_Camilla_shoots_the_guards.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71489",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-12-24T20:17:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 373 - Camilla shoots the guards",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71516,
+        "ns": 6,
+        "title": "File:Wolfe SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 16783,
+            "width": 136,
+            "height": 136,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e5/Wolfe_SC_Portrait.png/revision/latest?cb=20221114095632",
+            "thumbwidth": 136,
+            "thumbheight": 136,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e5/Wolfe_SC_Portrait.png/revision/latest?cb=20221114095632",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Wolfe_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71516",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-14T09:56:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wolfe SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73812,
+        "ns": 6,
+        "title": "File:The Arab world Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180924,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest/scale-to-width-down/768?cb=20180627061818",
+            "thumbwidth": 768,
+            "thumbheight": 512,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest?cb=20180627061818",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:The_Arab_world_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73812",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-27T06:18:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Arab world Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

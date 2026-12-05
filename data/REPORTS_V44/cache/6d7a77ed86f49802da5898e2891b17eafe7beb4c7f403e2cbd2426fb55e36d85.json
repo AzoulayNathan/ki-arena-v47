@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2541,
+        "ns": 0,
+        "title": "Seastone",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:40Z",
+        "lastrevid": 2124153,
+        "length": 17127,
+        "fullurl": "https://onepiece.fandom.com/wiki/Seastone",
+        "editurl": "https://onepiece.fandom.com/wiki/Seastone?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Seastone",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Crocodile Captures Smoker and Straw Hats.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seastone Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seastone Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seastone Ship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smoker Subdues Luffy at Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zephyr with new Arm.png"
+          }
+        ]
+      }
+    ]
+  }
+}

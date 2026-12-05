@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Aspirateur",
+        "pageid": 1590,
+        "size": 470,
+        "wordcount": 81,
+        "snippet": "",
+        "timestamp": "2021-08-24T12:20:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shizuku Murasaki",
+        "pageid": 266,
+        "size": 33863,
+        "wordcount": 5429,
+        "snippet": "",
+        "timestamp": "2025-09-27T20:10:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Techniques de Nen",
+        "pageid": 1671,
+        "size": 44380,
+        "wordcount": 6533,
+        "snippet": "",
+        "timestamp": "2022-12-20T23:32:43Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 5
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Glamb × JOJO",
+        "pageid": 1934,
+        "size": 124641,
+        "wordcount": 6519,
+        "snippet": "Stand <span class=\"searchmatch\">Blouson</span> Release Size October 2025 S/M/L/XL Price Material ¥36,300 52% Polyester, 48% Cotton Colors Black Gallery GB0325/JJ03 : High Neck <span class=\"searchmatch\">Jotaro</span> Jacket",
+        "timestamp": "2026-12-02T16:42:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Miuccia Miuller/fr",
+        "pageid": 174168,
+        "size": 16137,
+        "wordcount": 2054,
+        "snippet": "la gardienne en chef <span class=\"searchmatch\">de</span> la Prison <span class=\"searchmatch\">de</span> Green Dolphin Street, en charge spécifiquement <span class=\"searchmatch\">de</span> la zone <span class=\"searchmatch\">de</span> la porte d&#039;entrée et des salles <span class=\"searchmatch\">de</span> visites. Travaillant",
+        "timestamp": "2026-11-20T01:36:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Star Platinum/Gallery",
+        "pageid": 184217,
+        "size": 89193,
+        "wordcount": 5941,
+        "snippet": "Strike; <span class=\"searchmatch\">Jotaro</span> Kujo Inherited Justice, <span class=\"searchmatch\">Jotaro</span> Kujo Bizarre Team Up, <span class=\"searchmatch\">Jotaro</span> Kujo &amp; Iggy Angry Heart of Justice, <span class=\"searchmatch\">Jotaro</span> Kujo <span class=\"searchmatch\">Jotaro&#039;s</span> Stand, Star Platinum",
+        "timestamp": "2026-11-22T15:24:02Z"
+      }
+    ]
+  }
+}

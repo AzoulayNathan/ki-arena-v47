@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armée Révolutionnaire",
+        "pageid": 1799,
+        "size": 25648,
+        "wordcount": 4059,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:36:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Révolution des Huit Pays",
+        "pageid": 609683,
+        "size": 5010,
+        "wordcount": 768,
+        "snippet": "",
+        "timestamp": "2026-01-19T12:29:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Révolution à un homme",
+        "pageid": 612503,
+        "size": 1645,
+        "wordcount": 230,
+        "snippet": "",
+        "timestamp": "2025-06-15T16:05:12Z"
+      }
+    ]
+  }
+}

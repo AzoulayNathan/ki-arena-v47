@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Brigade Fantôme",
+        "pageid": 273,
+        "size": 69706,
+        "wordcount": 11488,
+        "snippet": "",
+        "timestamp": "2026-06-15T13:31:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil",
+        "pageid": 1630,
+        "size": 393,
+        "wordcount": 68,
+        "snippet": "",
+        "timestamp": "2014-04-30T18:48:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil sniper",
+        "pageid": 1531,
+        "size": 243,
+        "wordcount": 44,
+        "snippet": "",
+        "timestamp": "2014-04-30T18:06:57Z"
+      }
+    ]
+  }
+}

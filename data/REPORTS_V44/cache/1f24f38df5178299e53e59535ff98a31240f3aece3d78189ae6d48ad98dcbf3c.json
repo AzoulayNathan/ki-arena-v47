@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rebellion Trigger",
+        "pageid": 490068,
+        "size": 6052,
+        "wordcount": 890,
+        "snippet": "",
+        "timestamp": "2026-11-21T03:20:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dark Rebellion Trigger",
+        "pageid": 561554,
+        "size": 3157,
+        "wordcount": 455,
+        "snippet": "",
+        "timestamp": "2025-11-15T17:18:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Revenge Assault",
+        "pageid": 616312,
+        "size": 3161,
+        "wordcount": 464,
+        "snippet": "",
+        "timestamp": "2026-07-29T20:42:20Z"
+      }
+    ]
+  }
+}

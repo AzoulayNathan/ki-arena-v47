@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Skull Knight's Sword",
+        "pageid": 2050,
+        "size": 5194,
+        "wordcount": 766,
+        "snippet": "",
+        "timestamp": "2026-01-25T15:50:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beherit",
+        "pageid": 1889,
+        "size": 10071,
+        "wordcount": 1498,
+        "snippet": "",
+        "timestamp": "2026-03-25T03:37:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sylph Sword",
+        "pageid": 2267,
+        "size": 2013,
+        "wordcount": 317,
+        "snippet": "",
+        "timestamp": "2025-12-29T22:35:52Z"
+      }
+    ]
+  }
+}

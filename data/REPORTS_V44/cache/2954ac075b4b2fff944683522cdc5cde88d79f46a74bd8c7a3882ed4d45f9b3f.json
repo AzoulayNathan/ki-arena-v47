@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Koroabde",
+        "pageid": 71946,
+        "size": 2478,
+        "wordcount": 358,
+        "snippet": "",
+        "timestamp": "2026-08-16T10:41:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Koroabde/Image Gallery",
+        "pageid": 71947,
+        "size": 710,
+        "wordcount": 93,
+        "snippet": "",
+        "timestamp": "2024-09-24T14:39:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Salé-salé Hui Guo Rou/Image Gallery",
+        "pageid": 65320,
+        "size": 2988,
+        "wordcount": 439,
+        "snippet": "",
+        "timestamp": "2024-09-24T14:16:00Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 19083,
+        "ns": 6,
+        "title": "Fichier:Time Rings Image.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4217320,
+            "width": 2880,
+            "height": 1428,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/9a/Time_Rings_Image.png/revision/latest/scale-to-width-down/768?cb=20161111163532&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 381,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/9a/Time_Rings_Image.png/revision/latest?cb=20161111163532&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Time_Rings_Image.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=19083",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-11-11T16:35:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Time Rings Image",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 19084,
+        "ns": 6,
+        "title": "Fichier:Time Ring Glow.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1236368,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/1/11/Time_Ring_Glow.png/revision/latest/scale-to-width-down/768?cb=20161111170916&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/1/11/Time_Ring_Glow.png/revision/latest?cb=20161111170916&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Time_Ring_Glow.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=19084",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-11-11T17:09:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Time Ring Glow",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 19088,
+        "ns": 6,
+        "title": "Fichier:Time Ring Portal.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1440150,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/d0/Time_Ring_Portal.png/revision/latest/scale-to-width-down/768?cb=20161111172557&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/d0/Time_Ring_Portal.png/revision/latest?cb=20161111172557&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Time_Ring_Portal.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=19088",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-11-11T17:25:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Time Ring Portal",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 9,
+      "suggestion": "briquet de poco",
+      "suggestionsnippet": "briquet de <em>poco</em>"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Polpo/fr",
+        "pageid": 160116,
+        "size": 17653,
+        "wordcount": 2493,
+        "snippet": "ronde. <span class=\"searchmatch\">Polpo</span> a aussi des yeux noirs avec des pupilles claires, et un nez pointu. <span class=\"searchmatch\">Polpo</span> porte une sorte <span class=\"searchmatch\">de</span> bonnet couverte <span class=\"searchmatch\">de</span> protrusions en forme <span class=\"searchmatch\">de</span> champignons",
+        "timestamp": "2026-11-20T01:31:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vento Aureo/fr",
+        "pageid": 154129,
+        "size": 59910,
+        "wordcount": 6865,
+        "snippet": "dans la pègre) <span class=\"searchmatch\">de</span> Passione est enfermé. Ce capo, un énorme homme obèse nommé <span class=\"searchmatch\">Polpo</span>, lui donne un <span class=\"searchmatch\">briquet</span> et lui ordonne <span class=\"searchmatch\">de</span> garder le <span class=\"searchmatch\">briquet</span> allumé pendant",
+        "timestamp": "2026-10-25T05:14:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Black Sabbath/fr",
+        "pageid": 145171,
+        "size": 13448,
+        "wordcount": 1488,
+        "snippet": " inspiré notamment <span class=\"searchmatch\">de</span> l&#039;œuvre <span class=\"searchmatch\">de</span> Casanova et <span class=\"searchmatch\">de</span> l&#039;image <span class=\"searchmatch\">de</span> la mort. Les bordures <span class=\"searchmatch\">de</span> son chapeau et <span class=\"searchmatch\">de</span> l&#039;écharpe évoquent l&#039;image <span class=\"searchmatch\">de</span> l&#039;Italie médiévale",
+        "timestamp": "2026-11-19T20:31:50Z"
+      }
+    ]
+  }
+}

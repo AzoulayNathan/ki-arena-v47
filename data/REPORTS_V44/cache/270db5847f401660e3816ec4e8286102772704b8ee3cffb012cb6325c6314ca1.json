@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4854,
+        "ns": 6,
+        "title": "File:Michael.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 116646,
+            "width": 475,
+            "height": 451,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/f/f3/Michael.png/revision/latest?cb=20111221233702",
+            "thumbwidth": 475,
+            "thumbheight": 451,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/f/f3/Michael.png/revision/latest?cb=20111221233702",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Michael.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=4854",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-12-21T23:37:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Michael",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 14015,
+        "ns": 6,
+        "title": "File:Michael 2011.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 221614,
+            "width": 519,
+            "height": 663,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d4/Michael_2011.png/revision/latest?cb=20130320054727",
+            "thumbwidth": 519,
+            "thumbheight": 663,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d4/Michael_2011.png/revision/latest?cb=20130320054727",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Michael_2011.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=14015",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-03-20T05:47:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Michael 2011",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 39881,
+        "ns": 6,
+        "title": "File:Michael Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 87439,
+            "width": 673,
+            "height": 237,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/3/3a/Michael_Manga.png/revision/latest?cb=20200929180600",
+            "thumbwidth": 673,
+            "thumbheight": 237,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/3/3a/Michael_Manga.png/revision/latest?cb=20200929180600",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Michael_Manga.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=39881",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-29T18:06:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Michael Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73808,
+        "ns": 6,
+        "title": "File:Spain Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1950,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/89/Spain_Flag.png/revision/latest?cb=20180626125211",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/89/Spain_Flag.png/revision/latest?cb=20180626125211",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Spain_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73808",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:52:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spain Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

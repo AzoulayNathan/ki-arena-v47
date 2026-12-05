@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 27
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ikkyu/fr",
+        "pageid": 181610,
+        "size": 10184,
+        "wordcount": 1239,
+        "snippet": "test pour voir s&#039;ils sont capables <span class=\"searchmatch\">de</span> boire le <span class=\"searchmatch\">thé</span> <span class=\"searchmatch\">de</span> manière correcte et <span class=\"searchmatch\">de</span> faire preuve <span class=\"searchmatch\">de</span> bonnes manières. <span class=\"searchmatch\">Rohan</span> déclare qu&#039;il est préférable d&#039;attendre",
+        "timestamp": "2026-11-20T01:06:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ayana Hirose/fr",
+        "pageid": 183637,
+        "size": 11327,
+        "wordcount": 1351,
+        "snippet": "sert une tasse <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">thé</span> à Tamami. Cependant, Tamami donne à Ayana un petit coup <span class=\"searchmatch\">de</span> coude qui lui fait renverser le <span class=\"searchmatch\">thé</span> sur sa main. Il réagit <span class=\"searchmatch\">de</span> manière excessive",
+        "timestamp": "2026-11-19T20:25:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kyoka Izumi/fr",
+        "pageid": 181608,
+        "size": 34676,
+        "wordcount": 4823,
+        "snippet": "d&#039;étiquette. <span class=\"searchmatch\">Rohan</span> a cependent une chance <span class=\"searchmatch\">de</span> la sauver en se faisant tester sur la bonne manière <span class=\"searchmatch\">de</span> manger un épi <span class=\"searchmatch\">de</span> maïs. <span class=\"searchmatch\">Rohan</span> passe le test et <span class=\"searchmatch\">de</span> plus dupe",
+        "timestamp": "2026-11-20T01:17:29Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4798,
+        "ns": 0,
+        "title": "Chibaba",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-23T15:06:14Z",
+        "lastrevid": 424935,
+        "length": 1288,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Chibaba",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Chibaba?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Chibaba",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chibaba.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spain Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

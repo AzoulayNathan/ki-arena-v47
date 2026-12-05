@@ -1,0 +1,15 @@
+,i)=>{const id=typeof o==='string'?o:o.id,token=o.token||id,mystery=o.band==='mystery'&&!o.revealed;if(o.disabled)return `<div class="v14-draft-offer unavailable"><b>Proposition indisponible</b><p>${esc(o.reason)}</p><button disabled class="a-button" data-a="d
+---
+eof o==='string'?o:o.id,token=o.token||id,mystery=o.band==='mystery'&&!o.revealed;if(o.disabled)return `<div class="v14-draft-offer unavailable"><b>Proposition indisponible</b><p>${esc(o.reason)}</p><button disabled class="a-button" data-a="draft" data-id="${e
+---
+)}" data-offer-index="${i}">Incompatible</button></div>`;if(mystery)return `<button class="v14-draft-offer a-mystery" data-a="draft" data-id="${esc(token)}" data-offer-index="${i}" aria-label="Choisir la proposition mystère"><div class="v14-mystery-orbit"><spa
+---
+</div>`;if(mystery)return `<button class="v14-draft-offer a-mystery" data-a="draft" data-id="${esc(token)}" data-offer-index="${i}" aria-label="Choisir la proposition mystère"><div class="v14-mystery-orbit"><span>?</span></div><small>UN DESTIN INCONNU</small><
+---
+ data-offer-index="${i}" aria-label="Choisir la proposition mystère"><div class="v14-mystery-orbit"><span>?</span></div><small>UN DESTIN INCONNU</small><h2>Le choix du mystère</h2><p>Il attend ta décision pour se révéler.</p><strong>Choisir le mystère →</stron
+---
+aria-label="Choisir la proposition mystère"><div class="v14-mystery-orbit"><span>?</span></div><small>UN DESTIN INCONNU</small><h2>Le choix du mystère</h2><p>Il attend ta décision pour se révéler.</p><strong>Choisir le mystère →</strong></button>`;const h=hero
+---
+/span></div><small>UN DESTIN INCONNU</small><h2>Le choix du mystère</h2><p>Il attend ta décision pour se révéler.</p><strong>Choisir le mystère →</strong></button>`;const h=hero?c.byId.get(id):c.byItem.get(id);return `<div class="v14-draft-offer">${hero?fighte
+---
+l attend ta décision pour se révéler.</p><strong>Choisir le mystère →</strong></button>`;const h=hero?c.byId.get(id):c.byItem.get(id);return `<div class="v14-draft-offer">${hero?fighter(h):gearCard(h)}${hero?`<div class="v14-offer-label"><b>${esc(h.name)}</b><

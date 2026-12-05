@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Il",
+        "pageid": 326046,
+        "size": 2086,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2026-02-22T14:09:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Monkey D. Luffy/Gallery",
+        "pageid": 167047,
+        "size": 27872,
+        "wordcount": 4348,
+        "snippet": "",
+        "timestamp": "2026-12-03T15:43:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hody Jones",
+        "pageid": 56093,
+        "size": 67043,
+        "wordcount": 11150,
+        "snippet": "",
+        "timestamp": "2026-06-16T23:30:27Z"
+      }
+    ]
+  }
+}

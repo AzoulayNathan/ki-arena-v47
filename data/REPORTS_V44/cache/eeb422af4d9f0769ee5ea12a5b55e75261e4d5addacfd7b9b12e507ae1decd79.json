@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 603966,
+        "ns": 0,
+        "title": "Rec",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477840,
+        "length": 2815,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Rec",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Rec?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Rec",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Concept Art de Rec.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rec Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rec Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rec Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

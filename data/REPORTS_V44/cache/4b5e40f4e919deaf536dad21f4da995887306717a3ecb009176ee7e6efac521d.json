@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nappa",
+        "pageid": 1703,
+        "size": 98785,
+        "wordcount": 16158,
+        "snippet": "",
+        "timestamp": "2026-11-24T03:28:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Battle Armor",
+        "pageid": 24075,
+        "size": 50482,
+        "wordcount": 8277,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:43:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nappa's Rampage",
+        "pageid": 6703,
+        "size": 10098,
+        "wordcount": 1515,
+        "snippet": "",
+        "timestamp": "2026-11-02T19:02:09Z"
+      }
+    ]
+  }
+}

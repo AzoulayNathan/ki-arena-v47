@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 72922,
+        "ns": 6,
+        "title": "File:OlibuRocks.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 609930,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/bd/OlibuRocks.png/revision/latest/scale-to-width-down/768?cb=20101121224403",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/bd/OlibuRocks.png/revision/latest?cb=20101121224403",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:OlibuRocks.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=72922",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-11-21T22:44:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "OlibuRocks",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 74651,
+        "ns": 6,
+        "title": "File:OlibuKick.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 610652,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/9e/OlibuKick.png/revision/latest/scale-to-width-down/768?cb=20101202161706",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/9e/OlibuKick.png/revision/latest?cb=20101202161706",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:OlibuKick.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=74651",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-12-02T16:17:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "OlibuKick",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 137377,
+        "ns": 6,
+        "title": "File:Olibu34.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13158,
+            "width": 264,
+            "height": 198,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/67/Olibu34.jpg/revision/latest?cb=20110816182847",
+            "thumbwidth": 264,
+            "thumbheight": 198,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/67/Olibu34.jpg/revision/latest?cb=20110816182847",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Olibu34.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=137377",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-08-16T18:28:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Olibu34",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 137472,
+        "ns": 6,
+        "title": "File:Olibuvs.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13880,
+            "width": 300,
+            "height": 233,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/2c/Olibuvs.jpg/revision/latest?cb=20110816211435",
+            "thumbwidth": 300,
+            "thumbheight": 233,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/2c/Olibuvs.jpg/revision/latest?cb=20110816211435",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Olibuvs.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=137472",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-08-16T21:14:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Olibuvs",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 137481,
+        "ns": 6,
+        "title": "File:Olibu vs chapuchai.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8519,
+            "width": 264,
+            "height": 198,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a3/Olibu_vs_chapuchai.jpg/revision/latest?cb=20110816212304",
+            "thumbwidth": 264,
+            "thumbheight": 198,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a3/Olibu_vs_chapuchai.jpg/revision/latest?cb=20110816212304",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Olibu_vs_chapuchai.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=137481",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-08-16T21:23:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Olibu vs chapuchai",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

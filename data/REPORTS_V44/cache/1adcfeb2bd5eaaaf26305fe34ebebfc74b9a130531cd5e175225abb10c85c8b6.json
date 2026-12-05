@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Guide des épisodes/Saga Pays de Wano",
+        "pageid": 601212,
+        "size": 675196,
+        "wordcount": 111399,
+        "snippet": "",
+        "timestamp": "2026-11-27T21:28:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Uo Uo no Mi, modèle Seiryu",
+        "pageid": 497296,
+        "size": 15560,
+        "wordcount": 2446,
+        "snippet": "",
+        "timestamp": "2026-11-23T18:42:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Don Quichotte Doflamingo",
+        "pageid": 13786,
+        "size": 36486,
+        "wordcount": 5900,
+        "snippet": "",
+        "timestamp": "2026-11-06T23:35:38Z"
+      }
+    ]
+  }
+}

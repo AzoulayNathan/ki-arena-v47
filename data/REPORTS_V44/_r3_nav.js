@@ -1,0 +1,1 @@
+function navigate(page){clearTimeout(timer);paused=false;modal=null;reveal=null;if(page==='run'&&!R())page='setup';S.page=page;save();render();sceneCue(true);window.scrollTo(0,0)}

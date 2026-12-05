@@ -1,0 +1,335 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 34184,
+        "ns": 6,
+        "title": "File:Anne anime ref (1).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1575158,
+            "width": 3400,
+            "height": 2500,
+            "thumburl": "https://static.jojowiki.com/images/thumb/9/98/latest/20191015213706/Anne_anime_ref_%281%29.jpg/768px-Anne_anime_ref_%281%29.jpg",
+            "thumbwidth": 768,
+            "thumbheight": 565,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/9/98/latest/20191015213706/Anne_anime_ref_%281%29.jpg/1152px-Anne_anime_ref_%281%29.jpg",
+              "2": "https://static.jojowiki.com/images/thumb/9/98/latest/20191015213706/Anne_anime_ref_%281%29.jpg/1536px-Anne_anime_ref_%281%29.jpg"
+            },
+            "url": "https://static.jojowiki.com/images/9/98/latest/20191015213706/Anne_anime_ref_%281%29.jpg",
+            "descriptionurl": "https://jojowiki.com/File:Anne_anime_ref_(1).jpg",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=34184",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:37:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Anne anime ref (1)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34186,
+        "ns": 6,
+        "title": "File:Anne hitchhiking.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4556211,
+            "width": 1920,
+            "height": 1947,
+            "thumburl": "https://static.jojowiki.com/images/thumb/8/82/latest/20210315052026/Anne_hitchhiking.png/768px-Anne_hitchhiking.png",
+            "thumbwidth": 768,
+            "thumbheight": 779,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/8/82/latest/20210315052026/Anne_hitchhiking.png/1152px-Anne_hitchhiking.png",
+              "2": "https://static.jojowiki.com/images/thumb/8/82/latest/20210315052026/Anne_hitchhiking.png/1536px-Anne_hitchhiking.png"
+            },
+            "url": "https://static.jojowiki.com/images/8/82/latest/20210315052026/Anne_hitchhiking.png",
+            "descriptionurl": "https://jojowiki.com/File:Anne_hitchhiking.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=34186",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-03-15T05:20:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Anne hitchhiking",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34188,
+        "ns": 6,
+        "title": "File:Anne on Jotaro.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 66040,
+            "width": 116,
+            "height": 327,
+            "thumburl": "https://static.jojowiki.com/images/7/75/latest/20191015214954/Anne_on_Jotaro.png",
+            "thumbwidth": 116,
+            "thumbheight": 327,
+            "url": "https://static.jojowiki.com/images/7/75/latest/20191015214954/Anne_on_Jotaro.png",
+            "descriptionurl": "https://jojowiki.com/File:Anne_on_Jotaro.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=34188",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:49:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Anne on Jotaro",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34818,
+        "ns": 6,
+        "title": "File:Arnold Infobox Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 433344,
+            "width": 610,
+            "height": 788,
+            "thumburl": "https://static.jojowiki.com/images/2/23/latest/20260807230619/Arnold_Infobox_Manga.png",
+            "thumbwidth": 610,
+            "thumbheight": 788,
+            "url": "https://static.jojowiki.com/images/2/23/latest/20260807230619/Arnold_Infobox_Manga.png",
+            "descriptionurl": "https://jojowiki.com/File:Arnold_Infobox_Manga.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=34818",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-07T23:06:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arnold Infobox Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34821,
+        "ns": 6,
+        "title": "File:Arnold Infobox Anime.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2391564,
+            "width": 1432,
+            "height": 1825,
+            "thumburl": "https://static.jojowiki.com/images/thumb/2/23/latest/20220803043306/Arnold_Infobox_Anime.png/768px-Arnold_Infobox_Anime.png",
+            "thumbwidth": 768,
+            "thumbheight": 979,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/2/23/latest/20220803043306/Arnold_Infobox_Anime.png/1152px-Arnold_Infobox_Anime.png",
+              "2": "https://static.jojowiki.com/images/2/23/latest/20220803043306/Arnold_Infobox_Anime.png"
+            },
+            "url": "https://static.jojowiki.com/images/2/23/latest/20220803043306/Arnold_Infobox_Anime.png",
+            "descriptionurl": "https://jojowiki.com/File:Arnold_Infobox_Anime.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=34821",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-08-03T04:33:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arnold Infobox Anime",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34824,
+        "ns": 6,
+        "title": "File:Arnold keyArt.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 160136,
+            "width": 504,
+            "height": 485,
+            "thumburl": "https://static.jojowiki.com/images/1/19/latest/20191015213349/Arnold_keyArt.png",
+            "thumbwidth": 504,
+            "thumbheight": 485,
+            "url": "https://static.jojowiki.com/images/1/19/latest/20191015213349/Arnold_keyArt.png",
+            "descriptionurl": "https://jojowiki.com/File:Arnold_keyArt.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=34824",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-15T21:33:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arnold keyArt",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 181636,
+        "ns": 6,
+        "title": "File:Arnold Anime Full.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3153680,
+            "width": 1893,
+            "height": 1882,
+            "thumburl": "https://static.jojowiki.com/images/thumb/f/f7/latest/20210612005950/Arnold_Anime_Full.png/768px-Arnold_Anime_Full.png",
+            "thumbwidth": 768,
+            "thumbheight": 764,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/f/f7/latest/20210612005950/Arnold_Anime_Full.png/1152px-Arnold_Anime_Full.png",
+              "2": "https://static.jojowiki.com/images/thumb/f/f7/latest/20210612005950/Arnold_Anime_Full.png/1536px-Arnold_Anime_Full.png"
+            },
+            "url": "https://static.jojowiki.com/images/f/f7/latest/20210612005950/Arnold_Anime_Full.png",
+            "descriptionurl": "https://jojowiki.com/File:Arnold_Anime_Full.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=181636",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-12T00:59:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arnold Anime Full",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 183175,
+        "ns": 6,
+        "title": "File:Arnold Appearance.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 62956,
+            "width": 1054,
+            "height": 1014,
+            "thumburl": "https://static.jojowiki.com/images/thumb/e/ec/latest/20210710114618/Arnold_Appearance.png/768px-Arnold_Appearance.png",
+            "thumbwidth": 768,
+            "thumbheight": 739,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/e/ec/latest/20210710114618/Arnold_Appearance.png",
+              "2": "https://static.jojowiki.com/images/e/ec/latest/20210710114618/Arnold_Appearance.png"
+            },
+            "url": "https://static.jojowiki.com/images/e/ec/latest/20210710114618/Arnold_Appearance.png",
+            "descriptionurl": "https://jojowiki.com/File:Arnold_Appearance.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=183175",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-10T11:46:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arnold Appearance",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 208785,
+        "ns": 6,
+        "title": "File:Anne shocked.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1829878,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.jojowiki.com/images/thumb/5/5b/latest/20220808090641/Anne_shocked.png/768px-Anne_shocked.png",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/5/5b/latest/20220808090641/Anne_shocked.png/1152px-Anne_shocked.png",
+              "2": "https://static.jojowiki.com/images/thumb/5/5b/latest/20220808090641/Anne_shocked.png/1536px-Anne_shocked.png"
+            },
+            "url": "https://static.jojowiki.com/images/5/5b/latest/20220808090641/Anne_shocked.png",
+            "descriptionurl": "https://jojowiki.com/File:Anne_shocked.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=208785",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-08-08T09:06:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Anne shocked",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 208786,
+        "ns": 6,
+        "title": "File:Anne goodbye.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1476839,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.jojowiki.com/images/thumb/0/06/latest/20220808090814/Anne_goodbye.png/768px-Anne_goodbye.png",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/0/06/latest/20220808090814/Anne_goodbye.png/1152px-Anne_goodbye.png",
+              "2": "https://static.jojowiki.com/images/thumb/0/06/latest/20220808090814/Anne_goodbye.png/1536px-Anne_goodbye.png"
+            },
+            "url": "https://static.jojowiki.com/images/0/06/latest/20220808090814/Anne_goodbye.png",
+            "descriptionurl": "https://jojowiki.com/File:Anne_goodbye.png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=208786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-08-08T09:08:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Anne goodbye",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

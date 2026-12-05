@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 600189,
+        "ns": 6,
+        "title": "File:Kale 01.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 530759,
+            "width": 460,
+            "height": 1072,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/df/Kale_01.png/revision/latest?cb=20171227051452",
+            "thumbwidth": 460,
+            "thumbheight": 1072,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/df/Kale_01.png/revision/latest?cb=20171227051452",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kale_01.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=600189",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-12-27T05:14:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kale 01",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 600750,
+        "ns": 6,
+        "title": "File:Kale 05.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2025272,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f4/Kale_05.png/revision/latest/scale-to-width-down/768?cb=20171105031328",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f4/Kale_05.png/revision/latest?cb=20171105031328",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kale_05.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=600750",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-05T03:13:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kale 05",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 600751,
+        "ns": 6,
+        "title": "File:Kale 02.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1252046,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f8/Kale_02.png/revision/latest/scale-to-width-down/768?cb=20171105031525",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f8/Kale_02.png/revision/latest?cb=20171105031525",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kale_02.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=600751",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-05T03:15:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kale 02",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 607455,
+        "ns": 6,
+        "title": "File:Kale (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 80880,
+            "width": 140,
+            "height": 312,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/d8/Kale_%28manga%29.png/revision/latest?cb=20241012013056",
+            "thumbwidth": 140,
+            "thumbheight": 312,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/d8/Kale_%28manga%29.png/revision/latest?cb=20241012013056",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kale_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=607455",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-12T01:30:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kale (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 631092,
+        "ns": 6,
+        "title": "File:Kale Tuffle.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 226863,
+            "width": 320,
+            "height": 393,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/98/Kale_Tuffle.png/revision/latest?cb=20190224174924",
+            "thumbwidth": 320,
+            "thumbheight": 393,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/98/Kale_Tuffle.png/revision/latest?cb=20190224174924",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kale_Tuffle.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=631092",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-02-24T17:49:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kale Tuffle",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

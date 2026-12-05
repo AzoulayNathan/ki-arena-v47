@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Manipulating Attack Blades Explosion",
+        "pageid": 59963,
+        "size": 669,
+        "wordcount": 95,
+        "snippet": "",
+        "timestamp": "2016-04-10T20:27:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sickle Weasel Explosion",
+        "pageid": 9164,
+        "size": 1046,
+        "wordcount": 155,
+        "snippet": "",
+        "timestamp": "2022-11-03T16:50:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Secret Taijutsu: Wild Stone Dance Flame Killing Kunai Endless Style Multi-Shot Technique",
+        "pageid": 296083,
+        "size": 826,
+        "wordcount": 121,
+        "snippet": "",
+        "timestamp": "2026-03-20T22:14:29Z"
+      }
+    ]
+  }
+}

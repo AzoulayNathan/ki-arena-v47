@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Animaux",
+        "pageid": 1655,
+        "size": 8507,
+        "wordcount": 1191,
+        "snippet": "",
+        "timestamp": "2026-11-15T19:56:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "La balade sous-marine d'Octy",
+        "pageid": 16773,
+        "size": 10512,
+        "wordcount": 1567,
+        "snippet": "",
+        "timestamp": "2026-10-08T22:56:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Requin Corné",
+        "pageid": 199672,
+        "size": 1510,
+        "wordcount": 211,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:59:17Z"
+      }
+    ]
+  }
+}

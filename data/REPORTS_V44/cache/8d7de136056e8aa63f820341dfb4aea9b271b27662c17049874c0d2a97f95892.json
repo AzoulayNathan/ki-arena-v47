@@ -1,0 +1,754 @@
+{
+  "continue": {
+    "imcontinue": "609142|Flèche_Main.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Berrys",
+        "to": "Berry"
+      },
+      {
+        "from": "L'homme aux yeux rouges",
+        "to": "Homme aux yeux rouges"
+      },
+      {
+        "from": "Bakkin",
+        "to": "Buckingham Stussy"
+      },
+      {
+        "from": "Sainte Manmeyer Gunko",
+        "to": "Sainte Manmayer Gunko"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 1499,
+        "ns": 0,
+        "title": "Hermep",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478691,
+        "length": 23795,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hermep",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hermep?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hermep",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept Art Hermep Anime.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Croquis de Helmep.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DeQue1-Hermep.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Garp film Z.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Anime Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Dream Pointer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Film Z.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Initial Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Kukris Post Ellipse.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Live-Action Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep Première Apparition.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep et Koby à Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hermep sans ses lunettes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koby et Hermep.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kukri Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Combat Quotidien de Koby et Hermep.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MM.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Petit Berry.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3925,
+        "ns": 0,
+        "title": "Berry",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473726,
+        "length": 11029,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Berry",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Berry?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Berry",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:10000 Berrys Billet One Piece x Kyoto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Autre Billet de 10000.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berries.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry Hommes-Poissons.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry banknotes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berrys.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gill Bastar Second Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Liasse de berrys.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Liste des Prix des Esclaves.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Live Action Belly.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikio Itoo Avis de Recherche SBS Tome 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Money SBS 53.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Monkey D. Luffy Avis de Recherche Post Dressrosa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nami berrys.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pièce de 500 Berrys.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pièces de 100 Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:刀-Sceau.svg.png"
+          }
+        ]
+      },
+      {
+        "pageid": 12096,
+        "ns": 0,
+        "title": "Hokker",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471156,
+        "length": 2736,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hokker",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hokker?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hokker",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Hokker Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hokker Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hokker Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jeune Hokker.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pet food.png"
+          }
+        ]
+      },
+      {
+        "pageid": 26343,
+        "ns": 0,
+        "title": "Ishigo Shitemanna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1471204,
+        "length": 2677,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ishigo_Shitemanna",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ishigo_Shitemanna?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ishigo_Shitemanna",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ishigo Shitemanna Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ishigo Shitemanna Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ishigo Shitemanna Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ishigo inspecte l'Or.png"
+          }
+        ]
+      },
+      {
+        "pageid": 106541,
+        "ns": 0,
+        "title": "Egana",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T07:55:16Z",
+        "lastrevid": 1470946,
+        "length": 1532,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Egana",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Egana?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Egana",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Egana Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Egana Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Egana Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thriller Bark Jolly Roger.png"
+          }
+        ]
+      },
+      {
+        "pageid": 200850,
+        "ns": 0,
+        "title": "Gardes du Manoir",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1478476,
+        "length": 3856,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Gardes_du_Manoir",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Gardes_du_Manoir?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Gardes_du_Manoir",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Garde du Manoir 1 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Garde du Manoir 2 Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gardes du Manoir (Manga) Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gardes du Manoir Anime Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 207901,
+        "ns": 0,
+        "title": "Homme aux yeux rouges",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1263701,
+        "length": 1302,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Homme_aux_yeux_rouges",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Homme_aux_yeux_rouges?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Homme_aux_yeux_rouges",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Image Non Disponible.png"
+          }
+        ]
+      },
+      {
+        "pageid": 284472,
+        "ns": 0,
+        "title": "Buckingham Stussy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481213,
+        "length": 14147,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Buckingham_Stussy",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Buckingham_Stussy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Buckingham_Stussy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Bakkin Colorée dans le manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bakkin God Valley.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bakkin Sphinx.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy Jeune Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy MADS.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy âgé de 28 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy âgée de 32 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy âgée de 34 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buckingham Stussy âgée de 36 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept Bakkin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Davy Back Fight.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      },
+      {
+        "pageid": 413654,
+        "ns": 0,
+        "title": "Charlotte Mucre",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475907,
+        "length": 7133,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mucre",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mucre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mucre",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mucre Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mucre Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mucre Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mucre Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mucre Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      },
+      {
+        "pageid": 529467,
+        "ns": 0,
+        "title": "Oyakata",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:45Z",
+        "lastrevid": 1471758,
+        "length": 2450,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Oyakata",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Oyakata?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Oyakata",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oyakata Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oyakata Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oyakata Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oyakata corps complet.png"
+          }
+        ]
+      },
+      {
+        "pageid": 602218,
+        "ns": 0,
+        "title": "Honner",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:45Z",
+        "lastrevid": 1471163,
+        "length": 5622,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Honner",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Honner?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Honner",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Honner Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Honner Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Honner Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 608896,
+        "ns": 0,
+        "title": "Tera",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1443615,
+        "length": 1691,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Tera",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Tera?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Tera",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Tera Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 609142,
+        "ns": 0,
+        "title": "Olly",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471743,
+        "length": 2863,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Olly",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Olly?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Olly",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ER.png"
+          }
+        ]
+      },
+      {
+        "pageid": 611705,
+        "ns": 0,
+        "title": "Krap",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472102,
+        "length": 5226,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Krap",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Krap?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Krap"
+      },
+      {
+        "pageid": 614388,
+        "ns": 0,
+        "title": "Neoki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477116,
+        "length": 2899,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Neoki",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Neoki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Neoki"
+      },
+      {
+        "pageid": 614962,
+        "ns": 0,
+        "title": "Jugemu Jugemuko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471252,
+        "length": 3128,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Jugemu_Jugemuko",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Jugemu_Jugemuko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Jugemu_Jugemuko"
+      },
+      {
+        "pageid": 615365,
+        "ns": 0,
+        "title": "Saint Don Quichotte Shivercalero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471964,
+        "length": 2425,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Saint_Don_Quichotte_Shivercalero",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Saint_Don_Quichotte_Shivercalero?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Saint_Don_Quichotte_Shivercalero"
+      },
+      {
+        "pageid": 616036,
+        "ns": 0,
+        "title": "Sainte Manmayer Gunko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481268,
+        "length": 37002,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sainte_Manmayer_Gunko",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sainte_Manmayer_Gunko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sainte_Manmayer_Gunko"
+      },
+      {
+        "pageid": 616265,
+        "ns": 0,
+        "title": "La Mâchoire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473092,
+        "length": 4076,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/La_M%C3%A2choire",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/La_M%C3%A2choire?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/La_M%C3%A2choire"
+      },
+      {
+        "pageid": 616409,
+        "ns": 0,
+        "title": "Kiba (Erbaf)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471642,
+        "length": 4578,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kiba_(Erbaf)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kiba_(Erbaf)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kiba_(Erbaf)"
+      }
+    ]
+  }
+}

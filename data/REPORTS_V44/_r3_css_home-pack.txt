@@ -1,0 +1,1 @@
+.home-pack{background:#101a37ac;border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin-top:auto;padding:18px 10px;height:240px}.home-pack img{height:170px;width:110px;object-fit:contain;filter:drop-shadow(0 0 13px #ffcf405e);transform:rotate(8deg)}.home-pack span{fo

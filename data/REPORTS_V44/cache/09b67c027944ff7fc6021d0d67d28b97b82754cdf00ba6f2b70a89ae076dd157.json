@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zeno Zoldyck",
+        "pageid": 1968,
+        "size": 34251,
+        "wordcount": 5320,
+        "snippet": "",
+        "timestamp": "2026-11-24T18:22:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeno Zoldyck/Image Gallery",
+        "pageid": 20724,
+        "size": 26793,
+        "wordcount": 3603,
+        "snippet": "",
+        "timestamp": "2026-06-18T13:45:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chrollo Lucilfer/Image Gallery",
+        "pageid": 8699,
+        "size": 78613,
+        "wordcount": 11040,
+        "snippet": "",
+        "timestamp": "2026-12-04T14:32:33Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347448,
+        "ns": 6,
+        "title": "File:Hippie Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 429481,
+            "width": 489,
+            "height": 648,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/ff/Hippie_Manga_Infobox.png/revision/latest?cb=20251214163555",
+            "thumbwidth": 489,
+            "thumbheight": 648,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/ff/Hippie_Manga_Infobox.png/revision/latest?cb=20251214163555",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hippie_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347448",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-12-14T16:35:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hippie Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 353496,
+        "ns": 6,
+        "title": "File:Hippie Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1663947,
+            "width": 1209,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Hippie_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20251214161313",
+            "thumbwidth": 768,
+            "thumbheight": 686,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/62/Hippie_Anime_Infobox.png/revision/latest?cb=20251214161313",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hippie_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=353496",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-12-14T16:13:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hippie Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

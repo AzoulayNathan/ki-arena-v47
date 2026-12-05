@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bizeff",
+        "pageid": 3991,
+        "size": 10254,
+        "wordcount": 1665,
+        "snippet": "",
+        "timestamp": "2026-12-03T14:08:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bizeff/Image Gallery",
+        "pageid": 22745,
+        "size": 2785,
+        "wordcount": 360,
+        "snippet": "",
+        "timestamp": "2025-07-13T20:57:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Royal Palace of East Gorteau",
+        "pageid": 48103,
+        "size": 24668,
+        "wordcount": 3853,
+        "snippet": "",
+        "timestamp": "2023-08-21T20:35:13Z"
+      }
+    ]
+  }
+}

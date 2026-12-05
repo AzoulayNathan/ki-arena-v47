@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Binolt",
+        "pageid": 2659,
+        "size": 16114,
+        "wordcount": 2545,
+        "snippet": "",
+        "timestamp": "2026-08-23T15:26:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Binolt/Image Gallery",
+        "pageid": 27737,
+        "size": 6016,
+        "wordcount": 790,
+        "snippet": "",
+        "timestamp": "2025-08-06T21:20:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 78 (1999)",
+        "pageid": 16066,
+        "size": 8449,
+        "wordcount": 1427,
+        "snippet": "",
+        "timestamp": "2026-03-22T17:01:17Z"
+      }
+    ]
+  }
+}

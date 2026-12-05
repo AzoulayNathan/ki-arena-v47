@@ -1,0 +1,689 @@
+{
+  "continue": {
+    "imcontinue": "1660|Vegito_transforming_into_a_Super_Saiyan.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Mosco",
+        "to": "Mule",
+        "tofragment": "Mosco"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Zen'ô",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Zen%27%C3%B4",
+        "editurl": "https://dragonball.fandom.com/wiki/Zen%27%C3%B4?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zen%27%C3%B4"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Prêtre",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Grand_Pr%C3%AAtre",
+        "editurl": "https://dragonball.fandom.com/wiki/Grand_Pr%C3%AAtre?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Grand_Pr%C3%AAtre"
+      },
+      {
+        "pageid": 1458,
+        "ns": 0,
+        "title": "Goku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T17:40:07Z",
+        "lastrevid": 2280880,
+        "length": 46498,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goku",
+        "editurl": "https://dragonball.fandom.com/wiki/Goku?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Firstdraftgoku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GP Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku's Appearances (Supplemental Daizenshuu).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku arrives colored.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku universalcreationsaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wears armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Universe Mission Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1525,
+        "ns": 0,
+        "title": "Vegeta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-24T20:20:11Z",
+        "lastrevid": 2279862,
+        "length": 55863,
+        "fullurl": "https://dragonball.fandom.com/wiki/Vegeta",
+        "editurl": "https://dragonball.fandom.com/wiki/Vegeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vegeta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Battle of Gods - SSJ2 (Enraged) Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GT clothes Vegeta DBS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Majin vegeta 3.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Vegeta artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SSJ Blue Goku and Vegeta design sheet by Akira Toriyama.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screen Shot 2016-05-30 at 9.22.19 AM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:UM Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBigBangArmor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBulmaEp118.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBulmaEp124.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBulmaTrunksEp280.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaMajinSymbol02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaNappaRaditzEp104.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta Original Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1650,
+        "ns": 0,
+        "title": "Gohan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2274275,
+        "length": 28649,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gohan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bojack Unbound - Gohan in the Intergalactic World Tournament.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz-revival-of-f-gohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan's work.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan (Kanzenban vol. 27).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan Yelling at Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan anime profile 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan forms.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan in Dragon Ball GT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan in the woods.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan manga color.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1660,
+        "ns": 0,
+        "title": "Vegito",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2271898,
+        "length": 70649,
+        "fullurl": "https://dragonball.fandom.com/wiki/Vegito",
+        "editurl": "https://dragonball.fandom.com/wiki/Vegito?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vegito",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Banshee Blast.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Bang Flash 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Bang Kamehameha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai Tenkaichi 3 - Super Vegito's Japanese profile.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Candy Vegito.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CompleteShot1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cunber and Vegito.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Final Kamehameha - Dragon Ball Super.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:GogetavsVegito2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuAndVegetaFusingVegito.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HJ4-CP6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Image 2021-10-09 214456.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH 54 03.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH UGM 16 01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SSGSS Barrier.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SSGSS Vegito face Fu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sadsad.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saiyan Barrier (Full Color Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Savage Strike Demigra.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screenshot 106.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spirit Sword.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stuffed Super Vegito powering up.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Innards of Buu - Vegito Saiyan Shield.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegetodbrb2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegitoKK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegitoSuperSaiyanNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegitoVsZamasu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito (Full Color Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito Heroes 0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito Kaioken Blue 0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito ResF style.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito Super Saiyan DBZ Episode 269.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegito emerges.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 1927,
+        "ns": 0,
+        "title": "Gogeta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T13:31:53Z",
+        "lastrevid": 2277966,
+        "length": 95854,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gogeta",
+        "editurl": "https://dragonball.fandom.com/wiki/Gogeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gogeta"
+      },
+      {
+        "pageid": 409631,
+        "ns": 0,
+        "title": "Beerus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2274284,
+        "length": 26371,
+        "fullurl": "https://dragonball.fandom.com/wiki/Beerus",
+        "editurl": "https://dragonball.fandom.com/wiki/Beerus?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Beerus"
+      },
+      {
+        "pageid": 409642,
+        "ns": 0,
+        "title": "Whis",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T15:36:21Z",
+        "lastrevid": 2280434,
+        "length": 10531,
+        "fullurl": "https://dragonball.fandom.com/wiki/Whis",
+        "editurl": "https://dragonball.fandom.com/wiki/Whis?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Whis"
+      },
+      {
+        "pageid": 524850,
+        "ns": 0,
+        "title": "Vados",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:44:11Z",
+        "lastrevid": 2278971,
+        "length": 29995,
+        "fullurl": "https://dragonball.fandom.com/wiki/Vados",
+        "editurl": "https://dragonball.fandom.com/wiki/Vados?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vados"
+      },
+      {
+        "pageid": 575442,
+        "ns": 0,
+        "title": "Rumsshi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T19:08:42Z",
+        "lastrevid": 2252731,
+        "length": 15476,
+        "fullurl": "https://dragonball.fandom.com/wiki/Rumsshi",
+        "editurl": "https://dragonball.fandom.com/wiki/Rumsshi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Rumsshi"
+      },
+      {
+        "pageid": 575639,
+        "ns": 0,
+        "title": "Kusu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T19:08:42Z",
+        "lastrevid": 2268871,
+        "length": 10165,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kusu",
+        "editurl": "https://dragonball.fandom.com/wiki/Kusu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kusu"
+      },
+      {
+        "pageid": 577783,
+        "ns": 0,
+        "title": "Sidra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:50:04Z",
+        "lastrevid": 2278976,
+        "length": 13255,
+        "fullurl": "https://dragonball.fandom.com/wiki/Sidra",
+        "editurl": "https://dragonball.fandom.com/wiki/Sidra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Sidra"
+      },
+      {
+        "pageid": 577795,
+        "ns": 0,
+        "title": "Marcarita",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T07:20:36Z",
+        "lastrevid": 2280419,
+        "length": 10025,
+        "fullurl": "https://dragonball.fandom.com/wiki/Marcarita",
+        "editurl": "https://dragonball.fandom.com/wiki/Marcarita?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Marcarita"
+      },
+      {
+        "pageid": 578181,
+        "ns": 0,
+        "title": "Jiren",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2257055,
+        "length": 18424,
+        "fullurl": "https://dragonball.fandom.com/wiki/Jiren",
+        "editurl": "https://dragonball.fandom.com/wiki/Jiren?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Jiren"
+      },
+      {
+        "pageid": 578199,
+        "ns": 0,
+        "title": "Iwan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T19:08:42Z",
+        "lastrevid": 2254254,
+        "length": 9643,
+        "fullurl": "https://dragonball.fandom.com/wiki/Iwan",
+        "editurl": "https://dragonball.fandom.com/wiki/Iwan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Iwan"
+      },
+      {
+        "pageid": 578207,
+        "ns": 0,
+        "title": "Mule",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:02Z",
+        "lastrevid": 2280640,
+        "length": 13848,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mule",
+        "editurl": "https://dragonball.fandom.com/wiki/Mule?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mule"
+      },
+      {
+        "pageid": 578210,
+        "ns": 0,
+        "title": "Quitela",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:48:29Z",
+        "lastrevid": 2278975,
+        "length": 14643,
+        "fullurl": "https://dragonball.fandom.com/wiki/Quitela",
+        "editurl": "https://dragonball.fandom.com/wiki/Quitela?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Quitela"
+      }
+    ]
+  }
+}

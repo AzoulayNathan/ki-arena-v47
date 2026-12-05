@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "The Jinchūriki of the Sand",
+        "pageid": 13677,
+        "size": 4017,
+        "wordcount": 615,
+        "snippet": "",
+        "timestamp": "2026-10-24T06:53:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sensing Technique",
+        "pageid": 33157,
+        "size": 4548,
+        "wordcount": 678,
+        "snippet": "",
+        "timestamp": "2026-09-20T16:58:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Smoke Bomb",
+        "pageid": 52274,
+        "size": 1560,
+        "wordcount": 243,
+        "snippet": "",
+        "timestamp": "2024-12-18T19:40:19Z"
+      }
+    ]
+  }
+}

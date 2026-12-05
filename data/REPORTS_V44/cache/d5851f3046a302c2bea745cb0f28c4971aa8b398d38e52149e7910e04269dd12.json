@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wyper",
+        "pageid": 3104,
+        "size": 32659,
+        "wordcount": 5395,
+        "snippet": "",
+        "timestamp": "2026-09-27T17:38:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cosper",
+        "pageid": 337405,
+        "size": 4255,
+        "wordcount": 515,
+        "snippet": "",
+        "timestamp": "2026-08-30T15:09:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Caramel",
+        "pageid": 295530,
+        "size": 3671,
+        "wordcount": 542,
+        "snippet": "",
+        "timestamp": "2026-11-14T03:03:13Z"
+      }
+    ]
+  }
+}

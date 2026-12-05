@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 28997,
+        "ns": 0,
+        "title": "Chat Zombie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472394,
+        "length": 1729,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Chat_Zombie",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Chat_Zombie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Chat_Zombie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chat Zombie infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thriller Bark Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zombie 193 Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

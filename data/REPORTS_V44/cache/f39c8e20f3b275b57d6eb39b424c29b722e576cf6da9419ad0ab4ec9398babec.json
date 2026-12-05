@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 478084,
+        "ns": 6,
+        "title": "Fichier:Épisode de Skypiea Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2582139,
+            "width": 848,
+            "height": 1199,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/59/%C3%89pisode_de_Skypiea_Infobox.png/revision/latest/scale-to-width-down/768?cb=20180827081745&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 1086,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/59/%C3%89pisode_de_Skypiea_Infobox.png/revision/latest?cb=20180827081745&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:%C3%89pisode_de_Skypiea_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=478084",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-08-27T08:17:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Épisode de Skypiea Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 480418,
+        "ns": 6,
+        "title": "Fichier:Namie Amuro Épisode de Skypiea.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 626463,
+            "width": 807,
+            "height": 427,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Namie_Amuro_%C3%89pisode_de_Skypiea.png/revision/latest/scale-to-width-down/768?cb=20180902151423&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 406,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Namie_Amuro_%C3%89pisode_de_Skypiea.png/revision/latest?cb=20180902151423&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Namie_Amuro_%C3%89pisode_de_Skypiea.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=480418",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-09-02T15:14:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Namie Amuro Épisode de Skypiea",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 480452,
+        "ns": 6,
+        "title": "Fichier:Amuro Namie Avis de Recherche.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 103967,
+            "width": 274,
+            "height": 342,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/41/Amuro_Namie_Avis_de_Recherche.png/revision/latest?cb=20180827133050&path-prefix=fr",
+            "thumbwidth": 274,
+            "thumbheight": 342,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/41/Amuro_Namie_Avis_de_Recherche.png/revision/latest?cb=20180827133050&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Amuro_Namie_Avis_de_Recherche.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=480452",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-08-27T13:30:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Amuro Namie Avis de Recherche",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 615330,
+        "ns": 6,
+        "title": "Fichier:Berry.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 189,
+            "width": 12,
+            "height": 20,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Berry.png/revision/latest?cb=20241030220355&path-prefix=fr",
+            "thumbwidth": 12,
+            "thumbheight": 20,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Berry.png/revision/latest?cb=20241030220355&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Berry.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=615330",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-30T22:03:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Berry",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

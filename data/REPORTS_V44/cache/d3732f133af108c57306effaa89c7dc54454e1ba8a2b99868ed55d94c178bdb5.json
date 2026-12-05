@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 330455,
+        "ns": 0,
+        "title": "Akudai Kanzaburo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2125960,
+        "length": 2895,
+        "fullurl": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo",
+        "editurl": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Akudai Kanzaburo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akudai Kanzaburo Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

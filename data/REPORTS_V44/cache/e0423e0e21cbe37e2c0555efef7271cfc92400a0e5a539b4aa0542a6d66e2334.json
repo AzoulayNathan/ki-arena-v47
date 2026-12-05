@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Spopovitch",
+        "pageid": 2540,
+        "size": 4589,
+        "wordcount": 713,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:22:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Z - Extreme Butôden",
+        "pageid": 10635,
+        "size": 5605,
+        "wordcount": 788,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:34:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Videl",
+        "pageid": 641,
+        "size": 12314,
+        "wordcount": 2042,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:05:11Z"
+      }
+    ]
+  }
+}

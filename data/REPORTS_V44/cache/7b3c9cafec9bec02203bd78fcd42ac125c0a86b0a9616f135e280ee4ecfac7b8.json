@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bazuso",
+        "pageid": 2046,
+        "size": 4168,
+        "wordcount": 603,
+        "snippet": "",
+        "timestamp": "2025-10-19T21:57:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Bazuso",
+        "pageid": 7684,
+        "size": 1238,
+        "wordcount": 159,
+        "snippet": "",
+        "timestamp": "2026-02-02T02:25:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 2 (1997 Anime)",
+        "pageid": 3241,
+        "size": 14169,
+        "wordcount": 2442,
+        "snippet": "",
+        "timestamp": "2026-08-15T00:00:11Z"
+      }
+    ]
+  }
+}

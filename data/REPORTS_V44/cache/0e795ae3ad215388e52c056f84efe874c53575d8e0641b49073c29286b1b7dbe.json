@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Super 17",
+        "pageid": 2437,
+        "size": 36909,
+        "wordcount": 5790,
+        "snippet": "",
+        "timestamp": "2026-10-22T13:24:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Android 17",
+        "pageid": 1700,
+        "size": 15160,
+        "wordcount": 2409,
+        "snippet": "",
+        "timestamp": "2026-10-24T07:39:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Android 17",
+        "pageid": 15460,
+        "size": 48843,
+        "wordcount": 7667,
+        "snippet": "",
+        "timestamp": "2026-11-20T21:42:50Z"
+      }
+    ]
+  }
+}

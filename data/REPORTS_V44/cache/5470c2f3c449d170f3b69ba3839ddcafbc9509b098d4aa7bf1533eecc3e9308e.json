@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Grand roi Enma",
+        "pageid": 12551,
+        "size": 6297,
+        "wordcount": 1039,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:22:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Royaume d'Enma",
+        "pageid": 25313,
+        "size": 1744,
+        "wordcount": 276,
+        "snippet": "",
+        "timestamp": "2026-06-06T06:54:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arbre d'Enma",
+        "pageid": 12652,
+        "size": 1338,
+        "wordcount": 230,
+        "snippet": "",
+        "timestamp": "2026-12-01T15:30:08Z"
+      }
+    ]
+  }
+}

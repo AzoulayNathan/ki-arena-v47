@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329028,
+        "ns": 6,
+        "title": "File:Hana Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 142257,
+            "width": 607,
+            "height": 852,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Hana_Manga_Infobox.png/revision/latest?cb=20210516043902",
+            "thumbwidth": 607,
+            "thumbheight": 852,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Hana_Manga_Infobox.png/revision/latest?cb=20210516043902",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hana_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329028",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-16T04:39:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hana Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329029,
+        "ns": 6,
+        "title": "File:Hana Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 273629,
+            "width": 305,
+            "height": 563,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Hana_Anime_Infobox.png/revision/latest?cb=20210516043523",
+            "thumbwidth": 305,
+            "thumbheight": 563,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Hana_Anime_Infobox.png/revision/latest?cb=20210516043523",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hana_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329029",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-16T04:35:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hana Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329030,
+        "ns": 6,
+        "title": "File:Wano Citizens Captured.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 874821,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Wano_Citizens_Captured.png/revision/latest/scale-to-width-down/768?cb=20210516043549",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Wano_Citizens_Captured.png/revision/latest?cb=20210516043549",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Wano_Citizens_Captured.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329030",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-16T04:35:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wano Citizens Captured",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 333899,
+        "ns": 6,
+        "title": "File:Hana Digitally Colored.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 273679,
+            "width": 294,
+            "height": 424,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/85/Hana_Digitally_Colored.png/revision/latest?cb=20220504042828",
+            "thumbwidth": 294,
+            "thumbheight": 424,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/85/Hana_Digitally_Colored.png/revision/latest?cb=20220504042828",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hana_Digitally_Colored.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=333899",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-05-04T04:28:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hana Digitally Colored",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

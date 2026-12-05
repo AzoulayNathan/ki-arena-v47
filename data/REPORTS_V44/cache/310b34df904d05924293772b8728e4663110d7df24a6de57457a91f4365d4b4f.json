@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dalmatien",
+        "pageid": 12845,
+        "size": 6060,
+        "wordcount": 890,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:30:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fruit de Dalmatien",
+        "pageid": 199958,
+        "size": 1620,
+        "wordcount": 245,
+        "snippet": "",
+        "timestamp": "2026-11-19T22:32:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zushi Zushi no Mi",
+        "pageid": 134753,
+        "size": 6843,
+        "wordcount": 1033,
+        "snippet": "",
+        "timestamp": "2026-10-15T13:32:10Z"
+      }
+    ]
+  }
+}

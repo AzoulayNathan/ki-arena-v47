@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rosine",
+        "pageid": 2096,
+        "size": 13458,
+        "wordcount": 2175,
+        "snippet": "",
+        "timestamp": "2026-07-04T02:34:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Rosine",
+        "pageid": 7768,
+        "size": 3443,
+        "wordcount": 521,
+        "snippet": "",
+        "timestamp": "2026-03-24T07:40:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 104 (Manga)",
+        "pageid": 4688,
+        "size": 2668,
+        "wordcount": 450,
+        "snippet": "",
+        "timestamp": "2026-02-14T12:28:04Z"
+      }
+    ]
+  }
+}

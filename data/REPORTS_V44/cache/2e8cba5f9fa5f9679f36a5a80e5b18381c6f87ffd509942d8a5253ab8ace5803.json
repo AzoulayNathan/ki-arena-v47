@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yajirobé (futur)",
+        "pageid": 15514,
+        "size": 1985,
+        "wordcount": 309,
+        "snippet": "",
+        "timestamp": "2026-05-04T06:18:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yajirobé",
+        "pageid": 1883,
+        "size": 9761,
+        "wordcount": 1562,
+        "snippet": "",
+        "timestamp": "2026-07-29T06:35:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vegeta (futur)",
+        "pageid": 15501,
+        "size": 5330,
+        "wordcount": 823,
+        "snippet": "",
+        "timestamp": "2026-10-24T07:10:34Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 352623,
+        "ns": 6,
+        "title": "File:Garling Stabs Shanks & Shamrock Mother.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 220852,
+            "width": 560,
+            "height": 560,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/17/Garling_Stabs_Shanks_%26_Shamrock_Mother.png/revision/latest?cb=20250907150619",
+            "thumbwidth": 560,
+            "thumbheight": 560,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/17/Garling_Stabs_Shanks_%26_Shamrock_Mother.png/revision/latest?cb=20250907150619",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Garling_Stabs_Shanks_%26_Shamrock_Mother.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352623",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-07T15:06:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Garling Stabs Shanks & Shamrock Mother",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 354154,
+        "ns": 6,
+        "title": "File:Magnolia Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 50489,
+            "width": 115,
+            "height": 222,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Magnolia_Manga_Infobox.png/revision/latest?cb=20260303022904",
+            "thumbwidth": 115,
+            "thumbheight": 222,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Magnolia_Manga_Infobox.png/revision/latest?cb=20260303022904",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Magnolia_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=354154",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-03T02:29:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Magnolia Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 354158,
+        "ns": 6,
+        "title": "File:Magnolia 39 Years Ago.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 48282,
+            "width": 114,
+            "height": 208,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/68/Magnolia_39_Years_Ago.png/revision/latest?cb=20260303023006",
+            "thumbwidth": 114,
+            "thumbheight": 208,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/68/Magnolia_39_Years_Ago.png/revision/latest?cb=20260303023006",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Magnolia_39_Years_Ago.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=354158",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-03T02:30:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Magnolia 39 Years Ago",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 15,
+      "suggestion": "minor de joseph",
+      "suggestionsnippet": "<em>minor</em> de joseph"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Stardust Crusaders/fr",
+        "pageid": 153903,
+        "size": 70267,
+        "wordcount": 7392,
+        "snippet": "tentative <span class=\"searchmatch\">de</span> meurtre. Avec le pouvoir <span class=\"searchmatch\">de</span> transformation du Khnum d&#039;Oingo et le pouvoir <span class=\"searchmatch\">de</span> prédiction du Thoth <span class=\"searchmatch\">de</span> Boingo, ces deux frères prévoient <span class=\"searchmatch\">de</span> voir comment",
+        "timestamp": "2026-11-22T02:04:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alessi/fr",
+        "pageid": 163117,
+        "size": 21768,
+        "wordcount": 2798,
+        "snippet": "essaie <span class=\"searchmatch\">de</span> le noyer dans la baignoire. Polnareff essaie <span class=\"searchmatch\">de</span> décrocher le bouchon <span class=\"searchmatch\">de</span> la baignoire mais Alessi coince le tuyau d&#039;évacuation avec la tête <span class=\"searchmatch\">de</span> Polnareff",
+        "timestamp": "2026-11-19T20:21:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jean Pierre Polnareff/fr",
+        "pageid": 125504,
+        "size": 46923,
+        "wordcount": 7937,
+        "snippet": "goûter la purée pour bébés fait maison <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Joseph</span>. Le rêve d&#039;enfance <span class=\"searchmatch\">de</span> Polnareff était <span class=\"searchmatch\">de</span> devenir un dessinateur <span class=\"searchmatch\">de</span> BD plus célèbre que Disney. Il a finalement",
+        "timestamp": "2026-11-20T01:07:50Z"
+      }
+    ]
+  }
+}

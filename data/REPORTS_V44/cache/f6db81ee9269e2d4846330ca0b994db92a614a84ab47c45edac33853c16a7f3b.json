@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 308356,
+        "ns": 6,
+        "title": "File:Charlotte High-Fat Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 861036,
+            "width": 894,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Charlotte_High-Fat_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20180722081835",
+            "thumbwidth": 768,
+            "thumbheight": 660,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Charlotte_High-Fat_Anime_Infobox.png/revision/latest?cb=20180722081835",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Charlotte_High-Fat_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=308356",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-07-22T08:18:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte High-Fat Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 308357,
+        "ns": 6,
+        "title": "File:Charlotte High-Fat Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 33497,
+            "width": 302,
+            "height": 237,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/29/Charlotte_High-Fat_Manga_Infobox.png/revision/latest?cb=20190120112156",
+            "thumbwidth": 302,
+            "thumbheight": 237,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/29/Charlotte_High-Fat_Manga_Infobox.png/revision/latest?cb=20190120112156",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Charlotte_High-Fat_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=308357",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-01-20T11:21:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte High-Fat Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 311077,
+        "ns": 6,
+        "title": "File:High-Fat full view.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 576071,
+            "width": 607,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/43/High-Fat_full_view.png/revision/latest?cb=20181025153543",
+            "thumbwidth": 607,
+            "thumbheight": 720,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/43/High-Fat_full_view.png/revision/latest?cb=20181025153543",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:High-Fat_full_view.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=311077",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-25T15:35:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "High-Fat full view",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

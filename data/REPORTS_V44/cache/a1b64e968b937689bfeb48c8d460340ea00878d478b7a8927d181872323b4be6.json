@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Princess Snake",
+        "pageid": 2815,
+        "size": 10107,
+        "wordcount": 1597,
+        "snippet": "",
+        "timestamp": "2026-11-19T02:20:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Princess Snake (episode)",
+        "pageid": 5909,
+        "size": 6099,
+        "wordcount": 873,
+        "snippet": "",
+        "timestamp": "2026-11-02T17:46:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Princess Snake's Hospitality",
+        "pageid": 4739,
+        "size": 6494,
+        "wordcount": 1047,
+        "snippet": "",
+        "timestamp": "2026-09-29T03:42:55Z"
+      }
+    ]
+  }
+}

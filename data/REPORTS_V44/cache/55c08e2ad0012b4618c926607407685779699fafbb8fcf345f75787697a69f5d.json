@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 84687,
+        "ns": 0,
+        "title": "Vice",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:18:19Z",
+        "lastrevid": 423925,
+        "length": 2157,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Vice",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Vice?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Vice",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 133 - Vice (p14f5).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vice GI Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

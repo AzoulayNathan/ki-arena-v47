@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Saint Topman Warcury",
+        "pageid": 609900,
+        "size": 28848,
+        "wordcount": 4522,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:07:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fruit de Topman Warcury",
+        "pageid": 614231,
+        "size": 3159,
+        "wordcount": 467,
+        "snippet": "",
+        "timestamp": "2026-11-19T21:20:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Famille Topman",
+        "pageid": 611601,
+        "size": 1860,
+        "wordcount": 236,
+        "snippet": "",
+        "timestamp": "2025-09-14T15:32:12Z"
+      }
+    ]
+  }
+}

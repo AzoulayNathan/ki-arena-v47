@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 26356,
+        "ns": 0,
+        "title": "Bushon et Stevie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1470708,
+        "length": 2928,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Bushon_et_Stevie",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Bushon_et_Stevie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Bushon_et_Stevie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Bushon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bushon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bushon Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bushon et Stevie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stevie Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stevie Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stevie Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

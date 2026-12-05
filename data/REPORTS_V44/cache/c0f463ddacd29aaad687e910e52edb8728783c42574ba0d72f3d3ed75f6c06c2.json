@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sugamichi and Warazane",
+        "pageid": 330472,
+        "size": 2562,
+        "wordcount": 337,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:26:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saikoro",
+        "pageid": 329380,
+        "size": 1312,
+        "wordcount": 169,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:11:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 925",
+        "pageid": 320723,
+        "size": 5349,
+        "wordcount": 715,
+        "snippet": "",
+        "timestamp": "2026-11-25T03:20:03Z"
+      }
+    ]
+  }
+}

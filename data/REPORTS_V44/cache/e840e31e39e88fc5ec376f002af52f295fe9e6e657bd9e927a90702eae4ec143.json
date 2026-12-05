@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 14
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/fr",
+        "pageid": 113247,
+        "size": 69664,
+        "wordcount": 12276,
+        "snippet": "été capable <span class=\"searchmatch\">de</span> le <span class=\"searchmatch\">dé</span>-chapeauter, <span class=\"searchmatch\">de</span> se suicider pour éviter <span class=\"searchmatch\">de</span> révéler quoique ce soit sur DIO, et a écouté les raisons <span class=\"searchmatch\">de</span> la dévotion <span class=\"searchmatch\">de</span> N&#039;Doul pour DIO",
+        "timestamp": "2026-11-22T02:00:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Robert E. O. Speedwagon/fr",
+        "pageid": 125416,
+        "size": 39480,
+        "wordcount": 5231,
+        "snippet": "des combats <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Jonathan</span>, à son désespoir <span class=\"searchmatch\">de</span> voir Cars devenir la forme <span class=\"searchmatch\">de</span> vie ultime. Speedwagon cherche constamment à aider ses compagnons <span class=\"searchmatch\">de</span> différentes",
+        "timestamp": "2026-11-20T01:33:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jack the Ripper/fr",
+        "pageid": 157098,
+        "size": 13210,
+        "wordcount": 1438,
+        "snippet": "sur un fauteuil roulant) qui a vu la perversité dans le cœur <span class=\"searchmatch\">de</span> Jack et a décidé <span class=\"searchmatch\">de</span> faire <span class=\"searchmatch\">de</span> lui son second serviteur zombie. Refusant au début, Jack échoue",
+        "timestamp": "2026-11-23T14:43:58Z"
+      }
+    ]
+  }
+}

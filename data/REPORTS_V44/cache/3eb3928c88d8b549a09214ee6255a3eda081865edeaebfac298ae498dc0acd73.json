@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 92429,
+        "ns": 0,
+        "title": "Dog",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-13T13:31:35Z",
+        "lastrevid": 425979,
+        "length": 4761,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Dog",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Dog?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Dog",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chapter 224 Dog Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dog 229.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dog CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP96 Dog IMG9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Phinks vs. Dog.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zazan & Dog - Episode 96.png"
+          }
+        ]
+      }
+    ]
+  }
+}

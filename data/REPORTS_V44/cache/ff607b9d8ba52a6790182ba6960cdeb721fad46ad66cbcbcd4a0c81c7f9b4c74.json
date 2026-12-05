@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Void",
+        "pageid": 2071,
+        "size": 8888,
+        "wordcount": 1345,
+        "snippet": "",
+        "timestamp": "2026-07-14T10:52:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "God Hand",
+        "pageid": 1894,
+        "size": 12695,
+        "wordcount": 1977,
+        "snippet": "",
+        "timestamp": "2026-07-05T11:20:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Void",
+        "pageid": 7754,
+        "size": 2165,
+        "wordcount": 309,
+        "snippet": "",
+        "timestamp": "2026-04-05T02:13:28Z"
+      }
+    ]
+  }
+}

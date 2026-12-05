@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Grandpa Gohan",
+        "pageid": 2061,
+        "size": 28550,
+        "wordcount": 4473,
+        "snippet": "",
+        "timestamp": "2026-09-23T00:52:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gohan",
+        "pageid": 1650,
+        "size": 28649,
+        "wordcount": 4697,
+        "snippet": "",
+        "timestamp": "2026-10-28T18:44:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Son family",
+        "pageid": 18319,
+        "size": 43278,
+        "wordcount": 6953,
+        "snippet": "",
+        "timestamp": "2026-09-23T01:54:06Z"
+      }
+    ]
+  }
+}

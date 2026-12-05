@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "G-5",
+        "pageid": 39794,
+        "size": 10735,
+        "wordcount": 1635,
+        "snippet": "",
+        "timestamp": "2026-07-30T07:12:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jero",
+        "pageid": 251952,
+        "size": 14972,
+        "wordcount": 2408,
+        "snippet": "",
+        "timestamp": "2026-08-16T23:44:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Smoker",
+        "pageid": 327207,
+        "size": 57914,
+        "wordcount": 9276,
+        "snippet": "",
+        "timestamp": "2026-12-01T19:41:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6402 @@
+[
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-epee-z",
+    "id": "DB:db-arme-epee-z",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-basho-sen-item",
+    "id": "DB:db-arme-basho-sen-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-epee-de-shu",
+    "id": "DB:db-arme-epee-de-shu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-baton-de-kami-item",
+    "id": "DB:db-arme-baton-de-kami-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-baton-magique-item",
+    "id": "DB:db-outil-baton-magique-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-baton-de-karin-item",
+    "id": "DB:db-arme-baton-de-karin-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-canon-de-pilaf-item",
+    "id": "DB:db-arme-canon-de-pilaf-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-epee-de-trunks-item",
+    "id": "DB:db-arme-epee-de-trunks-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-fusil-de-lunch",
+    "id": "DB:db-arme-fusil-de-lunch",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-arbalete-de-mai-item",
+    "id": "DB:db-arme-arbalete-de-mai-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-epee-des-demons-item",
+    "id": "DB:db-arme-epee-des-demons-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-pistolet-de-mai",
+    "id": "DB:db-arme-pistolet-de-mai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-katana-de-yajirobe",
+    "id": "DB:db-arme-katana-de-yajirobe",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-epee-de-tao-pai-pai",
+    "id": "DB:db-arme-epee-de-tao-pai-pai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-canon-du-ruban-rouge-item",
+    "id": "DB:db-arme-canon-du-ruban-rouge-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-fusil-de-mai-du-futur",
+    "id": "DB:db-arme-fusil-de-mai-du-futur",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-casque-lame-de-chi-chi",
+    "id": "DB:db-arme-casque-lame-de-chi-chi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-marteau-de-goku-enfant-item",
+    "id": "DB:db-arme-marteau-de-goku-enfant-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-lames-du-ninja-murasaki",
+    "id": "DB:db-arme-lames-du-ninja-murasaki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-lance-ki-du-ruban-rouge",
+    "id": "DB:db-arme-lance-ki-du-ruban-rouge",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-pistolet-laser-de-garde",
+    "id": "DB:db-arme-pistolet-laser-de-garde",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-sabre-du-ninja-murasaki",
+    "id": "DB:db-arme-sabre-du-ninja-murasaki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-arme-energetique-de-jaco-item",
+    "id": "DB:db-arme-arme-energetique-de-jaco-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-canon-de-la-capsule-corp",
+    "id": "DB:db-arme-canon-de-la-capsule-corp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-fusil-d-assaut-ruban-rouge",
+    "id": "DB:db-arme-fusil-d-assaut-ruban-rouge",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-hache-du-roi-demon-taureau",
+    "id": "DB:db-arme-hache-du-roi-demon-taureau",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-fusil-de-l-armee-de-freezer",
+    "id": "DB:db-arme-fusil-de-l-armee-de-freezer",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-lance-roquettes-ruban-rouge",
+    "id": "DB:db-arme-lance-roquettes-ruban-rouge",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-epee-d-entrainement-de-gohan",
+    "id": "DB:db-arme-epee-d-entrainement-de-gohan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-etoiles-de-ninja-de-murasaki",
+    "id": "DB:db-arme-etoiles-de-ninja-de-murasaki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-arbalete-de-la-planete-vegeta",
+    "id": "DB:db-arme-arbalete-de-la-planete-vegeta",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-arme-blaster-de-la-patrouille-galactique",
+    "id": "DB:db-arme-blaster-de-la-patrouille-galactique",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-lame-du-relais",
+    "id": "DB:db-editorial-arme-lame-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-baton-du-relais",
+    "id": "DB:db-editorial-arme-baton-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-arc-du-relais",
+    "id": "DB:db-editorial-arme-arc-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-marteau-du-relais",
+    "id": "DB:db-editorial-arme-marteau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-lance-du-relais",
+    "id": "DB:db-editorial-arme-lance-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-dague-du-relais",
+    "id": "DB:db-editorial-arme-dague-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-arme-arbalete-du-relais",
+    "id": "DB:db-editorial-arme-arbalete-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-uniforme-ginyu",
+    "id": "DB:db-armure-uniforme-ginyu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-nappa-item",
+    "id": "DB:db-armure-armure-de-nappa-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-cape-de-piccolo",
+    "id": "DB:db-armure-cape-de-piccolo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-kimono-de-videl",
+    "id": "DB:db-armure-kimono-de-videl",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-veste-de-trunks",
+    "id": "DB:db-armure-veste-de-trunks",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-raditz-item",
+    "id": "DB:db-armure-armure-de-raditz-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-gi-leste-de-goku",
+    "id": "DB:db-armure-gi-leste-de-goku",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-gilet-du-tournoi",
+    "id": "DB:db-armure-gilet-du-tournoi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-vetement-de-whis",
+    "id": "DB:db-armure-vetement-de-whis",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-bardock",
+    "id": "DB:db-armure-armure-de-bardock",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-paragus",
+    "id": "DB:db-armure-armure-de-paragus",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-combinaison-de-c-17",
+    "id": "DB:db-armure-combinaison-de-c-17",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-d-elite-ginyu",
+    "id": "DB:db-armure-armure-d-elite-ginyu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-du-roi-vegeta",
+    "id": "DB:db-armure-armure-du-roi-vegeta",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-du-ruban-rouge-item",
+    "id": "DB:db-armure-armure-du-ruban-rouge-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-robe-du-gardien-namek",
+    "id": "DB:db-armure-robe-du-gardien-namek",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-tenue-saiyan-de-gohan",
+    "id": "DB:db-armure-tenue-saiyan-de-gohan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-cape-du-grand-kaioshin",
+    "id": "DB:db-armure-cape-du-grand-kaioshin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-combat-saiyan",
+    "id": "DB:db-armure-armure-de-combat-saiyan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-freezer-force",
+    "id": "DB:db-armure-armure-de-freezer-force",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-delite-de-vegeta-item",
+    "id": "DB:db-armure-armure-delite-de-vegeta-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-garde-du-palais-de-zen-o",
+    "id": "DB:db-armure-garde-du-palais-de-zen-o",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-tenue-de-combat-de-gohan-item",
+    "id": "DB:db-armure-tenue-de-combat-de-gohan-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-tenue-de-combat-de-trunks-item",
+    "id": "DB:db-armure-tenue-de-combat-de-trunks-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-vegeta-saiyans",
+    "id": "DB:db-armure-armure-de-vegeta-saiyans",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-tenue-de-combat-de-freezer-item",
+    "id": "DB:db-armure-tenue-de-combat-de-freezer-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-tenue-de-patrouille-galactique",
+    "id": "DB:db-armure-tenue-de-patrouille-galactique",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-capsule-de-gohan-namek",
+    "id": "DB:db-armure-armure-capsule-de-gohan-namek",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-armure-de-l-armee-du-ruban-rouge",
+    "id": "DB:db-armure-armure-de-l-armee-du-ruban-rouge",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-gilet-de-la-patrouille-galactique",
+    "id": "DB:db-armure-gilet-de-la-patrouille-galactique",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-armure-carapace-d-entrainement-de-kame-sennin",
+    "id": "DB:db-armure-carapace-d-entrainement-de-kame-sennin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-plastron-du-relais",
+    "id": "DB:db-editorial-armure-plastron-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-gants-du-relais",
+    "id": "DB:db-editorial-armure-gants-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-manteau-du-relais",
+    "id": "DB:db-editorial-armure-manteau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-brassards-du-relais",
+    "id": "DB:db-editorial-armure-brassards-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-garde-du-relais",
+    "id": "DB:db-editorial-armure-garde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-veste-du-relais",
+    "id": "DB:db-editorial-armure-veste-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-cuirasse-du-relais",
+    "id": "DB:db-editorial-armure-cuirasse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-armure-epaulieres-du-relais",
+    "id": "DB:db-editorial-armure-epaulieres-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-anneau-du-temps",
+    "id": "DB:db-outil-anneau-du-temps",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-balise-de-namek",
+    "id": "DB:db-outil-balise-de-namek",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-capsule-de-moto",
+    "id": "DB:db-outil-capsule-de-moto",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-capsule-hoi-poi",
+    "id": "DB:db-outil-capsule-hoi-poi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-sceau-du-mafuba",
+    "id": "DB:db-outil-sceau-du-mafuba",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-scouter-d-elite",
+    "id": "DB:db-outil-scouter-d-elite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-balise-de-riposte",
+    "id": "DB:db-outil-balise-de-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-boussole-des-kaio",
+    "id": "DB:db-outil-boussole-des-kaio",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-bracelet-de-bulma",
+    "id": "DB:db-outil-bracelet-de-bulma",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-module-de-gravite",
+    "id": "DB:db-outil-module-de-gravite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-scouter-de-raditz",
+    "id": "DB:db-outil-scouter-de-raditz",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-machine-de-gravite-item",
+    "id": "DB:db-outil-machine-de-gravite-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-satellite-de-pilaf",
+    "id": "DB:db-outil-satellite-de-pilaf",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-amplificateur-de-ki",
+    "id": "DB:db-outil-amplificateur-de-ki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-bulma-s-dragon-radar-item",
+    "id": "DB:db-outil-bulma-s-dragon-radar-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-capsule-d-observation",
+    "id": "DB:db-outil-capsule-d-observation",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-detecteur-de-puissance-item",
+    "id": "DB:db-outil-detecteur-de-puissance-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-cellule-de-regeneration",
+    "id": "DB:db-outil-cellule-de-regeneration",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-navette-de-capsule-corp-item",
+    "id": "DB:db-outil-navette-de-capsule-corp-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-projecteur-capsule-corp",
+    "id": "DB:db-outil-projecteur-capsule-corp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-turban-leste-de-piccolo",
+    "id": "DB:db-outil-turban-leste-de-piccolo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-telecommande-des-cyborgs",
+    "id": "DB:db-outil-telecommande-des-cyborgs",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-dispositif-de-transmission",
+    "id": "DB:db-outil-dispositif-de-transmission",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-machine-a-remonter-le-temps-item",
+    "id": "DB:db-outil-machine-a-remonter-le-temps-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-horloge-de-la-salle-du-temps",
+    "id": "DB:db-outil-horloge-de-la-salle-du-temps",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-scanner-de-la-patrouille-galactique",
+    "id": "DB:db-outil-scanner-de-la-patrouille-galactique",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-boussole-du-relais",
+    "id": "DB:db-editorial-outil-boussole-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-lentille-du-relais",
+    "id": "DB:db-editorial-outil-lentille-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-sifflet-du-relais",
+    "id": "DB:db-editorial-outil-sifflet-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-balise-du-relais",
+    "id": "DB:db-editorial-outil-balise-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-parchemin-du-relais",
+    "id": "DB:db-editorial-outil-parchemin-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-corde-du-relais",
+    "id": "DB:db-editorial-outil-corde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-grapin-du-relais",
+    "id": "DB:db-editorial-outil-grapin-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-insigne-du-relais",
+    "id": "DB:db-editorial-outil-insigne-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-trousse-du-relais",
+    "id": "DB:db-editorial-outil-trousse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-sceau-du-relais",
+    "id": "DB:db-editorial-outil-sceau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-chronometre-du-relais",
+    "id": "DB:db-editorial-outil-chronometre-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-eclaireur-du-relais",
+    "id": "DB:db-editorial-outil-eclaireur-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-outil-bracelet-du-relais",
+    "id": "DB:db-editorial-outil-bracelet-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-essence-de-ki",
+    "id": "DB:db-consommable-essence-de-ki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-haricot-senzu",
+    "id": "DB:db-consommable-haricot-senzu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-senzu-partage",
+    "id": "DB:db-consommable-senzu-partage",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-remede-de-bulma",
+    "id": "DB:db-consommable-remede-de-bulma",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-outil-haricot-magique-item",
+    "id": "DB:db-outil-haricot-magique-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-capsule-de-fumee",
+    "id": "DB:db-consommable-capsule-de-fumee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-capsule-anti-choc",
+    "id": "DB:db-consommable-capsule-anti-choc",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-charge-de-scouter",
+    "id": "DB:db-consommable-charge-de-scouter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-infusion-de-karin",
+    "id": "DB:db-consommable-infusion-de-karin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-batterie-de-cyborg",
+    "id": "DB:db-consommable-batterie-de-cyborg",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-boisson-du-tournoi",
+    "id": "DB:db-consommable-boisson-du-tournoi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-ration-capsule-corp",
+    "id": "DB:db-consommable-ration-capsule-corp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-kit-d-urgence-de-jaco",
+    "id": "DB:db-consommable-kit-d-urgence-de-jaco",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-poussiere-d-asteroide",
+    "id": "DB:db-consommable-poussiere-d-asteroide",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-rechange-de-detecteur",
+    "id": "DB:db-consommable-rechange-de-detecteur",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-reserve-de-kamehameha",
+    "id": "DB:db-consommable-reserve-de-kamehameha",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-machine-de-soins-namek",
+    "id": "DB:db-consommable-machine-de-soins-namek",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-sceau-papier-du-mafuba",
+    "id": "DB:db-consommable-sceau-papier-du-mafuba",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-stimulateur-de-gravite",
+    "id": "DB:db-consommable-stimulateur-de-gravite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-capsule-de-recuperation",
+    "id": "DB:db-consommable-capsule-de-recuperation",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-injecteur-de-reparation",
+    "id": "DB:db-consommable-injecteur-de-reparation",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-vague-d-energie-stockee",
+    "id": "DB:db-consommable-vague-d-energie-stockee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-pot-de-scellement-mafuba",
+    "id": "DB:db-consommable-pot-de-scellement-mafuba",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-soin-de-la-machine-namek",
+    "id": "DB:db-consommable-soin-de-la-machine-namek",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-potion-de-baba-la-voyante",
+    "id": "DB:db-consommable-potion-de-baba-la-voyante",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-solution-anti-poison-namek",
+    "id": "DB:db-consommable-solution-anti-poison-namek",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-baume-de-la-planete-yardrat",
+    "id": "DB:db-consommable-baume-de-la-planete-yardrat",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-recharge-de-bouclier-saiyan",
+    "id": "DB:db-consommable-recharge-de-bouclier-saiyan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-sceau-mafuba-a-usage-unique",
+    "id": "DB:db-consommable-sceau-mafuba-a-usage-unique",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-kit-de-secours-du-ruban-rouge",
+    "id": "DB:db-consommable-kit-de-secours-du-ruban-rouge",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-consommable-rations-de-l-armee-de-freezer",
+    "id": "DB:db-consommable-rations-de-l-armee-de-freezer",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-baume-du-relais",
+    "id": "DB:db-editorial-consommable-baume-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-infusion-du-relais",
+    "id": "DB:db-editorial-consommable-infusion-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-ration-du-relais",
+    "id": "DB:db-editorial-consommable-ration-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-bandage-du-relais",
+    "id": "DB:db-editorial-consommable-bandage-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-elixir-du-relais",
+    "id": "DB:db-editorial-consommable-elixir-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-poudre-du-relais",
+    "id": "DB:db-editorial-consommable-poudre-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-encens-du-relais",
+    "id": "DB:db-editorial-consommable-encens-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "DB:db-editorial-consommable-cristal-du-relais",
+    "id": "DB:db-editorial-consommable-cristal-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-lames-de-ben",
+    "id": "HXH:hxh-arme-lames-de-ben",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-lance-de-goz",
+    "id": "HXH:hxh-arme-lance-de-goz",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-canne-de-ging-item",
+    "id": "HXH:hxh-arme-canne-de-ging-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-epee-de-verite",
+    "id": "HXH:hxh-arme-epee-de-verite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-pieces-de-gotoh",
+    "id": "HXH:hxh-arme-pieces-de-gotoh",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-toupies-de-gido",
+    "id": "HXH:hxh-arme-toupies-de-gido",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-fusil-de-yorknew",
+    "id": "HXH:hxh-arme-fusil-de-yorknew",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-yo-yos-de-killua",
+    "id": "HXH:hxh-arme-yo-yos-de-killua",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-ciseaux-de-binolt",
+    "id": "HXH:hxh-arme-ciseaux-de-binolt",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-sabre-de-nobunaga",
+    "id": "HXH:hxh-arme-sabre-de-nobunaga",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-aiguilles-d-illumi",
+    "id": "HXH:hxh-arme-aiguilles-d-illumi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-eventail-de-kalluto",
+    "id": "HXH:hxh-arme-eventail-de-kalluto",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-parapluie-de-feitan-item",
+    "id": "HXH:hxh-arme-parapluie-de-feitan-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-canne-a-peche-de-gon",
+    "id": "HXH:hxh-arme-canne-a-peche-de-gon",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-confettis-de-kalluto",
+    "id": "HXH:hxh-arme-confettis-de-kalluto",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-pistolet-de-pakunoda",
+    "id": "HXH:hxh-arme-pistolet-de-pakunoda",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-sabre-du-garde-royal",
+    "id": "HXH:hxh-arme-sabre-du-garde-royal",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-doubles-sabres-de-bois",
+    "id": "HXH:hxh-arme-doubles-sabres-de-bois",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-grand-calumet-de-morel",
+    "id": "HXH:hxh-arme-grand-calumet-de-morel",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-pistolet-des-gardes-kakin",
+    "id": "HXH:hxh-arme-pistolet-des-gardes-kakin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-cartes-coupantes-de-hisoka",
+    "id": "HXH:hxh-arme-cartes-coupantes-de-hisoka",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-couteau-du-candidat-hunter",
+    "id": "HXH:hxh-arme-couteau-du-candidat-hunter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-ballon-de-dodgeball-de-razor",
+    "id": "HXH:hxh-arme-ballon-de-dodgeball-de-razor",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-fouets-electriques-de-riehlvelt",
+    "id": "HXH:hxh-arme-fouets-electriques-de-riehlvelt",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-fusil-des-mafieux-du-black-whale",
+    "id": "HXH:hxh-arme-fusil-des-mafieux-du-black-whale",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-arme-fusil-de-la-brigade-de-surveillance",
+    "id": "HXH:hxh-arme-fusil-de-la-brigade-de-surveillance",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-lame-du-relais",
+    "id": "HXH:hxh-editorial-arme-lame-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-baton-du-relais",
+    "id": "HXH:hxh-editorial-arme-baton-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-arc-du-relais",
+    "id": "HXH:hxh-editorial-arme-arc-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-marteau-du-relais",
+    "id": "HXH:hxh-editorial-arme-marteau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-lance-du-relais",
+    "id": "HXH:hxh-editorial-arme-lance-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-dague-du-relais",
+    "id": "HXH:hxh-editorial-arme-dague-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-arbalete-du-relais",
+    "id": "HXH:hxh-editorial-arme-arbalete-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-sabre-du-relais",
+    "id": "HXH:hxh-editorial-arme-sabre-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-fronde-du-relais",
+    "id": "HXH:hxh-editorial-arme-fronde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-hache-du-relais",
+    "id": "HXH:hxh-editorial-arme-hache-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-tonfa-du-relais",
+    "id": "HXH:hxh-editorial-arme-tonfa-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-fauchon-du-relais",
+    "id": "HXH:hxh-editorial-arme-fauchon-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-javelot-du-relais",
+    "id": "HXH:hxh-editorial-arme-javelot-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-epieu-du-relais",
+    "id": "HXH:hxh-editorial-arme-epieu-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-glaive-du-relais",
+    "id": "HXH:hxh-editorial-arme-glaive-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-masse-du-relais",
+    "id": "HXH:hxh-editorial-arme-masse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-lame-de-lelan",
+    "id": "HXH:hxh-editorial-arme-lame-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-baton-de-lelan",
+    "id": "HXH:hxh-editorial-arme-baton-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-arc-de-lelan",
+    "id": "HXH:hxh-editorial-arme-arc-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-marteau-de-lelan",
+    "id": "HXH:hxh-editorial-arme-marteau-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-lance-de-lelan",
+    "id": "HXH:hxh-editorial-arme-lance-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-dague-de-lelan",
+    "id": "HXH:hxh-editorial-arme-dague-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-arbalete-de-lelan",
+    "id": "HXH:hxh-editorial-arme-arbalete-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-sabre-de-lelan",
+    "id": "HXH:hxh-editorial-arme-sabre-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-arme-fronde-de-lelan",
+    "id": "HXH:hxh-editorial-arme-fronde-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-cape-d-hisoka",
+    "id": "HXH:hxh-armure-cape-d-hisoka",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-blouson-de-gon",
+    "id": "HXH:hxh-armure-blouson-de-gon",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-veste-de-morel",
+    "id": "HXH:hxh-armure-veste-de-morel",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-manteau-de-zeno",
+    "id": "HXH:hxh-armure-manteau-de-zeno",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-robe-de-biscuit",
+    "id": "HXH:hxh-armure-robe-de-biscuit",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-bandages-de-machi",
+    "id": "HXH:hxh-armure-bandages-de-machi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-echarpe-de-melody",
+    "id": "HXH:hxh-armure-echarpe-de-melody",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-protection-de-kite",
+    "id": "HXH:hxh-armure-protection-de-kite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-plastron-de-knuckle",
+    "id": "HXH:hxh-armure-plastron-de-knuckle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-carapace-chimera-ant",
+    "id": "HXH:hxh-armure-carapace-chimera-ant",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-epaulieres-de-feitan",
+    "id": "HXH:hxh-armure-epaulieres-de-feitan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-manchettes-de-killua",
+    "id": "HXH:hxh-armure-manchettes-de-killua",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-tenue-d-examen-hunter",
+    "id": "HXH:hxh-armure-tenue-d-examen-hunter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-bracelet-de-la-brigade",
+    "id": "HXH:hxh-armure-bracelet-de-la-brigade",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-garde-de-l-arene-celeste",
+    "id": "HXH:hxh-armure-garde-de-l-arene-celeste",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-manteau-du-gardien-royal",
+    "id": "HXH:hxh-armure-manteau-du-gardien-royal",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-bottes-de-l-arene-celeste",
+    "id": "HXH:hxh-armure-bottes-de-l-arene-celeste",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-coiffe-du-roi-des-fourmis",
+    "id": "HXH:hxh-armure-coiffe-du-roi-des-fourmis",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-armure-de-palm-transformee",
+    "id": "HXH:hxh-armure-armure-de-palm-transformee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-combinaison-du-black-whale",
+    "id": "HXH:hxh-armure-combinaison-du-black-whale",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-gilet-de-securite-de-kakin",
+    "id": "HXH:hxh-armure-gilet-de-securite-de-kakin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-protection-de-greed-island",
+    "id": "HXH:hxh-armure-protection-de-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-armure-de-la-mafia-nostrade",
+    "id": "HXH:hxh-armure-armure-de-la-mafia-nostrade",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-manteau-du-president-hunter",
+    "id": "HXH:hxh-armure-manteau-du-president-hunter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-gilet-de-securite-de-yorknew",
+    "id": "HXH:hxh-armure-gilet-de-securite-de-yorknew",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-costume-de-la-brigade-fantome",
+    "id": "HXH:hxh-armure-costume-de-la-brigade-fantome",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-uniforme-de-la-famille-zoldyck",
+    "id": "HXH:hxh-armure-uniforme-de-la-famille-zoldyck",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-protection-des-princes-de-kakin",
+    "id": "HXH:hxh-armure-protection-des-princes-de-kakin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-veste-d-explorateur-de-greed-island",
+    "id": "HXH:hxh-armure-veste-d-explorateur-de-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-armure-tenue-d-examen-hunter-ajustee-de-hxh",
+    "id": "HXH:hxh-armure-tenue-d-examen-hunter-ajustee-de-hxh",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-plastron-du-relais",
+    "id": "HXH:hxh-editorial-armure-plastron-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-gants-du-relais",
+    "id": "HXH:hxh-editorial-armure-gants-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-manteau-du-relais",
+    "id": "HXH:hxh-editorial-armure-manteau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-brassards-du-relais",
+    "id": "HXH:hxh-editorial-armure-brassards-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-garde-du-relais",
+    "id": "HXH:hxh-editorial-armure-garde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-veste-du-relais",
+    "id": "HXH:hxh-editorial-armure-veste-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-cuirasse-du-relais",
+    "id": "HXH:hxh-editorial-armure-cuirasse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-epaulieres-du-relais",
+    "id": "HXH:hxh-editorial-armure-epaulieres-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-bottes-du-relais",
+    "id": "HXH:hxh-editorial-armure-bottes-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-casque-du-relais",
+    "id": "HXH:hxh-editorial-armure-casque-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-bouclier-du-relais",
+    "id": "HXH:hxh-editorial-armure-bouclier-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-protege-bras-du-relais",
+    "id": "HXH:hxh-editorial-armure-protege-bras-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-cape-du-relais",
+    "id": "HXH:hxh-editorial-armure-cape-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-ceinture-du-relais",
+    "id": "HXH:hxh-editorial-armure-ceinture-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-jambieres-du-relais",
+    "id": "HXH:hxh-editorial-armure-jambieres-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-tunique-du-relais",
+    "id": "HXH:hxh-editorial-armure-tunique-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-plastron-de-lelan",
+    "id": "HXH:hxh-editorial-armure-plastron-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-gants-de-lelan",
+    "id": "HXH:hxh-editorial-armure-gants-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-manteau-de-lelan",
+    "id": "HXH:hxh-editorial-armure-manteau-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-brassards-de-lelan",
+    "id": "HXH:hxh-editorial-armure-brassards-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-armure-garde-de-lelan",
+    "id": "HXH:hxh-editorial-armure-garde-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-book-item",
+    "id": "HXH:hxh-outil-carte-book-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-trace",
+    "id": "HXH:hxh-outil-carte-trace",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-return",
+    "id": "HXH:hxh-outil-carte-return",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-chaine-de-vol",
+    "id": "HXH:hxh-outil-chaine-de-vol",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-chaine-prison",
+    "id": "HXH:hxh-outil-chaine-prison",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-licence-hunter",
+    "id": "HXH:hxh-outil-licence-hunter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-accompany",
+    "id": "HXH:hxh-outil-carte-accompany",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-flute-de-melody",
+    "id": "HXH:hxh-outil-flute-de-melody",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-risky-dice-item",
+    "id": "HXH:hxh-outil-carte-risky-dice-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-blue-planet-item",
+    "id": "HXH:hxh-outil-carte-blue-planet-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-bague-greed-island",
+    "id": "HXH:hxh-outil-bague-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-greed-island-item",
+    "id": "HXH:hxh-outil-carte-greed-island-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-chaine-de-guerison",
+    "id": "HXH:hxh-outil-chaine-de-guerison",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-chaine-du-jugement",
+    "id": "HXH:hxh-outil-chaine-du-jugement",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-collier-du-paladin",
+    "id": "HXH:hxh-outil-collier-du-paladin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-pierre-blue-planet",
+    "id": "HXH:hxh-outil-pierre-blue-planet",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-intercom-de-genthru-item",
+    "id": "HXH:hxh-outil-intercom-de-genthru-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-aspirateur-deme-chan",
+    "id": "HXH:hxh-outil-aspirateur-deme-chan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-magnetic-force-item",
+    "id": "HXH:hxh-outil-carte-magnetic-force-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-ring-de-greed-island-item",
+    "id": "HXH:hxh-outil-ring-de-greed-island-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-de-localisation",
+    "id": "HXH:hxh-outil-carte-de-localisation",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-livre-de-greed-island",
+    "id": "HXH:hxh-outil-livre-de-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-chaine-de-radiesthesie",
+    "id": "HXH:hxh-outil-chaine-de-radiesthesie",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-chaines-de-radiesthesie",
+    "id": "HXH:hxh-outil-chaines-de-radiesthesie",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-grande-protection-d-aura",
+    "id": "HXH:hxh-outil-grande-protection-d-aura",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-breath-of-archangel-item",
+    "id": "HXH:hxh-outil-carte-breath-of-archangel-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-livre-du-joueur-greed-island",
+    "id": "HXH:hxh-outil-livre-du-joueur-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-outil-carte-d-entree-de-greed-island",
+    "id": "HXH:hxh-outil-carte-d-entree-de-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-boussole-du-relais",
+    "id": "HXH:hxh-editorial-outil-boussole-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-lentille-du-relais",
+    "id": "HXH:hxh-editorial-outil-lentille-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-sifflet-du-relais",
+    "id": "HXH:hxh-editorial-outil-sifflet-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-balise-du-relais",
+    "id": "HXH:hxh-editorial-outil-balise-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-parchemin-du-relais",
+    "id": "HXH:hxh-editorial-outil-parchemin-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-corde-du-relais",
+    "id": "HXH:hxh-editorial-outil-corde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-grapin-du-relais",
+    "id": "HXH:hxh-editorial-outil-grapin-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-insigne-du-relais",
+    "id": "HXH:hxh-editorial-outil-insigne-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-trousse-du-relais",
+    "id": "HXH:hxh-editorial-outil-trousse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-sceau-du-relais",
+    "id": "HXH:hxh-editorial-outil-sceau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-chronometre-du-relais",
+    "id": "HXH:hxh-editorial-outil-chronometre-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-eclaireur-du-relais",
+    "id": "HXH:hxh-editorial-outil-eclaireur-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-bracelet-du-relais",
+    "id": "HXH:hxh-editorial-outil-bracelet-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-miroir-du-relais",
+    "id": "HXH:hxh-editorial-outil-miroir-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-carte-du-relais",
+    "id": "HXH:hxh-editorial-outil-carte-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-carnet-du-relais",
+    "id": "HXH:hxh-editorial-outil-carnet-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-boussole-de-lelan",
+    "id": "HXH:hxh-editorial-outil-boussole-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-lentille-de-lelan",
+    "id": "HXH:hxh-editorial-outil-lentille-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-sifflet-de-lelan",
+    "id": "HXH:hxh-editorial-outil-sifflet-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-balise-de-lelan",
+    "id": "HXH:hxh-editorial-outil-balise-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-parchemin-de-lelan",
+    "id": "HXH:hxh-editorial-outil-parchemin-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-corde-de-lelan",
+    "id": "HXH:hxh-editorial-outil-corde-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-outil-grapin-de-lelan",
+    "id": "HXH:hxh-editorial-outil-grapin-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-sort-trace",
+    "id": "HXH:hxh-consommable-sort-trace",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-sort-return",
+    "id": "HXH:hxh-consommable-sort-return",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-patch-d-aura",
+    "id": "HXH:hxh-consommable-patch-d-aura",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-sort-accompany",
+    "id": "HXH:hxh-consommable-sort-accompany",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-repas-de-komugi",
+    "id": "HXH:hxh-consommable-repas-de-komugi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-grenade-de-garde",
+    "id": "HXH:hxh-consommable-grenade-de-garde",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-bandages-de-machi",
+    "id": "HXH:hxh-consommable-bandages-de-machi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-potion-de-biscuit",
+    "id": "HXH:hxh-consommable-potion-de-biscuit",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-souffle-de-l-ange",
+    "id": "HXH:hxh-consommable-souffle-de-l-ange",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-spray-anti-poison",
+    "id": "HXH:hxh-consommable-spray-anti-poison",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-charge-d-aura-de-gon",
+    "id": "HXH:hxh-consommable-charge-d-aura-de-gon",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-stimulant-de-knuckle",
+    "id": "HXH:hxh-consommable-stimulant-de-knuckle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-gobelet-d-eau-de-wing",
+    "id": "HXH:hxh-consommable-gobelet-d-eau-de-wing",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-ration-du-black-whale",
+    "id": "HXH:hxh-consommable-ration-du-black-whale",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-carte-de-teleportation",
+    "id": "HXH:hxh-consommable-carte-de-teleportation",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-antidote-du-garde-royal",
+    "id": "HXH:hxh-consommable-antidote-du-garde-royal",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-boisson-de-tonification",
+    "id": "HXH:hxh-consommable-boisson-de-tonification",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-kit-de-soins-des-zoldyck",
+    "id": "HXH:hxh-consommable-kit-de-soins-des-zoldyck",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-poudre-de-fumee-de-morel",
+    "id": "HXH:hxh-consommable-poudre-de-fumee-de-morel",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-rose-miniature-de-netero",
+    "id": "HXH:hxh-consommable-rose-miniature-de-netero",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-soin-de-l-equipe-de-kite",
+    "id": "HXH:hxh-consommable-soin-de-l-equipe-de-kite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-trousse-de-soin-de-kakin",
+    "id": "HXH:hxh-consommable-trousse-de-soin-de-kakin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-potion-de-l-arene-celeste",
+    "id": "HXH:hxh-consommable-potion-de-l-arene-celeste",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-ration-d-eclaireur-hunter",
+    "id": "HXH:hxh-consommable-ration-d-eclaireur-hunter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-recharge-de-la-carte-return",
+    "id": "HXH:hxh-consommable-recharge-de-la-carte-return",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-cachet-du-medecin-de-l-arene",
+    "id": "HXH:hxh-consommable-cachet-du-medecin-de-l-arene",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-carte-de-soin-de-greed-island",
+    "id": "HXH:hxh-consommable-carte-de-soin-de-greed-island",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-nourriture-de-l-examen-hunter",
+    "id": "HXH:hxh-consommable-nourriture-de-l-examen-hunter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-consommable-cartes-de-greed-island-consommables",
+    "id": "HXH:hxh-consommable-cartes-de-greed-island-consommables",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-baume-du-relais",
+    "id": "HXH:hxh-editorial-consommable-baume-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-infusion-du-relais",
+    "id": "HXH:hxh-editorial-consommable-infusion-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-ration-du-relais",
+    "id": "HXH:hxh-editorial-consommable-ration-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-bandage-du-relais",
+    "id": "HXH:hxh-editorial-consommable-bandage-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-elixir-du-relais",
+    "id": "HXH:hxh-editorial-consommable-elixir-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-poudre-du-relais",
+    "id": "HXH:hxh-editorial-consommable-poudre-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-encens-du-relais",
+    "id": "HXH:hxh-editorial-consommable-encens-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-cristal-du-relais",
+    "id": "HXH:hxh-editorial-consommable-cristal-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-serum-du-relais",
+    "id": "HXH:hxh-editorial-consommable-serum-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-talisman-du-relais",
+    "id": "HXH:hxh-editorial-consommable-talisman-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-charge-du-relais",
+    "id": "HXH:hxh-editorial-consommable-charge-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-graine-du-relais",
+    "id": "HXH:hxh-editorial-consommable-graine-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-huile-du-relais",
+    "id": "HXH:hxh-editorial-consommable-huile-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-breuvage-du-relais",
+    "id": "HXH:hxh-editorial-consommable-breuvage-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-remede-du-relais",
+    "id": "HXH:hxh-editorial-consommable-remede-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-tonique-du-relais",
+    "id": "HXH:hxh-editorial-consommable-tonique-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-baume-de-lelan",
+    "id": "HXH:hxh-editorial-consommable-baume-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-infusion-de-lelan",
+    "id": "HXH:hxh-editorial-consommable-infusion-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-ration-de-lelan",
+    "id": "HXH:hxh-editorial-consommable-ration-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-bandage-de-lelan",
+    "id": "HXH:hxh-editorial-consommable-bandage-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-elixir-de-lelan",
+    "id": "HXH:hxh-editorial-consommable-elixir-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "HXH:hxh-editorial-consommable-poudre-de-lelan",
+    "id": "HXH:hxh-editorial-consommable-poudre-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kiba-item",
+    "id": "NARUTO:naruto-arme-kiba-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-nuibari",
+    "id": "NARUTO:naruto-arme-nuibari",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-shibuki",
+    "id": "NARUTO:naruto-arme-shibuki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kusanagi-item",
+    "id": "NARUTO:naruto-arme-kusanagi-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-samehada",
+    "id": "NARUTO:naruto-arme-samehada",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kabutowari",
+    "id": "NARUTO:naruto-arme-kabutowari",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-hiramekarei",
+    "id": "NARUTO:naruto-arme-hiramekarei",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-lance-d-anko",
+    "id": "NARUTO:naruto-arme-lance-d-anko",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-sabre-de-sai",
+    "id": "NARUTO:naruto-arme-sabre-de-sai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-epee-de-darui",
+    "id": "NARUTO:naruto-arme-epee-de-darui",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-fuma-shuriken",
+    "id": "NARUTO:naruto-arme-fuma-shuriken",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kubikiribocho",
+    "id": "NARUTO:naruto-arme-kubikiribocho",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-lames-d-asuma",
+    "id": "NARUTO:naruto-arme-lames-d-asuma",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-shuriken-fuma",
+    "id": "NARUTO:naruto-arme-shuriken-fuma",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-epee-de-chakra",
+    "id": "NARUTO:naruto-arme-epee-de-chakra",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-fils-de-chakra",
+    "id": "NARUTO:naruto-arme-fils-de-chakra",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kunai-explosif",
+    "id": "NARUTO:naruto-arme-kunai-explosif",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-senbon-de-haku",
+    "id": "NARUTO:naruto-arme-senbon-de-haku",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-arc-de-kidomaru",
+    "id": "NARUTO:naruto-arme-arc-de-kidomaru",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-biju-bomb-draft-v11",
+    "id": "NARUTO:naruto-arme-biju-bomb-draft-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-eventail-gunbai",
+    "id": "NARUTO:naruto-arme-eventail-gunbai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-flute-de-tayuya",
+    "id": "NARUTO:naruto-arme-flute-de-tayuya",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-katana-samourai",
+    "id": "NARUTO:naruto-arme-katana-samourai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kunai-de-konoha",
+    "id": "NARUTO:naruto-arme-kunai-de-konoha",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kunai-de-minato-item",
+    "id": "NARUTO:naruto-arme-kunai-de-minato-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-kunai-hiraishin-item",
+    "id": "NARUTO:naruto-arme-kunai-hiraishin-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-epee-de-kusanagi",
+    "id": "NARUTO:naruto-arme-epee-de-kusanagi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-epee-de-suigetsu-item",
+    "id": "NARUTO:naruto-arme-epee-de-suigetsu-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-arme-fauchon-de-hidan-item",
+    "id": "NARUTO:naruto-arme-fauchon-de-hidan-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-masque-anbu-item",
+    "id": "NARUTO:naruto-armure-masque-anbu-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-armure-de-kumo",
+    "id": "NARUTO:naruto-armure-armure-de-kumo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-armure-de-suna-item",
+    "id": "NARUTO:naruto-armure-armure-de-suna-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-cape-de-hokage-item",
+    "id": "NARUTO:naruto-armure-cape-de-hokage-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-cape-de-sasuke",
+    "id": "NARUTO:naruto-armure-cape-de-sasuke",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-gilet-de-jonin",
+    "id": "NARUTO:naruto-armure-gilet-de-jonin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-masque-d-obito",
+    "id": "NARUTO:naruto-armure-masque-d-obito",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-tenue-akatsuki",
+    "id": "NARUTO:naruto-armure-tenue-akatsuki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-cape-de-jiraiya",
+    "id": "NARUTO:naruto-armure-cape-de-jiraiya",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-gilet-de-chunin",
+    "id": "NARUTO:naruto-armure-gilet-de-chunin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-armure-de-madara",
+    "id": "NARUTO:naruto-armure-armure-de-madara",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-garde-de-kankuro",
+    "id": "NARUTO:naruto-armure-garde-de-kankuro",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-robe-de-l-ermite",
+    "id": "NARUTO:naruto-armure-robe-de-l-ermite",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-tunique-de-gaara",
+    "id": "NARUTO:naruto-armure-tunique-de-gaara",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-bouclier-de-sable",
+    "id": "NARUTO:naruto-armure-bouclier-de-sable",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-manteau-de-hokage",
+    "id": "NARUTO:naruto-armure-manteau-de-hokage",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-masque-de-kakashi",
+    "id": "NARUTO:naruto-armure-masque-de-kakashi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-uniforme-des-anbu",
+    "id": "NARUTO:naruto-armure-uniforme-des-anbu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-armure-de-samourai",
+    "id": "NARUTO:naruto-armure-armure-de-samourai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-armure-dhashirama-item",
+    "id": "NARUTO:naruto-armure-armure-dhashirama-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-brassard-de-tenten",
+    "id": "NARUTO:naruto-armure-brassard-de-tenten",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-cape-de-lakatsuki-item",
+    "id": "NARUTO:naruto-armure-cape-de-lakatsuki-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-tenue-du-clan-nara",
+    "id": "NARUTO:naruto-armure-tenue-du-clan-nara",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-armure-de-hashirama",
+    "id": "NARUTO:naruto-armure-armure-de-hashirama",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-gilet-jonin-de-suna-item",
+    "id": "NARUTO:naruto-armure-gilet-jonin-de-suna-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-echarpe-du-clan-hyuga",
+    "id": "NARUTO:naruto-armure-echarpe-du-clan-hyuga",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-gilet-jonin-de-konoha-item",
+    "id": "NARUTO:naruto-armure-gilet-jonin-de-konoha-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-veste-du-clan-aburame",
+    "id": "NARUTO:naruto-armure-veste-du-clan-aburame",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-armure-tunique-du-clan-inuzuka",
+    "id": "NARUTO:naruto-armure-tunique-du-clan-inuzuka",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-masque-anbu",
+    "id": "NARUTO:naruto-outil-masque-anbu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-mode-ermite-v11",
+    "id": "NARUTO:naruto-outil-mode-ermite-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-papier-chakra",
+    "id": "NARUTO:naruto-outil-papier-chakra",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-poche-a-kunai-item",
+    "id": "NARUTO:naruto-outil-poche-a-kunai-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-trousse-ninja",
+    "id": "NARUTO:naruto-outil-trousse-ninja",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-bombe-fumigene",
+    "id": "NARUTO:naruto-outil-bombe-fumigene",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-cable-de-piege",
+    "id": "NARUTO:naruto-outil-cable-de-piege",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-cle-de-barriere",
+    "id": "NARUTO:naruto-outil-cle-de-barriere",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-flute-de-melody-v11",
+    "id": "NARUTO:naruto-outil-flute-de-melody-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-gourde-de-gaara",
+    "id": "NARUTO:naruto-outil-gourde-de-gaara",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-bombe-aveuglante-item",
+    "id": "NARUTO:naruto-outil-bombe-aveuglante-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-filets-de-chakra-item",
+    "id": "NARUTO:naruto-outil-filets-de-chakra-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-pilule-militaire-item",
+    "id": "NARUTO:naruto-outil-pilule-militaire-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-pochette-a-kunai",
+    "id": "NARUTO:naruto-outil-pochette-a-kunai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-bandeau-de-konoha",
+    "id": "NARUTO:naruto-outil-bandeau-de-konoha",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-pilule-detectrice",
+    "id": "NARUTO:naruto-outil-pilule-detectrice",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-collier-du-paladin-v11",
+    "id": "NARUTO:naruto-outil-collier-du-paladin-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-compas-d-eclaireur",
+    "id": "NARUTO:naruto-outil-compas-d-eclaireur",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-eventail-de-temari",
+    "id": "NARUTO:naruto-outil-eventail-de-temari",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-fuinjutsu-portatif",
+    "id": "NARUTO:naruto-outil-fuinjutsu-portatif",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-messager-de-konoha",
+    "id": "NARUTO:naruto-outil-messager-de-konoha",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-parchemin-explosif-item",
+    "id": "NARUTO:naruto-outil-parchemin-explosif-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-pierre-blue-planet-v11",
+    "id": "NARUTO:naruto-outil-pierre-blue-planet-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-marque-de-hiraishin",
+    "id": "NARUTO:naruto-outil-marque-de-hiraishin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-antennes-black-voice-v11",
+    "id": "NARUTO:naruto-outil-antennes-black-voice-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-balise-de-l-alliance",
+    "id": "NARUTO:naruto-outil-balise-de-l-alliance",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-clochette-de-kakashi",
+    "id": "NARUTO:naruto-outil-clochette-de-kakashi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-contrat-des-serpents",
+    "id": "NARUTO:naruto-outil-contrat-des-serpents",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-outil-sceau-de-suppression",
+    "id": "NARUTO:naruto-outil-sceau-de-suppression",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-sort-trace-v11",
+    "id": "NARUTO:naruto-consommable-sort-trace-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-sort-return-v11",
+    "id": "NARUTO:naruto-consommable-sort-return-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-chakra-scelle",
+    "id": "NARUTO:naruto-consommable-chakra-scelle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-ration-d-anbu",
+    "id": "NARUTO:naruto-consommable-ration-d-anbu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-pilule-de-soin",
+    "id": "NARUTO:naruto-consommable-pilule-de-soin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-soin-de-kabuto",
+    "id": "NARUTO:naruto-consommable-soin-de-kabuto",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-sort-accompany-v11",
+    "id": "NARUTO:naruto-consommable-sort-accompany-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-ration-de-ninja",
+    "id": "NARUTO:naruto-consommable-ration-de-ninja",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-bandages-d-iruka",
+    "id": "NARUTO:naruto-consommable-bandages-d-iruka",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-grenade-de-garde-v11",
+    "id": "NARUTO:naruto-consommable-grenade-de-garde-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-cachet-de-kankuro",
+    "id": "NARUTO:naruto-consommable-cachet-de-kankuro",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-cendre-aveuglante",
+    "id": "NARUTO:naruto-consommable-cendre-aveuglante",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-recharge-de-sceau",
+    "id": "NARUTO:naruto-consommable-recharge-de-sceau",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-souffle-de-l-ange-v11",
+    "id": "NARUTO:naruto-consommable-souffle-de-l-ange-v11",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-comprime-de-chakra",
+    "id": "NARUTO:naruto-consommable-comprime-de-chakra",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-fumigene-de-konoha",
+    "id": "NARUTO:naruto-consommable-fumigene-de-konoha",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-onguent-de-shizune",
+    "id": "NARUTO:naruto-consommable-onguent-de-shizune",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-parchemin-explosif",
+    "id": "NARUTO:naruto-consommable-parchemin-explosif",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-pilules-militaires",
+    "id": "NARUTO:naruto-consommable-pilules-militaires",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-poudre-d-explosion",
+    "id": "NARUTO:naruto-consommable-poudre-d-explosion",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-antidote-de-tsunade",
+    "id": "NARUTO:naruto-consommable-antidote-de-tsunade",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-pilule-des-akimichi",
+    "id": "NARUTO:naruto-consommable-pilule-des-akimichi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-remede-de-l-alliance",
+    "id": "NARUTO:naruto-consommable-remede-de-l-alliance",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-solution-anti-poison",
+    "id": "NARUTO:naruto-consommable-solution-anti-poison",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-recharge-de-parchemin",
+    "id": "NARUTO:naruto-consommable-recharge-de-parchemin",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-bandelette-de-guerison",
+    "id": "NARUTO:naruto-consommable-bandelette-de-guerison",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-baume-du-clan-akimichi",
+    "id": "NARUTO:naruto-consommable-baume-du-clan-akimichi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-eau-thermale-de-konoha",
+    "id": "NARUTO:naruto-consommable-eau-thermale-de-konoha",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "NARUTO:naruto-consommable-poudre-de-substitution",
+    "id": "NARUTO:naruto-consommable-poudre-de-substitution",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-oto-item",
+    "id": "ONEPIECE:onepiece-arme-oto-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-enma",
+    "id": "ONEPIECE:onepiece-arme-enma",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-raiu-item",
+    "id": "ONEPIECE:onepiece-arme-raiu-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-yoru-item",
+    "id": "ONEPIECE:onepiece-arme-yoru-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-zeus-item",
+    "id": "ONEPIECE:onepiece-arme-zeus-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kashu-item",
+    "id": "ONEPIECE:onepiece-arme-kashu-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kabuto-item",
+    "id": "ONEPIECE:onepiece-arme-kabuto-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kikoku-item",
+    "id": "ONEPIECE:onepiece-arme-kikoku-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-lassoo-item",
+    "id": "ONEPIECE:onepiece-arme-lassoo-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-shusui",
+    "id": "ONEPIECE:onepiece-arme-shusui",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-gryphon-item",
+    "id": "ONEPIECE:onepiece-arme-gryphon-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-shigure-item",
+    "id": "ONEPIECE:onepiece-arme-shigure-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-durandal-item",
+    "id": "ONEPIECE:onepiece-arme-durandal-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-napoleon-item",
+    "id": "ONEPIECE:onepiece-arme-napoleon-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-funkfreed-item",
+    "id": "ONEPIECE:onepiece-arme-funkfreed-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kogarashi-item",
+    "id": "ONEPIECE:onepiece-arme-kogarashi-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-soto-muso-item",
+    "id": "ONEPIECE:onepiece-arme-soto-muso-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-yubashiri",
+    "id": "ONEPIECE:onepiece-arme-yubashiri",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-clima-tact",
+    "id": "ONEPIECE:onepiece-arme-clima-tact",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-soul-solid-item",
+    "id": "ONEPIECE:onepiece-arme-soul-solid-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-ace-sabre-item",
+    "id": "ONEPIECE:onepiece-arme-ace-sabre-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kuro-kabuto",
+    "id": "ONEPIECE:onepiece-arme-kuro-kabuto",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-baton-d-enel",
+    "id": "ONEPIECE:onepiece-arme-baton-d-enel",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-black-kabuto-item",
+    "id": "ONEPIECE:onepiece-arme-black-kabuto-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-fusil-de-izo",
+    "id": "ONEPIECE:onepiece-arme-fusil-de-izo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-murakumogiri-item",
+    "id": "ONEPIECE:onepiece-arme-murakumogiri-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-radical-beam-item",
+    "id": "ONEPIECE:onepiece-arme-radical-beam-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-sabre-de-cp0",
+    "id": "ONEPIECE:onepiece-arme-sabre-de-cp0",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-baton-de-nami-item",
+    "id": "ONEPIECE:onepiece-arme-baton-de-nami-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kikoku-de-law",
+    "id": "ONEPIECE:onepiece-arme-kikoku-de-law",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kirin-fusil-item",
+    "id": "ONEPIECE:onepiece-arme-kirin-fusil-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-nidai-kitetsu",
+    "id": "ONEPIECE:onepiece-arme-nidai-kitetsu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-epees-de-hachi",
+    "id": "ONEPIECE:onepiece-arme-epees-de-hachi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-general-franky-item",
+    "id": "ONEPIECE:onepiece-arme-general-franky-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-jitte-de-vergo",
+    "id": "ONEPIECE:onepiece-arme-jitte-de-vergo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kabuto-d-usopp",
+    "id": "ONEPIECE:onepiece-arme-kabuto-d-usopp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-nitoryu-d-oden",
+    "id": "ONEPIECE:onepiece-arme-nitoryu-d-oden",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-sandai-kitetsu",
+    "id": "ONEPIECE:onepiece-arme-sandai-kitetsu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-shodai-kitetsu",
+    "id": "ONEPIECE:onepiece-arme-shodai-kitetsu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-sling-de-usopp-item",
+    "id": "ONEPIECE:onepiece-arme-sling-de-usopp-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-wado-ichimonji",
+    "id": "ONEPIECE:onepiece-arme-wado-ichimonji",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-yoru-de-mihawk",
+    "id": "ONEPIECE:onepiece-arme-yoru-de-mihawk",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-ame-no-habakiri",
+    "id": "ONEPIECE:onepiece-arme-ame-no-habakiri",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-bambou-de-vergo",
+    "id": "ONEPIECE:onepiece-arme-bambou-de-vergo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-fusil-de-yasopp",
+    "id": "ONEPIECE:onepiece-arme-fusil-de-yasopp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-griffes-de-mink",
+    "id": "ONEPIECE:onepiece-arme-griffes-de-mink",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-hache-de-edward",
+    "id": "ONEPIECE:onepiece-arme-hache-de-edward",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-jitte-de-smoker",
+    "id": "ONEPIECE:onepiece-arme-jitte-de-smoker",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-lames-de-killer",
+    "id": "ONEPIECE:onepiece-arme-lames-de-killer",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-sabre-de-pirate",
+    "id": "ONEPIECE:onepiece-arme-sabre-de-pirate",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-yoru-replique",
+    "id": "ONEPIECE:onepiece-arme-yoru-replique",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-gourdin-de-krieg",
+    "id": "ONEPIECE:onepiece-arme-gourdin-de-krieg",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-kanabo-hassaikai",
+    "id": "ONEPIECE:onepiece-arme-kanabo-hassaikai",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-lance-de-neptune",
+    "id": "ONEPIECE:onepiece-arme-lance-de-neptune",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-meito-yamaoroshi-item",
+    "id": "ONEPIECE:onepiece-arme-meito-yamaoroshi-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-rapiere-de-brook",
+    "id": "ONEPIECE:onepiece-arme-rapiere-de-brook",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-tonfas-de-smoker",
+    "id": "ONEPIECE:onepiece-arme-tonfas-de-smoker",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-fronde-de-skypiea",
+    "id": "ONEPIECE:onepiece-arme-fronde-de-skypiea",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-gryphon-de-shanks",
+    "id": "ONEPIECE:onepiece-arme-gryphon-de-shanks",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-clima-tact-de-nami",
+    "id": "ONEPIECE:onepiece-arme-clima-tact-de-nami",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-couteau-de-cuisine",
+    "id": "ONEPIECE:onepiece-arme-couteau-de-cuisine",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-hache-de-sentomaru",
+    "id": "ONEPIECE:onepiece-arme-hache-de-sentomaru",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-mogura-de-katakuri",
+    "id": "ONEPIECE:onepiece-arme-mogura-de-katakuri",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-perfect-clima-tact-item",
+    "id": "ONEPIECE:onepiece-arme-perfect-clima-tact-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-pistolet-de-yasopp",
+    "id": "ONEPIECE:onepiece-arme-pistolet-de-yasopp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-pretzel-de-cracker-item",
+    "id": "ONEPIECE:onepiece-arme-pretzel-de-cracker-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-shigure-de-tashigi",
+    "id": "ONEPIECE:onepiece-arme-shigure-de-tashigi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-sorcery-clima-tact-item",
+    "id": "ONEPIECE:onepiece-arme-sorcery-clima-tact-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-napoleon-de-big-mom",
+    "id": "ONEPIECE:onepiece-arme-napoleon-de-big-mom",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-pistolet-de-beckman",
+    "id": "ONEPIECE:onepiece-arme-pistolet-de-beckman",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-bisento-de-hannyabal",
+    "id": "ONEPIECE:onepiece-arme-bisento-de-hannyabal",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-rapiere-de-cavendish-item",
+    "id": "ONEPIECE:onepiece-arme-rapiere-de-cavendish-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-tire-pierres-d-usopp",
+    "id": "ONEPIECE:onepiece-arme-tire-pierres-d-usopp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-trident-d-hody-jones",
+    "id": "ONEPIECE:onepiece-arme-trident-d-hody-jones",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-mousquet-de-van-augur",
+    "id": "ONEPIECE:onepiece-arme-mousquet-de-van-augur",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-pistolet-de-la-marine",
+    "id": "ONEPIECE:onepiece-arme-pistolet-de-la-marine",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-griffes-de-nekomamushi",
+    "id": "ONEPIECE:onepiece-arme-griffes-de-nekomamushi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-soto-muso-de-kawamatsu",
+    "id": "ONEPIECE:onepiece-arme-soto-muso-de-kawamatsu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-imu",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-imu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-coup-de-poing-de-franky",
+    "id": "ONEPIECE:onepiece-arme-coup-de-poing-de-franky",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-hallebarde-de-don-krieg-item",
+    "id": "ONEPIECE:onepiece-arme-hallebarde-de-don-krieg-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-lance-du-guerrier-wiper",
+    "id": "ONEPIECE:onepiece-arme-lance-du-guerrier-wiper",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-murakumogiri-de-newgate",
+    "id": "ONEPIECE:onepiece-arme-murakumogiri-de-newgate",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-dagues-de-vinsmoke-reiju",
+    "id": "ONEPIECE:onepiece-arme-dagues-de-vinsmoke-reiju",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-gantelets-de-don-chinjao",
+    "id": "ONEPIECE:onepiece-arme-gantelets-de-don-chinjao",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-oto-et-kogarashi-de-shiki",
+    "id": "ONEPIECE:onepiece-arme-oto-et-kogarashi-de-shiki",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-epoida",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-epoida",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-urouge",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-urouge",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-epee-durandal-de-cavendish",
+    "id": "ONEPIECE:onepiece-arme-epee-durandal-de-cavendish",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-lance-de-charlotte-cracker",
+    "id": "ONEPIECE:onepiece-arme-lance-de-charlotte-cracker",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-onigumo",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-onigumo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-laffitte",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-laffitte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-dalmatian",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-dalmatian",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-minokoala",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-minokoala",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-minozebra",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-minozebra",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-arme-trident-de-charlotte-katakuri",
+    "id": "ONEPIECE:onepiece-arme-trident-de-charlotte-katakuri",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-minotaurus",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-minotaurus",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-minochihuahua",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-minochihuahua",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-minorhinoceros",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-minorhinoceros",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-saint-marcus-mars",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-saint-marcus-mars",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-requin-panda-observe",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-requin-panda-observe",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-saint-topman-warcury",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-saint-topman-warcury",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-saint-jaygarcia-saturn",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-saint-jaygarcia-saturn",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-saint-shepherd-ju-peter",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-saint-shepherd-ju-peter",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-epee-de-figarland-shamrock",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-epee-de-figarland-shamrock",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-pouvoir-inconnu-saint-ethanbaron-v-nusjuro",
+    "id": "ONEPIECE:onepiece-pouvoir-inconnu-saint-ethanbaron-v-nusjuro",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lame-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-lame-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-baton-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-baton-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arc-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-arc-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-marteau-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-marteau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lance-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-lance-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-dague-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-dague-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arbalete-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-arbalete-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-sabre-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-sabre-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-fronde-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-fronde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-hache-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-hache-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-tonfa-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-tonfa-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-fauchon-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-fauchon-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-javelot-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-javelot-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-epieu-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-epieu-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-glaive-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-glaive-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-masse-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-arme-masse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lame-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-lame-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-baton-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-baton-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arc-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-arc-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-marteau-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-marteau-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lance-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-lance-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-dague-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-dague-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arbalete-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-arbalete-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-sabre-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-sabre-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-fronde-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-fronde-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-hache-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-hache-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-tonfa-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-tonfa-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-fauchon-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-fauchon-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-javelot-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-javelot-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-epieu-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-epieu-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-glaive-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-glaive-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-masse-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-arme-masse-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lame-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-lame-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-baton-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-baton-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arc-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-arc-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-marteau-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-marteau-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lance-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-lance-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-dague-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-dague-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arbalete-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-arbalete-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-sabre-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-sabre-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-fronde-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-fronde-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-hache-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-hache-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-tonfa-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-tonfa-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-fauchon-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-fauchon-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-javelot-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-javelot-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-epieu-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-epieu-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-glaive-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-glaive-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-masse-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-arme-masse-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-lame-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-arme-lame-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-baton-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-arme-baton-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-arc-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-arme-arc-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-arme-marteau-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-arme-marteau-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-veste-du-cp9",
+    "id": "ONEPIECE:onepiece-armure-veste-du-cp9",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-cape-de-shanks",
+    "id": "ONEPIECE:onepiece-armure-cape-de-shanks",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-garde-de-sanji-item",
+    "id": "ONEPIECE:onepiece-armure-garde-de-sanji-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-casque-de-wapol-item",
+    "id": "ONEPIECE:onepiece-armure-casque-de-wapol-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-coiffe-de-wiper",
+    "id": "ONEPIECE:onepiece-armure-coiffe-de-wiper",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-robe-d-alabasta",
+    "id": "ONEPIECE:onepiece-armure-robe-d-alabasta",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-tunique-de-wano",
+    "id": "ONEPIECE:onepiece-armure-tunique-de-wano",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-uniforme-de-cp0",
+    "id": "ONEPIECE:onepiece-armure-uniforme-de-cp0",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-marine",
+    "id": "ONEPIECE:onepiece-armure-armure-de-marine",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-casque-de-marine-item",
+    "id": "ONEPIECE:onepiece-armure-casque-de-marine-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-cuirasse-de-wano",
+    "id": "ONEPIECE:onepiece-armure-cuirasse-de-wano",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-manteau-damiral-item",
+    "id": "ONEPIECE:onepiece-armure-manteau-damiral-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-plastron-de-king",
+    "id": "ONEPIECE:onepiece-armure-plastron-de-king",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-skypiea",
+    "id": "ONEPIECE:onepiece-armure-armure-de-skypiea",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-bouclier-de-germa",
+    "id": "ONEPIECE:onepiece-armure-bouclier-de-germa",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-plastron-de-kaido",
+    "id": "ONEPIECE:onepiece-armure-plastron-de-kaido",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-carapace-de-pekoms-item",
+    "id": "ONEPIECE:onepiece-armure-carapace-de-pekoms-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-exosquelette-germa-item",
+    "id": "ONEPIECE:onepiece-armure-exosquelette-germa-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-garde-de-dressrosa",
+    "id": "ONEPIECE:onepiece-armure-garde-de-dressrosa",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-masque-de-sogeking",
+    "id": "ONEPIECE:onepiece-armure-masque-de-sogeking",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-raid-suit-de-germa",
+    "id": "ONEPIECE:onepiece-armure-raid-suit-de-germa",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-raid-suit-germa-66-item",
+    "id": "ONEPIECE:onepiece-armure-raid-suit-germa-66-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-don-krieg-item",
+    "id": "ONEPIECE:onepiece-armure-armure-de-don-krieg-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-pacifista-item",
+    "id": "ONEPIECE:onepiece-armure-armure-de-pacifista-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-cuirasse-de-fishman",
+    "id": "ONEPIECE:onepiece-armure-cuirasse-de-fishman",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-protection-de-wapol",
+    "id": "ONEPIECE:onepiece-armure-protection-de-wapol",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-tenue-des-tobiroppo",
+    "id": "ONEPIECE:onepiece-armure-tenue-des-tobiroppo",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-uniforme-du-baratie",
+    "id": "ONEPIECE:onepiece-armure-uniforme-du-baratie",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-manteau-de-capitaine",
+    "id": "ONEPIECE:onepiece-armure-manteau-de-capitaine",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-coque-du-navire-sunny",
+    "id": "ONEPIECE:onepiece-armure-coque-du-navire-sunny",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-protection-de-tashigi",
+    "id": "ONEPIECE:onepiece-armure-protection-de-tashigi",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-brassard-de-barto-club",
+    "id": "ONEPIECE:onepiece-armure-brassard-de-barto-club",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-garde-de-baroque-works",
+    "id": "ONEPIECE:onepiece-armure-garde-de-baroque-works",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-gilet-de-la-revolution",
+    "id": "ONEPIECE:onepiece-armure-gilet-de-la-revolution",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-gilet-de-soldat-de-zou",
+    "id": "ONEPIECE:onepiece-armure-gilet-de-soldat-de-zou",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-tenue-de-guerrier-kuja",
+    "id": "ONEPIECE:onepiece-armure-tenue-de-guerrier-kuja",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-franky-shogun-item",
+    "id": "ONEPIECE:onepiece-armure-armure-de-franky-shogun-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-epaulettes-de-don-krieg",
+    "id": "ONEPIECE:onepiece-armure-epaulettes-de-don-krieg",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-du-general-franky",
+    "id": "ONEPIECE:onepiece-armure-armure-du-general-franky",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-blouson-des-minks-sulong",
+    "id": "ONEPIECE:onepiece-armure-blouson-des-minks-sulong",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-cape-de-silvers-rayleigh",
+    "id": "ONEPIECE:onepiece-armure-cape-de-silvers-rayleigh",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-garde-des-pirates-de-kid",
+    "id": "ONEPIECE:onepiece-armure-garde-des-pirates-de-kid",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-veste-du-royaume-de-drum",
+    "id": "ONEPIECE:onepiece-armure-veste-du-royaume-de-drum",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-du-palais-de-ryugu",
+    "id": "ONEPIECE:onepiece-armure-armure-du-palais-de-ryugu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-blindage-du-franky-shogun",
+    "id": "ONEPIECE:onepiece-armure-blindage-du-franky-shogun",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-manteau-de-la-cross-guild",
+    "id": "ONEPIECE:onepiece-armure-manteau-de-la-cross-guild",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-plastron-de-la-marine-g-5",
+    "id": "ONEPIECE:onepiece-armure-plastron-de-la-marine-g-5",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-cape-de-l-equipage-du-roux",
+    "id": "ONEPIECE:onepiece-armure-cape-de-l-equipage-du-roux",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-combinaison-des-pacifistas",
+    "id": "ONEPIECE:onepiece-armure-combinaison-des-pacifistas",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-kimono-des-guerrieres-kuja",
+    "id": "ONEPIECE:onepiece-armure-kimono-des-guerrieres-kuja",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-la-tribu-des-mink",
+    "id": "ONEPIECE:onepiece-armure-armure-de-la-tribu-des-mink",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-des-samourais-d-oden",
+    "id": "ONEPIECE:onepiece-armure-armure-des-samourais-d-oden",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-cotte-de-mailles-des-geants",
+    "id": "ONEPIECE:onepiece-armure-cotte-de-mailles-des-geants",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-ceinture-des-hommes-poissons",
+    "id": "ONEPIECE:onepiece-armure-ceinture-des-hommes-poissons",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-harnais-de-l-equipage-de-law",
+    "id": "ONEPIECE:onepiece-armure-harnais-de-l-equipage-de-law",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-soldat-de-la-marine",
+    "id": "ONEPIECE:onepiece-armure-armure-de-soldat-de-la-marine",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-des-gardes-de-vegapunk",
+    "id": "ONEPIECE:onepiece-armure-armure-des-gardes-de-vegapunk",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-plastron-de-la-flotte-de-bege",
+    "id": "ONEPIECE:onepiece-armure-plastron-de-la-flotte-de-bege",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-uniforme-de-la-marine-de-garp",
+    "id": "ONEPIECE:onepiece-armure-uniforme-de-la-marine-de-garp",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-armure-de-la-flotte-de-big-mom",
+    "id": "ONEPIECE:onepiece-armure-armure-de-la-flotte-de-big-mom",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-gilet-de-la-famille-donquixote",
+    "id": "ONEPIECE:onepiece-armure-gilet-de-la-famille-donquixote",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-gilet-des-soldats-de-dressrosa",
+    "id": "ONEPIECE:onepiece-armure-gilet-des-soldats-de-dressrosa",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-manteau-de-l-equipage-de-teach",
+    "id": "ONEPIECE:onepiece-armure-manteau-de-l-equipage-de-teach",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-vetement-du-royaume-d-alabasta",
+    "id": "ONEPIECE:onepiece-armure-vetement-du-royaume-d-alabasta",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-combinaison-de-la-science-germa",
+    "id": "ONEPIECE:onepiece-armure-combinaison-de-la-science-germa",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-manteau-de-la-marine-de-sengoku",
+    "id": "ONEPIECE:onepiece-armure-manteau-de-la-marine-de-sengoku",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-tenue-des-gardiens-d-impel-down",
+    "id": "ONEPIECE:onepiece-armure-tenue-des-gardiens-d-impel-down",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-protection-de-la-famille-charlotte",
+    "id": "ONEPIECE:onepiece-armure-protection-de-la-famille-charlotte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-armure-tenue-de-l-ile-des-hommes-poissons",
+    "id": "ONEPIECE:onepiece-armure-tenue-de-l-ile-des-hommes-poissons",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-plastron-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-plastron-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-gants-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-gants-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-manteau-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-manteau-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-brassards-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-brassards-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-garde-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-garde-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-veste-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-veste-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cuirasse-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-cuirasse-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-epaulieres-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-epaulieres-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bottes-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-bottes-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-casque-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-casque-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bouclier-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-bouclier-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-protege-bras-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-protege-bras-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cape-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-cape-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-ceinture-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-ceinture-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-jambieres-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-jambieres-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-tunique-du-relais",
+    "id": "ONEPIECE:onepiece-editorial-armure-tunique-du-relais",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-plastron-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-plastron-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-gants-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-gants-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-manteau-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-manteau-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-brassards-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-brassards-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-garde-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-garde-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-veste-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-veste-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cuirasse-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-cuirasse-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-epaulieres-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-epaulieres-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bottes-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-bottes-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-casque-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-casque-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bouclier-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-bouclier-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-protege-bras-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-protege-bras-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cape-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-cape-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-ceinture-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-ceinture-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-jambieres-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-jambieres-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-tunique-de-lelan",
+    "id": "ONEPIECE:onepiece-editorial-armure-tunique-de-lelan",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-plastron-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-plastron-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-gants-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-gants-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-manteau-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-manteau-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-brassards-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-brassards-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-garde-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-garde-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-veste-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-veste-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cuirasse-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-cuirasse-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-epaulieres-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-epaulieres-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bottes-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-bottes-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-casque-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-casque-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bouclier-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-bouclier-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-protege-bras-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-protege-bras-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cape-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-cape-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-ceinture-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-ceinture-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-jambieres-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-jambieres-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-tunique-du-rempart",
+    "id": "ONEPIECE:onepiece-editorial-armure-tunique-du-rempart",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-plastron-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-plastron-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-gants-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-gants-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-manteau-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-manteau-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-brassards-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-brassards-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-garde-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-garde-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-veste-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-veste-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cuirasse-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-cuirasse-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-epaulieres-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-epaulieres-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bottes-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-bottes-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-casque-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-casque-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bouclier-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-bouclier-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-protege-bras-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-protege-bras-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cape-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-cape-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-ceinture-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-ceinture-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-jambieres-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-jambieres-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-tunique-du-souffle",
+    "id": "ONEPIECE:onepiece-editorial-armure-tunique-du-souffle",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-plastron-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-plastron-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-gants-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-gants-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-manteau-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-manteau-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-brassards-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-brassards-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-garde-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-garde-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-veste-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-veste-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cuirasse-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-cuirasse-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bottes-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-bottes-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-casque-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-casque-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bouclier-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-bouclier-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-protege-bras-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-protege-bras-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cape-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-cape-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-ceinture-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-ceinture-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-jambieres-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-jambieres-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-tunique-de-la-riposte",
+    "id": "ONEPIECE:onepiece-editorial-armure-tunique-de-la-riposte",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-plastron-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-plastron-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-gants-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-gants-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-manteau-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-manteau-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-brassards-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-brassards-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-garde-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-garde-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-veste-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-veste-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-cuirasse-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-cuirasse-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-editorial-armure-bottes-de-la-percee",
+    "id": "ONEPIECE:onepiece-editorial-armure-bottes-de-la-percee",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-sad-item",
+    "id": "ONEPIECE:onepiece-outil-sad-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-log-pose",
+    "id": "ONEPIECE:onepiece-outil-log-pose",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-kairoseki-item",
+    "id": "ONEPIECE:onepiece-outil-kairoseki-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-clima-tact",
+    "id": "ONEPIECE:onepiece-outil-clima-tact",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-dial-a-feu",
+    "id": "ONEPIECE:onepiece-outil-dial-a-feu",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-dial-daxe-item",
+    "id": "ONEPIECE:onepiece-outil-dial-daxe-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-poneglyphe-item",
+    "id": "ONEPIECE:onepiece-outil-poneglyphe-item",
+    "exists": false,
+    "size": 0
+  },
+  {
+    "path": null,
+    "status": "?",
+    "name": "ONEPIECE:onepiece-outil-vivre-card",
+    "id": "ONEPIECE:onepiece-outil-vivre-card",
+    "exists": false,
+    "size": 0
+  }
+]

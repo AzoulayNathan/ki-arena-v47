@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Saibamen",
+        "pageid": 2220,
+        "size": 66740,
+        "wordcount": 10487,
+        "snippet": "",
+        "timestamp": "2026-11-01T03:55:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Who is Fortuneteller Baba?",
+        "pageid": 5687,
+        "size": 8352,
+        "wordcount": 1294,
+        "snippet": "",
+        "timestamp": "2026-11-02T17:02:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball RPG",
+        "pageid": 477029,
+        "size": 3885,
+        "wordcount": 488,
+        "snippet": "",
+        "timestamp": "2025-01-29T07:51:18Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Le Sabre rouillé",
+        "pageid": 37030,
+        "size": 4627,
+        "wordcount": 769,
+        "snippet": "",
+        "timestamp": "2026-11-05T22:09:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Danse des Sept Sabres",
+        "pageid": 5712,
+        "size": 3117,
+        "wordcount": 480,
+        "snippet": "",
+        "timestamp": "2025-04-03T22:53:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Technique de Sabre du Samouraï",
+        "pageid": 27358,
+        "size": 2976,
+        "wordcount": 444,
+        "snippet": "",
+        "timestamp": "2025-04-24T23:00:10Z"
+      }
+    ]
+  }
+}

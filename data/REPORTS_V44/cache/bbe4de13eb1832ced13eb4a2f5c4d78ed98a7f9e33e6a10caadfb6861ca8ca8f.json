@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 355627,
+        "ns": 0,
+        "title": "Charlotte Ananas",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475855,
+        "length": 4433,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Ananas",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Ananas?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Ananas",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Ananas Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Ananas Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Ananas Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Ananas Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Ananas Mini-Aventures Germa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Ananas Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

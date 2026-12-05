@@ -1,0 +1,1 @@
+function showInspect(id,finish='black',unit=null){modal={type:'inspect',id,finish,unit};render()}

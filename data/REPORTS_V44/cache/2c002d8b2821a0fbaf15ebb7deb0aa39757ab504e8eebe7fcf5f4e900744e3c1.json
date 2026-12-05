@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shizune",
+        "pageid": 739,
+        "size": 18808,
+        "wordcount": 3009,
+        "snippet": "",
+        "timestamp": "2024-07-25T19:20:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Onguent Secret du Clan Hyûga",
+        "pageid": 23056,
+        "size": 1362,
+        "wordcount": 227,
+        "snippet": "",
+        "timestamp": "2020-06-11T10:11:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nuage de Poison",
+        "pageid": 33482,
+        "size": 2536,
+        "wordcount": 369,
+        "snippet": "",
+        "timestamp": "2024-11-06T14:33:43Z"
+      }
+    ]
+  }
+}

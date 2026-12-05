@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Minokoala",
+        "pageid": 7570,
+        "size": 5633,
+        "wordcount": 873,
+        "snippet": "",
+        "timestamp": "2026-10-09T18:07:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zushi Zushi no Mi",
+        "pageid": 134753,
+        "size": 6843,
+        "wordcount": 1033,
+        "snippet": "",
+        "timestamp": "2026-10-15T13:32:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Éveil",
+        "pageid": 610491,
+        "size": 16542,
+        "wordcount": 2602,
+        "snippet": "",
+        "timestamp": "2026-06-26T10:15:04Z"
+      }
+    ]
+  }
+}

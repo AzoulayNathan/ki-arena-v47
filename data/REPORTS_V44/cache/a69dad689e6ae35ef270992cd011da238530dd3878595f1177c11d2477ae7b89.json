@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kairiken",
+        "pageid": 141923,
+        "size": 2444,
+        "wordcount": 324,
+        "snippet": "",
+        "timestamp": "2026-01-03T00:33:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Minoruba",
+        "pageid": 141933,
+        "size": 2770,
+        "wordcount": 363,
+        "snippet": "",
+        "timestamp": "2026-08-13T19:43:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 392",
+        "pageid": 12003,
+        "size": 2254,
+        "wordcount": 248,
+        "snippet": "",
+        "timestamp": "2024-11-11T06:05:11Z"
+      }
+    ]
+  }
+}

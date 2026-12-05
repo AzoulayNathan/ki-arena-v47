@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Broly Control Mechanism",
+        "pageid": 623541,
+        "size": 4646,
+        "wordcount": 717,
+        "snippet": "",
+        "timestamp": "2026-11-06T03:59:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shadow Goku",
+        "pageid": 525453,
+        "size": 2985,
+        "wordcount": 464,
+        "snippet": "",
+        "timestamp": "2024-02-03T16:46:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Xeno Pan",
+        "pageid": 638001,
+        "size": 16487,
+        "wordcount": 2640,
+        "snippet": "",
+        "timestamp": "2026-11-12T22:19:05Z"
+      }
+    ]
+  }
+}

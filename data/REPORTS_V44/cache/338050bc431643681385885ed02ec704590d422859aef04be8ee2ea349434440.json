@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Aragné",
+        "pageid": 21410,
+        "size": 2789,
+        "wordcount": 401,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:19:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dorakiyans",
+        "pageid": 21254,
+        "size": 1637,
+        "wordcount": 229,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:10:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dispo",
+        "pageid": 21100,
+        "size": 7534,
+        "wordcount": 1156,
+        "snippet": "",
+        "timestamp": "2026-09-19T17:59:05Z"
+      }
+    ]
+  }
+}

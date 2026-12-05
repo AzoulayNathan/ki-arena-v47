@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gotoh",
+        "pageid": 2327,
+        "size": 19712,
+        "wordcount": 3074,
+        "snippet": "",
+        "timestamp": "2026-08-22T13:55:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gotoh/Image Gallery",
+        "pageid": 28715,
+        "size": 13074,
+        "wordcount": 1775,
+        "snippet": "",
+        "timestamp": "2026-11-14T03:13:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 36 (1999)",
+        "pageid": 10978,
+        "size": 6646,
+        "wordcount": 1096,
+        "snippet": "",
+        "timestamp": "2026-06-23T02:05:12Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Krap",
+        "pageid": 611705,
+        "size": 5226,
+        "wordcount": 835,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:18:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mère de Kuma",
+        "pageid": 612473,
+        "size": 1050,
+        "wordcount": 167,
+        "snippet": "",
+        "timestamp": "2026-10-11T14:23:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Buccaneers",
+        "pageid": 611718,
+        "size": 3557,
+        "wordcount": 502,
+        "snippet": "",
+        "timestamp": "2026-06-15T20:28:44Z"
+      }
+    ]
+  }
+}

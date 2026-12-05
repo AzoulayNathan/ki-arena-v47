@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 25
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vinegar Doppio/fr",
+        "pageid": 157106,
+        "size": 35336,
+        "wordcount": 4939,
+        "snippet": "qu&#039;on essaie <span class=\"searchmatch\">de</span> l&#039;empêcher d&#039;avoir son coup <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">téléphone</span>. <span class=\"searchmatch\">Doppio</span> ne croit pas à la divination, et lorsqu&#039;un diseur <span class=\"searchmatch\">de</span> bonne aventure essaie <span class=\"searchmatch\">de</span> lui prédire",
+        "timestamp": "2026-11-20T01:30:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vento Aureo/fr",
+        "pageid": 154129,
+        "size": 59910,
+        "wordcount": 6865,
+        "snippet": "l&#039;instruit, lui dit <span class=\"searchmatch\">de</span> tuer les héros mais <span class=\"searchmatch\">de</span> capturer Trish vivante. Enthousiaste, le Baby Face junior vole la moto <span class=\"searchmatch\">de</span> Melone pour suivre la trace <span class=\"searchmatch\">de</span> Buccellati",
+        "timestamp": "2026-10-25T05:14:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tonpetty/fr",
+        "pageid": 157215,
+        "size": 16645,
+        "wordcount": 1910,
+        "snippet": "manière typique <span class=\"searchmatch\">de</span> s&#039;habiller comprend un vêtement <span class=\"searchmatch\">de</span> moine <span class=\"searchmatch\">de</span> couleur claire avec des épaulières plus sombres. Dans le premier flashback <span class=\"searchmatch\">de</span> Zeppeli, il porte",
+        "timestamp": "2026-11-20T01:26:51Z"
+      }
+    ]
+  }
+}

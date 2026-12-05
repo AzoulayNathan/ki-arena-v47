@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Conrad",
+        "pageid": 2070,
+        "size": 5314,
+        "wordcount": 763,
+        "snippet": "",
+        "timestamp": "2026-07-14T10:52:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "God Hand",
+        "pageid": 1894,
+        "size": 12695,
+        "wordcount": 1977,
+        "snippet": "",
+        "timestamp": "2026-07-05T11:20:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Conrad",
+        "pageid": 17265,
+        "size": 2359,
+        "wordcount": 328,
+        "snippet": "",
+        "timestamp": "2025-12-07T08:18:10Z"
+      }
+    ]
+  }
+}

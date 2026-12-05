@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 66543,
+        "ns": 6,
+        "title": "Fichier:MM.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4875,
+            "width": 222,
+            "height": 135,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/01/MM.png/revision/latest?cb=20130926180910&path-prefix=fr",
+            "thumbwidth": 222,
+            "thumbheight": 135,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/01/MM.png/revision/latest?cb=20130926180910&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:MM.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=66543",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-09-26T18:09:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "MM",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 221929,
+        "ns": 6,
+        "title": "Fichier:Tribunal de la Marine Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 29657,
+            "width": 515,
+            "height": 127,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Tribunal_de_la_Marine_Manga_Infobox.png/revision/latest?cb=20150228141503&path-prefix=fr",
+            "thumbwidth": 515,
+            "thumbheight": 127,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Tribunal_de_la_Marine_Manga_Infobox.png/revision/latest?cb=20150228141503&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Tribunal_de_la_Marine_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=221929",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-02-28T14:15:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tribunal de la Marine Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 221931,
+        "ns": 6,
+        "title": "Fichier:Tribunal de la Marine Manga Couleurs.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 143538,
+            "width": 534,
+            "height": 134,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Tribunal_de_la_Marine_Manga_Couleurs.png/revision/latest?cb=20150228143036&path-prefix=fr",
+            "thumbwidth": 534,
+            "thumbheight": 134,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Tribunal_de_la_Marine_Manga_Couleurs.png/revision/latest?cb=20150228143036&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Tribunal_de_la_Marine_Manga_Couleurs.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=221931",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-02-28T14:30:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tribunal de la Marine Manga Couleurs",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

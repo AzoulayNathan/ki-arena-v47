@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lego One Piece",
+        "pageid": 349951,
+        "size": 9186,
+        "wordcount": 1320,
+        "snippet": "",
+        "timestamp": "2026-09-08T16:47:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pop Rock Candy",
+        "pageid": 314153,
+        "size": 1886,
+        "wordcount": 268,
+        "snippet": "",
+        "timestamp": "2026-09-23T21:20:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Goin' on the Merry",
+        "pageid": 339828,
+        "size": 1834,
+        "wordcount": 268,
+        "snippet": "",
+        "timestamp": "2025-01-02T03:19:48Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "continue": {
+    "imcontinue": "1638|Daima_logo.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Chaozu",
+        "to": "Chiaotzu"
+      },
+      {
+        "from": "Tapikar",
+        "to": "Tapkar"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Mister Satan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Mister_Satan",
+        "editurl": "https://dragonball.fandom.com/wiki/Mister_Satan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mister_Satan"
+      },
+      {
+        "ns": 0,
+        "title": "Bulma du futur",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Bulma_du_futur",
+        "editurl": "https://dragonball.fandom.com/wiki/Bulma_du_futur?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bulma_du_futur"
+      },
+      {
+        "ns": 0,
+        "title": "Aragné",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Aragn%C3%A9",
+        "editurl": "https://dragonball.fandom.com/wiki/Aragn%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Aragn%C3%A9"
+      },
+      {
+        "pageid": 1458,
+        "ns": 0,
+        "title": "Goku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T17:40:07Z",
+        "lastrevid": 2280880,
+        "length": 46498,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goku",
+        "editurl": "https://dragonball.fandom.com/wiki/Goku?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Firstdraftgoku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GP Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku's Appearances (Supplemental Daizenshuu).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku arrives colored.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku universalcreationsaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wears armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Universe Mission Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1628,
+        "ns": 0,
+        "title": "Shenron",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-26T05:17:47Z",
+        "lastrevid": 2280162,
+        "length": 55834,
+        "fullurl": "https://dragonball.fandom.com/wiki/Shenron",
+        "editurl": "https://dragonball.fandom.com/wiki/Shenron?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Shenron",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Battle of Gods - Shenron in flashback.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bt 1 18.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BuuGShenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Celebrations with Majin Buu - Shenron.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Classic 50.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Curse of the Blood Rubies - Shenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBF12.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBHShenronInGame.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBO - Shenron.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS684.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV2 Conton City Dragon Ball Pedestal (Summoning Shenron).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV2 Towa Vs. Shenron- Xeno (Warrior from the Demon World Saga) Towa kills Shenron- Xeno in Age 850 (By Shenron's Might! Restoring History Cutscene 1).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV Future Trunks summons Shenron 1221-07.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZgods34.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Shenron granting Garlic Jr.'s wish.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon ball003.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon ball006.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FighterZ - Shenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FriezaGShenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuGNappaShenronVegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku on Shenron art (Kiniro no Senshi TV Anime illustration 2004).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku summons Shenron at Sacred Land of Korin.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Shenron.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:KingPiccoloGshenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:King Piccolo's Wish - Shenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:LastWish3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:LongShenLong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiGOolong.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaybeShenron.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mystical Adventure - Shenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OP The Indian Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Shenron granting Sorbet's wish.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenlongManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenlongManga2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenlonga.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron's First Appearance (Full Color Manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron(O2).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron(PtP).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron13.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronAppearition(BoG).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronAppearitionArt(BoG).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronAppears(SDBZ).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronComes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronEpisode1description.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronGrantsWish(DBH).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronLordSlug01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronLordSlug02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronOpening.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron DBZ Ep 99 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron DBZ Episode 240.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron Manga Colored.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron Zenkai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron and mr. popo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron in Dragon Ball Heroes God Mission Trailer 2015.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron in Dragonball Evolution.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron killed by King Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron opening Sagas.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shenron talks to Beerus.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShenronatLookout.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Shenron.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheEternalDragonRises.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Tree of Might - Shenron.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Tree of Might - Shenron is summoned.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The World's Strongest - Shenron releasing Dr. Wheelo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV - Xeno Shenron.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1638,
+        "ns": 0,
+        "title": "Yamcha",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2264528,
+        "length": 19207,
+        "fullurl": "https://dragonball.fandom.com/wiki/Yamcha",
+        "editurl": "https://dragonball.fandom.com/wiki/Yamcha?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yamcha",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Curse of the Blood Rubies - Bulma grateful to a shy Yamcha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1650,
+        "ns": 0,
+        "title": "Gohan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2274275,
+        "length": 28649,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gohan"
+      },
+      {
+        "pageid": 1765,
+        "ns": 0,
+        "title": "Chiaotzu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2275120,
+        "length": 57474,
+        "fullurl": "https://dragonball.fandom.com/wiki/Chiaotzu",
+        "editurl": "https://dragonball.fandom.com/wiki/Chiaotzu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Chiaotzu"
+      },
+      {
+        "pageid": 2797,
+        "ns": 0,
+        "title": "Gregory",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2271504,
+        "length": 12453,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gregory",
+        "editurl": "https://dragonball.fandom.com/wiki/Gregory?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gregory"
+      },
+      {
+        "pageid": 3336,
+        "ns": 0,
+        "title": "Hasky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T05:13:07Z",
+        "lastrevid": 2243886,
+        "length": 7537,
+        "fullurl": "https://dragonball.fandom.com/wiki/Hasky",
+        "editurl": "https://dragonball.fandom.com/wiki/Hasky?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Hasky"
+      },
+      {
+        "pageid": 3916,
+        "ns": 0,
+        "title": "Arqua",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T02:17:04Z",
+        "lastrevid": 2279888,
+        "length": 4914,
+        "fullurl": "https://dragonball.fandom.com/wiki/Arqua",
+        "editurl": "https://dragonball.fandom.com/wiki/Arqua?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Arqua"
+      },
+      {
+        "pageid": 3946,
+        "ns": 0,
+        "title": "Vinegar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-22T19:11:40Z",
+        "lastrevid": 2260631,
+        "length": 11020,
+        "fullurl": "https://dragonball.fandom.com/wiki/Vinegar",
+        "editurl": "https://dragonball.fandom.com/wiki/Vinegar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vinegar"
+      },
+      {
+        "pageid": 3948,
+        "ns": 0,
+        "title": "Mustard",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-06T18:24:46Z",
+        "lastrevid": 2241188,
+        "length": 6957,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mustard",
+        "editurl": "https://dragonball.fandom.com/wiki/Mustard?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mustard"
+      },
+      {
+        "pageid": 4104,
+        "ns": 0,
+        "title": "Giran",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:13Z",
+        "lastrevid": 2272931,
+        "length": 15053,
+        "fullurl": "https://dragonball.fandom.com/wiki/Giran",
+        "editurl": "https://dragonball.fandom.com/wiki/Giran?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Giran"
+      },
+      {
+        "pageid": 4623,
+        "ns": 0,
+        "title": "Caterpy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-30T10:54:37Z",
+        "lastrevid": 2274775,
+        "length": 4561,
+        "fullurl": "https://dragonball.fandom.com/wiki/Caterpy",
+        "editurl": "https://dragonball.fandom.com/wiki/Caterpy?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Caterpy"
+      },
+      {
+        "pageid": 11299,
+        "ns": 0,
+        "title": "Tapkar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-23T01:28:04Z",
+        "lastrevid": 2206639,
+        "length": 3261,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tapkar",
+        "editurl": "https://dragonball.fandom.com/wiki/Tapkar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tapkar"
+      },
+      {
+        "pageid": 72898,
+        "ns": 0,
+        "title": "Tsuno",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:13Z",
+        "lastrevid": 2229261,
+        "length": 3040,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tsuno",
+        "editurl": "https://dragonball.fandom.com/wiki/Tsuno?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tsuno"
+      },
+      {
+        "pageid": 534570,
+        "ns": 0,
+        "title": "Zuno",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:22:58Z",
+        "lastrevid": 2202241,
+        "length": 5145,
+        "fullurl": "https://dragonball.fandom.com/wiki/Zuno",
+        "editurl": "https://dragonball.fandom.com/wiki/Zuno?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zuno"
+      },
+      {
+        "pageid": 592785,
+        "ns": 0,
+        "title": "Methiop",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2239520,
+        "length": 5854,
+        "fullurl": "https://dragonball.fandom.com/wiki/Methiop",
+        "editurl": "https://dragonball.fandom.com/wiki/Methiop?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Methiop"
+      },
+      {
+        "pageid": 594188,
+        "ns": 0,
+        "title": "Zircor",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2252436,
+        "length": 4168,
+        "fullurl": "https://dragonball.fandom.com/wiki/Zircor",
+        "editurl": "https://dragonball.fandom.com/wiki/Zircor?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zircor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 328062,
+        "ns": 0,
+        "title": "Kirintauros",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100979,
+        "length": 2893,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kirintauros",
+        "editurl": "https://onepiece.fandom.com/wiki/Kirintauros?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kirintauros",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kirintauros Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kirintauros Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kirintauros Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

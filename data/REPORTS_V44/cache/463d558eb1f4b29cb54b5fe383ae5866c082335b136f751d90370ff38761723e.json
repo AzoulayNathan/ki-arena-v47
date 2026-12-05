@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 95980,
+        "ns": 0,
+        "title": "Daemon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425243,
+        "length": 3444,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Daemon",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Daemon?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Daemon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 393 - Several Heil-Ly members.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daemon SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

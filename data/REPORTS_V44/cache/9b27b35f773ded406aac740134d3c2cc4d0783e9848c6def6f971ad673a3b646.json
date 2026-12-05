@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Caway",
+        "pageid": 594184,
+        "size": 8519,
+        "wordcount": 1291,
+        "snippet": "",
+        "timestamp": "2026-10-30T11:24:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "A Valiant Fight! Master Roshi's Blaze of Glory!",
+        "pageid": 594473,
+        "size": 10039,
+        "wordcount": 1524,
+        "snippet": "",
+        "timestamp": "2026-10-16T02:10:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Amorous Glance",
+        "pageid": 27357,
+        "size": 6107,
+        "wordcount": 953,
+        "snippet": "",
+        "timestamp": "2026-07-09T16:12:19Z"
+      }
+    ]
+  }
+}

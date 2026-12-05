@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 72564,
+        "ns": 6,
+        "title": "File:Chap 380 - Phinks and Nobunaga meet Tsudonke.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 158076,
+            "width": 877,
+            "height": 227,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/62/Chap_380_-_Phinks_and_Nobunaga_meet_Tsudonke.png/revision/latest/scale-to-width-down/768?cb=20210619020025",
+            "thumbwidth": 768,
+            "thumbheight": 199,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/62/Chap_380_-_Phinks_and_Nobunaga_meet_Tsudonke.png/revision/latest?cb=20210619020025",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_380_-_Phinks_and_Nobunaga_meet_Tsudonke.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=72564",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-19T02:00:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 380 - Phinks and Nobunaga meet Tsudonke",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 96725,
+        "ns": 6,
+        "title": "File:Vic SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39189,
+            "width": 115,
+            "height": 115,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/02/Vic_SC_Portrait.png/revision/latest?cb=20230620135156",
+            "thumbwidth": 115,
+            "thumbheight": 115,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/02/Vic_SC_Portrait.png/revision/latest?cb=20230620135156",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Vic_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=96725",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-20T13:51:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vic SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 113771,
+        "ns": 6,
+        "title": "File:C384 vic in meeting.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 226348,
+            "width": 536,
+            "height": 535,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b6/C384_vic_in_meeting.png/revision/latest?cb=20240728145225",
+            "thumbwidth": 536,
+            "thumbheight": 535,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b6/C384_vic_in_meeting.png/revision/latest?cb=20240728145225",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:C384_vic_in_meeting.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=113771",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-28T14:52:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "C384 vic in meeting",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

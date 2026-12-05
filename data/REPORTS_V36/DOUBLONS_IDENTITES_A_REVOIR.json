@@ -1,0 +1,382 @@
+[
+  {
+    "sha256": "807c3b0a1965ac93a6cdf02b682440eb769f6689887803af410daf67441be6e6",
+    "count": 7,
+    "different_names": 7,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-cerbere-source",
+        "nom": "Cerbère",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-meuh-meuh-source",
+        "nom": "Meuh-Meuh",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-oignon-base",
+        "nom": "Oignon",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-serpin-base",
+        "nom": "Serpin",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-morge-base",
+        "nom": "Morge",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-carotte-base",
+        "nom": "Carotte",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-chien-manchot-base",
+        "nom": "Chien-manchot",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "d9b5ac365ca312d6691082e906dcabbeac9021a663af4c5655d5e335e0937bb9",
+    "count": 4,
+    "different_names": 4,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-charlotte-nyuji-source",
+        "nom": "Charlotte Nyûji",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-charlotte-nyugo-source",
+        "nom": "Charlotte Nyûgo",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-charlotte-nyusan-source",
+        "nom": "Charlotte Nyûsan",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-charlotte-nyuichi-source",
+        "nom": "Charlotte Nyûichi",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "3903e2a71e7a307f6816ff57369f557ea5394f2d0947e218cdd27fe68a449b55",
+    "count": 3,
+    "different_names": 3,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-matryosuka-source",
+        "nom": "Matryosuka",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-matryosaka-source",
+        "nom": "Matryosaka",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-matryoseka-base",
+        "nom": "Matryoseka",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "0ce98ae172a0d181788a26ccadc9635d30bf7a4bb18b9f8fef958195701a9e2c",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "HXH:hxh-battera-source",
+        "nom": "Battera",
+        "forme": "Base"
+      },
+      {
+        "id": "HXH:hxh-hashito-source",
+        "nom": "Hashito",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "848dc73950d26e4247b87870a09a8f682edc8e0ff9c9a7c90fa82b592a2b0a23",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-ichika-source",
+        "nom": "Ichika",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-sanka-source",
+        "nom": "Sanka",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "c303d7858a21e34383a3987ac092c3ca242b55da8608cd344f68e425587ee9bc",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-sainte-manmeyer-gunko-source",
+        "nom": "Sainte Manmeyer Gunko",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-gunko-fruit-user",
+        "nom": "Gunko",
+        "forme": "Base · utilisateur de Fruit"
+      }
+    ]
+  },
+  {
+    "sha256": "66ed62730b357db88e581ed0e34aa6c6e3bbc2bd3bb28a68e7d17200cd2c28a9",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-boss-des-tunnels-source",
+        "nom": "Boss des Tunnels",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-boss-de-la-foret-source",
+        "nom": "Boss de la Forêt",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "dc57cd238fa9e9009f508f6cb54604d5d47366c268035f7f264454f3807293ed",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-pierre-source",
+        "nom": "Pierre",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-l-oiseau-source",
+        "nom": "L'Oiseau",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "0195f91bf6bd831f97b72967f15a733e5b9a678a62dda55de8c059840dbae74f",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-freres-mizuta-source",
+        "nom": "Frères Mizuta",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-cabaji-base",
+        "nom": "Cabaji",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "fc8d408fd4c7f2c73abb5e06b6573e3e781ecdae5364d6d970cff3cab107ac3a",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-hoo-source",
+        "nom": "Hoo",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-marco-fruit-user",
+        "nom": "Marco",
+        "forme": "Base · utilisateur de Fruit"
+      }
+    ]
+  },
+  {
+    "sha256": "75f1a63e8357ef14e6e5ae32ffb78645eac7ad98c0255ede562f86f8c34134a6",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-polo-source",
+        "nom": "Polo",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-polo-gram-source",
+        "nom": "Polo Gram",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "4952d5be281076a526b00dd554d980155affc14df3b9f06607ac5bc4df166285",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-hoichael-source",
+        "nom": "Hoichael",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-michael-source",
+        "nom": "Michael",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "031d3cf9709366a527548fbda021ee41a0c3a771d5994493a4181bd8425f415a",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "HXH:hxh-gantai-base",
+        "nom": "Gantai",
+        "forme": "Base"
+      },
+      {
+        "id": "HXH:hxh-mascher-source",
+        "nom": "Mascher",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "708cc934584f9fc0a401bedb75779280e757916572b661ed7d699d7446cbcf13",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-saint-shepherd-sommers-source",
+        "nom": "Saint Shepherd Sommers",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-sommers-fruit-user",
+        "nom": "Sommers",
+        "forme": "Base · utilisateur de Fruit"
+      }
+    ]
+  },
+  {
+    "sha256": "9cdbb669614faa79fcf69d15cc48db2f778ab92d39bcdfbcbcd950e4b73a922a",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-roche-tomson-source",
+        "nom": "Roche Tomson",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-george-black-source",
+        "nom": "George Black",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "dae11740f675a5eb84376ef48d09609c9aa973fce244963e945d363ed9835283",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-gomorrhe-source",
+        "nom": "Gomorrhe",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-sodom-et-gomorrhe-base",
+        "nom": "Sodom et Gomorrhe",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "5c73150e030c2b4d5b4ea3bffb18a35c405834cb4a31ccca77f302abba0adc6f",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "HXH:hxh-ortho-brother-base",
+        "nom": "Ortho Brother",
+        "forme": "Base"
+      },
+      {
+        "id": "HXH:hxh-ortho-sister-base",
+        "nom": "Ortho Sister",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "59f0ff02dd9409cc96c0b40184ee31e6a2203e7088d4e51b88ee75dcf1c436c6",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-charlotte-mont-d-or-base",
+        "nom": "Charlotte Mont d'Or",
+        "forme": "Base"
+      },
+      {
+        "id": "ONEPIECE:onepiece-charlotte-mont-blanc-source",
+        "nom": "Charlotte Mont-blanc",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "c347a54fffe06ec9a641de0a42bf2f948f57bd1e77ada8f24413ef9752fb0e42",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "ONEPIECE:onepiece-miss-merry-christmas-fruit-user",
+        "nom": "Miss Merry Christmas",
+        "forme": "Base · utilisateur de Fruit"
+      },
+      {
+        "id": "ONEPIECE:onepiece-drophy-base",
+        "nom": "Drophy",
+        "forme": "Base"
+      }
+    ]
+  },
+  {
+    "sha256": "87d2ab0546c9064c71b6acb5d3c19f43b242eb0dcbd48f15708c2372e4e8733a",
+    "count": 2,
+    "different_names": 2,
+    "examples": [
+      {
+        "id": "JOJO:jojo-dio-brando-vampire",
+        "nom": "Dio Brando",
+        "forme": "Vampire"
+      },
+      {
+        "id": "JOJO:jojo-dio-the-world",
+        "nom": "DIO",
+        "forme": "The World"
+      }
+    ]
+  }
+]

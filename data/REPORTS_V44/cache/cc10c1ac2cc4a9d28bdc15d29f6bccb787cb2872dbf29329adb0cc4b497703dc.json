@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 622195,
+        "ns": 0,
+        "title": "Saint Manmayer Glow",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471975,
+        "length": 5454,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Saint_Manmayer_Glow",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Saint_Manmayer_Glow?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Saint_Manmayer_Glow",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Emblème Gouvernement Mondial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saint Manmayer Glow Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saint Manmayer Glow Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saint Manmayer Glow Yeux.png"
+          }
+        ]
+      }
+    ]
+  }
+}

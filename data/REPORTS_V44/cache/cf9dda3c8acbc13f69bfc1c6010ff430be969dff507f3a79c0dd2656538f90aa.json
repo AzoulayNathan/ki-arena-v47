@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 84475,
+        "ns": 0,
+        "title": "Risky Dice",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-20T10:18:59Z",
+        "lastrevid": 426079,
+        "length": 3747,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Risky_Dice",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Risky_Dice?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Risky_Dice",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Episode 81.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Risky Dice (G.I card) =scan=.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Risky dice.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Risky dice double.png"
+          }
+        ]
+      }
+    ]
+  }
+}

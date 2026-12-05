@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 97093,
+        "ns": 0,
+        "title": "Lisores",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424434,
+        "length": 4799,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Lisores",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Lisores?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Lisores",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 395 - Chrollo and Pakunoda.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 395 - Lisores.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 396 - Phinks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 397 - The members saying goodbye.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

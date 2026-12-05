@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ninjinka",
+        "pageid": 2144,
+        "size": 1112,
+        "wordcount": 171,
+        "snippet": "",
+        "timestamp": "2021-04-08T11:33:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "To",
+        "pageid": 2504,
+        "size": 3451,
+        "wordcount": 513,
+        "snippet": "",
+        "timestamp": "2026-11-04T14:53:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bande des Lapins",
+        "pageid": 29019,
+        "size": 3159,
+        "wordcount": 508,
+        "snippet": "",
+        "timestamp": "2026-11-19T21:17:21Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ikalgo",
+        "pageid": 3302,
+        "size": 36892,
+        "wordcount": 5821,
+        "snippet": "",
+        "timestamp": "2026-08-20T10:50:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ikalgo/Image Gallery",
+        "pageid": 20692,
+        "size": 10929,
+        "wordcount": 1534,
+        "snippet": "",
+        "timestamp": "2026-11-01T23:19:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 101 (2011)",
+        "pageid": 20864,
+        "size": 8967,
+        "wordcount": 1474,
+        "snippet": "",
+        "timestamp": "2025-03-22T01:41:42Z"
+      }
+    ]
+  }
+}

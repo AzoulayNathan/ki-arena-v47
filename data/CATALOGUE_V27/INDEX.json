@@ -1,0 +1,57 @@
+{
+  "version": "27.0.0",
+  "total": 4867,
+  "heroes": 3136,
+  "items": 1415,
+  "relics": 316,
+  "universes": {
+    "DB": {
+      "personnage": 388,
+      "arme": 39,
+      "armure": 39,
+      "outil": 39,
+      "bonus": 39,
+      "relique": 39
+    },
+    "HXH": {
+      "personnage": 504,
+      "arme": 51,
+      "armure": 51,
+      "outil": 51,
+      "bonus": 51,
+      "relique": 51
+    },
+    "NARUTO": {
+      "personnage": 284,
+      "arme": 29,
+      "armure": 29,
+      "outil": 29,
+      "bonus": 29,
+      "relique": 29
+    },
+    "ONEPIECE": {
+      "personnage": 1577,
+      "arme": 309,
+      "armure": 158,
+      "outil": 158,
+      "bonus": 158,
+      "relique": 158
+    },
+    "JOJO": {
+      "personnage": 209,
+      "arme": 21,
+      "armure": 21,
+      "outil": 21,
+      "bonus": 21,
+      "relique": 21
+    },
+    "BERSERK": {
+      "personnage": 174,
+      "arme": 18,
+      "armure": 18,
+      "outil": 18,
+      "bonus": 18,
+      "relique": 18
+    }
+  }
+}

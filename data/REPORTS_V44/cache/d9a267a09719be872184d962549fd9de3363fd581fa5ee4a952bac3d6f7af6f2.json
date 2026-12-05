@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bennie Doron",
+        "pageid": 324,
+        "size": 4281,
+        "wordcount": 682,
+        "snippet": "",
+        "timestamp": "2024-08-17T22:29:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Benjamin Hoicoro",
+        "pageid": 6507,
+        "size": 14799,
+        "wordcount": 2428,
+        "snippet": "",
+        "timestamp": "2025-07-25T21:41:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sigles divins",
+        "pageid": 703,
+        "size": 824,
+        "wordcount": 142,
+        "snippet": "",
+        "timestamp": "2020-10-05T14:42:10Z"
+      }
+    ]
+  }
+}

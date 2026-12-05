@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 108
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jack the Ripper",
+        "pageid": 2370,
+        "size": 16600,
+        "wordcount": 2197,
+        "snippet": "the Ripper met by <span class=\"searchmatch\">Dio</span> Brando and Wang Chan Jack hypnotised by <span class=\"searchmatch\">Dio</span> Jack enthralled by <span class=\"searchmatch\">Dio</span> turning him into a zombie Jack told by <span class=\"searchmatch\">Dio</span> to finish off a woman",
+        "timestamp": "2026-11-25T01:39:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Real Action Heroes",
+        "pageid": 3355,
+        "size": 17053,
+        "wordcount": 1268,
+        "snippet": "Accessories • High <span class=\"searchmatch\">DIO</span> Head • <span class=\"searchmatch\">Knives</span> • Several Alternate Hands Gallery Enraged Mode Enraged Close Up Close Up Close Up Pose With traffic sign <span class=\"searchmatch\">DIO</span> Limited Edition",
+        "timestamp": "2026-09-21T23:39:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Minor Items/Part 3",
+        "pageid": 221244,
+        "size": 55547,
+        "wordcount": 7293,
+        "snippet": " he obtains several <span class=\"searchmatch\">knives</span>. He throws these <span class=\"searchmatch\">knives</span> at Jotaro during stopped time, surrounding him in an encroaching dome of <span class=\"searchmatch\">knives</span>. Jotaro survives this",
+        "timestamp": "2026-11-28T21:56:19Z"
+      }
+    ]
+  }
+}

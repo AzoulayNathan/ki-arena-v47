@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bombe Lumineuse",
+        "pageid": 20296,
+        "size": 1711,
+        "wordcount": 243,
+        "snippet": "",
+        "timestamp": "2021-12-26T15:04:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yome",
+        "pageid": 23169,
+        "size": 5746,
+        "wordcount": 908,
+        "snippet": "",
+        "timestamp": "2026-07-06T22:37:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Les Amours super tumultueuses de Chôchô !",
+        "pageid": 32847,
+        "size": 3226,
+        "wordcount": 509,
+        "snippet": "",
+        "timestamp": "2026-09-08T21:41:52Z"
+      }
+    ]
+  }
+}

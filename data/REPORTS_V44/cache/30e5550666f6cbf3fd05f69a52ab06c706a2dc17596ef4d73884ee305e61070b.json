@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25330,
+        "ns": 6,
+        "title": "Fichier:Asuma avec sa Lame de Chakra.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2986381,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/9/94/Asuma_avec_sa_Lame_de_Chakra.png/revision/latest/scale-to-width-down/768?cb=20210110122600&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/naruto/images/9/94/Asuma_avec_sa_Lame_de_Chakra.png/revision/latest?cb=20210110122600&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Asuma_avec_sa_Lame_de_Chakra.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=25330",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-10T12:26:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Asuma avec sa Lame de Chakra",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 39255,
+        "ns": 6,
+        "title": "Fichier:Lame de chakra de Tenten.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 755317,
+            "width": 1914,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/8/8d/Lame_de_chakra_de_Tenten.png/revision/latest/scale-to-width-down/768?cb=20240811134814&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 433,
+            "url": "https://static.wikia.nocookie.net/naruto/images/8/8d/Lame_de_chakra_de_Tenten.png/revision/latest?cb=20240811134814&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Lame_de_chakra_de_Tenten.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=39255",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-11T13:48:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lame de chakra de Tenten",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 39256,
+        "ns": 6,
+        "title": "Fichier:Lame de Chakra de Nowaki.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3921538,
+            "width": 3840,
+            "height": 2160,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/5/54/Lame_de_Chakra_de_Nowaki.png/revision/latest/scale-to-width-down/768?cb=20240811135202&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/naruto/images/5/54/Lame_de_Chakra_de_Nowaki.png/revision/latest?cb=20240811135202&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Lame_de_Chakra_de_Nowaki.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=39256",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-11T13:52:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lame de Chakra de Nowaki",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 39257,
+        "ns": 6,
+        "title": "Fichier:Lame de Chakra de Boruto.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1721775,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/c/cb/Lame_de_Chakra_de_Boruto.png/revision/latest/scale-to-width-down/768?cb=20240811135651&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/naruto/images/c/cb/Lame_de_Chakra_de_Boruto.png/revision/latest?cb=20240811135651&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Lame_de_Chakra_de_Boruto.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=39257",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-11T13:56:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lame de Chakra de Boruto",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

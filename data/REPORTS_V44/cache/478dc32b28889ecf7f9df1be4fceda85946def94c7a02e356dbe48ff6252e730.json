@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 492357,
+        "ns": 6,
+        "title": "Fichier:Robin choquée.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1380094,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Robin_choqu%C3%A9e.png/revision/latest/scale-to-width-down/768?cb=20200914183000&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Robin_choqu%C3%A9e.png/revision/latest?cb=20200914183000&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Robin_choqu%C3%A9e.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=492357",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-14T18:30:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Robin choquée",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 619962,
+        "ns": 6,
+        "title": "Fichier:Ratatosk Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17183,
+            "width": 91,
+            "height": 91,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d1/Ratatosk_Portrait.png/revision/latest?cb=20260301202313&path-prefix=fr",
+            "thumbwidth": 91,
+            "thumbheight": 91,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d1/Ratatosk_Portrait.png/revision/latest?cb=20260301202313&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Ratatosk_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=619962",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-01T20:23:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ratatosk Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 619964,
+        "ns": 6,
+        "title": "Fichier:Ratatosk Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 59073,
+            "width": 186,
+            "height": 166,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Ratatosk_Manga_Infobox.png/revision/latest?cb=20260301204005&path-prefix=fr",
+            "thumbwidth": 186,
+            "thumbheight": 166,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Ratatosk_Manga_Infobox.png/revision/latest?cb=20260301204005&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Ratatosk_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=619964",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-01T20:40:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ratatosk Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jugemu Jugemuko",
+        "pageid": 348098,
+        "size": 2816,
+        "wordcount": 402,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:37:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chokyumei-no Chosuke",
+        "pageid": 348099,
+        "size": 2833,
+        "wordcount": 412,
+        "snippet": "",
+        "timestamp": "2026-03-18T21:13:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yokan",
+        "pageid": 329692,
+        "size": 1766,
+        "wordcount": 249,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:12:17Z"
+      }
+    ]
+  }
+}

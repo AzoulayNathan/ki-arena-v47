@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 580097,
+        "ns": 6,
+        "title": "File:Agu artwork.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 113994,
+            "width": 1200,
+            "height": 470,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/5d/Agu_artwork.jpg/revision/latest/scale-to-width-down/768?cb=20170322020607",
+            "thumbwidth": 768,
+            "thumbheight": 301,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/5d/Agu_artwork.jpg/revision/latest?cb=20170322020607",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Agu_artwork.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=580097",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-22T02:06:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agu artwork",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 580791,
+        "ns": 6,
+        "title": "File:Agu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 573951,
+            "width": 701,
+            "height": 829,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/43/Agu.png/revision/latest?cb=20170322022403",
+            "thumbwidth": 701,
+            "thumbheight": 829,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/43/Agu.png/revision/latest?cb=20170322022403",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Agu.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=580791",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-22T02:24:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agu",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 591669,
+        "ns": 6,
+        "title": "File:U12 99.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 995397,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/91/U12_99.png/revision/latest/scale-to-width-down/768?cb=20170717105054",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/91/U12_99.png/revision/latest?cb=20170717105054",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:U12_99.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=591669",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-17T10:50:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "U12 99",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 659249,
+        "ns": 6,
+        "title": "File:DBS Volume 16 chapter guide.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180577,
+            "width": 1125,
+            "height": 1744,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/91/DBS_Volume_16_chapter_guide.jpg/revision/latest/scale-to-width-down/768?cb=20210729181946",
+            "thumbwidth": 768,
+            "thumbheight": 1191,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/91/DBS_Volume_16_chapter_guide.jpg/revision/latest?cb=20210729181946",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:DBS_Volume_16_chapter_guide.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=659249",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-29T18:19:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DBS Volume 16 chapter guide",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 677485,
+        "ns": 6,
+        "title": "File:Agu (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 122078,
+            "width": 158,
+            "height": 334,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e4/Agu_%28manga%29.png/revision/latest?cb=20250219203206",
+            "thumbwidth": 158,
+            "thumbheight": 334,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e4/Agu_%28manga%29.png/revision/latest?cb=20250219203206",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Agu_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=677485",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-19T20:32:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agu (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

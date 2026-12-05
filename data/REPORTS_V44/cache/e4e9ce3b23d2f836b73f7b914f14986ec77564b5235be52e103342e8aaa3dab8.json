@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Giro Giro no Mi",
+        "pageid": 214489,
+        "size": 6099,
+        "wordcount": 915,
+        "snippet": "",
+        "timestamp": "2026-08-03T14:06:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hira Hira no Mi",
+        "pageid": 239548,
+        "size": 7846,
+        "wordcount": 1186,
+        "snippet": "",
+        "timestamp": "2025-10-30T04:59:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Brûlée",
+        "pageid": 287669,
+        "size": 46328,
+        "wordcount": 7845,
+        "snippet": "",
+        "timestamp": "2026-07-16T13:06:59Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kosofftro",
+        "pageid": 4617,
+        "size": 2940,
+        "wordcount": 399,
+        "snippet": "",
+        "timestamp": "2026-08-16T10:38:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jispa",
+        "pageid": 4665,
+        "size": 4768,
+        "wordcount": 683,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:57:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nickes' Alliance",
+        "pageid": 73046,
+        "size": 11635,
+        "wordcount": 1895,
+        "snippet": "",
+        "timestamp": "2026-11-27T23:53:43Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pseudo-Apôtre",
+        "pageid": 2528,
+        "size": 955,
+        "wordcount": 143,
+        "snippet": "",
+        "timestamp": "2025-11-04T14:05:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Apôtre",
+        "pageid": 2422,
+        "size": 958,
+        "wordcount": 137,
+        "snippet": "",
+        "timestamp": "2026-09-23T07:00:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Apôtre Bestial",
+        "pageid": 2744,
+        "size": 426,
+        "wordcount": 65,
+        "snippet": "",
+        "timestamp": "2025-12-24T14:09:02Z"
+      }
+    ]
+  }
+}

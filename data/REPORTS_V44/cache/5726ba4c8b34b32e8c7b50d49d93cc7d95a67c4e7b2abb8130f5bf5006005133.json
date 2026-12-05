@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Purple Haze Feedback",
+        "pageid": 5889,
+        "size": 12380,
+        "wordcount": 1972,
+        "snippet": "",
+        "timestamp": "2024-07-23T19:54:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pannacotta Fugo",
+        "pageid": 5397,
+        "size": 24125,
+        "wordcount": 3878,
+        "snippet": "",
+        "timestamp": "2025-03-25T00:21:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Purple Haze Distortion",
+        "pageid": 7848,
+        "size": 3702,
+        "wordcount": 587,
+        "snippet": "",
+        "timestamp": "2022-10-17T14:44:05Z"
+      }
+    ]
+  }
+}

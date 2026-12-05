@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 23215,
+        "ns": 6,
+        "title": "File:General Blue's Camp.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 521773,
+            "width": 708,
+            "height": 531,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/6d/General_Blue%27s_Camp.png/revision/latest?cb=20250310155528",
+            "thumbwidth": 708,
+            "thumbheight": 531,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/6d/General_Blue%27s_Camp.png/revision/latest?cb=20250310155528",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:General_Blue%27s_Camp.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=23215",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-10T15:55:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "General Blue's Camp",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 130193,
+        "ns": 6,
+        "title": "File:BlueCampSoldiers.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 491925,
+            "width": 708,
+            "height": 531,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/27/BlueCampSoldiers.png/revision/latest?cb=20250310155712",
+            "thumbwidth": 708,
+            "thumbheight": 531,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/27/BlueCampSoldiers.png/revision/latest?cb=20250310155712",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:BlueCampSoldiers.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=130193",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-10T15:57:12Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BlueCampSoldiers",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 621478,
+        "ns": 6,
+        "title": "File:Red Ribbon Army DB Ep 68 001.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 413594,
+            "width": 1280,
+            "height": 960,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/76/Red_Ribbon_Army_DB_Ep_68_001.png/revision/latest/scale-to-width-down/768?cb=20180818161907",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/76/Red_Ribbon_Army_DB_Ep_68_001.png/revision/latest?cb=20180818161907",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Red_Ribbon_Army_DB_Ep_68_001.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=621478",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-08-18T16:19:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Red Ribbon Army DB Ep 68 001",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 679702,
+        "ns": 6,
+        "title": "File:General Blue's Camp (Kanzenban Manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 741633,
+            "width": 525,
+            "height": 670,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/fb/General_Blue%27s_Camp_%28Kanzenban_Manga%29.png/revision/latest?cb=20250910165030",
+            "thumbwidth": 525,
+            "thumbheight": 670,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/fb/General_Blue%27s_Camp_%28Kanzenban_Manga%29.png/revision/latest?cb=20250910165030",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:General_Blue%27s_Camp_(Kanzenban_Manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=679702",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-10T16:50:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "General Blue's Camp (Kanzenban Manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

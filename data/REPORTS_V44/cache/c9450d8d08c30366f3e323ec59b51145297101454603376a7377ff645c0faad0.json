@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 5,
+      "suggestion": "vento d'ermes",
+      "suggestionsnippet": "<em>vento</em> d&#039;ermes"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sports Maxx/fr",
+        "pageid": 156806,
+        "size": 15629,
+        "wordcount": 2124,
+        "snippet": "Eyes(Bleus) Outfit (<span class=\"searchmatch\">Veste</span> et pantalon violet, chemise bleu, motif paisley noir. Texte &quot;Gd. St. Jail&quot; orange sur le dos de la <span class=\"searchmatch\">veste</span>) Sports Maxx est membre",
+        "timestamp": "2026-11-20T01:19:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ermes Costello/fr",
+        "pageid": 150410,
+        "size": 55554,
+        "wordcount": 8233,
+        "snippet": "dents en or, 30 $ de plus. Enfin, il lui fauche le foie <span class=\"searchmatch\">d&#039;Ermes</span> après avoir lu les pensées <span class=\"searchmatch\">d&#039;Ermes</span>, qui avait envisagé le prix au marché noir de ses organes",
+        "timestamp": "2026-11-19T21:15:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Emporio Alnino/fr",
+        "pageid": 150460,
+        "size": 33978,
+        "wordcount": 4718,
+        "snippet": "retourne dans le couloir, l&#039;esquivant apparemment en se cachant dans une <span class=\"searchmatch\">veste</span>. Emporio conseille à Jolyne de soudoyer son chemin vers l&#039;atelier mais se",
+        "timestamp": "2026-11-19T21:14:01Z"
+      }
+    ]
+  }
+}

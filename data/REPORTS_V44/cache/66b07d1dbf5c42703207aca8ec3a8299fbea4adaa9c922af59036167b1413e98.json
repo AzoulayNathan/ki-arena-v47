@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 488702,
+        "ns": 0,
+        "title": "Charlotte Mapple",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475896,
+        "length": 3366,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mapple",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mapple?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mapple",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mapple Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mapple Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

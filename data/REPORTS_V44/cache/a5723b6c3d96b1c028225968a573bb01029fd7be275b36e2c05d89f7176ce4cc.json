@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sorbet",
+        "pageid": 513279,
+        "size": 15324,
+        "wordcount": 2461,
+        "snippet": "",
+        "timestamp": "2026-11-30T01:11:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bad Ring Laser",
+        "pageid": 519439,
+        "size": 3798,
+        "wordcount": 579,
+        "snippet": "",
+        "timestamp": "2026-10-28T00:54:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Third Stellar Region",
+        "pageid": 597195,
+        "size": 1403,
+        "wordcount": 198,
+        "snippet": "",
+        "timestamp": "2025-08-13T04:09:37Z"
+      }
+    ]
+  }
+}

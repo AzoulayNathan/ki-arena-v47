@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tights",
+        "pageid": 474324,
+        "size": 12781,
+        "wordcount": 2039,
+        "snippet": "",
+        "timestamp": "2026-12-02T01:48:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Galactic Patrolman and Tights",
+        "pageid": 525862,
+        "size": 7467,
+        "wordcount": 1279,
+        "snippet": "",
+        "timestamp": "2026-11-06T03:08:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Galactic Patrolman's Failure",
+        "pageid": 525865,
+        "size": 5490,
+        "wordcount": 953,
+        "snippet": "",
+        "timestamp": "2026-11-06T03:11:19Z"
+      }
+    ]
+  }
+}

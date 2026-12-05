@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 354607,
+        "ns": 6,
+        "title": "File:Gantonio Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 103220,
+            "width": 213,
+            "height": 237,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Gantonio_Manga_Infobox.png/revision/latest?cb=20260322150531",
+            "thumbwidth": 213,
+            "thumbheight": 237,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Gantonio_Manga_Infobox.png/revision/latest?cb=20260322150531",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Gantonio_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=354607",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-22T15:05:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Gantonio Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 354609,
+        "ns": 6,
+        "title": "File:Gantonio Cut Down.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1723067,
+            "width": 1316,
+            "height": 992,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Gantonio_Cut_Down.png/revision/latest/scale-to-width-down/768?cb=20260322150632",
+            "thumbwidth": 768,
+            "thumbheight": 579,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/62/Gantonio_Cut_Down.png/revision/latest?cb=20260322150632",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Gantonio_Cut_Down.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=354609",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-22T15:06:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Gantonio Cut Down",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73807,
+        "ns": 6,
+        "title": "File:South Korea Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2329,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e7/South_Korea_Flag.png/revision/latest?cb=20180626125211",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e7/South_Korea_Flag.png/revision/latest?cb=20180626125211",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:South_Korea_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73807",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:52:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "South Korea Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73812,
+        "ns": 6,
+        "title": "File:The Arab world Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180924,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest/scale-to-width-down/768?cb=20180627061818",
+            "thumbwidth": 768,
+            "thumbheight": 512,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest?cb=20180627061818",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:The_Arab_world_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73812",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-27T06:18:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Arab world Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

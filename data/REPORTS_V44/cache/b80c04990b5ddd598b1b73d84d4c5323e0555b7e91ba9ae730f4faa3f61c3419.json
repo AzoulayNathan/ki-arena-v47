@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 21,
+      "suggestion": "soul de lisa lisa",
+      "suggestionsnippet": "<em>soul</em> de lisa lisa"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Erina Pendleton/fr",
+        "pageid": 155086,
+        "size": 56544,
+        "wordcount": 7767,
+        "snippet": "vie <span class=\"searchmatch\">de</span> Jonathan et <span class=\"searchmatch\">de</span> Dio Brando ainsi que les évènements <span class=\"searchmatch\">de</span> Phantom Blood qui ont menés à la mort <span class=\"searchmatch\">de</span> Jonathan pendant leur lune <span class=\"searchmatch\">de</span> miel. <span class=\"searchmatch\">Lisa</span> <span class=\"searchmatch\">Lisa</span> demande",
+        "timestamp": "2026-11-19T21:15:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Straizo/fr",
+        "pageid": 156915,
+        "size": 37692,
+        "wordcount": 5023,
+        "snippet": "maîtresse <span class=\"searchmatch\">de</span> l&#039;Onde, qui sera connue sous le nom <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Lisa</span> <span class=\"searchmatch\">Lisa</span>. Appelé à l&#039;aide par Speedwagon pour une rencontre au Mexique, Straits donne à <span class=\"searchmatch\">Lisa</span> <span class=\"searchmatch\">Lisa</span> la Pierre",
+        "timestamp": "2026-11-20T01:21:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Holy Kujo/fr",
+        "pageid": 156648,
+        "size": 13924,
+        "wordcount": 1683,
+        "snippet": "gauche, près <span class=\"searchmatch\">de</span> son cou. La première tenue <span class=\"searchmatch\">de</span> Holy se compose d&#039;un manteau, d&#039;une jupe longue, <span class=\"searchmatch\">de</span> collants et <span class=\"searchmatch\">de</span> talons hauts. La deuxième tenue <span class=\"searchmatch\">de</span> Holy lorsqu&#039;elle",
+        "timestamp": "2026-11-20T01:05:20Z"
+      }
+    ]
+  }
+}

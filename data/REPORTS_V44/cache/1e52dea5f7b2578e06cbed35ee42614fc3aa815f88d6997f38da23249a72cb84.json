@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16993,
+        "ns": 0,
+        "title": "Bulma (futur)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-13T15:57:06Z",
+        "lastrevid": 110683,
+        "length": 5269,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Bulma_(futur)",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Bulma_(futur)?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Bulma_(futur)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Bulma et Trunks DBS.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bulma et sa machine-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bulma et sa machine.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bulma futur.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Plan time machine.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Trunks futur et bulma futur.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2016-06-21-21h44m04s017.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcsnap-2016-06-21-21h50m08s814.png"
+          }
+        ]
+      }
+    ]
+  }
+}

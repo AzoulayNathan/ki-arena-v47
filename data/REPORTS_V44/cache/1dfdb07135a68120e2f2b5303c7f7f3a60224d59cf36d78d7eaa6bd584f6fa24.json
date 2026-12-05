@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ahiru",
+        "pageid": 316446,
+        "size": 4329,
+        "wordcount": 615,
+        "snippet": "",
+        "timestamp": "2026-11-04T16:07:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jiron",
+        "pageid": 341109,
+        "size": 3658,
+        "wordcount": 512,
+        "snippet": "",
+        "timestamp": "2026-11-04T16:09:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gambo",
+        "pageid": 341105,
+        "size": 3387,
+        "wordcount": 466,
+        "snippet": "",
+        "timestamp": "2026-11-04T16:08:54Z"
+      }
+    ]
+  }
+}

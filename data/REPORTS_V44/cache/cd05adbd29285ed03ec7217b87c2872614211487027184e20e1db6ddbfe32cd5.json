@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mizuta Madaisuki",
+        "pageid": 12048,
+        "size": 4958,
+        "wordcount": 730,
+        "snippet": "",
+        "timestamp": "2026-04-19T18:25:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mizuta Mawaritosuki",
+        "pageid": 229108,
+        "size": 3805,
+        "wordcount": 535,
+        "snippet": "",
+        "timestamp": "2026-04-19T18:25:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Volume 53",
+        "pageid": 215368,
+        "size": 5929,
+        "wordcount": 861,
+        "snippet": "",
+        "timestamp": "2026-11-29T08:05:54Z"
+      }
+    ]
+  }
+}

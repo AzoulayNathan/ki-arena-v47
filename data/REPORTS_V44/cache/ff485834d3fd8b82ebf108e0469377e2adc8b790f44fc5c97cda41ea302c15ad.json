@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5017,
+        "ns": 0,
+        "title": "Linn",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-12T13:52:23Z",
+        "lastrevid": 424439,
+        "length": 3424,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Linn",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Linn?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Linn",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jenny Symbol 2011.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Linn 1999 Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Linn 2011 Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Linn Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

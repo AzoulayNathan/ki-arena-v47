@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Achao",
+        "pageid": 356646,
+        "size": 4103,
+        "wordcount": 588,
+        "snippet": "",
+        "timestamp": "2026-11-20T21:06:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eiri",
+        "pageid": 297736,
+        "size": 1128,
+        "wordcount": 148,
+        "snippet": "",
+        "timestamp": "2024-12-01T20:09:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elbow",
+        "pageid": 352083,
+        "size": 1328,
+        "wordcount": 169,
+        "snippet": "",
+        "timestamp": "2026-03-07T00:24:59Z"
+      }
+    ]
+  }
+}

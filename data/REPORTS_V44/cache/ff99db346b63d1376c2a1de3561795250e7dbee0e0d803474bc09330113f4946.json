@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Android",
+        "pageid": 3999,
+        "size": 42196,
+        "wordcount": 6315,
+        "snippet": "",
+        "timestamp": "2026-10-26T03:09:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shut Down Remote",
+        "pageid": 9260,
+        "size": 3198,
+        "wordcount": 495,
+        "snippet": "",
+        "timestamp": "2024-04-25T23:02:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Remote Tracking Device",
+        "pageid": 80671,
+        "size": 7030,
+        "wordcount": 1080,
+        "snippet": "",
+        "timestamp": "2026-09-15T16:05:32Z"
+      }
+    ]
+  }
+}

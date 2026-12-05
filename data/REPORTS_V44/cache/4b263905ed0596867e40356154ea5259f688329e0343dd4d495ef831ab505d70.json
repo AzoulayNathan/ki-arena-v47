@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Cracker",
+        "pageid": 288690,
+        "size": 28516,
+        "wordcount": 4416,
+        "snippet": "",
+        "timestamp": "2026-10-03T02:36:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lance",
+        "pageid": 326068,
+        "size": 2409,
+        "wordcount": 351,
+        "snippet": "",
+        "timestamp": "2026-11-22T23:05:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pretzel",
+        "pageid": 289503,
+        "size": 4232,
+        "wordcount": 605,
+        "snippet": "",
+        "timestamp": "2025-12-08T07:33:38Z"
+      }
+    ]
+  }
+}

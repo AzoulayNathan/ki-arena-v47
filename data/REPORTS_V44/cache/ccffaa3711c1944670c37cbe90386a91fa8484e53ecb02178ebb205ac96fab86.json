@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Supreme Kai (position)",
+        "pageid": 4553,
+        "size": 40211,
+        "wordcount": 6400,
+        "snippet": "",
+        "timestamp": "2026-11-20T02:15:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Supreme Kai",
+        "pageid": 3899,
+        "size": 20418,
+        "wordcount": 3281,
+        "snippet": "",
+        "timestamp": "2025-09-17T03:45:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "West Supreme Kai",
+        "pageid": 3895,
+        "size": 6284,
+        "wordcount": 947,
+        "snippet": "",
+        "timestamp": "2026-11-13T20:55:54Z"
+      }
+    ]
+  }
+}

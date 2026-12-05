@@ -1,0 +1,1 @@
+function revealMarkup(){return `<div class="pick-reveal" role="status" aria-label="Carte obtenue : ${esc(reveal.h.name)}"><div class="reveal-rays"></div><span class="eyebrow">${esc(reveal.label)}</span>${card(reveal.h,{finish:reveal.finish||'black',inspect:false})}<h2>${esc(reveal.h.name)}</h2><div class="reveal-duration"><i></i></div></div>`}

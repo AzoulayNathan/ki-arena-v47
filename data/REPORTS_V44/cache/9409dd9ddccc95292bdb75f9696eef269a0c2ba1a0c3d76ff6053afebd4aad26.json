@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 115007,
+        "ns": 0,
+        "title": "Shark",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-01T18:21:47Z",
+        "lastrevid": 422156,
+        "length": 2656,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Shark",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Shark?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Shark",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:2011 EP101 Shark Chimera Ant.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 238 - Shark Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 615064,
+        "ns": 0,
+        "title": "Glutton Bunny",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472426,
+        "length": 2587,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Glutton_Bunny",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Glutton_Bunny?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Glutton_Bunny",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Glutton Bunny Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Glutton Bunny Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Glutton Bunny Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Reste de Glutton Bunny.png"
+          }
+        ]
+      }
+    ]
+  }
+}

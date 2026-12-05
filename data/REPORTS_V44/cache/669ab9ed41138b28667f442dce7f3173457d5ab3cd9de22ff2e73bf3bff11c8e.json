@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Diver Down",
+        "pageid": 3860,
+        "size": 3761,
+        "wordcount": 574,
+        "snippet": "",
+        "timestamp": "2025-07-08T22:42:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Narciso Anasui",
+        "pageid": 3894,
+        "size": 28461,
+        "wordcount": 4800,
+        "snippet": "",
+        "timestamp": "2026-10-28T07:26:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Le quartier disciplinaire (épisode)",
+        "pageid": 8489,
+        "size": 1980,
+        "wordcount": 281,
+        "snippet": "",
+        "timestamp": "2022-12-09T10:05:11Z"
+      }
+    ]
+  }
+}

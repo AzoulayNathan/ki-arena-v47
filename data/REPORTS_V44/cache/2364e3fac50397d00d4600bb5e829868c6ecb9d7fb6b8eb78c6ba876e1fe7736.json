@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shizuku Murasaki",
+        "pageid": 2125,
+        "size": 42240,
+        "wordcount": 6498,
+        "snippet": "",
+        "timestamp": "2026-12-02T16:51:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hunter × Hunter Greed Adventure/Characters",
+        "pageid": 95788,
+        "size": 69194,
+        "wordcount": 7781,
+        "snippet": "",
+        "timestamp": "2022-11-07T05:32:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 227",
+        "pageid": 16635,
+        "size": 5858,
+        "wordcount": 942,
+        "snippet": "",
+        "timestamp": "2025-12-18T16:20:30Z"
+      }
+    ]
+  }
+}

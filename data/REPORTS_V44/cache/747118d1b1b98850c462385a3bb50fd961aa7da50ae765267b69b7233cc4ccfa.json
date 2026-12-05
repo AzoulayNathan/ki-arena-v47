@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Killua Zoldyck",
+        "pageid": 1940,
+        "size": 214671,
+        "wordcount": 35109,
+        "snippet": "",
+        "timestamp": "2026-11-28T00:07:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killua's yo-yos",
+        "pageid": 40151,
+        "size": 6057,
+        "wordcount": 875,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:03:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killua Zoldyck/Image Gallery",
+        "pageid": 7900,
+        "size": 73790,
+        "wordcount": 11736,
+        "snippet": "",
+        "timestamp": "2026-11-12T14:31:36Z"
+      }
+    ]
+  }
+}

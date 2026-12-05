@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sidra",
+        "pageid": 577783,
+        "size": 13255,
+        "wordcount": 2072,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:50:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "God of Destruction's Admonition",
+        "pageid": 594496,
+        "size": 1606,
+        "wordcount": 235,
+        "snippet": "",
+        "timestamp": "2020-07-12T11:44:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Universe 9's Assassin Boss",
+        "pageid": 595957,
+        "size": 4110,
+        "wordcount": 624,
+        "snippet": "",
+        "timestamp": "2026-12-03T00:39:43Z"
+      }
+    ]
+  }
+}

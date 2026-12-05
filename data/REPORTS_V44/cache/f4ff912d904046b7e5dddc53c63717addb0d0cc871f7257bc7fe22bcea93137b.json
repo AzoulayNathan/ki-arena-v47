@@ -1,0 +1,622 @@
+{
+  "continue": {
+    "imcontinue": "2055|Grunbeld_Profile_Miura.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Danann",
+        "to": "Flower Storm Monarch"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Dieu marin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Dieu_marin",
+        "editurl": "https://berserk.fandom.com/wiki/Dieu_marin?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Dieu_marin"
+      },
+      {
+        "pageid": 1891,
+        "ns": 0,
+        "title": "Guts",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100150,
+        "length": 88378,
+        "fullurl": "https://berserk.fandom.com/wiki/Guts",
+        "editurl": "https://berserk.fandom.com/wiki/Guts?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Guts",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTP Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early concept art - Guts.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GutsNewFriends.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-11 Father Killer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-14 Griffith Claims Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-1 Guts Defeats Snake Lord.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-6 Guts Battles the Count.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-9 Infant Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E115 Guts Fatally Wounds Rosine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E119 Falcon of Darkness.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E12 Friend.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E130 Temptation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E148 Reunion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E15 Rewarming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E170 Mozgus Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E175 Pause.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E179 Swordplay.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E180 HoS Battle Climax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E189 Impulse Kiss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E199 MotST.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E21.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E220 Pierced.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E226 Guts Enthralled.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E238 Like a Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E256 Duel Begins.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E277 Human Bullet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Boscogn Beheaded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E316 Guts Pacified.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E327 Surfacing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E330 Chitch Expended.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E344 Elfhelm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E35 Morning Duel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E3 Zodd Wounded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E47 Sleeping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E54 Embrace.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E82 Struggler.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Guts Armless Wrath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E87 Betrayal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E94 Apostle Slain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E94 Cannon Fire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V38 Guts.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1892,
+        "ns": 0,
+        "title": "Griffith",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-20T04:15:40Z",
+        "lastrevid": 100464,
+        "length": 57623,
+        "fullurl": "https://berserk.fandom.com/wiki/Griffith",
+        "editurl": "https://berserk.fandom.com/wiki/Griffith?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Griffith",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTCG Femto Incarnate.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTCG Griffith Holding Sabre.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-13 Griffith Swordsmanship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-14 Griffith Claims Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-7 Guts Repelled.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E12 Friend.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E175 Femto Incarnate.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E178 Griffith Unmoved.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E17 Somber Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E180 Griffith Protects Casca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E184 Pledge of Allegiance.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E1 Viscount Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E283 Ganishka Kneels.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E28 Griffith Victorious.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E302 Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E304 Opening of the Door.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E32.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E337 Rickert Slaps Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E35 Morning Duel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E364 Teardrop of Morning Dew.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E38 Seduction.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E5 Pincer Movement.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E68 Ravaged Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E73 Eclipse Invoked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E77 Castle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E78 Camaraderie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Femto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Femto Kisses Casca.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1905,
+        "ns": 0,
+        "title": "Skull Knight",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100063,
+        "length": 23358,
+        "fullurl": "https://berserk.fandom.com/wiki/Skull_Knight",
+        "editurl": "https://berserk.fandom.com/wiki/Skull_Knight?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Skull_Knight",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTCG Skull Knight.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E220 SK Swordsmanship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E221 Sword of Beherits.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E225 Skull Knight Battles Zodd.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E303 Skull Knight Ambushes Femto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E88 Skull Knight Attacks Void.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1911,
+        "ns": 0,
+        "title": "Ganishka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99725,
+        "length": 13399,
+        "fullurl": "https://berserk.fandom.com/wiki/Ganishka",
+        "editurl": "https://berserk.fandom.com/wiki/Ganishka?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Ganishka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Manga E274 Ganishka Lightning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E274 Ganishka True Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E283 Ganishka Kneels.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E297 Ganishka Hail-Fire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E303 Assassination Attempt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E303 Den of Vipers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E304 Ganishka Explodes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V32 Ganishka.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1921,
+        "ns": 0,
+        "title": "Zodd",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98949,
+        "length": 19379,
+        "fullurl": "https://berserk.fandom.com/wiki/Zodd",
+        "editurl": "https://berserk.fandom.com/wiki/Zodd?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Zodd",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTCG Zodd Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E128 FoL and Zodd.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E128 Somber Zodd.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E175 Zodd Kneeling.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E180 HoS Battle Climax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E277 Human Bullet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E2 Zodd Slaughter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E366 Zodd Appears.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E5 Pincer Movement.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E69 Transformed Zodd.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E80 Skull Knight Engages Zodd.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2010,
+        "ns": 0,
+        "title": "Locus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100048,
+        "length": 9005,
+        "fullurl": "https://berserk.fandom.com/wiki/Locus",
+        "editurl": "https://berserk.fandom.com/wiki/Locus?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Locus",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Daka v BOF.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Locus Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E233 Locus Killing Frenzy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E233 Locus Released.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2055,
+        "ns": 0,
+        "title": "Grunbeld",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-06T21:21:55Z",
+        "lastrevid": 100441,
+        "length": 16188,
+        "fullurl": "https://berserk.fandom.com/wiki/Grunbeld",
+        "editurl": "https://berserk.fandom.com/wiki/Grunbeld?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Grunbeld",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Apostle Grunbeld.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beld.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2068,
+        "ns": 0,
+        "title": "Ubik",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100209,
+        "length": 6917,
+        "fullurl": "https://berserk.fandom.com/wiki/Ubik",
+        "editurl": "https://berserk.fandom.com/wiki/Ubik?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Ubik"
+      },
+      {
+        "pageid": 2069,
+        "ns": 0,
+        "title": "Slan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100234,
+        "length": 9349,
+        "fullurl": "https://berserk.fandom.com/wiki/Slan",
+        "editurl": "https://berserk.fandom.com/wiki/Slan?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Slan"
+      },
+      {
+        "pageid": 2070,
+        "ns": 0,
+        "title": "Conrad",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100208,
+        "length": 5314,
+        "fullurl": "https://berserk.fandom.com/wiki/Conrad",
+        "editurl": "https://berserk.fandom.com/wiki/Conrad?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Conrad"
+      },
+      {
+        "pageid": 2071,
+        "ns": 0,
+        "title": "Void",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100210,
+        "length": 8888,
+        "fullurl": "https://berserk.fandom.com/wiki/Void",
+        "editurl": "https://berserk.fandom.com/wiki/Void?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Void"
+      },
+      {
+        "pageid": 2292,
+        "ns": 0,
+        "title": "Flower Storm Monarch",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98688,
+        "length": 9431,
+        "fullurl": "https://berserk.fandom.com/wiki/Flower_Storm_Monarch",
+        "editurl": "https://berserk.fandom.com/wiki/Flower_Storm_Monarch?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Flower_Storm_Monarch"
+      }
+    ]
+  }
+}

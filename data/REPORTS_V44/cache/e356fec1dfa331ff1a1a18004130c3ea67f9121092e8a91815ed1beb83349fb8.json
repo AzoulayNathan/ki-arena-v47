@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Locus",
+        "pageid": 2010,
+        "size": 9005,
+        "wordcount": 1348,
+        "snippet": "",
+        "timestamp": "2026-04-20T19:56:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Locus",
+        "pageid": 7777,
+        "size": 1574,
+        "wordcount": 235,
+        "snippet": "",
+        "timestamp": "2026-03-24T10:13:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 233 (Manga)",
+        "pageid": 5989,
+        "size": 3776,
+        "wordcount": 634,
+        "snippet": "",
+        "timestamp": "2026-02-14T14:08:40Z"
+      }
+    ]
+  }
+}

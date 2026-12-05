@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 609601,
+        "ns": 6,
+        "title": "Fichier:Piglion Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 61522,
+            "width": 218,
+            "height": 218,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/1e/Piglion_Portrait.png/revision/latest?cb=20230509101736&path-prefix=fr",
+            "thumbwidth": 218,
+            "thumbheight": 218,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/1e/Piglion_Portrait.png/revision/latest?cb=20230509101736&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Piglion_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=609601",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-05-09T10:17:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Piglion Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 612383,
+        "ns": 6,
+        "title": "Fichier:Piglion Coloré.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 79663,
+            "width": 194,
+            "height": 188,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f6/Piglion_Color%C3%A9.png/revision/latest?cb=20231120070014&path-prefix=fr",
+            "thumbwidth": 194,
+            "thumbheight": 188,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f6/Piglion_Color%C3%A9.png/revision/latest?cb=20231120070014&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Piglion_Color%C3%A9.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=612383",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-20T07:00:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Piglion Coloré",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 612384,
+        "ns": 6,
+        "title": "Fichier:Piglion Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 35668,
+            "width": 188,
+            "height": 188,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8a/Piglion_Manga_Infobox.png/revision/latest?cb=20231120070447&path-prefix=fr",
+            "thumbwidth": 188,
+            "thumbheight": 188,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8a/Piglion_Manga_Infobox.png/revision/latest?cb=20231120070447&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Piglion_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=612384",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-20T07:04:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Piglion Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 612385,
+        "ns": 6,
+        "title": "Fichier:Piglion Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 183330,
+            "width": 475,
+            "height": 316,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Piglion_Anime_Infobox.png/revision/latest?cb=20231120070504&path-prefix=fr",
+            "thumbwidth": 475,
+            "thumbheight": 316,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Piglion_Anime_Infobox.png/revision/latest?cb=20231120070504&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Piglion_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=612385",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-20T07:05:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Piglion Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Phinks Magcub",
+        "pageid": 2099,
+        "size": 75523,
+        "wordcount": 12367,
+        "snippet": "",
+        "timestamp": "2026-11-28T21:06:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Phinks Magcub/Image Gallery",
+        "pageid": 19420,
+        "size": 46123,
+        "wordcount": 6349,
+        "snippet": "",
+        "timestamp": "2026-12-04T14:36:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Phantom Troupe",
+        "pageid": 2119,
+        "size": 85029,
+        "wordcount": 13433,
+        "snippet": "",
+        "timestamp": "2026-12-01T22:35:46Z"
+      }
+    ]
+  }
+}

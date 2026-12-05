@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348048,
+        "ns": 0,
+        "title": "Caucasusman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122882,
+        "length": 5435,
+        "fullurl": "https://onepiece.fandom.com/wiki/Caucasusman",
+        "editurl": "https://onepiece.fandom.com/wiki/Caucasusman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Caucasusman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Caucasusman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caucasusman Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

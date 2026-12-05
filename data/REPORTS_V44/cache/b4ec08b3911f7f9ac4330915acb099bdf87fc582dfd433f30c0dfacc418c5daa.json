@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sainte Rosward Sharlia",
+        "pageid": 3918,
+        "size": 9143,
+        "wordcount": 1419,
+        "snippet": "",
+        "timestamp": "2026-10-11T21:03:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saint Rosward Rosward",
+        "pageid": 3916,
+        "size": 7813,
+        "wordcount": 1197,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:06:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saint Rosward Charlos",
+        "pageid": 3914,
+        "size": 12213,
+        "wordcount": 1911,
+        "snippet": "",
+        "timestamp": "2026-11-11T18:06:41Z"
+      }
+    ]
+  }
+}

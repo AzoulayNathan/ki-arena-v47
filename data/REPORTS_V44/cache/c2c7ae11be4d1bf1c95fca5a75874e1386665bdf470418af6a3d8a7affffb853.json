@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Maki Heater",
+        "pageid": 38197,
+        "size": 1217,
+        "wordcount": 161,
+        "snippet": "",
+        "timestamp": "2024-10-02T06:15:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Super chapitre 78",
+        "pageid": 43831,
+        "size": 1602,
+        "wordcount": 207,
+        "snippet": "",
+        "timestamp": "2026-10-30T11:53:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Super chapitre 79",
+        "pageid": 43832,
+        "size": 1672,
+        "wordcount": 200,
+        "snippet": "",
+        "timestamp": "2026-10-30T11:52:22Z"
+      }
+    ]
+  }
+}

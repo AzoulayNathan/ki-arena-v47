@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 295810,
+        "ns": 6,
+        "title": "File:Mr. Beans Original Anime Color Scheme.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 154616,
+            "width": 242,
+            "height": 308,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/45/Mr._Beans_Original_Anime_Color_Scheme.png/revision/latest?cb=20240712024124",
+            "thumbwidth": 242,
+            "thumbheight": 308,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/45/Mr._Beans_Original_Anime_Color_Scheme.png/revision/latest?cb=20240712024124",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Mr._Beans_Original_Anime_Color_Scheme.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=295810",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-12T02:41:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mr. Beans Original Anime Color Scheme",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 316637,
+        "ns": 6,
+        "title": "File:Kami no Gokago Metsubushi.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 467485,
+            "width": 635,
+            "height": 528,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/1f/Kami_no_Gokago_Metsubushi.png/revision/latest?cb=20240712024026",
+            "thumbwidth": 635,
+            "thumbheight": 528,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/1f/Kami_no_Gokago_Metsubushi.png/revision/latest?cb=20240712024026",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kami_no_Gokago_Metsubushi.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=316637",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-12T02:40:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kami no Gokago Metsubushi",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

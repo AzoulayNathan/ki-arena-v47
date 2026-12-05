@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Capsule Corporation",
+        "pageid": 18757,
+        "size": 712,
+        "wordcount": 102,
+        "snippet": "",
+        "timestamp": "2024-06-04T11:10:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Robot Capsule n°1",
+        "pageid": 40374,
+        "size": 2504,
+        "wordcount": 389,
+        "snippet": "",
+        "timestamp": "2021-09-10T11:23:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Canon",
+        "pageid": 35912,
+        "size": 9814,
+        "wordcount": 1599,
+        "snippet": "",
+        "timestamp": "2026-11-04T15:03:55Z"
+      }
+    ]
+  }
+}

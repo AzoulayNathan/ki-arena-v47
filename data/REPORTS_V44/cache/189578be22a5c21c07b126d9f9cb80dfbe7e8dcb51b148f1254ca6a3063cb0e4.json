@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 33449,
+        "ns": 0,
+        "title": "Épée de Shura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T18:58:06Z",
+        "lastrevid": 116964,
+        "length": 1078,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/%C3%89p%C3%A9e_de_Shura",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/%C3%89p%C3%A9e_de_Shura?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/%C3%89p%C3%A9e_de_Shura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Epée de Shura image.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Épée de Shura.PNG"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "continue": {
+    "imcontinue": "2196|Photo_de_Dio.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Caesar Anthonio Zeppeli",
+        "to": "Caesar Antonio Zeppeli"
+      },
+      {
+        "from": "Jean Pierre Polnareff",
+        "to": "Jean-Pierre Polnareff"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Green Baby",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Green_Baby",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Green_Baby?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Green_Baby"
+      },
+      {
+        "pageid": 351,
+        "ns": 0,
+        "title": "Jean-Pierre Polnareff",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28382,
+        "length": 57272,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Jean-Pierre_Polnareff",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Jean-Pierre_Polnareff?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Jean-Pierre_Polnareff",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Hanged Man approche Polnareff depuis le reflet du miroir.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jean-pierre polnareff OAV.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jean-pierre polnareff Partie 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jean-pierre polnareff anime 2014.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jean-pierre polnareff bravo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jean-pierre polnareff manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Judgment Polnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PolnareffIA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PolnareffOVAconcept.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff ASB.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff asb.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff enfant.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff et Abdul se disputant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff et la nourriture pour bébé.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff et les femmes.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareff sous les flammes.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PolnareffandChariot.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polnareffpart5.png"
+          }
+        ]
+      },
+      {
+        "pageid": 396,
+        "ns": 0,
+        "title": "Dio Brando",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28296,
+        "length": 65493,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Dio_Brando",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Dio_Brando?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Dio_Brando",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:(OAV)"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Awakened DIO OVA.JPG.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cercueil de DIO.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept art dio adulte.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept art dio adulte 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept art dio enfant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DIO dans la partie 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DIO lâche un rouleau compresseur sur Jotaro.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio-brando-19367 (1).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio3Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DioFilm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DioPhantomB"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio Brando (anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio Brando (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio Brando Infobox Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio OVA.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio P6 (anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio avec le corps de Jonathan.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio brando le plus beau de tout les brando.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio et Jonathan tombant.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio heureux.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio portant le masque.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dio réapparait sous forme de vampire.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DioenfantFilm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flashback de Dio dans Stone Ocean.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Giorno's DIO Photo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:High DIO-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:High DIO.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jojodiozawarudo.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jojojojodio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jojojojodio.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jonathan rencontre avec Dio.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La tête de Dio.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Photo de Dio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pucci avec DIO.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shadow DIO.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shadow DIO Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shadow DIO OVA.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:The World DIO.webp"
+          }
+        ]
+      },
+      {
+        "pageid": 1189,
+        "ns": 0,
+        "title": "Caesar Antonio Zeppeli",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28323,
+        "length": 29497,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Caesar_Antonio_Zeppeli",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Caesar_Antonio_Zeppeli?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Caesar_Antonio_Zeppeli",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Caesar Zeppeli Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Caeser Zeppeli Anime Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2121,
+        "ns": 0,
+        "title": "Rudol von Stroheim",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27173,
+        "length": 16453,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Rudol_von_Stroheim",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Rudol_von_Stroheim?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Rudol_von_Stroheim",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim10.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim11.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim12.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim13.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim14.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim15.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim16.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim17.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim18.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim19.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim20.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim6.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim7.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim8.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RudolVonStroheim9.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stroheim.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:StroheimCyborg.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2196,
+        "ns": 0,
+        "title": "Jotaro Kujo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28300,
+        "length": 72978,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Jotaro_Kujo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Jotaro_Kujo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Jotaro_Kujo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Infirmière.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro-headshots-P6.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:JotaroAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:JotaroPartie6Anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:JotaroProfileOVA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro Kujo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro Kujo Part 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro Kujo manga part 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro Kujo manga part 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro Kujo manga part 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro P5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro article crop stardust crusaders color v10 074.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotaro à un plus jeune âge.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jotarofilm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:JôtaroKujôDiU24.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:JôtarôKujôEP24DiU.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KujôJôtarôDiU-24.JPG"
+          }
+        ]
+      },
+      {
+        "pageid": 2307,
+        "ns": 0,
+        "title": "Giorno Giovanna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28406,
+        "length": 56483,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Giorno_Giovanna",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Giorno_Giovanna?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Giorno_Giovanna"
+      },
+      {
+        "pageid": 2313,
+        "ns": 0,
+        "title": "Jolyne Cujoh",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28403,
+        "length": 25478,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Jolyne_Cujoh",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Jolyne_Cujoh?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Jolyne_Cujoh"
+      },
+      {
+        "pageid": 2555,
+        "ns": 0,
+        "title": "Lisa Lisa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28322,
+        "length": 17669,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Lisa_Lisa",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Lisa_Lisa?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Lisa_Lisa"
+      },
+      {
+        "pageid": 2595,
+        "ns": 0,
+        "title": "Wamuu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27682,
+        "length": 21656,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Wamuu",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Wamuu?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Wamuu"
+      },
+      {
+        "pageid": 2666,
+        "ns": 0,
+        "title": "Esidisi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28319,
+        "length": 11497,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Esidisi",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Esidisi?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Esidisi"
+      },
+      {
+        "pageid": 2794,
+        "ns": 0,
+        "title": "Okuyasu Nijimura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28402,
+        "length": 41856,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Okuyasu_Nijimura",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Okuyasu_Nijimura?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Okuyasu_Nijimura"
+      },
+      {
+        "pageid": 2999,
+        "ns": 0,
+        "title": "Rohan Kishibe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28324,
+        "length": 42027,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Rohan_Kishibe",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Rohan_Kishibe?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Rohan_Kishibe"
+      },
+      {
+        "pageid": 3762,
+        "ns": 0,
+        "title": "Risotto Nero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28331,
+        "length": 17206,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Risotto_Nero",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Risotto_Nero?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Risotto_Nero"
+      },
+      {
+        "pageid": 3892,
+        "ns": 0,
+        "title": "Weather Report",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28352,
+        "length": 15073,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Weather_Report",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Weather_Report?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Weather_Report"
+      },
+      {
+        "pageid": 3894,
+        "ns": 0,
+        "title": "Narciso Anasui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28327,
+        "length": 28461,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Narciso_Anasui",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Narciso_Anasui?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Narciso_Anasui"
+      },
+      {
+        "pageid": 5397,
+        "ns": 0,
+        "title": "Pannacotta Fugo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27898,
+        "length": 24125,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Pannacotta_Fugo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Pannacotta_Fugo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Pannacotta_Fugo"
+      }
+    ]
+  }
+}

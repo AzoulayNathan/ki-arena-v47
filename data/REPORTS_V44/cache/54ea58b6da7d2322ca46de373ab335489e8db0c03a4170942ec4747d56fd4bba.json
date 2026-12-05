@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Foods",
+        "pageid": 71675,
+        "size": 103113,
+        "wordcount": 15598,
+        "snippet": "",
+        "timestamp": "2026-11-27T08:34:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece in Vietnam",
+        "pageid": 353386,
+        "size": 105118,
+        "wordcount": 16001,
+        "snippet": "",
+        "timestamp": "2026-10-18T16:27:55Z"
+      }
+    ]
+  }
+}

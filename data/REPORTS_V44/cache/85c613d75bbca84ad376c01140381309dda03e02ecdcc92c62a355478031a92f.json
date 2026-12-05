@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pacifista",
+        "pageid": 1340,
+        "size": 19058,
+        "wordcount": 2940,
+        "snippet": "",
+        "timestamp": "2026-10-27T19:52:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Pacifistas Blancs",
+        "pageid": 607259,
+        "size": 2924,
+        "wordcount": 436,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:43:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pacifistas Blancs",
+        "pageid": 21443,
+        "size": 2858,
+        "wordcount": 417,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:42:44Z"
+      }
+    ]
+  }
+}

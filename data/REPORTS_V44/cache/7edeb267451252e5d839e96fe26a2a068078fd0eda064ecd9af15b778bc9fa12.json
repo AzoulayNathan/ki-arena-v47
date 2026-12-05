@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 84688,
+        "ns": 0,
+        "title": "Soffman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T10:15:39Z",
+        "lastrevid": 424026,
+        "length": 3722,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Soffman",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Soffman?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Soffman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 133 - Soffman (p14f5).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Soffman 1999 Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Soffman 2011 Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Soffman Manga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

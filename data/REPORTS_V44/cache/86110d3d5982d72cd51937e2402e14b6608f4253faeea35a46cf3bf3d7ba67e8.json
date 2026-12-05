@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Talisman de papier",
+        "pageid": 2825,
+        "size": 186,
+        "wordcount": 31,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:26:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maître des Racines Putrides",
+        "pageid": 2763,
+        "size": 292,
+        "wordcount": 53,
+        "snippet": "",
+        "timestamp": "2025-11-16T18:15:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Owen",
+        "pageid": 2732,
+        "size": 297,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2025-10-25T04:59:14Z"
+      }
+    ]
+  }
+}

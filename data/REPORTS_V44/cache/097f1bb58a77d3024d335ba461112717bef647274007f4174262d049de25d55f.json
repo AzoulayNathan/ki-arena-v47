@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 95981,
+        "ns": 0,
+        "title": "Gelato",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424795,
+        "length": 9214,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Gelato",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Gelato?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Gelato",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 393 - Several Heil-Ly members.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Bille learns that he's a Conjurer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 399 - Orarge stopping Hinrigh's knife.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 407 - Gelato.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          }
+        ]
+      }
+    ]
+  }
+}

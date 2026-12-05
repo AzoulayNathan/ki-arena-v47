@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Splash and Splatter",
+        "pageid": 58088,
+        "size": 4265,
+        "wordcount": 630,
+        "snippet": "",
+        "timestamp": "2026-04-19T18:56:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 529",
+        "pageid": 119883,
+        "size": 12422,
+        "wordcount": 2061,
+        "snippet": "",
+        "timestamp": "2025-06-28T18:19:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pon and Mofu",
+        "pageid": 326055,
+        "size": 1898,
+        "wordcount": 278,
+        "snippet": "",
+        "timestamp": "2026-02-22T14:30:10Z"
+      }
+    ]
+  }
+}

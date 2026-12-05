@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pirates aux Millespattes",
+        "pageid": 609348,
+        "size": 1618,
+        "wordcount": 237,
+        "snippet": "",
+        "timestamp": "2026-11-09T08:58:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alliance des Pirates Argentés",
+        "pageid": 333796,
+        "size": 4688,
+        "wordcount": 710,
+        "snippet": "",
+        "timestamp": "2026-11-08T22:56:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pirates Amigo",
+        "pageid": 14945,
+        "size": 2946,
+        "wordcount": 432,
+        "snippet": "",
+        "timestamp": "2026-11-08T15:39:59Z"
+      }
+    ]
+  }
+}

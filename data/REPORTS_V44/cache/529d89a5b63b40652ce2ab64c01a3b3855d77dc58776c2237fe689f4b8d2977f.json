@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 612379,
+        "ns": 0,
+        "title": "Serpin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472519,
+        "length": 2530,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Serpin",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Serpin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Serpin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Serpin Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Serpin Coloré.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Serpin Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Serpin Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

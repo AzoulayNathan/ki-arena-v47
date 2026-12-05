@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rang C",
+        "pageid": 34682,
+        "size": 1274,
+        "wordcount": 211,
+        "snippet": "",
+        "timestamp": "2020-12-02T09:37:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sasori",
+        "pageid": 115,
+        "size": 36376,
+        "wordcount": 5686,
+        "snippet": "",
+        "timestamp": "2025-01-11T11:34:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Raikô",
+        "pageid": 33606,
+        "size": 4057,
+        "wordcount": 644,
+        "snippet": "",
+        "timestamp": "2026-10-10T11:02:21Z"
+      }
+    ]
+  }
+}

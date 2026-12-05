@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pacifista",
+        "pageid": 1340,
+        "size": 19058,
+        "wordcount": 2940,
+        "snippet": "",
+        "timestamp": "2026-10-27T19:52:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pacifista Mark III",
+        "pageid": 608713,
+        "size": 5343,
+        "wordcount": 760,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:42:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pacifistas Blancs",
+        "pageid": 21443,
+        "size": 2858,
+        "wordcount": 417,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:42:44Z"
+      }
+    ]
+  }
+}

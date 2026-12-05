@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pilaf",
+        "pageid": 15298,
+        "size": 10809,
+        "wordcount": 1792,
+        "snippet": "",
+        "timestamp": "2026-12-04T13:25:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Machine de Pilaf Remodelée",
+        "pageid": 38131,
+        "size": 2843,
+        "wordcount": 411,
+        "snippet": "",
+        "timestamp": "2025-12-14T07:47:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gang de Pilaf",
+        "pageid": 25909,
+        "size": 9737,
+        "wordcount": 1560,
+        "snippet": "",
+        "timestamp": "2026-07-18T05:09:17Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bubbles",
+        "pageid": 2796,
+        "size": 14465,
+        "wordcount": 2296,
+        "snippet": "",
+        "timestamp": "2026-11-02T06:48:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "A Fight Against Gravity... Catch Bubbles!",
+        "pageid": 4741,
+        "size": 3857,
+        "wordcount": 625,
+        "snippet": "",
+        "timestamp": "2026-10-15T06:48:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Protective Bubble",
+        "pageid": 679896,
+        "size": 1170,
+        "wordcount": 161,
+        "snippet": "",
+        "timestamp": "2026-01-27T20:48:53Z"
+      }
+    ]
+  }
+}

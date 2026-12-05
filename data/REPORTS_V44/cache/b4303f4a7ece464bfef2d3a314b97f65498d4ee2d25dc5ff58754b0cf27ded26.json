@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 8121,
+        "ns": 6,
+        "title": "File:Dance Powder Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 151611,
+            "width": 669,
+            "height": 437,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Dance_Powder_Infobox.png/revision/latest?cb=20140916105132",
+            "thumbwidth": 669,
+            "thumbheight": 437,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Dance_Powder_Infobox.png/revision/latest?cb=20140916105132",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Dance_Powder_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=8121",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-16T10:51:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dance Powder Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 199839,
+        "ns": 6,
+        "title": "File:Full Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 342022,
+            "width": 460,
+            "height": 437,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b3/Full_Infobox.png/revision/latest?cb=20130403021205",
+            "thumbwidth": 460,
+            "thumbheight": 437,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b3/Full_Infobox.png/revision/latest?cb=20130403021205",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Full_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=199839",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-04-03T02:12:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Full Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 289012,
+        "ns": 6,
+        "title": "File:Baroque Works Dance Powder Scheme.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 566854,
+            "width": 704,
+            "height": 528,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Baroque_Works_Dance_Powder_Scheme.png/revision/latest?cb=20230423235052",
+            "thumbwidth": 704,
+            "thumbheight": 528,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Baroque_Works_Dance_Powder_Scheme.png/revision/latest?cb=20230423235052",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Baroque_Works_Dance_Powder_Scheme.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=289012",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-04-23T23:50:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Baroque Works Dance Powder Scheme",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

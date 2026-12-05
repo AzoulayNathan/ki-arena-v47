@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 12
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sticky Fingers",
+        "pageid": 4049,
+        "size": 40826,
+        "wordcount": 3985,
+        "snippet": "shinpai suru koto wa... Jippā <span class=\"searchmatch\">de</span> barabarani sa rete jimen ni koro gatta ato no koto dakeda.Omae ga shinpai suru koto wa... Jippā <span class=\"searchmatch\">de</span> barabarani sa rete jimen",
+        "timestamp": "2026-12-02T16:45:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Glamb × JOJO",
+        "pageid": 1934,
+        "size": 124641,
+        "wordcount": 6519,
+        "snippet": "GB0318GB0119GB0120GB0125GB0326 <span class=\"searchmatch\">Giorno</span> GiovannaSticky FingersAerosmithPurple HazeGuido MistaLeone Abbacchio GB0318/JJ01 : <span class=\"searchmatch\">Giorno</span> Giovanna T 12 Release Size",
+        "timestamp": "2026-12-02T16:42:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bruno Bucciarati/Gallery",
+        "pageid": 111560,
+        "size": 94641,
+        "wordcount": 5942,
+        "snippet": "acts as a funny stranger to approach <span class=\"searchmatch\">Giorno</span> Bucciarati claims that <span class=\"searchmatch\">Giorno</span> is a liar Bucciarati prepares to torture <span class=\"searchmatch\">Giorno</span> Teeth broken by Gold Experience&#039;s",
+        "timestamp": "2026-12-02T16:44:13Z"
+      }
+    ]
+  }
+}

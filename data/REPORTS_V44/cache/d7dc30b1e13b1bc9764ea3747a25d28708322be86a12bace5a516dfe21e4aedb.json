@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 23060,
+        "ns": 6,
+        "title": "File:Arqua.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 318387,
+            "width": 576,
+            "height": 432,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/db/Arqua.png/revision/latest?cb=20091117205743",
+            "thumbwidth": 576,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/db/Arqua.png/revision/latest?cb=20091117205743",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Arqua.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=23060",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-11-17T20:57:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arqua",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71073,
+        "ns": 6,
+        "title": "File:Arqua3.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1054021,
+            "width": 900,
+            "height": 503,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/1/11/Arqua3.png/revision/latest/scale-to-width-down/768?cb=20121118144811",
+            "thumbwidth": 768,
+            "thumbheight": 429,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/1/11/Arqua3.png/revision/latest?cb=20121118144811",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Arqua3.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=71073",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-18T14:48:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arqua3",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 74677,
+        "ns": 6,
+        "title": "File:Arqua1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 752200,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/bc/Arqua1.png/revision/latest/scale-to-width-down/768?cb=20101202173024",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/bc/Arqua1.png/revision/latest?cb=20101202173024",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Arqua1.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=74677",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-12-02T17:30:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arqua1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 74678,
+        "ns": 6,
+        "title": "File:Arqua2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 779079,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/b8/Arqua2.png/revision/latest/scale-to-width-down/768?cb=20101202173024",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/b8/Arqua2.png/revision/latest?cb=20101202173024",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Arqua2.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=74678",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-12-02T17:30:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Arqua2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 502554,
+        "ns": 6,
+        "title": "File:GokuVs.Arqua(BF).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3576,
+            "width": 240,
+            "height": 160,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/5b/GokuVs.Arqua%28BF%29.png/revision/latest?cb=20140624085359",
+            "thumbwidth": 240,
+            "thumbheight": 160,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/5b/GokuVs.Arqua%28BF%29.png/revision/latest?cb=20140624085359",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:GokuVs.Arqua(BF).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=502554",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-24T08:53:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "GokuVs.Arqua(BF)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

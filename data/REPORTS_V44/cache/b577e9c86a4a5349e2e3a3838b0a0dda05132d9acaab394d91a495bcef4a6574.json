@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Barrière énergique",
+        "pageid": 44854,
+        "size": 1355,
+        "wordcount": 205,
+        "snippet": "",
+        "timestamp": "2026-05-20T11:05:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wolfgang Pressure",
+        "pageid": 20345,
+        "size": 1189,
+        "wordcount": 180,
+        "snippet": "",
+        "timestamp": "2017-02-19T08:34:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Œil des Ténèbres",
+        "pageid": 39540,
+        "size": 5693,
+        "wordcount": 969,
+        "snippet": "",
+        "timestamp": "2021-05-15T10:20:04Z"
+      }
+    ]
+  }
+}

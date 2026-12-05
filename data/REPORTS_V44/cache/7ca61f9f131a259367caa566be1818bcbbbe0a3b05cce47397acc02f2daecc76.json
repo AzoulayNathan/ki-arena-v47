@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 579894,
+        "ns": 0,
+        "title": "Agu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-12T21:21:46Z",
+        "lastrevid": 2262615,
+        "length": 4991,
+        "fullurl": "https://dragonball.fandom.com/wiki/Agu",
+        "editurl": "https://dragonball.fandom.com/wiki/Agu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Agu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Agu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Agu (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Agu artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS Volume 16 chapter guide.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:U12 99.png"
+          }
+        ]
+      }
+    ]
+  }
+}

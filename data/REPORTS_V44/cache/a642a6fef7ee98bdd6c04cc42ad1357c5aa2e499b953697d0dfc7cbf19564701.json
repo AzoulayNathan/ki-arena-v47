@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cannon Arm",
+        "pageid": 2180,
+        "size": 3438,
+        "wordcount": 547,
+        "snippet": "",
+        "timestamp": "2025-12-26T15:01:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Guts",
+        "pageid": 1891,
+        "size": 88378,
+        "wordcount": 14139,
+        "snippet": "",
+        "timestamp": "2026-06-24T18:36:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beast of Darkness",
+        "pageid": 2083,
+        "size": 9540,
+        "wordcount": 1482,
+        "snippet": "",
+        "timestamp": "2026-10-23T00:35:17Z"
+      }
+    ]
+  }
+}

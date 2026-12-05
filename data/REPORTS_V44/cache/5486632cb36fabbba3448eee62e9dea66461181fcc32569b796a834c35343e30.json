@@ -1,0 +1,712 @@
+{
+  "continue": {
+    "imcontinue": "149|Or_2P.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 149,
+        "ns": 0,
+        "title": "Akira Otoishi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367487,
+        "length": 28564,
+        "fullurl": "https://jojowiki.com/Akira_Otoishi",
+        "editurl": "https://jojowiki.com/index.php?title=Akira_Otoishi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Akira_Otoishi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:ASB Otoishi Reference Sketch.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraDrainingManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraDreamManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraFirstGlimpse.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraGHA.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraLoveManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraRageManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraRevealedManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AkiraTaunt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Color Alts A-D.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB R.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Special Costume A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Taunt A.mp4"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Taunt B.mp4"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Taunt C.mp4"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Taunt D.mp4"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Taunt E.mp4"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Win Pose A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Win Pose B.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Win Pose C.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Win Pose D.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira ASB Win Pose E.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira EOH 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira EOH 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira EOH 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira EOH 4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira EOH 5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Key art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Otoishi ASB.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Otoishi Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Otoishi Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Otoishi Infobox OVA.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Otoishi Infobox One-Shot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira Speedweed disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira detailing his dream.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira draining power.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira expresses his rage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira first glimpse.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira in prison.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira loves guitar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira threatening Josuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akira with RHCP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime 10th Anniversary Exhibition11.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BroderieDUBadge8.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BroderieDUKeychain7.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CFCRECollectOtoishi.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CNBT-7.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 312.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaAkira.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIUSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIUSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIUWaferLineup4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DU-1NiformationLineup4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DU Anime Volume4Box.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DU Ch 46 Akira Otoishi Pose Ref.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diamond is Unbreakable ROCKMONO 11.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:EOH Akira Otoishi Normal ABCD.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EOH Akira Otoishi Special A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:F-toysDUMetalBookmarker1-9.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0126JJ08Black.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0126JJ08White.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:I Want You-Town Pan 6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:IchibanKuji DUStandRush StickerCollection4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ichiban Kuji DIU Notes.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-334.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-382.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-399.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-475.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JH Chara P4 Akira.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JOJOCARAVAN DU Original Bromide 11.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJoFes Events 004.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJoGoGoPart4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJo Exhibition 2012 Pins.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJo hanafuda morioh6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJoagogo cover.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJoripplesbag.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jojo × Graniph Stand Users Hat 4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jojo × Graniph Stand Users Shirt 1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JumpFesta2016DUArtCoaster2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:KenjiOhtsuki.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:KoichiAkiraKeichoJoJorama.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:LINE Diamond is Unbreakable sticker 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:L 5189f1a11eca0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:L 5189f1a216f7f.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:L 5189f1a2b1fe4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU Acrylic Diorama Stand 4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU Acrylic Keychain 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU Badge vol2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU ID Photo Style Bromide.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Medicos Shop JOJOREVIVALDU Mini Photo Card vol1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moriohex2017 Can Badges 7.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Movic×JoJoLS-ClearFileA-2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Movic×JoJoLS-TowelA.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OkuyasuDefeatsAkiraManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Okuyasu defeats Akira.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Or2.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 189,
+        "ns": 0,
+        "title": "Anubis",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1366415,
+        "length": 24315,
+        "fullurl": "https://jojowiki.com/Anubis",
+        "editurl": "https://jojowiki.com/index.php?title=Anubis&action=edit",
+        "canonicalurl": "https://jojowiki.com/Anubis"
+      },
+      {
+        "pageid": 424,
+        "ns": 0,
+        "title": "Caesar Anthonio Zeppeli",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1365159,
+        "length": 63126,
+        "fullurl": "https://jojowiki.com/Caesar_Anthonio_Zeppeli",
+        "editurl": "https://jojowiki.com/index.php?title=Caesar_Anthonio_Zeppeli&action=edit",
+        "canonicalurl": "https://jojowiki.com/Caesar_Anthonio_Zeppeli"
+      },
+      {
+        "pageid": 1568,
+        "ns": 0,
+        "title": "Donatello Versus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1364401,
+        "length": 25744,
+        "fullurl": "https://jojowiki.com/Donatello_Versus",
+        "editurl": "https://jojowiki.com/index.php?title=Donatello_Versus&action=edit",
+        "canonicalurl": "https://jojowiki.com/Donatello_Versus"
+      },
+      {
+        "pageid": 1625,
+        "ns": 0,
+        "title": "Enrico Pucci",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1367658,
+        "length": 40125,
+        "fullurl": "https://jojowiki.com/Enrico_Pucci",
+        "editurl": "https://jojowiki.com/index.php?title=Enrico_Pucci&action=edit",
+        "canonicalurl": "https://jojowiki.com/Enrico_Pucci"
+      },
+      {
+        "pageid": 1752,
+        "ns": 0,
+        "title": "Ermes Costello",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1358963,
+        "length": 58171,
+        "fullurl": "https://jojowiki.com/Ermes_Costello",
+        "editurl": "https://jojowiki.com/index.php?title=Ermes_Costello&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ermes_Costello"
+      },
+      {
+        "pageid": 1810,
+        "ns": 0,
+        "title": "Foo Fighters",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1365488,
+        "length": 47179,
+        "fullurl": "https://jojowiki.com/Foo_Fighters",
+        "editurl": "https://jojowiki.com/index.php?title=Foo_Fighters&action=edit",
+        "canonicalurl": "https://jojowiki.com/Foo_Fighters"
+      },
+      {
+        "pageid": 1902,
+        "ns": 0,
+        "title": "Ghiaccio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363979,
+        "length": 53348,
+        "fullurl": "https://jojowiki.com/Ghiaccio",
+        "editurl": "https://jojowiki.com/index.php?title=Ghiaccio&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ghiaccio"
+      },
+      {
+        "pageid": 1921,
+        "ns": 0,
+        "title": "Giorno Giovanna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1365239,
+        "length": 57783,
+        "fullurl": "https://jojowiki.com/Giorno_Giovanna",
+        "editurl": "https://jojowiki.com/index.php?title=Giorno_Giovanna&action=edit",
+        "canonicalurl": "https://jojowiki.com/Giorno_Giovanna"
+      },
+      {
+        "pageid": 2190,
+        "ns": 0,
+        "title": "Iggy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362989,
+        "length": 24581,
+        "fullurl": "https://jojowiki.com/Iggy",
+        "editurl": "https://jojowiki.com/index.php?title=Iggy&action=edit",
+        "canonicalurl": "https://jojowiki.com/Iggy"
+      },
+      {
+        "pageid": 2771,
+        "ns": 0,
+        "title": "Kars",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1367316,
+        "length": 29234,
+        "fullurl": "https://jojowiki.com/Kars",
+        "editurl": "https://jojowiki.com/index.php?title=Kars&action=edit",
+        "canonicalurl": "https://jojowiki.com/Kars"
+      },
+      {
+        "pageid": 2822,
+        "ns": 0,
+        "title": "Koichi Hirose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1365140,
+        "length": 35253,
+        "fullurl": "https://jojowiki.com/Koichi_Hirose",
+        "editurl": "https://jojowiki.com/index.php?title=Koichi_Hirose&action=edit",
+        "canonicalurl": "https://jojowiki.com/Koichi_Hirose"
+      },
+      {
+        "pageid": 3075,
+        "ns": 0,
+        "title": "Miuccia Miuller",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359202,
+        "length": 18054,
+        "fullurl": "https://jojowiki.com/Miuccia_Miuller",
+        "editurl": "https://jojowiki.com/index.php?title=Miuccia_Miuller&action=edit",
+        "canonicalurl": "https://jojowiki.com/Miuccia_Miuller"
+      },
+      {
+        "pageid": 3103,
+        "ns": 0,
+        "title": "Muhammad Avdol",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359034,
+        "length": 31507,
+        "fullurl": "https://jojowiki.com/Muhammad_Avdol",
+        "editurl": "https://jojowiki.com/index.php?title=Muhammad_Avdol&action=edit",
+        "canonicalurl": "https://jojowiki.com/Muhammad_Avdol"
+      },
+      {
+        "pageid": 3148,
+        "ns": 0,
+        "title": "Narancia Ghirga",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363614,
+        "length": 23412,
+        "fullurl": "https://jojowiki.com/Narancia_Ghirga",
+        "editurl": "https://jojowiki.com/index.php?title=Narancia_Ghirga&action=edit",
+        "canonicalurl": "https://jojowiki.com/Narancia_Ghirga"
+      },
+      {
+        "pageid": 3176,
+        "ns": 0,
+        "title": "Noriaki Kakyoin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362987,
+        "length": 39662,
+        "fullurl": "https://jojowiki.com/Noriaki_Kakyoin",
+        "editurl": "https://jojowiki.com/index.php?title=Noriaki_Kakyoin&action=edit",
+        "canonicalurl": "https://jojowiki.com/Noriaki_Kakyoin"
+      },
+      {
+        "pageid": 3218,
+        "ns": 0,
+        "title": "Okuyasu Nijimura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1365144,
+        "length": 29770,
+        "fullurl": "https://jojowiki.com/Okuyasu_Nijimura",
+        "editurl": "https://jojowiki.com/index.php?title=Okuyasu_Nijimura&action=edit",
+        "canonicalurl": "https://jojowiki.com/Okuyasu_Nijimura"
+      },
+      {
+        "pageid": 3287,
+        "ns": 0,
+        "title": "Pet Shop",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363942,
+        "length": 21136,
+        "fullurl": "https://jojowiki.com/Pet_Shop",
+        "editurl": "https://jojowiki.com/index.php?title=Pet_Shop&action=edit",
+        "canonicalurl": "https://jojowiki.com/Pet_Shop"
+      },
+      {
+        "pageid": 3388,
+        "ns": 0,
+        "title": "Rikiel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363322,
+        "length": 22903,
+        "fullurl": "https://jojowiki.com/Rikiel",
+        "editurl": "https://jojowiki.com/index.php?title=Rikiel&action=edit",
+        "canonicalurl": "https://jojowiki.com/Rikiel"
+      },
+      {
+        "pageid": 3861,
+        "ns": 0,
+        "title": "Secco",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1368553,
+        "length": 27171,
+        "fullurl": "https://jojowiki.com/Secco",
+        "editurl": "https://jojowiki.com/index.php?title=Secco&action=edit",
+        "canonicalurl": "https://jojowiki.com/Secco"
+      }
+    ]
+  }
+}

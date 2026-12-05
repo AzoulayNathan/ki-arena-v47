@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Griffes de Chat",
+        "pageid": 12278,
+        "size": 2359,
+        "wordcount": 343,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:03:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Glove",
+        "pageid": 20148,
+        "size": 2285,
+        "wordcount": 317,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:50:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Raid Suit",
+        "pageid": 390548,
+        "size": 11090,
+        "wordcount": 1739,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:04:30Z"
+      }
+    ]
+  }
+}

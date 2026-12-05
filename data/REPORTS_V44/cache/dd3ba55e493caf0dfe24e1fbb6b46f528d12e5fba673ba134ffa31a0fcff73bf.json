@@ -1,0 +1,702 @@
+{
+  "continue": {
+    "imcontinue": "8554|Law_Shiku_Shiku_no_Mi_Effects.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Asura",
+        "to": "Three Sword Style/Nine Sword Style"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Tsukumi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Tsukumi",
+        "editurl": "https://onepiece.fandom.com/wiki/Tsukumi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tsukumi"
+      },
+      {
+        "ns": 0,
+        "title": "Mochie",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mochie",
+        "editurl": "https://onepiece.fandom.com/wiki/Mochie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mochie"
+      },
+      {
+        "ns": 0,
+        "title": "Croâtini",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Cro%C3%A2tini",
+        "editurl": "https://onepiece.fandom.com/wiki/Cro%C3%A2tini?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cro%C3%A2tini"
+      },
+      {
+        "pageid": 1621,
+        "ns": 0,
+        "title": "Sanji",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:33Z",
+        "lastrevid": 2139139,
+        "length": 14408,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sanji",
+        "editurl": "https://onepiece.fandom.com/wiki/Sanji?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sanji",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2078,
+        "ns": 0,
+        "title": "Kaku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2138880,
+        "length": 57697,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kaku",
+        "editurl": "https://onepiece.fandom.com/wiki/Kaku?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kaku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:CP0 Command Seraphim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP0 Mission.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP0 at the Levely.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9 Early.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9 Invades the Warehouse.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early W7 designs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giraffe Kaku Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Interrogated By CP9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku's CP0 Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku's San Faldo Mask.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku CP0 Mask.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku CP0 Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku CP9 Independent Report Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Eating Ushi Ushi no Mi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Egghead Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Evaluating the Merry.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Gives Luffy And Nami Sad News.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Human-Beast Form One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Hybrid Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Hybrid Form Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku One Piece Ambition.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku One Py Berry Match.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Pirate Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku and Fukurou Earning Money for Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku as a Shipwright.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mouchikirin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rankyaku Amane Dachi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:S-Bear using Beams.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ushi Ushi no Mi Model Giraffe Awakened Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro & Kaku Team.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Defeating Kaku with Asura.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Faces Awakened Kaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro vs. Human Kaku.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3313,
+        "ns": 0,
+        "title": "Erik",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2101751,
+        "length": 5595,
+        "fullurl": "https://onepiece.fandom.com/wiki/Erik",
+        "editurl": "https://onepiece.fandom.com/wiki/Erik?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Erik",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Erik Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erik Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erik Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erik Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erik Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erik Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koza's Rebellion and Arabasta's Royal Guards Clash.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8376,
+        "ns": 0,
+        "title": "Spector",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116842,
+        "length": 2416,
+        "fullurl": "https://onepiece.fandom.com/wiki/Spector",
+        "editurl": "https://onepiece.fandom.com/wiki/Spector?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Spector",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Spector Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spector Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tropical Hotel Ad.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8554,
+        "ns": 0,
+        "title": "Trafalgar D. Water Law",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137225,
+        "length": 16147,
+        "fullurl": "https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law",
+        "editurl": "https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DLC Trafalgar D. Water Law Pirate Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Family of D Law Jumputi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Film Red Law Outfit Uta World.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Film Red Law Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HEADLINERS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:LOST IN Shinsekai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Finger Tattoos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Outfit After Leaving Punk Hazard.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Pirates vs Marines vs Warlords Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Pre Timeskip Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Second Wano Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Tattoos.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Wano Departure Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Wano Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Wanted Poster Chapter 659.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law's Zou Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Age 13.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Animal Coat Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Before Timeskip Pirate Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Dressrosa Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Dressrosa Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Dynasty Warriors Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Everyday.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Jump Force.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Jumputi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Jumputi Dressrosa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law New World Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Onigashima Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Pirate Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Law Pirate Warriors 4.png"
+          }
+        ]
+      },
+      {
+        "pageid": 67761,
+        "ns": 0,
+        "title": "Three Sword Style/Nine Sword Style",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:06:03Z",
+        "lastrevid": 2120341,
+        "length": 13949,
+        "fullurl": "https://onepiece.fandom.com/wiki/Three_Sword_Style/Nine_Sword_Style",
+        "editurl": "https://onepiece.fandom.com/wiki/Three_Sword_Style/Nine_Sword_Style?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Three_Sword_Style/Nine_Sword_Style"
+      },
+      {
+        "pageid": 142000,
+        "ns": 0,
+        "title": "Jobo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138468,
+        "length": 2790,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jobo",
+        "editurl": "https://onepiece.fandom.com/wiki/Jobo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jobo"
+      },
+      {
+        "pageid": 295530,
+        "ns": 0,
+        "title": "Caramel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137660,
+        "length": 3671,
+        "fullurl": "https://onepiece.fandom.com/wiki/Caramel",
+        "editurl": "https://onepiece.fandom.com/wiki/Caramel?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Caramel"
+      },
+      {
+        "pageid": 310856,
+        "ns": 0,
+        "title": "Charlotte Panna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126057,
+        "length": 3346,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Panna",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Panna?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Panna"
+      },
+      {
+        "pageid": 311946,
+        "ns": 0,
+        "title": "Queen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T18:29:57Z",
+        "lastrevid": 2128383,
+        "length": 83401,
+        "fullurl": "https://onepiece.fandom.com/wiki/Queen",
+        "editurl": "https://onepiece.fandom.com/wiki/Queen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Queen"
+      },
+      {
+        "pageid": 312792,
+        "ns": 0,
+        "title": "Tokijiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2048160,
+        "length": 2113,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tokijiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Tokijiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tokijiro"
+      },
+      {
+        "pageid": 321403,
+        "ns": 0,
+        "title": "Yamon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131074,
+        "length": 2872,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yamon",
+        "editurl": "https://onepiece.fandom.com/wiki/Yamon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yamon"
+      },
+      {
+        "pageid": 322112,
+        "ns": 0,
+        "title": "Yamato",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2136558,
+        "length": 75799,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yamato",
+        "editurl": "https://onepiece.fandom.com/wiki/Yamato?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yamato"
+      },
+      {
+        "pageid": 330771,
+        "ns": 0,
+        "title": "Sandayu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104925,
+        "length": 2654,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sandayu",
+        "editurl": "https://onepiece.fandom.com/wiki/Sandayu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sandayu"
+      },
+      {
+        "pageid": 347023,
+        "ns": 0,
+        "title": "Beak Remark",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2125945,
+        "length": 2295,
+        "fullurl": "https://onepiece.fandom.com/wiki/Beak_Remark",
+        "editurl": "https://onepiece.fandom.com/wiki/Beak_Remark?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Beak_Remark"
+      },
+      {
+        "pageid": 348879,
+        "ns": 0,
+        "title": "Tonsfer",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104753,
+        "length": 1795,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tonsfer",
+        "editurl": "https://onepiece.fandom.com/wiki/Tonsfer?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tonsfer"
+      }
+    ]
+  }
+}

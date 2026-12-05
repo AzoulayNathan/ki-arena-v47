@@ -1,0 +1,708 @@
+{
+  "continue": {
+    "imcontinue": "2804|Bt_3_57.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Puipui",
+        "to": "Pui Pui"
+      },
+      {
+        "from": "Rozie",
+        "to": "Roasie"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Grand Kaio",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Grand_Kaio",
+        "editurl": "https://dragonball.fandom.com/wiki/Grand_Kaio?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Grand_Kaio"
+      },
+      {
+        "ns": 0,
+        "title": "Vieux Kaioshin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Vieux_Kaioshin",
+        "editurl": "https://dragonball.fandom.com/wiki/Vieux_Kaioshin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vieux_Kaioshin"
+      },
+      {
+        "ns": 0,
+        "title": "Général Blue",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/G%C3%A9n%C3%A9ral_Blue",
+        "editurl": "https://dragonball.fandom.com/wiki/G%C3%A9n%C3%A9ral_Blue?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/G%C3%A9n%C3%A9ral_Blue"
+      },
+      {
+        "ns": 0,
+        "title": "Maître Kaio du Sud",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_du_Sud",
+        "editurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_du_Sud?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_du_Sud"
+      },
+      {
+        "ns": 0,
+        "title": "Maître Kaio de l'Est",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_de_l%27Est",
+        "editurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_de_l%27Est?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_de_l%27Est"
+      },
+      {
+        "ns": 0,
+        "title": "Spopovitch",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Spopovitch",
+        "editurl": "https://dragonball.fandom.com/wiki/Spopovitch?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Spopovitch"
+      },
+      {
+        "pageid": 1458,
+        "ns": 0,
+        "title": "Goku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T17:40:07Z",
+        "lastrevid": 2280880,
+        "length": 46498,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goku",
+        "editurl": "https://dragonball.fandom.com/wiki/Goku?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Firstdraftgoku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GP Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku's Appearances (Supplemental Daizenshuu).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku arrives colored.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku universalcreationsaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wears armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Universe Mission Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 2357,
+        "ns": 0,
+        "title": "Videl",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T15:19:47Z",
+        "lastrevid": 2280666,
+        "length": 86672,
+        "fullurl": "https://dragonball.fandom.com/wiki/Videl",
+        "editurl": "https://dragonball.fandom.com/wiki/Videl?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Videl",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:1425.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:1833.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:1946.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:901.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:All Angels.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Battle of Gods - Videl in the Super Saiyan God ritual.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS God of Destruction Beerus Saga (Episode 3) Wedding Photo (Bride Videl, Groom Gohan, Best Man Piccolo, Father-in-Law Goku, & Brother-in-Law Goten).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV2 Videl (1.09.00 Update DLC) Gift - Swimsuit (Partner Customization Special Costume).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Boss Videl Possessed (GT) card (Story Event DBGT Baby Saga Finale).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Soaring Heart Videl (Valentine's Day Videl Pigtails UR).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonBallZMovie1018.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonBallZUncutHD- Trunks Videl Goten Wallpaper bc7p.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan and Videl married.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Videl noticing that Shenron has been summoned.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH World Mission Ch1, Sub Chapter 1 - My Thrilling First Battle Moden (Hero Avatar & Exhibition Match Registration Clerk).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saiyamen.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screenshot 2018-12-14-20-35-12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShyVidel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Saiyan Videl.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Saiyan Videl close up.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl's tomboyish and fierce personality.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl28WMAT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VidelGSMS02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VidelKi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VidelKickCharge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VidelSatanSaiyamanSaga02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VidelStatue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl Budokai 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl Episode 207.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl Rush 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl and Gohan in a car.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl receiving Goten's wedding present.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videl video chat.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videlfullmanga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Videlshorthair.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Videl Character Scan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zenkai Battle - Videl.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2803,
+        "ns": 0,
+        "title": "Pui Pui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T17:30:01Z",
+        "lastrevid": 2281204,
+        "length": 13142,
+        "fullurl": "https://dragonball.fandom.com/wiki/Pui_Pui",
+        "editurl": "https://dragonball.fandom.com/wiki/Pui_Pui?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Pui_Pui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:206-(017206)16-27-50-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(017610)16-30-16-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(019025)16-30-21-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(019326)16-27-53-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(023072)16-30-38-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(024247)16-27-58-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(024952)16-27-59-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Double Galick Cannon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Heroes trailer - Babidi's forces at the Tenkaichi Budokai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Heroes trailer - Babidi's forces vs. Team Earth aka Z-Fighters at the Tenkaichi Budokai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Z - Buu's Fury 1402690809557.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon ball z dokkan battle 2-400x711.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goten kills Pui Pui.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hj431.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Pui Pui.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPui.Ep.220.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPui.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPui01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPui03.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPui2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPuiBullets.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPuiNV..png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPuiNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPuiStamp.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PuiPuiVsVegetaNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pui Pui vs. GT Aged Android 18 and Krillin - Dragon Ball Heroes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puipui3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puipui5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puipui manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaMajinSymbol02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta and Pui Pui face off.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta blocking Pui Pui's kick.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta overwhelms Pui Pui.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Villainous Carnage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WA-134.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 2804,
+        "ns": 0,
+        "title": "Yakon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:26:05Z",
+        "lastrevid": 2272726,
+        "length": 14999,
+        "fullurl": "https://dragonball.fandom.com/wiki/Yakon",
+        "editurl": "https://dragonball.fandom.com/wiki/Yakon?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yakon"
+      },
+      {
+        "pageid": 4115,
+        "ns": 0,
+        "title": "Pintar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2254425,
+        "length": 4883,
+        "fullurl": "https://dragonball.fandom.com/wiki/Pintar",
+        "editurl": "https://dragonball.fandom.com/wiki/Pintar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Pintar"
+      },
+      {
+        "pageid": 4790,
+        "ns": 0,
+        "title": "Chapuchai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-01T02:33:45Z",
+        "lastrevid": 2275092,
+        "length": 3115,
+        "fullurl": "https://dragonball.fandom.com/wiki/Chapuchai",
+        "editurl": "https://dragonball.fandom.com/wiki/Chapuchai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Chapuchai"
+      },
+      {
+        "pageid": 4798,
+        "ns": 0,
+        "title": "Annin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-25T03:37:22Z",
+        "lastrevid": 2273578,
+        "length": 9742,
+        "fullurl": "https://dragonball.fandom.com/wiki/Annin",
+        "editurl": "https://dragonball.fandom.com/wiki/Annin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Annin"
+      },
+      {
+        "pageid": 5553,
+        "ns": 0,
+        "title": "Nam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:13Z",
+        "lastrevid": 2257527,
+        "length": 17340,
+        "fullurl": "https://dragonball.fandom.com/wiki/Nam",
+        "editurl": "https://dragonball.fandom.com/wiki/Nam?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Nam"
+      },
+      {
+        "pageid": 590379,
+        "ns": 0,
+        "title": "Dium",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-04T12:20:49Z",
+        "lastrevid": 2276121,
+        "length": 5052,
+        "fullurl": "https://dragonball.fandom.com/wiki/Dium",
+        "editurl": "https://dragonball.fandom.com/wiki/Dium?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dium"
+      },
+      {
+        "pageid": 593198,
+        "ns": 0,
+        "title": "Roasie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:44:21Z",
+        "lastrevid": 2278972,
+        "length": 13734,
+        "fullurl": "https://dragonball.fandom.com/wiki/Roasie",
+        "editurl": "https://dragonball.fandom.com/wiki/Roasie?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roasie"
+      },
+      {
+        "pageid": 594184,
+        "ns": 0,
+        "title": "Caway",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-30T11:24:32Z",
+        "lastrevid": 2274779,
+        "length": 8519,
+        "fullurl": "https://dragonball.fandom.com/wiki/Caway",
+        "editurl": "https://dragonball.fandom.com/wiki/Caway?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Caway"
+      },
+      {
+        "pageid": 594193,
+        "ns": 0,
+        "title": "Dercori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-04T10:19:09Z",
+        "lastrevid": 2276075,
+        "length": 8276,
+        "fullurl": "https://dragonball.fandom.com/wiki/Dercori",
+        "editurl": "https://dragonball.fandom.com/wiki/Dercori?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dercori"
+      },
+      {
+        "pageid": 594199,
+        "ns": 0,
+        "title": "Prum",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:01Z",
+        "lastrevid": 2224778,
+        "length": 8168,
+        "fullurl": "https://dragonball.fandom.com/wiki/Prum",
+        "editurl": "https://dragonball.fandom.com/wiki/Prum?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Prum"
+      },
+      {
+        "pageid": 594224,
+        "ns": 0,
+        "title": "Paparoni",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:10Z",
+        "lastrevid": 2280648,
+        "length": 12056,
+        "fullurl": "https://dragonball.fandom.com/wiki/Paparoni",
+        "editurl": "https://dragonball.fandom.com/wiki/Paparoni?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Paparoni"
+      }
+    ]
+  }
+}

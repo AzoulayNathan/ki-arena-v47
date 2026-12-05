@@ -1,0 +1,618 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Kenzou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Kenzou",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Kenzou?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Kenzou"
+      },
+      {
+        "pageid": 1962,
+        "ns": 0,
+        "title": "Straizo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26519,
+        "length": 11987,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Straizo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Straizo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Straizo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Les maîtres de l'Onde.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Space Ripper Stingy Eyes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Straizo Anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Straizo jeune (Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Straizo part2 manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Straizo vieux (Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vampire Straights.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2416,
+        "ns": 0,
+        "title": "Rubber Soul",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26929,
+        "length": 8991,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Rubber_Soul",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Rubber_Soul?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Rubber_Soul",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Rubber Soul Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Star Platinum contre Ruber soul fin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yellow Temperence contre Star Platinum.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2640,
+        "ns": 0,
+        "title": "Enya Geil",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28114,
+        "length": 10310,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Enya_Geil",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Enya_Geil?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Enya_Geil",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Enya Geil Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya Geil Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya Geil attaque Jotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya Geil furieuse contre Polnareff.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya Geil manque d'air.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya Geil tuée par les bourgeons de chair.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya OAV.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya OAV3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enya jeune OVA.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2663,
+        "ns": 0,
+        "title": "Steely Dan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27277,
+        "length": 9659,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Steely_Dan",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Steely_Dan?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Steely_Dan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Steely Dan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Steely Dan Defeat.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Steely Dan Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Steely Dan déguisé en commerçant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Steely Dan marche sur Jotaro.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2725,
+        "ns": 0,
+        "title": "Mannish Boy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27128,
+        "length": 6788,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Mannish_Boy",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Mannish_Boy?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Mannish_Boy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Mannish Boy manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2804,
+        "ns": 0,
+        "title": "Keicho Nijimura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28349,
+        "length": 10864,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Keicho_Nijimura",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Keicho_Nijimura?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Keicho_Nijimura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:KeichoFilm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Keicho Nijimura.Anime.Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Keicho Nijimura.Manga.Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Keicho Nijimura bat son père.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Keicho meurt tué par Red Hot Chili Pepper.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3241,
+        "ns": 0,
+        "title": "Shigekiyo Yangu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28244,
+        "length": 11400,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Shigekiyo_Yangu",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Shigekiyo_Yangu?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Shigekiyo_Yangu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Shigekiyo Yangu.Anime.Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shigekiyo Yangu.Manga.Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3284,
+        "ns": 0,
+        "title": "Mariah",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28002,
+        "length": 9201,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Mariah",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Mariah?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Mariah",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Mariah Crazy Diamond's Demonic Heartbreak.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mariah et boingo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mariah folle Crazy Diamond's Demonic Heartbreak.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mariah in the anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3651,
+        "ns": 0,
+        "title": "Vinegar Doppio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28342,
+        "length": 22164,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Vinegar_Doppio",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Vinegar_Doppio?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Vinegar_Doppio",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Vinegar Doppio anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3695,
+        "ns": 0,
+        "title": "Leone Abbacchio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28318,
+        "length": 28021,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Leone_Abbacchio",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Leone_Abbacchio?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Leone_Abbacchio",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Abbacchio est déterminé à remplir ses missions à tout prix.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abbacchio et Giorno s’affrontent.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le compagnon d’Abbacchio meurt en le sauvant.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Leone.Abbacchio.Anime.Infobox.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Un Abbacchio plus jeune, travaillant comme policier.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Un Abbacchio plus jeune et aux yeux écarquillés.webp"
+          }
+        ]
+      },
+      {
+        "pageid": 3706,
+        "ns": 0,
+        "title": "Midler",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27718,
+        "length": 7349,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Midler",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Midler?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Midler",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Midler.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MidlerFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Midler anime2.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 3729,
+        "ns": 0,
+        "title": "Sale",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27631,
+        "length": 5904,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Sale",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Sale?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Sale",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:SaleHeadshots.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sale & Zucchero Final.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sale Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saletape.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3957,
+        "ns": 0,
+        "title": "Pesci",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28330,
+        "length": 8926,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Pesci",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Pesci?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Pesci",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Pesci.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pesci Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pesci Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3965,
+        "ns": 0,
+        "title": "Squalo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27634,
+        "length": 3733,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Squalo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Squalo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Squalo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:SqualoAnime.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 3980,
+        "ns": 0,
+        "title": "Scolippi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27686,
+        "length": 4377,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Scolippi",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Scolippi?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Scolippi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ScolippiAnimeInfobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4006,
+        "ns": 0,
+        "title": "Mikitaka Hazekura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28200,
+        "length": 15531,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Mikitaka_Hazekura",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Mikitaka_Hazekura?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Mikitaka_Hazekura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Mikitaka Hazekura.Anime.Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4018,
+        "ns": 0,
+        "title": "Toyohiro Kanedaichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26943,
+        "length": 11098,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Toyohiro_Kanedaichi",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Toyohiro_Kanedaichi?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Toyohiro_Kanedaichi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Toyohiro.Kanedaichi.Anime.Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Toyohiro.Kanedaichi Cuisine sur le pylône.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4020,
+        "ns": 0,
+        "title": "Terunosuke Miyamoto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27934,
+        "length": 8060,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Terunosuke_Miyamoto",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Terunosuke_Miyamoto?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Terunosuke_Miyamoto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Terunosuke Miyamoto.Anime.Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4053,
+        "ns": 0,
+        "title": "Stray Cat",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-08-07T11:31:26Z",
+        "lastrevid": 27430,
+        "length": 9059,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Stray_Cat",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Stray_Cat?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Stray_Cat",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Ep30 Stray Cat realizing its power.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:StrayCatMANGA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:StrayCatattaqueShinobu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:StrayCatregardeKillerQueen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stray Cat AV.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stray Cat Binding Hayato.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stray Cat Protecting Itself.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stray Cat Shooting Air.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stray Cat infograph.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stray Cat playing with golf ball.gif"
+          }
+        ]
+      }
+    ]
+  }
+}

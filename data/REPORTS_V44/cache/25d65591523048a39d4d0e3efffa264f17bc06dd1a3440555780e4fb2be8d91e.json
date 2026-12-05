@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nagi Nagi no Mi",
+        "pageid": 256312,
+        "size": 6186,
+        "wordcount": 958,
+        "snippet": "",
+        "timestamp": "2025-10-26T19:11:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "SBS Volume 80",
+        "pageid": 280953,
+        "size": 11762,
+        "wordcount": 1985,
+        "snippet": "",
+        "timestamp": "2025-03-10T05:40:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nibi Nibi no Mi",
+        "pageid": 329536,
+        "size": 1802,
+        "wordcount": 237,
+        "snippet": "",
+        "timestamp": "2026-11-30T17:17:48Z"
+      }
+    ]
+  }
+}

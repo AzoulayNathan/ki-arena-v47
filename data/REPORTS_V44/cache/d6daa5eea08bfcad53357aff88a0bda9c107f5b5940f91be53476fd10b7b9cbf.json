@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16562,
+        "ns": 6,
+        "title": "Fichier:Gi.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 321231,
+            "width": 715,
+            "height": 403,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/82/Gi.png/revision/latest?cb=20220530073540&path-prefix=fr",
+            "thumbwidth": 715,
+            "thumbheight": 403,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/82/Gi.png/revision/latest?cb=20220530073540&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Gi.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=16562",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-05-30T07:35:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Gi",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

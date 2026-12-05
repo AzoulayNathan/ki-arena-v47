@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Palais Ryugu",
+        "pageid": 106397,
+        "size": 8914,
+        "wordcount": 1460,
+        "snippet": "",
+        "timestamp": "2026-10-12T10:41:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryugu",
+        "pageid": 74378,
+        "size": 2700,
+        "wordcount": 371,
+        "snippet": "",
+        "timestamp": "2026-10-14T11:34:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Royaume Ryugu",
+        "pageid": 106010,
+        "size": 2914,
+        "wordcount": 431,
+        "snippet": "",
+        "timestamp": "2026-07-15T11:57:38Z"
+      }
+    ]
+  }
+}

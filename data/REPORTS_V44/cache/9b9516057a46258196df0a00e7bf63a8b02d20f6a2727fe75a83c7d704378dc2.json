@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25237,
+        "ns": 0,
+        "title": "Palais de Zen'ô",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-05-23T19:21:36Z",
+        "lastrevid": 113917,
+        "length": 2373,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Palais_de_Zen%27%C3%B4",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Palais_de_Zen%27%C3%B4?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Palais_de_Zen%27%C3%B4",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Goku and friends in zeno palace.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HorribleSubs-Dragon-Ball-Super-78-480p.mkv snapshot 13.32 2017.02.12 02.44.02.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jelly.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zeno Palace.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Boscogn",
+        "pageid": 2067,
+        "size": 5712,
+        "wordcount": 839,
+        "snippet": "",
+        "timestamp": "2026-06-20T19:37:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Boscogn",
+        "pageid": 7752,
+        "size": 1357,
+        "wordcount": 184,
+        "snippet": "",
+        "timestamp": "2026-04-16T00:02:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Berserker Armor",
+        "pageid": 1931,
+        "size": 7262,
+        "wordcount": 1130,
+        "snippet": "",
+        "timestamp": "2026-03-28T22:04:50Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Kobee",
+        "to": "Kobe"
+      },
+      {
+        "from": "Usakov",
+        "to": "Usakkov"
+      },
+      {
+        "from": "Kombu",
+        "to": "Konbu"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Yaneno Chinode",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Yaneno_Chinode",
+        "editurl": "https://onepiece.fandom.com/wiki/Yaneno_Chinode?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yaneno_Chinode"
+      },
+      {
+        "ns": 0,
+        "title": "Tony-Tony Chopper",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper",
+        "editurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper"
+      },
+      {
+        "ns": 0,
+        "title": "Frères Risky",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Risky",
+        "editurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Risky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fr%C3%A8res_Risky"
+      },
+      {
+        "ns": 0,
+        "title": "Cerbère (épée)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Cerb%C3%A8re_(%C3%A9p%C3%A9e)",
+        "editurl": "https://onepiece.fandom.com/wiki/Cerb%C3%A8re_(%C3%A9p%C3%A9e)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cerb%C3%A8re_(%C3%A9p%C3%A9e)"
+      },
+      {
+        "ns": 0,
+        "title": "Abdullah et Jeet",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Abdullah_et_Jeet",
+        "editurl": "https://onepiece.fandom.com/wiki/Abdullah_et_Jeet?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Abdullah_et_Jeet"
+      },
+      {
+        "ns": 0,
+        "title": "Cerbère",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Cerb%C3%A8re",
+        "editurl": "https://onepiece.fandom.com/wiki/Cerb%C3%A8re?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cerb%C3%A8re"
+      },
+      {
+        "ns": 0,
+        "title": "Wicka",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Wicka",
+        "editurl": "https://onepiece.fandom.com/wiki/Wicka?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wicka"
+      },
+      {
+        "pageid": 1584,
+        "ns": 0,
+        "title": "Nami",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:29:58Z",
+        "lastrevid": 2139141,
+        "length": 29630,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nami",
+        "editurl": "https://onepiece.fandom.com/wiki/Nami?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nami",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 26059,
+        "ns": 0,
+        "title": "Kitetsu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:40Z",
+        "lastrevid": 2136978,
+        "length": 5605,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kitetsu",
+        "editurl": "https://onepiece.fandom.com/wiki/Kitetsu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kitetsu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kitetsu Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 140400,
+        "ns": 0,
+        "title": "Fishbonen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2092440,
+        "length": 2615,
+        "fullurl": "https://onepiece.fandom.com/wiki/Fishbonen",
+        "editurl": "https://onepiece.fandom.com/wiki/Fishbonen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fishbonen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Fishbonen 38 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fishbonen Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fishbonen Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fishbonen Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koby Being Treated After the Battle.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141157,
+        "ns": 0,
+        "title": "Hakowan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122970,
+        "length": 4511,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hakowan",
+        "editurl": "https://onepiece.fandom.com/wiki/Hakowan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hakowan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hakowan Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hakowan Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hakowan Before Being Modified.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hakowan Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hakowan Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 176008,
+        "ns": 0,
+        "title": "Konbu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2103066,
+        "length": 3437,
+        "fullurl": "https://onepiece.fandom.com/wiki/Konbu",
+        "editurl": "https://onepiece.fandom.com/wiki/Konbu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Konbu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Konbu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konbu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 312789,
+        "ns": 0,
+        "title": "Kobe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2018866,
+        "length": 2393,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kobe",
+        "editurl": "https://onepiece.fandom.com/wiki/Kobe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kobe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kobe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kobe Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 315272,
+        "ns": 0,
+        "title": "Usakkov",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135845,
+        "length": 10492,
+        "fullurl": "https://onepiece.fandom.com/wiki/Usakkov",
+        "editurl": "https://onepiece.fandom.com/wiki/Usakkov?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Usakkov",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Impel Down Escapees Storm Level 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OnePieceLogbox-Ivankov.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prison Escape Team Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov's Warm Coat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Dance Battle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Egghead Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Luffy's Great Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Usakkov and Tsunokkov Fight.png"
+          }
+        ]
+      },
+      {
+        "pageid": 322566,
+        "ns": 0,
+        "title": "Koyama",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2095874,
+        "length": 5074,
+        "fullurl": "https://onepiece.fandom.com/wiki/Koyama",
+        "editurl": "https://onepiece.fandom.com/wiki/Koyama?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Koyama",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Koyama Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koyama Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mountain God and Koyama Compared to Humans.png"
+          }
+        ]
+      },
+      {
+        "pageid": 325673,
+        "ns": 0,
+        "title": "Brontosaurus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2117635,
+        "length": 4874,
+        "fullurl": "https://onepiece.fandom.com/wiki/Brontosaurus",
+        "editurl": "https://onepiece.fandom.com/wiki/Brontosaurus?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Brontosaurus",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Brontosaurus Herd in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brontosaurus Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brontosaurus in the Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Old Brontosaurus in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Young Brontosaurus in the Anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 326020,
+        "ns": 0,
+        "title": "Briscola",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122888,
+        "length": 6350,
+        "fullurl": "https://onepiece.fandom.com/wiki/Briscola",
+        "editurl": "https://onepiece.fandom.com/wiki/Briscola?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Briscola",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Briscola Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Briscola Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Briscola Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348876,
+        "ns": 0,
+        "title": "Nanday",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121045,
+        "length": 2342,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nanday",
+        "editurl": "https://onepiece.fandom.com/wiki/Nanday?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nanday",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mr. 9 and Miss Monday at the Pirates Festival.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nanday Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nanday Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nanday in the Colored Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348998,
+        "ns": 0,
+        "title": "Tsurube",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104883,
+        "length": 3342,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tsurube",
+        "editurl": "https://onepiece.fandom.com/wiki/Tsurube?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tsurube",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tsurube Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsurube Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsurube Falls into Boiling Oil.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsurube Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsurube Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 349710,
+        "ns": 0,
+        "title": "Mosa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2124302,
+        "length": 2505,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mosa",
+        "editurl": "https://onepiece.fandom.com/wiki/Mosa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mosa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      }
+    ]
+  }
+}

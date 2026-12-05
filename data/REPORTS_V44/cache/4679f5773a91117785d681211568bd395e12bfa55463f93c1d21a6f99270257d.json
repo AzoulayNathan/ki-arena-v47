@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shoot MacMahon",
+        "pageid": 600,
+        "size": 24095,
+        "wordcount": 3950,
+        "snippet": "",
+        "timestamp": "2024-12-08T21:15:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Spinna Crô",
+        "pageid": 637,
+        "size": 7548,
+        "wordcount": 1239,
+        "snippet": "",
+        "timestamp": "2025-02-05T23:05:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Knuckle Bine",
+        "pageid": 561,
+        "size": 44899,
+        "wordcount": 7432,
+        "snippet": "",
+        "timestamp": "2026-09-11T13:21:15Z"
+      }
+    ]
+  }
+}

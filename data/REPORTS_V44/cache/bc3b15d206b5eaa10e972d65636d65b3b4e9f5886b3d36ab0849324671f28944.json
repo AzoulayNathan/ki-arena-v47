@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616258,
+        "ns": 6,
+        "title": "Fichier:Le Tacheté Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1212273,
+            "width": 1658,
+            "height": 909,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Le_Tachet%C3%A9_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20250215002927&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 421,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Le_Tachet%C3%A9_Anime_Infobox.png/revision/latest?cb=20250215002927&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Le_Tachet%C3%A9_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616258",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T00:29:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Le Tacheté Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616259,
+        "ns": 6,
+        "title": "Fichier:Le Tacheté Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 66440,
+            "width": 358,
+            "height": 255,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/81/Le_Tachet%C3%A9_Manga_Infobox.png/revision/latest?cb=20250215003051&path-prefix=fr",
+            "thumbwidth": 358,
+            "thumbheight": 255,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/81/Le_Tachet%C3%A9_Manga_Infobox.png/revision/latest?cb=20250215003051&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Le_Tachet%C3%A9_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616259",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T00:30:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Le Tacheté Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616280,
+        "ns": 6,
+        "title": "Fichier:Le Tacheté Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 166824,
+            "width": 415,
+            "height": 415,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/91/Le_Tachet%C3%A9_Portrait.png/revision/latest?cb=20250215160615&path-prefix=fr",
+            "thumbwidth": 415,
+            "thumbheight": 415,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/91/Le_Tachet%C3%A9_Portrait.png/revision/latest?cb=20250215160615&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Le_Tachet%C3%A9_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616280",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T16:06:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Le Tacheté Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 619640,
+        "ns": 6,
+        "title": "Fichier:Le Tacheté Arashi.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 349667,
+            "width": 633,
+            "height": 786,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/72/Le_Tachet%C3%A9_Arashi.png/revision/latest?cb=20260124232520&path-prefix=fr",
+            "thumbwidth": 633,
+            "thumbheight": 786,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/72/Le_Tachet%C3%A9_Arashi.png/revision/latest?cb=20260124232520&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Le_Tachet%C3%A9_Arashi.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=619640",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-01-24T23:25:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Le Tacheté Arashi",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

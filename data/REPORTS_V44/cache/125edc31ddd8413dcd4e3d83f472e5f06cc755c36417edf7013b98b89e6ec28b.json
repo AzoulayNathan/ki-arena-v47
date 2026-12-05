@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Laffitte",
+        "pageid": 2180,
+        "size": 18376,
+        "wordcount": 2826,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:22:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Île Sans Rien",
+        "pageid": 20759,
+        "size": 1168,
+        "wordcount": 166,
+        "snippet": "",
+        "timestamp": "2026-06-27T05:44:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Trafalgar D. Water Law/Aptitudes et Compétences",
+        "pageid": 20286,
+        "size": 10826,
+        "wordcount": 1865,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:00:09Z"
+      }
+    ]
+  }
+}

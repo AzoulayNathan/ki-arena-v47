@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 10761,
+        "ns": 6,
+        "title": "Fichier:Hoo Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 183073,
+            "width": 425,
+            "height": 425,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Hoo_Portrait.png/revision/latest?cb=20251212223254&path-prefix=fr",
+            "thumbwidth": 425,
+            "thumbheight": 425,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Hoo_Portrait.png/revision/latest?cb=20251212223254&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Hoo_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=10761",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-12-12T22:32:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hoo Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 22902,
+        "ns": 6,
+        "title": "Fichier:Hoo Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 235267,
+            "width": 619,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/34/Hoo_Anime_Infobox.png/revision/latest?cb=20180331152631&path-prefix=fr",
+            "thumbwidth": 619,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/34/Hoo_Anime_Infobox.png/revision/latest?cb=20180331152631&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Hoo_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=22902",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-31T15:26:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hoo Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 113918,
+        "ns": 6,
+        "title": "Fichier:Hoo Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 59183,
+            "width": 478,
+            "height": 318,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Hoo_Manga_Infobox.png/revision/latest?cb=20180331152500&path-prefix=fr",
+            "thumbwidth": 478,
+            "thumbheight": 318,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/de/Hoo_Manga_Infobox.png/revision/latest?cb=20180331152500&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Hoo_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=113918",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-31T15:25:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hoo Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

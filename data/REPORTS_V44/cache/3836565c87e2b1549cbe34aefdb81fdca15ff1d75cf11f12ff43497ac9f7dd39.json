@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rakushitemo Terusubehainaika",
+        "pageid": 348939,
+        "size": 3122,
+        "wordcount": 384,
+        "snippet": "",
+        "timestamp": "2026-09-15T15:28:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Germ Pirates",
+        "pageid": 318970,
+        "size": 2557,
+        "wordcount": 375,
+        "snippet": "",
+        "timestamp": "2025-12-08T14:49:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kiss-Kiss Germ",
+        "pageid": 333545,
+        "size": 2424,
+        "wordcount": 336,
+        "snippet": "",
+        "timestamp": "2026-03-10T21:35:20Z"
+      }
+    ]
+  }
+}

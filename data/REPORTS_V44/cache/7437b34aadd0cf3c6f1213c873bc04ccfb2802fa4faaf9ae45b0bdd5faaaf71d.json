@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Flower Storm Monarch",
+        "pageid": 2292,
+        "size": 9431,
+        "wordcount": 1427,
+        "snippet": "",
+        "timestamp": "2025-11-29T19:38:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lady Vandimion",
+        "pageid": 3023,
+        "size": 6638,
+        "wordcount": 1024,
+        "snippet": "",
+        "timestamp": "2026-08-28T15:37:53Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 72020,
+        "ns": 0,
+        "title": "Wolfe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 423911,
+        "length": 2420,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Wolfe",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Wolfe?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Wolfe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 373 - Camilla shoots the guards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wolfe SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

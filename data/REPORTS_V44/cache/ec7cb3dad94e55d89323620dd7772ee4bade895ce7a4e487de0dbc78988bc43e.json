@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 526213,
+        "ns": 0,
+        "title": "Haru Haru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2243413,
+        "length": 5978,
+        "fullurl": "https://dragonball.fandom.com/wiki/Haru_Haru",
+        "editurl": "https://dragonball.fandom.com/wiki/Haru_Haru?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Haru_Haru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBH - Haru Haru and Shun Shun.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH - Haru Haru card (HGD458).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBO - Harutsu.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBO - Harutsu riding her giant cyborg dog.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Haru Haru DBH artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Haru Haru and Shun Shun DBH artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Haru Haru full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TimeBreakerLogo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaMajinSymbol02.png"
+          }
+        ]
+      }
+    ]
+  }
+}

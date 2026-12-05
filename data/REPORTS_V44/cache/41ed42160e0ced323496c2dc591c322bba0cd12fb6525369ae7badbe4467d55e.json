@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kirua Zoldik",
+        "pageid": 323,
+        "size": 73466,
+        "wordcount": 12156,
+        "snippet": "",
+        "timestamp": "2026-06-08T12:23:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yoyos de Kirua",
+        "pageid": 1537,
+        "size": 3056,
+        "wordcount": 471,
+        "snippet": "",
+        "timestamp": "2024-02-22T05:46:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 45",
+        "pageid": 6962,
+        "size": 3831,
+        "wordcount": 659,
+        "snippet": "",
+        "timestamp": "2022-05-12T22:47:33Z"
+      }
+    ]
+  }
+}

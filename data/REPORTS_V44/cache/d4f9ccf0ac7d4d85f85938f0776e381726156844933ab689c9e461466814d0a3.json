@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kunaï",
+        "pageid": 1618,
+        "size": 11214,
+        "wordcount": 1749,
+        "snippet": "",
+        "timestamp": "2026-07-13T12:39:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kunaï du Dieu du Tonnerre Volant",
+        "pageid": 12984,
+        "size": 2403,
+        "wordcount": 360,
+        "snippet": "",
+        "timestamp": "2023-04-14T09:26:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lame de Kunaï",
+        "pageid": 25575,
+        "size": 2236,
+        "wordcount": 357,
+        "snippet": "",
+        "timestamp": "2024-07-28T17:36:29Z"
+      }
+    ]
+  }
+}

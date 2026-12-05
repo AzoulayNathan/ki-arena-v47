@@ -1,0 +1,542 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Bao",
+        "to": "Gyoro, Nin, and Bao"
+      },
+      {
+        "from": "Peeply Lulu",
+        "to": "Peepley Lulu"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Mule",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mule",
+        "editurl": "https://onepiece.fandom.com/wiki/Mule?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mule"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Muscadine",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadine",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadine?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadine"
+      },
+      {
+        "ns": 0,
+        "title": "Sorrow",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sorrow",
+        "editurl": "https://onepiece.fandom.com/wiki/Sorrow?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sorrow"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Muscade",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscade",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscade?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscade"
+      },
+      {
+        "ns": 0,
+        "title": "Serpin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Serpin",
+        "editurl": "https://onepiece.fandom.com/wiki/Serpin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Serpin"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Mont-blanc",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Mont-blanc",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Mont-blanc?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Mont-blanc"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte High Fat",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_High_Fat",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_High_Fat?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_High_Fat"
+      },
+      {
+        "pageid": 2748,
+        "ns": 0,
+        "title": "Peepley Lulu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2119732,
+        "length": 11811,
+        "fullurl": "https://onepiece.fandom.com/wiki/Peepley_Lulu",
+        "editurl": "https://onepiece.fandom.com/wiki/Peepley_Lulu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Peepley_Lulu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulu Defeated By Kalifa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulu Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulu Fighting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lulu Post Enies Lobby Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu, Lulu, and Franky Family Defeat Jurymen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peepley Lulu Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peepley Lulu Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peepley Lulu Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peepley Lulu Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peepley Lulu Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peepley Lulu Pre Timeskip Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4866,
+        "ns": 0,
+        "title": "Brook",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2130845,
+        "length": 8656,
+        "fullurl": "https://onepiece.fandom.com/wiki/Brook",
+        "editurl": "https://onepiece.fandom.com/wiki/Brook?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Brook",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brook Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brook Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brook Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brook Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8083,
+        "ns": 0,
+        "title": "Mikio Itoo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2134320,
+        "length": 5021,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mikio_Itoo",
+        "editurl": "https://onepiece.fandom.com/wiki/Mikio_Itoo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mikio_Itoo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Luffy Benn Poster (Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy Benn Poster (Special).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mikio Itoo's Digitally Colored Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mikio Itoo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mikio Itoo Manga Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TobidaseMikioItoo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8935,
+        "ns": 0,
+        "title": "Marie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2130917,
+        "length": 3359,
+        "fullurl": "https://onepiece.fandom.com/wiki/Marie",
+        "editurl": "https://onepiece.fandom.com/wiki/Marie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Marie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Marie Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marie Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 27260,
+        "ns": 0,
+        "title": "Gyoro, Nin, and Bao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2071724,
+        "length": 4681,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao",
+        "editurl": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bao Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoro, Nin, and Bao Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoro, Nin, and Bao Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoro Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nin Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 39898,
+        "ns": 0,
+        "title": "Billy (Pirate)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2128723,
+        "length": 3651,
+        "fullurl": "https://onepiece.fandom.com/wiki/Billy_(Pirate)",
+        "editurl": "https://onepiece.fandom.com/wiki/Billy_(Pirate)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Billy_(Pirate)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 151998,
+        "ns": 0,
+        "title": "Doran",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2103074,
+        "length": 4532,
+        "fullurl": "https://onepiece.fandom.com/wiki/Doran",
+        "editurl": "https://onepiece.fandom.com/wiki/Doran?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Doran",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Doran Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Doran Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mocha and Doran NHC10 Side Effect.png"
+          }
+        ]
+      },
+      {
+        "pageid": 231645,
+        "ns": 0,
+        "title": "Mountain Ricky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107816,
+        "length": 2891,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mountain_Ricky",
+        "editurl": "https://onepiece.fandom.com/wiki/Mountain_Ricky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mountain_Ricky",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mountain Ricky Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mountain Ricky in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mountain Ricky in the Digitally Colored Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301728,
+        "ns": 0,
+        "title": "Barry",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1924970,
+        "length": 4064,
+        "fullurl": "https://onepiece.fandom.com/wiki/Barry",
+        "editurl": "https://onepiece.fandom.com/wiki/Barry?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Barry",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Barry Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Barry Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 305306,
+        "ns": 0,
+        "title": "Charlotte Joconde",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126056,
+        "length": 3761,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Joconde",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Joconde?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Joconde",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Joconde Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Joconde Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 318640,
+        "ns": 0,
+        "title": "Rabbitman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104787,
+        "length": 3074,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rabbitman",
+        "editurl": "https://onepiece.fandom.com/wiki/Rabbitman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rabbitman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Leftovers Retrieval.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rabbitman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rabbitman Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329523,
+        "ns": 0,
+        "title": "Stroganoff",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111981,
+        "length": 1941,
+        "fullurl": "https://onepiece.fandom.com/wiki/Stroganoff",
+        "editurl": "https://onepiece.fandom.com/wiki/Stroganoff?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Stroganoff",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Stroganoff Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 349767,
+        "ns": 0,
+        "title": "Mato",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2128252,
+        "length": 5477,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mato",
+        "editurl": "https://onepiece.fandom.com/wiki/Mato?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mato",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ida Bedridden.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mato 15 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mato Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mato Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mato As A Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mato Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 354367,
+        "ns": 0,
+        "title": "Love",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:15:23Z",
+        "lastrevid": 2136150,
+        "length": 3403,
+        "fullurl": "https://onepiece.fandom.com/wiki/Love",
+        "editurl": "https://onepiece.fandom.com/wiki/Love?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Love",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Love Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Love Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Love Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Love Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Love Movie 8 Prologue.png"
+          }
+        ]
+      }
+    ]
+  }
+}

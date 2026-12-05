@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 72491,
+        "ns": 0,
+        "title": "Yasuda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T18:31:14Z",
+        "lastrevid": 426309,
+        "length": 3171,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Yasuda",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Yasuda?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Yasuda",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yasuda.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yasuda left in disbelief.png"
+          }
+        ]
+      }
+    ]
+  }
+}

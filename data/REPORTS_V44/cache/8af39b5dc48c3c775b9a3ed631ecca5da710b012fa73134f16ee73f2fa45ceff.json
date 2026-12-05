@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 5
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/fr",
+        "pageid": 113247,
+        "size": 69664,
+        "wordcount": 12276,
+        "snippet": "été capable <span class=\"searchmatch\">de</span> le <span class=\"searchmatch\">dé</span>-chapeauter, <span class=\"searchmatch\">de</span> se suicider pour éviter <span class=\"searchmatch\">de</span> révéler quoique ce soit sur DIO, et a écouté les raisons <span class=\"searchmatch\">de</span> la dévotion <span class=\"searchmatch\">de</span> N&#039;Doul pour DIO",
+        "timestamp": "2026-11-22T02:00:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jolyne Cujoh/fr",
+        "pageid": 123495,
+        "size": 40561,
+        "wordcount": 6730,
+        "snippet": "compagnons. Après avoir appris le plan <span class=\"searchmatch\">de</span> DIO, Jolyne était fière <span class=\"searchmatch\">de</span> sa lignée et a choisi <span class=\"searchmatch\">de</span> poursuivre l&#039;effort <span class=\"searchmatch\">de</span> Jotaro <span class=\"searchmatch\">de</span> sceller la menace que DIO a laissée",
+        "timestamp": "2026-11-20T01:09:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dio Brando/fr",
+        "pageid": 121532,
+        "size": 96410,
+        "wordcount": 15480,
+        "snippet": "manieur <span class=\"searchmatch\">de</span> Stand et rassemble autour <span class=\"searchmatch\">de</span> lui des dizaines <span class=\"searchmatch\">de</span> servants. Il est responsable <span class=\"searchmatch\">de</span> nombreux évènements majeurs <span class=\"searchmatch\">de</span> la série comme la mort <span class=\"searchmatch\">de</span> Jonathan",
+        "timestamp": "2026-11-23T19:02:10Z"
+      }
+    ]
+  }
+}

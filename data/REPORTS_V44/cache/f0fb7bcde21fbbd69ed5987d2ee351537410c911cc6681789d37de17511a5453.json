@@ -1,0 +1,720 @@
+{
+  "continue": {
+    "imcontinue": "1705|MoorieFingerBeams1.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Colonel Yellow",
+        "to": "Captain Yellow"
+      },
+      {
+        "from": "Panchy",
+        "to": "Bikini"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Roi galactique",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Roi_galactique",
+        "editurl": "https://dragonball.fandom.com/wiki/Roi_galactique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roi_galactique"
+      },
+      {
+        "ns": 0,
+        "title": "Bactérien",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Bact%C3%A9rien",
+        "editurl": "https://dragonball.fandom.com/wiki/Bact%C3%A9rien?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bact%C3%A9rien"
+      },
+      {
+        "pageid": 1458,
+        "ns": 0,
+        "title": "Goku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T17:40:07Z",
+        "lastrevid": 2280880,
+        "length": 46498,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goku",
+        "editurl": "https://dragonball.fandom.com/wiki/Goku?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Firstdraftgoku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GP Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku's Appearances (Supplemental Daizenshuu).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku arrives colored.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku universalcreationsaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wears armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Universe Mission Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1647,
+        "ns": 0,
+        "title": "Pan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2279865,
+        "length": 99141,
+        "fullurl": "https://dragonball.fandom.com/wiki/Pan",
+        "editurl": "https://dragonball.fandom.com/wiki/Pan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Pan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Card 1008660 character.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Card 1008690 character.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 103 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 94 01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 98 07.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS Ch 91 05.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions Pan Ultra Fusion Dance (5-Way Fusion).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbgt11-03.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbgt23-04.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Cosmic Dawdler Pan (GT) (Honey) card.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DrSlump Returns ch 36.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DragonBallGTSpecial2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon ball GT audio latino capit.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DzxHVEjVAAAfeFH.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GT227.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan-et-videl-galerent-avec-pan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goten vs pan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan&BeeJr1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan10YearsLater.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan Manga Infobox HQ.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan Power-Up.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan begins to fly (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan crying over Goku's supposed death..jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pan defeating the Red Ribbon Army.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pandoll.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pangt2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Baby Pan sleeping in a carriage.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screenshot 14.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snapshot 2010-11-11 20-23-45.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snapshot 2011-04-28 22-08-16.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Pan artwork 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Pan escaping Cell Max's destruction.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Pan training.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta pan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2016-02-18-18h51m11s469.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-27-01h44m30s794.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-27-01h47m24s433.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-27-01h50m51s695.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-27-01h53m22s861.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-27-02h21m39s579.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1705,
+        "ns": 0,
+        "title": "Moori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2276193,
+        "length": 16715,
+        "fullurl": "https://dragonball.fandom.com/wiki/Moori",
+        "editurl": "https://dragonball.fandom.com/wiki/Moori?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Moori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:0revived n.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CoolMoori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cranberry&Moorie1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBKAI054-11.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBKAI054-16.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dende and Kibito Kai meet the Namekian villagers on New Namek (Full Color Manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dodoria kills Moori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DodoriapunchesElder.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elder&Moori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elder Namekian in DBO.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep46cap6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frogface&ApplLaughBehinMoori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guprei&Moorie2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Moori.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MadMoori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moori&Elder1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moori1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moori4.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moori5.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriConfrontsFElites.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriFB1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriFB2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriFingerBeams2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriGang.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriGang1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MooriNamekiansBuuSaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moori dies.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moori first appearance.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:MoorideadnecksnapDodoria.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2361,
+        "ns": 0,
+        "title": "Konkichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-27T23:03:44Z",
+        "lastrevid": 2266849,
+        "length": 4301,
+        "fullurl": "https://dragonball.fandom.com/wiki/Konkichi",
+        "editurl": "https://dragonball.fandom.com/wiki/Konkichi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Konkichi"
+      },
+      {
+        "pageid": 2660,
+        "ns": 0,
+        "title": "Marron",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2279482,
+        "length": 26062,
+        "fullurl": "https://dragonball.fandom.com/wiki/Marron",
+        "editurl": "https://dragonball.fandom.com/wiki/Marron?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Marron"
+      },
+      {
+        "pageid": 2795,
+        "ns": 0,
+        "title": "Bikini",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2274423,
+        "length": 19543,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bikini",
+        "editurl": "https://dragonball.fandom.com/wiki/Bikini?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bikini"
+      },
+      {
+        "pageid": 2816,
+        "ns": 0,
+        "title": "Tambourine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2271922,
+        "length": 18449,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tambourine",
+        "editurl": "https://dragonball.fandom.com/wiki/Tambourine?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tambourine"
+      },
+      {
+        "pageid": 3315,
+        "ns": 0,
+        "title": "Captain Yellow",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2274760,
+        "length": 6583,
+        "fullurl": "https://dragonball.fandom.com/wiki/Captain_Yellow",
+        "editurl": "https://dragonball.fandom.com/wiki/Captain_Yellow?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Captain_Yellow"
+      },
+      {
+        "pageid": 3316,
+        "ns": 0,
+        "title": "Colonel Violet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2275198,
+        "length": 12240,
+        "fullurl": "https://dragonball.fandom.com/wiki/Colonel_Violet",
+        "editurl": "https://dragonball.fandom.com/wiki/Colonel_Violet?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Colonel_Violet"
+      },
+      {
+        "pageid": 3317,
+        "ns": 0,
+        "title": "Colonel Silver",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2275155,
+        "length": 13446,
+        "fullurl": "https://dragonball.fandom.com/wiki/Colonel_Silver",
+        "editurl": "https://dragonball.fandom.com/wiki/Colonel_Silver?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Colonel_Silver"
+      },
+      {
+        "pageid": 3814,
+        "ns": 0,
+        "title": "Ranfan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2268988,
+        "length": 11767,
+        "fullurl": "https://dragonball.fandom.com/wiki/Ranfan",
+        "editurl": "https://dragonball.fandom.com/wiki/Ranfan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ranfan"
+      },
+      {
+        "pageid": 3865,
+        "ns": 0,
+        "title": "Cargo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2274767,
+        "length": 5169,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cargo",
+        "editurl": "https://dragonball.fandom.com/wiki/Cargo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cargo"
+      },
+      {
+        "pageid": 3938,
+        "ns": 0,
+        "title": "Ginger",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-02T22:13:48Z",
+        "lastrevid": 2268994,
+        "length": 11396,
+        "fullurl": "https://dragonball.fandom.com/wiki/Ginger",
+        "editurl": "https://dragonball.fandom.com/wiki/Ginger?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ginger"
+      },
+      {
+        "pageid": 4708,
+        "ns": 0,
+        "title": "Idasa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2278784,
+        "length": 4873,
+        "fullurl": "https://dragonball.fandom.com/wiki/Idasa",
+        "editurl": "https://dragonball.fandom.com/wiki/Idasa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Idasa"
+      },
+      {
+        "pageid": 5188,
+        "ns": 0,
+        "title": "Ikose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2262708,
+        "length": 4028,
+        "fullurl": "https://dragonball.fandom.com/wiki/Ikose",
+        "editurl": "https://dragonball.fandom.com/wiki/Ikose?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ikose"
+      },
+      {
+        "pageid": 590110,
+        "ns": 0,
+        "title": "Nink",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2248941,
+        "length": 5233,
+        "fullurl": "https://dragonball.fandom.com/wiki/Nink",
+        "editurl": "https://dragonball.fandom.com/wiki/Nink?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Nink"
+      },
+      {
+        "pageid": 590862,
+        "ns": 0,
+        "title": "Oregano",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2244844,
+        "length": 4533,
+        "fullurl": "https://dragonball.fandom.com/wiki/Oregano",
+        "editurl": "https://dragonball.fandom.com/wiki/Oregano?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Oregano"
+      },
+      {
+        "pageid": 590881,
+        "ns": 0,
+        "title": "Comfrey",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-01T10:17:16Z",
+        "lastrevid": 2275166,
+        "length": 5209,
+        "fullurl": "https://dragonball.fandom.com/wiki/Comfrey",
+        "editurl": "https://dragonball.fandom.com/wiki/Comfrey?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Comfrey"
+      }
+    ]
+  }
+}

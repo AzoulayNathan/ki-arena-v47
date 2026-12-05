@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fox-Masked Anbu Member",
+        "pageid": 164548,
+        "size": 2295,
+        "wordcount": 360,
+        "snippet": "",
+        "timestamp": "2026-01-06T23:11:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Anbu",
+        "pageid": 1651,
+        "size": 9959,
+        "wordcount": 1507,
+        "snippet": "",
+        "timestamp": "2026-11-18T23:55:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bird-Masked Anbu Member",
+        "pageid": 45027,
+        "size": 2171,
+        "wordcount": 347,
+        "snippet": "",
+        "timestamp": "2020-07-23T11:39:42Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Danan",
+        "pageid": 2364,
+        "size": 481,
+        "wordcount": 81,
+        "snippet": "",
+        "timestamp": "2025-11-29T19:37:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armes de la famille royale du Midland",
+        "pageid": 2710,
+        "size": 73,
+        "wordcount": 14,
+        "snippet": "",
+        "timestamp": "2025-09-08T06:43:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baie consacrée",
+        "pageid": 2708,
+        "size": 147,
+        "wordcount": 26,
+        "snippet": "",
+        "timestamp": "2025-09-08T11:28:32Z"
+      }
+    ]
+  }
+}

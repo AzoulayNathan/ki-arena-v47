@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 14058,
+        "ns": 0,
+        "title": "Choï",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T15:50:15Z",
+        "lastrevid": 1470823,
+        "length": 3414,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Cho%C3%AF",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Cho%C3%AF?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Cho%C3%AF",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:BE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Choi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Choi Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Choi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Croquis de Choï.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

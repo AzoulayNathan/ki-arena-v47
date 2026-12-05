@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ryu Ryu no Mi, modèle Ptéranodon",
+        "pageid": 505664,
+        "size": 11856,
+        "wordcount": 1780,
+        "snippet": "",
+        "timestamp": "2026-11-23T18:50:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "King (Calmar géant)",
+        "pageid": 605278,
+        "size": 3618,
+        "wordcount": 570,
+        "snippet": "",
+        "timestamp": "2026-06-18T18:26:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alber",
+        "pageid": 494955,
+        "size": 41213,
+        "wordcount": 6708,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:44:22Z"
+      }
+    ]
+  }
+}

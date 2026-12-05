@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ranfan",
+        "pageid": 3814,
+        "size": 11767,
+        "wordcount": 1812,
+        "snippet": "",
+        "timestamp": "2026-10-02T22:10:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Trunks (Ranfan's husband)",
+        "pageid": 20321,
+        "size": 1625,
+        "wordcount": 225,
+        "snippet": "",
+        "timestamp": "2023-07-30T17:08:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Quarterfinals Continue",
+        "pageid": 5570,
+        "size": 6436,
+        "wordcount": 1002,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:38:47Z"
+      }
+    ]
+  }
+}

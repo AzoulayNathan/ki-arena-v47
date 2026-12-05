@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ame Ame no Mi",
+        "pageid": 3668,
+        "size": 4461,
+        "wordcount": 694,
+        "snippet": "",
+        "timestamp": "2026-02-07T22:59:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryu Ryu no Mi, Model: Triceratops",
+        "pageid": 326832,
+        "size": 8282,
+        "wordcount": 1208,
+        "snippet": "",
+        "timestamp": "2026-05-04T15:51:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Devil Fruit",
+        "pageid": 324425,
+        "size": 93541,
+        "wordcount": 14931,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:44:25Z"
+      }
+    ]
+  }
+}

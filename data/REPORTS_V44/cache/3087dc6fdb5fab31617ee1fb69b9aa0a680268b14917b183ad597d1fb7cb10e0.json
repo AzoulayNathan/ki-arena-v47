@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 72341,
+        "ns": 6,
+        "title": "File:Chiffon Toto SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 76957,
+            "width": 274,
+            "height": 274,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/6c/Chiffon_Toto_SC_Portrait.png/revision/latest?cb=20230304183625",
+            "thumbwidth": 274,
+            "thumbheight": 274,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/6c/Chiffon_Toto_SC_Portrait.png/revision/latest?cb=20230304183625",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chiffon_Toto_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=72341",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-03-04T18:36:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chiffon Toto SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 96699,
+        "ns": 6,
+        "title": "File:Chap 394 - Heil-Ly disposal.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 430432,
+            "width": 614,
+            "height": 740,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/58/Chap_394_-_Heil-Ly_disposal.png/revision/latest?cb=20221113225618",
+            "thumbwidth": 614,
+            "thumbheight": 740,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/58/Chap_394_-_Heil-Ly_disposal.png/revision/latest?cb=20221113225618",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_394_-_Heil-Ly_disposal.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=96699",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-13T22:56:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 394 - Heil-Ly disposal",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

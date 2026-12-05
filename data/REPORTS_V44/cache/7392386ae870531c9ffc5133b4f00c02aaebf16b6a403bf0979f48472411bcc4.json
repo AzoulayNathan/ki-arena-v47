@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hisoka Morow/Image Gallery",
+        "pageid": 7914,
+        "size": 129340,
+        "wordcount": 19013,
+        "snippet": "",
+        "timestamp": "2026-11-30T23:20:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hisoka Morow",
+        "pageid": 2042,
+        "size": 121604,
+        "wordcount": 19465,
+        "snippet": "",
+        "timestamp": "2026-11-29T19:41:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 55",
+        "pageid": 10196,
+        "size": 7100,
+        "wordcount": 1154,
+        "snippet": "",
+        "timestamp": "2025-08-31T20:22:50Z"
+      }
+    ]
+  }
+}

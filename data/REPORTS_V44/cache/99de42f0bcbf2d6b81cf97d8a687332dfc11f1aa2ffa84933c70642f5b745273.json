@@ -1,0 +1,137 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 6,
+        "title": "Fichier:Son Goku vs Son Gohan (grand père).png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "pageid": 9504,
+        "ns": 6,
+        "title": "Fichier:Son Gohan (grand père).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 320641,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/47/Son_Gohan_%28grand_p%C3%A8re%29.png/revision/latest?cb=20150426193117&path-prefix=fr",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/47/Son_Gohan_%28grand_p%C3%A8re%29.png/revision/latest?cb=20150426193117&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Son_Gohan_(grand_p%C3%A8re).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=9504",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-04-26T19:31:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Son Gohan (grand père)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 9505,
+        "ns": 6,
+        "title": "Fichier:Son Gokû vs Son Gohan (grand père).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 384843,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/98/Son_Gok%C3%BB_vs_Son_Gohan_%28grand_p%C3%A8re%29.png/revision/latest?cb=20150426194637&path-prefix=fr",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/98/Son_Gok%C3%BB_vs_Son_Gohan_%28grand_p%C3%A8re%29.png/revision/latest?cb=20150426194637&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Son_Gok%C3%BB_vs_Son_Gohan_(grand_p%C3%A8re).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=9505",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-04-26T19:46:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Son Gokû vs Son Gohan (grand père)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 9506,
+        "ns": 6,
+        "title": "Fichier:Son Gohan au combat (grand père).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 351727,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/4b/Son_Gohan_au_combat_%28grand_p%C3%A8re%29.png/revision/latest?cb=20150426194711&path-prefix=fr",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/4b/Son_Gohan_au_combat_%28grand_p%C3%A8re%29.png/revision/latest?cb=20150426194711&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Son_Gohan_au_combat_(grand_p%C3%A8re).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=9506",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-04-26T19:47:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Son Gohan au combat (grand père)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 9507,
+        "ns": 6,
+        "title": "Fichier:Son Gohan TV Spécial.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 395021,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/8/83/Son_Gohan_TV_Sp%C3%A9cial.png/revision/latest?cb=20150426194955&path-prefix=fr",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/8/83/Son_Gohan_TV_Sp%C3%A9cial.png/revision/latest?cb=20150426194955&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Son_Gohan_TV_Sp%C3%A9cial.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=9507",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-04-26T19:49:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Son Gohan TV Spécial",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

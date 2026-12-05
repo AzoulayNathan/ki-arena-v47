@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Greed Island",
+        "pageid": 566,
+        "size": 3254,
+        "wordcount": 531,
+        "snippet": "",
+        "timestamp": "2024-10-10T11:20:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc de Greed Island",
+        "pageid": 15854,
+        "size": 975,
+        "wordcount": 145,
+        "snippet": "",
+        "timestamp": "2024-10-23T17:46:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cartes de G.I.",
+        "pageid": 1044,
+        "size": 7332,
+        "wordcount": 1071,
+        "snippet": "",
+        "timestamp": "2023-09-02T17:19:17Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Styx",
+        "pageid": 1995,
+        "size": 1878,
+        "wordcount": 298,
+        "snippet": "",
+        "timestamp": "2023-09-30T11:03:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sethan",
+        "pageid": 2429,
+        "size": 5779,
+        "wordcount": 855,
+        "snippet": "",
+        "timestamp": "2025-03-17T14:19:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Corps Saint",
+        "pageid": 5802,
+        "size": 10763,
+        "wordcount": 1609,
+        "snippet": "",
+        "timestamp": "2022-02-01T20:21:40Z"
+      }
+    ]
+  }
+}

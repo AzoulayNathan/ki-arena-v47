@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 315263,
+        "ns": 0,
+        "title": "Kinoko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104031,
+        "length": 5766,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kinoko",
+        "editurl": "https://onepiece.fandom.com/wiki/Kinoko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kinoko",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinoko Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinoko Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinoko Picture Book.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinoko Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

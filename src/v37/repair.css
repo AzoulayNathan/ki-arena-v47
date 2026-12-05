@@ -1,0 +1,176 @@
+/* KI ARENA V37 — targeted layout fixes. All content is live game HTML, never an image of a menu. */
+:root {--v37-ink:#081121;--v37-panel:#11213a;--v37-border:rgba(228,187,115,.48);--v37-paper:#f8f0df}
+*,*::before,*::after {box-sizing:border-box}
+body.v37-stable .a-main {min-width:0!important}
+body.v37-stable .a-header.v33-header .v33-nav {min-width:0!important;overflow-x:auto!important;scrollbar-width:thin}
+body.v37-stable .a-header.v33-header .v33-nav-link {flex-shrink:0!important;white-space:nowrap!important}
+body.v37-stable .a-header.v33-header .a-header-tools {min-width:0!important}
+body.v37-stable .a-header .a-button:disabled {opacity:.45!important;cursor:not-allowed!important}
+
+/* The original card chrome was retained, but its information no longer gets suppressed by rarity rules. */
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v19-face.v21-face {
+ width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;
+ aspect-ratio:2 / 3!important;display:block!important;position:relative!important;overflow:hidden!important;
+ isolation:isolate!important;container-type:inline-size!important;
+ border-width:3px!important;border-radius:13px!important;
+ transform:none!important;transition:box-shadow .18s ease,filter .18s ease!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face:is(:hover,:focus-within) {transform:translateY(-2px)!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-art {
+ position:absolute!important;inset:0!important;display:block!important;background:radial-gradient(circle at 50% 32%,#334360,#0d1930 80%)!important;overflow:hidden!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-art img {
+ display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 25%!important;opacity:1!important;filter:saturate(.91) contrast(1.05)!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-art img[hidden] {display:none!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-art:not(.missing):has(img:not([hidden])) .v21-art-placeholder {display:none!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-art.missing .v21-art-placeholder {
+ display:grid!important;place-items:center!important;inset:0!important;position:absolute!important;text-align:center;
+ font:900 clamp(24px,22cqw,54px)/1 Georgia,serif!important;color:#d4be96!important;
+ background:radial-gradient(ellipse at 50% 30%,#253b5a,#10192b)!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-top {
+ display:flex!important;position:absolute!important;top:6px!important;left:6px!important;right:6px!important;z-index:6!important;
+ align-items:flex-start!important;justify-content:space-between!important;gap:4px!important;
+ padding:0!important;background:none!important;border:0!important;backdrop-filter:none!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-top>b {
+ font:900 clamp(7px,5.2cqw,13px)/1.15 system-ui,sans-serif!important;color:#fff4da!important;
+ white-space:nowrap!important;padding:4px 5px!important;background:rgba(7,14,29,.82)!important;
+ border:1px solid rgba(255,255,255,.25)!important;border-radius:5px!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-top>span {
+ max-width:58%!important;width:auto!important;white-space:normal!important;text-wrap:balance!important;
+ text-align:center!important;padding:4px 6px!important;border-radius:5px!important;
+ font:850 clamp(7px,4.7cqw,12px)/1.12 system-ui,sans-serif!important;
+ background:rgba(9,17,34,.9)!important;color:var(--v36-rarity,#ead5ac)!important;
+ border:1px solid var(--v36-rarity,#deb86c)!important;
+ text-shadow:0 1px 3px #000b!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-copy {
+ position:absolute!important;left:0!important;right:0!important;bottom:0!important;z-index:7!important;
+ width:100%!important;min-height:28%!important;height:auto!important;max-height:46%!important;
+ padding:14% 6px 6px!important;margin:0!important;
+ background:linear-gradient(180deg,transparent 0%,rgba(5,12,24,.87) 24%,#071225 64%,#071225 100%)!important;
+ border:0!important;text-align:left!important;overflow:hidden!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-copy>strong {
+ display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+ font:850 clamp(12px,10.5cqw,27px)/1.02 'Arena Display',Impact,system-ui,sans-serif!important;
+ white-space:normal!important;overflow:hidden!important;overflow-wrap:anywhere!important;
+ max-height:2.08em!important;color:#fff6e5!important;text-transform:none!important;
+ margin:0 0 3px!important;text-shadow:0 2px 6px #000e!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-form,
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .rarity-rare .v21-card-form,
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .rarity-epic .v21-card-form,
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .rarity-legendary .v21-card-form {
+ display:block!important;font:650 clamp(8px,5cqw,13px)/1.25 system-ui,sans-serif!important;
+ color:#d5dfed!important;opacity:1!important;margin:2px 0 5px!important;
+ white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
+ max-width:100%!important;max-height:none!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-stats {
+ display:flex!important;align-items:center!important;justify-content:space-between!important;
+ flex-wrap:nowrap!important;gap:3px!important;width:100%!important;min-width:0!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-stats>b {
+ flex:0 1 auto!important;min-width:0!important;display:flex!important;align-items:center!important;
+ padding:3px 4px!important;border-radius:6px!important;white-space:nowrap!important;
+ font:850 clamp(10px,8cqw,19px)/1 system-ui,sans-serif!important;
+ color:#fff9ed!important;background:#14314a!important;border:1px solid #ffffff75!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-stats b.v21-hp {background:#9e3242!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-card-stats svg {height:1em!important;width:1em!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-speed {display:block!important;white-space:nowrap!important;font:800 clamp(8px,5.3cqw,13px)/1 system-ui,sans-serif!important;color:#e5e9f1!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-reflection {opacity:.07!important;pointer-events:none!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v24-rarity-layer {opacity:.25!important;pointer-events:none!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-rarity-fx {opacity:.25!important;pointer-events:none!important}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face.rarity7-epic {
+ --v36-rarity:#df4f53!important;--rarity:#df4f53!important;background:#210d18!important;border-color:#c63a44!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face.rarity7-divine {
+ --v36-rarity:#f5f0e2!important;--rarity:#f5f0e2!important;background:#f5f0e2!important;border-color:#fffaed!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face.rarity7-divine .v21-card-copy {
+ background:linear-gradient(180deg,transparent 0%,rgba(26,35,54,.88) 23%,#1d2942 70%,#1d2942 100%)!important;
+}
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face.rarity7-divine .v21-card-copy>strong,
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face.rarity7-divine .v21-card-form,
+body.v37-stable.v25-app.v24-app.v22-app.v21-app.arena-v10.arena-v11 .v21-face.rarity7-divine .v21-card-stats {color:#fff7ea!important}
+.v37-effect-count {position:absolute!important;top:31px!important;left:7px!important;z-index:7!important;
+ padding:2px 5px!important;border-radius:5px!important;background:rgba(6,13,26,.76)!important;
+ border:1px solid rgba(255,255,255,.35)!important;color:#ffdf9a!important;
+ font:850 clamp(8px,5cqw,12px)/1.25 system-ui,sans-serif!important;pointer-events:none!important}
+
+/* Avoid card cut-offs in each actual view. Desktop draft = 3 real offers. */
+body.v37-stable .v36-draft-layout {grid-template-columns:clamp(170px,16vw,235px) minmax(0,1fr) clamp(215px,20vw,285px)!important;gap:14px!important;min-width:0!important;align-items:start!important}
+body.v37-stable .v36-draft-offers {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;min-width:0!important;align-items:stretch!important}
+body.v37-stable .v36-draft-choice {min-width:0!important;overflow:visible!important;padding:12px 10px 14px!important;isolation:isolate}
+body.v37-stable .v36-draft-face {width:100%!important;max-width:235px!important;min-width:0!important;margin:6px auto 10px!important;display:block!important;position:relative!important}
+body.v37-stable .v36-draft-face>.a-card,
+body.v37-stable .v36-draft-face .v19-gear-face,
+body.v37-stable .v36-draft-face .v21-face {width:100%!important;max-width:none!important;min-width:0!important;overflow:visible!important;margin:0!important}
+body.v37-stable .v36-draft-face .v21-face {overflow:hidden!important}
+body.v37-stable .v36-offer-name {margin:9px 0!important}
+body.v37-stable .v36-offer-name b {white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden!important;font-size:clamp(13px,1.3vw,17px)!important;line-height:1.15!important}
+body.v37-stable .v36-draft-choice .v36-choose {margin-top:auto!important;min-height:45px!important;position:relative!important;z-index:10!important}
+body.v37-stable .v36-draft-details {max-height:650px!important;overflow-y:auto!important;min-width:0!important}
+body.v37-stable .v36-draft-detail li small {font-size:12px!important;line-height:1.45!important}
+body.v37-stable .v36-team-row img {width:47px!important;height:56px!important;object-fit:cover!important;object-position:center 22%!important;flex-shrink:0!important}
+
+/* Collection: larger readable cards and usable controls even when no cards have been won yet. */
+body.v37-stable .c-results .a-collection-grid {grid-template-columns:repeat(auto-fill,minmax(175px,1fr))!important;gap:16px!important;align-items:start!important}
+body.v37-stable .c-entry {min-width:0!important;overflow:visible!important;position:relative!important;padding:10px!important}
+body.v37-stable .c-entry .c-face {display:block!important;width:100%!important;min-width:0!important;position:relative!important;overflow:visible!important}
+body.v37-stable .c-entry .a-card {display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;position:relative!important;overflow:visible!important;margin:0!important}
+body.v37-stable .c-entry .v21-face {width:100%!important;max-width:100%!important;overflow:hidden!important}
+body.v37-stable .c-entry.v192-unowned {opacity:1!important}
+body.v37-stable .c-entry.v192-unowned .v21-face {opacity:.86!important;filter:saturate(.85)!important}
+body.v37-stable .c-entry .c-card-meta {min-height:55px!important;display:grid!important;gap:3px!important;align-content:start!important;padding:9px 2px!important}
+body.v37-stable .c-entry .c-card-meta b {font-size:14px!important;color:#fff1d6!important;white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.2!important}
+body.v37-stable .c-entry .c-card-meta span,body.v37-stable .c-entry .c-card-meta small {font-size:11px!important;line-height:1.3!important}
+body.v37-stable .c-results .v191-kind-tabs button {font-size:13px!important}
+body.v37-stable .c-search-row label {min-width:0!important}
+body.v37-stable .c-results .a-card-info {z-index:12!important;right:7px!important;top:7px!important}
+
+/* Equipment cards need a dedicated crop; readable full image, no giant cropped icon. */
+body.v37-stable .v21-face.v21-equipment .v21-card-art {background:radial-gradient(circle,#253b5e,#0c1428 80%)!important}
+body.v37-stable .v21-face.v21-equipment .v21-card-art img {object-fit:contain!important;object-position:center 30%!important;padding:13% 7% 26%!important}
+body.v37-stable .v21-face.v21-equipment .v21-card-copy {min-height:30%!important}
+
+/* Keep pack previews correctly sized and not obstructed by overlays. */
+body.v37-stable .v36-pack-worlds {gap:12px!important}
+body.v37-stable .v36-pack-worlds button {overflow:hidden!important;min-width:0!important}
+body.v37-stable .v36-pack-worlds button img {width:100%!important;height:148px!important;object-fit:contain!important;max-width:130px!important}
+body.v37-stable .v192-pack-room .v192-booster {max-width:100%!important;object-fit:contain!important;overflow:visible!important}
+body.v37-stable .v192-reveal-card .v21-face {max-width:200px!important}
+@media (max-width:1180px) {
+ body.v37-stable .v36-draft-layout {grid-template-columns:205px minmax(0,1fr)!important;}
+ body.v37-stable .v36-draft-details {grid-column:1/-1!important;max-height:none!important;}
+ body.v37-stable .v36-draft-offers {grid-column:2!important;}
+}
+@media (max-width:760px) {
+ body.v37-stable .v36-draft-layout {display:flex!important;flex-direction:column!important;gap:14px!important;}
+ body.v37-stable .v36-draft-roster {width:100%!important;order:2!important;max-height:220px!important;overflow:auto!important;}
+ body.v37-stable .v36-draft-offers {display:flex!important;width:100%!important;overflow-x:auto!important;scroll-snap-type:x mandatory!important;gap:12px!important;padding:10px 3px 18px!important;order:1!important;}
+ body.v37-stable .v36-draft-choice {flex:0 0 min(72vw,275px)!important;scroll-snap-align:center!important;}
+ body.v37-stable .v36-draft-details {width:100%!important;order:3!important;}
+ body.v37-stable .c-layout {display:block!important;}
+ body.v37-stable .c-filters {display:none!important;}
+ body.v37-stable .c-filters.open {display:block!important;margin-bottom:12px!important;}
+ body.v37-stable .c-results .a-collection-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;}
+ body.v37-stable .c-results {padding:10px!important;}
+ body.v37-stable .c-entry {padding:6px!important;}
+ body.v37-stable .v36-pack-worlds {grid-template-columns:repeat(3,minmax(0,1fr))!important;}
+ body.v37-stable .v36-pack-worlds button img {height:110px!important;}
+}
+@media (max-width:400px) {
+ body.v37-stable .c-results .a-collection-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;}
+ body.v37-stable .v36-pack-worlds {grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+}
+@media(prefers-reduced-motion:reduce) {
+ body.v37-stable .v21-face,body.v37-stable .v36-draft-choice {animation:none!important;transition:none!important;transform:none!important;}
+}
+
+body.v37-stable.v21-app.arena-v10.arena-v11{background:#080f20!important;color:#f8f0df!important}

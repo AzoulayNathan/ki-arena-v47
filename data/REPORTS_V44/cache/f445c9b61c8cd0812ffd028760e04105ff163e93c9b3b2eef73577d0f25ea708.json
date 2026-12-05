@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 488659,
+        "ns": 0,
+        "title": "Charlotte Mélisée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475908,
+        "length": 2791,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_M%C3%A9lis%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_M%C3%A9lis%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_M%C3%A9lis%C3%A9e",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mélisée Chapitre 854.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mélisée Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mélisée Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cymbal",
+        "pageid": 2818,
+        "size": 7369,
+        "wordcount": 1079,
+        "snippet": "",
+        "timestamp": "2026-11-02T07:14:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Electric Shock Wave",
+        "pageid": 222246,
+        "size": 2810,
+        "wordcount": 391,
+        "snippet": "",
+        "timestamp": "2025-12-29T00:00:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yajirobe's Prey",
+        "pageid": 342138,
+        "size": 3476,
+        "wordcount": 515,
+        "snippet": "",
+        "timestamp": "2026-03-08T21:17:41Z"
+      }
+    ]
+  }
+}

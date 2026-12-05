@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348918,
+        "ns": 0,
+        "title": "Sukare Tainen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132702,
+        "length": 3543,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sukare_Tainen",
+        "editurl": "https://onepiece.fandom.com/wiki/Sukare_Tainen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sukare_Tainen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sukare Tainen Defeated By Bege.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sukare Tainen Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sukare Tainen Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

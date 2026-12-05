@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gantonio",
+        "pageid": 354605,
+        "size": 2942,
+        "wordcount": 427,
+        "snippet": "",
+        "timestamp": "2026-06-15T11:01:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killkhan",
+        "pageid": 356643,
+        "size": 3630,
+        "wordcount": 509,
+        "snippet": "",
+        "timestamp": "2026-09-07T04:26:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bjorn (Pirate)",
+        "pageid": 354051,
+        "size": 3045,
+        "wordcount": 436,
+        "snippet": "",
+        "timestamp": "2026-08-18T20:49:30Z"
+      }
+    ]
+  }
+}

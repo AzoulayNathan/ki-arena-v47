@@ -1,0 +1,72 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 12551,
+        "ns": 0,
+        "title": "Grand roi Enma",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T15:23:57Z",
+        "lastrevid": 119076,
+        "length": 6297,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Grand_roi_Enma",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Grand_roi_Enma?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Grand_roi_Enma",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:2983487291 1 5 l0U1sIz0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:319796650.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-Ball-Super-Épisode-93-37.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EnmaColère.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EnmaDaio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EnmaDaioh.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enma Daio (1).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enma Film 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Enmaépisode11dkai.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hqdefau.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Re Yammer1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roi Emma.png"
+          }
+        ]
+      }
+    ]
+  }
+}

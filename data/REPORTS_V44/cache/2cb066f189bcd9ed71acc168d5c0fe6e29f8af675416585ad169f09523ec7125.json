@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nugui",
+        "pageid": 67273,
+        "size": 6457,
+        "wordcount": 1044,
+        "snippet": "",
+        "timestamp": "2026-08-13T19:19:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nugui/Image Gallery",
+        "pageid": 67274,
+        "size": 726,
+        "wordcount": 89,
+        "snippet": "",
+        "timestamp": "2026-08-13T19:15:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 413",
+        "pageid": 116733,
+        "size": 10867,
+        "wordcount": 1715,
+        "snippet": "",
+        "timestamp": "2026-09-14T07:42:35Z"
+      }
+    ]
+  }
+}

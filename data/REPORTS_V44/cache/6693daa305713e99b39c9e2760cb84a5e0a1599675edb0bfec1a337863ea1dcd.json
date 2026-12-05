@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 51494,
+        "ns": 6,
+        "title": "File:Great Michael Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 50036,
+            "width": 336,
+            "height": 336,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Great_Michael_Portrait.png/revision/latest?cb=20260814092236",
+            "thumbwidth": 336,
+            "thumbheight": 336,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Great_Michael_Portrait.png/revision/latest?cb=20260814092236",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Great_Michael_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=51494",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-14T09:22:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Great Michael Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 273173,
+        "ns": 6,
+        "title": "File:Great Michael Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 172051,
+            "width": 310,
+            "height": 430,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Great_Michael_Manga_Infobox.png/revision/latest?cb=20150802010207",
+            "thumbwidth": 310,
+            "thumbheight": 430,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Great_Michael_Manga_Infobox.png/revision/latest?cb=20150802010207",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Great_Michael_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=273173",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-02T01:02:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Great Michael Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

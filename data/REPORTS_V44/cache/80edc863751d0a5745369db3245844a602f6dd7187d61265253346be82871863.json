@@ -1,0 +1,383 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Golden Den Den Mushi",
+        "to": "Den Den Mushi",
+        "tofragment": "Golden Den Den Mushi"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Sort Return",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sort_Return",
+        "editurl": "https://onepiece.fandom.com/wiki/Sort_Return?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sort_Return"
+      },
+      {
+        "ns": 0,
+        "title": "Sort Trace",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sort_Trace",
+        "editurl": "https://onepiece.fandom.com/wiki/Sort_Trace?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sort_Trace"
+      },
+      {
+        "ns": 0,
+        "title": "Écouteur des agents Baroque Works",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/%C3%89couteur_des_agents_Baroque_Works",
+        "editurl": "https://onepiece.fandom.com/wiki/%C3%89couteur_des_agents_Baroque_Works?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/%C3%89couteur_des_agents_Baroque_Works"
+      },
+      {
+        "ns": 0,
+        "title": "Mini transpondeur de la Marine",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mini_transpondeur_de_la_Marine",
+        "editurl": "https://onepiece.fandom.com/wiki/Mini_transpondeur_de_la_Marine?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mini_transpondeur_de_la_Marine"
+      },
+      {
+        "ns": 0,
+        "title": "Nautical Compass d'East Blue",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Nautical_Compass_d%27East_Blue",
+        "editurl": "https://onepiece.fandom.com/wiki/Nautical_Compass_d%27East_Blue?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nautical_Compass_d%27East_Blue"
+      },
+      {
+        "ns": 0,
+        "title": "Livre du joueur Greed Island",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Livre_du_joueur_Greed_Island",
+        "editurl": "https://onepiece.fandom.com/wiki/Livre_du_joueur_Greed_Island?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Livre_du_joueur_Greed_Island"
+      },
+      {
+        "ns": 0,
+        "title": "Trousse médicale de Chopper",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Trousse_m%C3%A9dicale_de_Chopper",
+        "editurl": "https://onepiece.fandom.com/wiki/Trousse_m%C3%A9dicale_de_Chopper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Trousse_m%C3%A9dicale_de_Chopper"
+      },
+      {
+        "ns": 0,
+        "title": "Traceur des courants marins",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Traceur_des_courants_marins",
+        "editurl": "https://onepiece.fandom.com/wiki/Traceur_des_courants_marins?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Traceur_des_courants_marins"
+      },
+      {
+        "ns": 0,
+        "title": "Carnet des Road Ponéglyphes",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Carnet_des_Road_Pon%C3%A9glyphes",
+        "editurl": "https://onepiece.fandom.com/wiki/Carnet_des_Road_Pon%C3%A9glyphes?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Carnet_des_Road_Pon%C3%A9glyphes"
+      },
+      {
+        "ns": 0,
+        "title": "Mégaphone du Den Den Mushi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/M%C3%A9gaphone_du_Den_Den_Mushi",
+        "editurl": "https://onepiece.fandom.com/wiki/M%C3%A9gaphone_du_Den_Den_Mushi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/M%C3%A9gaphone_du_Den_Den_Mushi"
+      },
+      {
+        "ns": 0,
+        "title": "Kit de navigation de Robin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kit_de_navigation_de_Robin",
+        "editurl": "https://onepiece.fandom.com/wiki/Kit_de_navigation_de_Robin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kit_de_navigation_de_Robin"
+      },
+      {
+        "ns": 0,
+        "title": "Coquille-flamme de Skypiea",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Coquille-flamme_de_Skypiea",
+        "editurl": "https://onepiece.fandom.com/wiki/Coquille-flamme_de_Skypiea?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Coquille-flamme_de_Skypiea"
+      },
+      {
+        "ns": 0,
+        "title": "Clé de prison d'Impel Down",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Cl%C3%A9_de_prison_d%27Impel_Down",
+        "editurl": "https://onepiece.fandom.com/wiki/Cl%C3%A9_de_prison_d%27Impel_Down?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cl%C3%A9_de_prison_d%27Impel_Down"
+      },
+      {
+        "ns": 0,
+        "title": "Panneau de l'Eternal Pose",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Panneau_de_l%27Eternal_Pose",
+        "editurl": "https://onepiece.fandom.com/wiki/Panneau_de_l%27Eternal_Pose?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Panneau_de_l%27Eternal_Pose"
+      },
+      {
+        "ns": 0,
+        "title": "Masque anti-gaz de Caesar",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Masque_anti-gaz_de_Caesar",
+        "editurl": "https://onepiece.fandom.com/wiki/Masque_anti-gaz_de_Caesar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Masque_anti-gaz_de_Caesar"
+      },
+      {
+        "ns": 0,
+        "title": "Kit d'observation de Nami",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kit_d%27observation_de_Nami",
+        "editurl": "https://onepiece.fandom.com/wiki/Kit_d%27observation_de_Nami?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kit_d%27observation_de_Nami"
+      },
+      {
+        "ns": 0,
+        "title": "Carnet du médecin de Drum",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Carnet_du_m%C3%A9decin_de_Drum",
+        "editurl": "https://onepiece.fandom.com/wiki/Carnet_du_m%C3%A9decin_de_Drum?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Carnet_du_m%C3%A9decin_de_Drum"
+      },
+      {
+        "ns": 0,
+        "title": "Boussole du Nouveau Monde",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Boussole_du_Nouveau_Monde",
+        "editurl": "https://onepiece.fandom.com/wiki/Boussole_du_Nouveau_Monde?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Boussole_du_Nouveau_Monde"
+      },
+      {
+        "ns": 0,
+        "title": "Sifflet de la Marine G-5",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sifflet_de_la_Marine_G-5",
+        "editurl": "https://onepiece.fandom.com/wiki/Sifflet_de_la_Marine_G-5?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sifflet_de_la_Marine_G-5"
+      },
+      {
+        "pageid": 2210,
+        "ns": 0,
+        "title": "Den Den Mushi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:06:03Z",
+        "lastrevid": 2138625,
+        "length": 35562,
+        "fullurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi",
+        "editurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:16th Branch's Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caesar Clown Talking Through Trafalgar Law's Den Den Mushi.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cellphone Den Den Mushi One Piece School.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Den Den Mushi Freed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Den Den Mushi Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dengo Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earpiece Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earpiece Den Den Mushi Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:F-Wani Summoning-Exclusive Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Garp Den Den Mushi Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Golden Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Horned Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Livestream Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mihawk Using an Earpiece Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mont-d'Or's personalized Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mosa Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Projector Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roger At Age 33.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sabaody Archipelago Proko.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shiki's Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Silver Alliance's Den Den Mushi Earpiece.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Silver Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Small Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smart Tanishi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snail Projector.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Virtual Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Visual Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:White Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wild Den Den Mushi.png"
+          }
+        ]
+      }
+    ]
+  }
+}

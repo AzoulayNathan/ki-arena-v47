@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 116640,
+        "ns": 0,
+        "title": "Lizlura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424432,
+        "length": 2023,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Lizlura",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Lizlura?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Lizlura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lizlura SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

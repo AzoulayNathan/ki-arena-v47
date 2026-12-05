@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Seastone",
+        "pageid": 2541,
+        "size": 17127,
+        "wordcount": 2671,
+        "snippet": "",
+        "timestamp": "2026-07-02T15:35:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 169",
+        "pageid": 5705,
+        "size": 3346,
+        "wordcount": 512,
+        "snippet": "",
+        "timestamp": "2024-08-23T18:10:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nanashaku Jitte",
+        "pageid": 22352,
+        "size": 5258,
+        "wordcount": 780,
+        "snippet": "",
+        "timestamp": "2024-12-29T19:07:24Z"
+      }
+    ]
+  }
+}

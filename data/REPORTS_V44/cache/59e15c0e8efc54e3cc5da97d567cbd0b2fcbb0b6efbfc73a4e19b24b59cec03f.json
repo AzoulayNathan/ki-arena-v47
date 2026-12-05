@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329423,
+        "ns": 6,
+        "title": "File:Serizawa Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 307718,
+            "width": 524,
+            "height": 1158,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Serizawa_Manga_Infobox.png/revision/latest?cb=20211213184724",
+            "thumbwidth": 524,
+            "thumbheight": 1158,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Serizawa_Manga_Infobox.png/revision/latest?cb=20211213184724",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Serizawa_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329423",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-12-13T18:47:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Serizawa Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 330270,
+        "ns": 6,
+        "title": "File:Serizawa Digital Colored Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 582072,
+            "width": 491,
+            "height": 590,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/46/Serizawa_Digital_Colored_Manga.png/revision/latest?cb=20210826173639",
+            "thumbwidth": 491,
+            "thumbheight": 590,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/46/Serizawa_Digital_Colored_Manga.png/revision/latest?cb=20210826173639",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Serizawa_Digital_Colored_Manga.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330270",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-08-26T17:36:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Serizawa Digital Colored Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

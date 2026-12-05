@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Douzan",
+        "pageid": 355620,
+        "size": 2312,
+        "wordcount": 300,
+        "snippet": "",
+        "timestamp": "2026-12-01T23:46:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dosundada",
+        "pageid": 350127,
+        "size": 2088,
+        "wordcount": 285,
+        "snippet": "",
+        "timestamp": "2026-07-13T14:15:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dobon",
+        "pageid": 312134,
+        "size": 5652,
+        "wordcount": 862,
+        "snippet": "",
+        "timestamp": "2026-10-19T01:09:54Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Reverse Summoning Technique",
+        "pageid": 11268,
+        "size": 3099,
+        "wordcount": 459,
+        "snippet": "",
+        "timestamp": "2026-04-22T16:01:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Naruto: Gekitō Ninja Taisen! 4",
+        "pageid": 3426,
+        "size": 19568,
+        "wordcount": 3116,
+        "snippet": "",
+        "timestamp": "2024-12-29T09:38:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Search for Tsunade",
+        "pageid": 3156,
+        "size": 34250,
+        "wordcount": 5669,
+        "snippet": "",
+        "timestamp": "2026-07-07T20:51:41Z"
+      }
+    ]
+  }
+}

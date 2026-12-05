@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Senzu Bean",
+        "pageid": 3162,
+        "size": 28521,
+        "wordcount": 4703,
+        "snippet": "",
+        "timestamp": "2026-11-26T10:39:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "French dub",
+        "pageid": 575506,
+        "size": 37088,
+        "wordcount": 5795,
+        "snippet": "",
+        "timestamp": "2025-11-20T21:46:04Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Thorman",
+        "pageid": 617055,
+        "size": 6084,
+        "wordcount": 921,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:43:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pierre de Soleil",
+        "pageid": 615627,
+        "size": 2280,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2026-05-22T12:23:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Peinture Murale d'Erbaf",
+        "pageid": 616275,
+        "size": 4155,
+        "wordcount": 573,
+        "snippet": "",
+        "timestamp": "2026-07-10T13:39:15Z"
+      }
+    ]
+  }
+}

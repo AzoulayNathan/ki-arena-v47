@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gasu Gasu no Mi",
+        "pageid": 8368,
+        "size": 13202,
+        "wordcount": 2131,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:37:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "César Clown",
+        "pageid": 8218,
+        "size": 72715,
+        "wordcount": 12574,
+        "snippet": "",
+        "timestamp": "2026-12-03T10:53:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 671",
+        "pageid": 9388,
+        "size": 7409,
+        "wordcount": 1173,
+        "snippet": "",
+        "timestamp": "2026-08-24T19:15:58Z"
+      }
+    ]
+  }
+}

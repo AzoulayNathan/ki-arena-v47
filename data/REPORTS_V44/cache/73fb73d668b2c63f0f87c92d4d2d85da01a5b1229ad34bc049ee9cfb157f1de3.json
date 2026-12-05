@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pop Green",
+        "pageid": 41823,
+        "size": 5174,
+        "wordcount": 793,
+        "snippet": "",
+        "timestamp": "2026-05-22T11:56:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Usopp Tactics/Kuro Kabuto",
+        "pageid": 104000,
+        "size": 22590,
+        "wordcount": 3319,
+        "snippet": "",
+        "timestamp": "2026-04-24T05:16:58Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 321649,
+        "ns": 0,
+        "title": "Jade Ormami",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1471216,
+        "length": 2417,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Jade_Ormami",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Jade_Ormami?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Jade_Ormami",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jade Ormami Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jade Ormami Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jade Ormami Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

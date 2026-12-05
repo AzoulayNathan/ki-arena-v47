@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 13398,
+        "ns": 0,
+        "title": "Mule",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471635,
+        "length": 2808,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Mule",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Mule?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Mule",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ENA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mule Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mule Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mule Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

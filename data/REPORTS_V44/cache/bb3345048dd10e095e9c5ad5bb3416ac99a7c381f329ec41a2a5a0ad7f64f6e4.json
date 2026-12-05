@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329476,
+        "ns": 0,
+        "title": "Tabuhachiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104795,
+        "length": 5753,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tabuhachiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Tabuhachiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tabuhachiro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tabuhachiro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tabuhachiro Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tabuhachiro Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tabuhachiro Second Color Scheme.png"
+          }
+        ]
+      }
+    ]
+  }
+}

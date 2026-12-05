@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4790,
+        "ns": 0,
+        "title": "Remora",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T20:17:14Z",
+        "lastrevid": 424128,
+        "length": 2529,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Remora",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Remora?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Remora",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ortho siblings badge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Remora.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Remora Template.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

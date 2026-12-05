@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 6631,
+        "ns": 6,
+        "title": "File:Fata Morgana.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3680051,
+            "width": 1912,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Fata_Morgana.PNG/revision/latest/scale-to-width-down/768?cb=20250501020246",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Fata_Morgana.PNG/revision/latest?cb=20250501020246",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Fata_Morgana.PNG",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=6631",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-01T02:02:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Fata Morgana",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 183593,
+        "ns": 6,
+        "title": "File:Perfect Clima-Tact.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2819502,
+            "width": 1714,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/65/Perfect_Clima-Tact.png/revision/latest/scale-to-width-down/768?cb=20250501020238",
+            "thumbwidth": 768,
+            "thumbheight": 484,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/65/Perfect_Clima-Tact.png/revision/latest?cb=20250501020238",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Perfect_Clima-Tact.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=183593",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-01T02:02:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Perfect Clima-Tact",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 190071,
+        "ns": 6,
+        "title": "File:Thunder Lance Tempo.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1848997,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/45/Thunder_Lance_Tempo.png/revision/latest/scale-to-width-down/768?cb=20240721184007",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/45/Thunder_Lance_Tempo.png/revision/latest?cb=20240721184007",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Thunder_Lance_Tempo.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=190071",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-21T18:40:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Thunder Lance Tempo",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

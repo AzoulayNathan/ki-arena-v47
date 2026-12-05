@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tserriednich Hoicoro",
+        "pageid": 13448,
+        "size": 19741,
+        "wordcount": 3370,
+        "snippet": "",
+        "timestamp": "2026-09-10T22:23:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Senritsu",
+        "pageid": 570,
+        "size": 20887,
+        "wordcount": 3457,
+        "snippet": "",
+        "timestamp": "2025-03-14T22:07:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Techniques de Nen",
+        "pageid": 1671,
+        "size": 44380,
+        "wordcount": 6533,
+        "snippet": "",
+        "timestamp": "2022-12-20T23:32:43Z"
+      }
+    ]
+  }
+}

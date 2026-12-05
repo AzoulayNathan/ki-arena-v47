@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 11
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bruford/fr",
+        "pageid": 141677,
+        "size": 25973,
+        "wordcount": 3345,
+        "snippet": "apparition <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Bruford</span> Apparition complète Le passé <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Bruford</span> et Tarkus dans le manga <span class=\"searchmatch\">Bruford</span> enragé <span class=\"searchmatch\">Bruford&#039;s</span> Danse Macab-Hair in the manga <span class=\"searchmatch\">Bruford</span> maniant",
+        "timestamp": "2026-11-19T20:33:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Luck and Pluck/fr",
+        "pageid": 180470,
+        "size": 6075,
+        "wordcount": 776,
+        "snippet": "Courage&quot;) est une <span class=\"searchmatch\">épée</span> utilisée par <span class=\"searchmatch\">Bruford</span> et Jonathan Joestar dans la première partie <span class=\"searchmatch\">de</span> JoJo&#039;s Bizarre Adventure, Phantom Blood. Cette <span class=\"searchmatch\">épée</span> appartenait originellement",
+        "timestamp": "2025-11-11T20:48:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jonathan Joestar/fr",
+        "pageid": 122953,
+        "size": 42680,
+        "wordcount": 5955,
+        "snippet": "des mouvement rapides, <span class=\"searchmatch\">de</span> l&#039;agilité et un jeu <span class=\"searchmatch\">de</span> jambes impressionnant qui permet <span class=\"searchmatch\">de</span> donner l&#039;impression <span class=\"searchmatch\">de</span> créer des clones <span class=\"searchmatch\">de</span> soi en marchant. Onde Hypnotique",
+        "timestamp": "2026-11-23T19:02:11Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 160
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Secco",
+        "pageid": 3861,
+        "size": 27171,
+        "wordcount": 3473,
+        "snippet": "Card; <span class=\"searchmatch\">Secco</span> Cioccolata &amp; <span class=\"searchmatch\">Secco</span> <span class=\"searchmatch\">Oasis</span> Real Paint Sheet Weiß Schwarz; He Who Sinks Into the Ground, <span class=\"searchmatch\">Secco</span> &amp; <span class=\"searchmatch\">Oasis</span> He Who Sinks Into the Ground, <span class=\"searchmatch\">Secco</span> &amp; Oasis",
+        "timestamp": "2026-12-03T02:21:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oasis",
+        "pageid": 3206,
+        "size": 12545,
+        "wordcount": 1537,
+        "snippet": "Card; <span class=\"searchmatch\">Secco</span> Cioccolata &amp; <span class=\"searchmatch\">Secco</span> <span class=\"searchmatch\">Oasis</span> Real Paint Sheet Weiß Schwarz; He Who Sinks Into the Ground, <span class=\"searchmatch\">Secco</span> &amp; <span class=\"searchmatch\">Oasis</span> He Who Sinks Into the Ground, <span class=\"searchmatch\">Secco</span> &amp; Oasis",
+        "timestamp": "2026-11-18T05:49:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Drug Dealing Passerby",
+        "pageid": 279916,
+        "size": 4136,
+        "wordcount": 503,
+        "snippet": "him solidifies Latte&#039;s worth to both <span class=\"searchmatch\">Secco</span> and Cioccolata. He watches in fear seeing Cioccolata pet <span class=\"searchmatch\">Secco</span> while <span class=\"searchmatch\">Secco</span> pets Latte, excessively praising each",
+        "timestamp": "2026-07-03T13:36:19Z"
+      }
+    ]
+  }
+}

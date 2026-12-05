@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 72
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Anjuro Katagiri",
+        "pageid": 169,
+        "size": 24922,
+        "wordcount": 2867,
+        "snippet": "awakening <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace</span> <span class=\"searchmatch\">Angelo</span> floods the interrogation room <span class=\"searchmatch\">Angelo</span> escapes the police station <span class=\"searchmatch\">Angelo</span> waiting in the park to take over someone <span class=\"searchmatch\">Angelo</span> deciding",
+        "timestamp": "2026-11-30T04:05:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Aqua Necklace",
+        "pageid": 202,
+        "size": 11179,
+        "wordcount": 1198,
+        "snippet": "to Josuke through <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace</span> <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace</span> threatens Josuke for foiling his robbery <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace</span> with its master <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace</span> materializing from blood",
+        "timestamp": "2026-11-22T03:27:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ryohei Higashikata",
+        "pageid": 3462,
+        "size": 19269,
+        "wordcount": 2459,
+        "snippet": "When Masaya&#039;s friend dies due to <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace</span> and the former attempts to rob a convenience store under <span class=\"searchmatch\">Aqua</span> <span class=\"searchmatch\">Necklace&#039;s</span> control, he becomes saddened and",
+        "timestamp": "2026-11-22T03:25:43Z"
+      }
+    ]
+  }
+}

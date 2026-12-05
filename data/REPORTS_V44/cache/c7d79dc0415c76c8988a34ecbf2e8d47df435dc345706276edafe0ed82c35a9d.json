@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3980,
+        "ns": 6,
+        "title": "Fichier:RedRibbonArmyFlag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 81311,
+            "width": 553,
+            "height": 382,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/8/88/RedRibbonArmyFlag.png/revision/latest?cb=20130719145824&path-prefix=fr",
+            "thumbwidth": 553,
+            "thumbheight": 382,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/8/88/RedRibbonArmyFlag.png/revision/latest?cb=20130719145824&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:RedRibbonArmyFlag.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=3980",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-07-19T14:58:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "RedRibbonArmyFlag",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 26499,
+        "ns": 6,
+        "title": "Fichier:Tori Bot 2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15118,
+            "width": 188,
+            "height": 190,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/53/Tori_Bot_2.png/revision/latest?cb=20171201174704&path-prefix=fr",
+            "thumbwidth": 188,
+            "thumbheight": 190,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/53/Tori_Bot_2.png/revision/latest?cb=20171201174704&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Tori_Bot_2.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=26499",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-12-01T17:47:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tori Bot 2",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 44026,
+        "ns": 6,
+        "title": "Fichier:N°16 du Futur.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1114587,
+            "width": 991,
+            "height": 517,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/42/N%C2%B016_du_Futur.png/revision/latest/scale-to-width-down/768?cb=20230703191204&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 401,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/42/N%C2%B016_du_Futur.png/revision/latest?cb=20230703191204&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:N%C2%B016_du_Futur.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=44026",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-03T19:12:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "N°16 du Futur",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

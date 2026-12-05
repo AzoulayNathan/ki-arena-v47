@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Eliza",
+        "pageid": 4055,
+        "size": 3725,
+        "wordcount": 525,
+        "snippet": "",
+        "timestamp": "2026-08-22T19:32:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eliza/Image Gallery",
+        "pageid": 22041,
+        "size": 3261,
+        "wordcount": 389,
+        "snippet": "",
+        "timestamp": "2024-06-26T00:11:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Squala",
+        "pageid": 4056,
+        "size": 17676,
+        "wordcount": 2789,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:04:23Z"
+      }
+    ]
+  }
+}

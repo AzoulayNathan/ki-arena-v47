@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gogeta",
+        "pageid": 1927,
+        "size": 95854,
+        "wordcount": 15343,
+        "snippet": "",
+        "timestamp": "2026-11-13T19:39:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "EX Gogeta",
+        "pageid": 561315,
+        "size": 8880,
+        "wordcount": 1384,
+        "snippet": "",
+        "timestamp": "2026-11-09T09:36:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fusion Dance",
+        "pageid": 3717,
+        "size": 24739,
+        "wordcount": 3938,
+        "snippet": "",
+        "timestamp": "2026-11-28T22:06:28Z"
+      }
+    ]
+  }
+}

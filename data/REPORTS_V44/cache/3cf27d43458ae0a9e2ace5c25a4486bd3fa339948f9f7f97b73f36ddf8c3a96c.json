@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347899,
+        "ns": 6,
+        "title": "File:Horseman Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 433046,
+            "width": 392,
+            "height": 886,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/71/Horseman_Anime_Infobox.png/revision/latest?cb=20240905092341",
+            "thumbwidth": 392,
+            "thumbheight": 886,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/71/Horseman_Anime_Infobox.png/revision/latest?cb=20240905092341",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Horseman_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347899",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-05T09:23:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Horseman Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347982,
+        "ns": 6,
+        "title": "File:Horseman Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 28294,
+            "width": 169,
+            "height": 472,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Horseman_Manga_Infobox.png/revision/latest?cb=20240907144257",
+            "thumbwidth": 169,
+            "thumbheight": 472,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Horseman_Manga_Infobox.png/revision/latest?cb=20240907144257",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Horseman_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347982",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-07T14:42:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Horseman Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

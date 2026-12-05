@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "All Blue",
+        "pageid": 2978,
+        "size": 3333,
+        "wordcount": 545,
+        "snippet": "",
+        "timestamp": "2026-02-20T08:18:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Blue Sea",
+        "pageid": 4591,
+        "size": 6281,
+        "wordcount": 1009,
+        "snippet": "",
+        "timestamp": "2026-03-28T20:52:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "West Blue",
+        "pageid": 2958,
+        "size": 12830,
+        "wordcount": 2017,
+        "snippet": "",
+        "timestamp": "2026-09-20T06:40:29Z"
+      }
+    ]
+  }
+}

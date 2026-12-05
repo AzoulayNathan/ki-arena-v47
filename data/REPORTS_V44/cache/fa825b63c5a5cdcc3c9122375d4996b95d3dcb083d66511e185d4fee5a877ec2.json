@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 346959,
+        "ns": 6,
+        "title": "File:Hanafuda Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 172984,
+            "width": 769,
+            "height": 932,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Hanafuda_Manga_Infobox.png/revision/latest/scale-to-width-down/768?cb=20250630205326",
+            "thumbwidth": 768,
+            "thumbheight": 931,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Hanafuda_Manga_Infobox.png/revision/latest?cb=20250630205326",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hanafuda_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=346959",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-30T20:53:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hanafuda Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 346960,
+        "ns": 6,
+        "title": "File:Hanafuda Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 42633,
+            "width": 180,
+            "height": 180,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Hanafuda_Portrait.png/revision/latest?cb=20260304213111",
+            "thumbwidth": 180,
+            "thumbheight": 180,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Hanafuda_Portrait.png/revision/latest?cb=20260304213111",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Hanafuda_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=346960",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-04T21:31:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hanafuda Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 595064,
+        "ns": 6,
+        "title": "File:The Jilcol.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 360654,
+            "width": 574,
+            "height": 518,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/38/The_Jilcol.png/revision/latest?cb=20170814042504",
+            "thumbwidth": 574,
+            "thumbheight": 518,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/38/The_Jilcol.png/revision/latest?cb=20170814042504",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:The_Jilcol.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=595064",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-14T04:25:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Jilcol",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 595065,
+        "ns": 6,
+        "title": "File:GodPadZircor.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 374014,
+            "width": 559,
+            "height": 526,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/65/GodPadZircor.png/revision/latest?cb=20170814042631",
+            "thumbwidth": 559,
+            "thumbheight": 526,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/65/GodPadZircor.png/revision/latest?cb=20170814042631",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:GodPadZircor.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=595065",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-14T04:26:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "GodPadZircor",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 595352,
+        "ns": 6,
+        "title": "File:TheJilcol.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 109483,
+            "width": 322,
+            "height": 346,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a2/TheJilcol.png/revision/latest?cb=20170817212621",
+            "thumbwidth": 322,
+            "thumbheight": 346,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a2/TheJilcol.png/revision/latest?cb=20170817212621",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:TheJilcol.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=595352",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-17T21:26:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "TheJilcol",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 598588,
+        "ns": 6,
+        "title": "File:U10 jilcol.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 105323,
+            "width": 175,
+            "height": 652,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/ad/U10_jilcol.png/revision/latest?cb=20171022122137",
+            "thumbwidth": 175,
+            "thumbheight": 652,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/ad/U10_jilcol.png/revision/latest?cb=20171022122137",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:U10_jilcol.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=598588",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-10-22T12:21:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "U10 jilcol",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 617737,
+        "ns": 6,
+        "title": "File:Jilcol.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 33575,
+            "width": 127,
+            "height": 284,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a3/Jilcol.PNG/revision/latest?cb=20180527073351",
+            "thumbwidth": 127,
+            "thumbheight": 284,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a3/Jilcol.PNG/revision/latest?cb=20180527073351",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Jilcol.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=617737",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T07:33:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jilcol",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

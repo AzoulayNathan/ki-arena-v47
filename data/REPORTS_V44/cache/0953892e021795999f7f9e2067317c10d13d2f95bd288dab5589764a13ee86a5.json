@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tao's Sword",
+        "pageid": 28550,
+        "size": 2217,
+        "wordcount": 321,
+        "snippet": "",
+        "timestamp": "2026-03-25T04:07:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mercenary Tao",
+        "pageid": 1574,
+        "size": 59402,
+        "wordcount": 9754,
+        "snippet": "",
+        "timestamp": "2026-10-15T05:51:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Battle in the Sanctuary!!",
+        "pageid": 330025,
+        "size": 3591,
+        "wordcount": 557,
+        "snippet": "",
+        "timestamp": "2026-03-25T04:03:59Z"
+      }
+    ]
+  }
+}

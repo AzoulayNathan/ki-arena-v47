@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Divination",
+        "pageid": 624697,
+        "size": 5264,
+        "wordcount": 799,
+        "snippet": "",
+        "timestamp": "2026-10-16T08:08:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tear of Elbaph",
+        "pageid": 625312,
+        "size": 1891,
+        "wordcount": 299,
+        "snippet": "",
+        "timestamp": "2026-10-31T23:01:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pierre de Soleil",
+        "pageid": 615627,
+        "size": 2280,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2026-05-22T12:23:42Z"
+      }
+    ]
+  }
+}

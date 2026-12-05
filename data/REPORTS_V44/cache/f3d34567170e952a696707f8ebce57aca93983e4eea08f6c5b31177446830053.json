@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "C-18",
+        "pageid": 3984,
+        "size": 24502,
+        "wordcount": 4019,
+        "snippet": "",
+        "timestamp": "2026-09-25T15:48:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "C-18 (futur)",
+        "pageid": 15486,
+        "size": 5445,
+        "wordcount": 871,
+        "snippet": "",
+        "timestamp": "2026-09-16T15:54:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Aralé N°18",
+        "pageid": 18708,
+        "size": 1293,
+        "wordcount": 201,
+        "snippet": "",
+        "timestamp": "2026-01-29T06:59:42Z"
+      }
+    ]
+  }
+}

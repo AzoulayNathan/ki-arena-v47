@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Inu Inu no Mi, modèle Okuchi no Makami",
+        "pageid": 602182,
+        "size": 12346,
+        "wordcount": 1918,
+        "snippet": "",
+        "timestamp": "2026-11-27T14:30:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yamato",
+        "pageid": 569982,
+        "size": 64613,
+        "wordcount": 10433,
+        "snippet": "",
+        "timestamp": "2026-10-10T17:09:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zoan Mythique",
+        "pageid": 9774,
+        "size": 5335,
+        "wordcount": 812,
+        "snippet": "",
+        "timestamp": "2026-10-10T19:22:18Z"
+      }
+    ]
+  }
+}

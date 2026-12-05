@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chinjao",
+        "pageid": 25075,
+        "size": 31988,
+        "wordcount": 5270,
+        "snippet": "",
+        "timestamp": "2026-11-17T16:28:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Famille Chinjao",
+        "pageid": 25396,
+        "size": 8026,
+        "wordcount": 1273,
+        "snippet": "",
+        "timestamp": "2026-07-28T06:01:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 719",
+        "pageid": 55466,
+        "size": 7760,
+        "wordcount": 1260,
+        "snippet": "",
+        "timestamp": "2026-06-03T05:49:57Z"
+      }
+    ]
+  }
+}

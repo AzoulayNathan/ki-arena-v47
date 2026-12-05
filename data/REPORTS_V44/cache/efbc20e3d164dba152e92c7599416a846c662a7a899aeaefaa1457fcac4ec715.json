@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gotta See! Gotta Know! Kakashi-Sensei's True Face!",
+        "pageid": 8860,
+        "size": 3397,
+        "wordcount": 495,
+        "snippet": "",
+        "timestamp": "2025-05-14T09:46:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kakashi Hatake",
+        "pageid": 1533,
+        "size": 148879,
+        "wordcount": 23865,
+        "snippet": "",
+        "timestamp": "2026-11-26T21:46:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Revelation of Kakashi's True Face",
+        "pageid": 63004,
+        "size": 1260,
+        "wordcount": 191,
+        "snippet": "",
+        "timestamp": "2024-07-25T05:52:45Z"
+      }
+    ]
+  }
+}

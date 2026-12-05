@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 11143,
+        "ns": 0,
+        "title": "Oto et Kogarashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473811,
+        "length": 3704,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Oto_et_Kogarashi",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Oto_et_Kogarashi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Oto_et_Kogarashi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Epée Shiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Epée Shiki 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oto et Kogarashi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oto et Kogarashi Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pistolet Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ShikiFlagge byTrash.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:刀-Sceau.svg.png"
+          }
+        ]
+      }
+    ]
+  }
+}

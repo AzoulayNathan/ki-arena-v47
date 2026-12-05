@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 488725,
+        "ns": 0,
+        "title": "Charlotte Gaufrette",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475888,
+        "length": 2949,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Gaufrette",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Gaufrette?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Gaufrette",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Gaufrette Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Gaufrette Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Gaufrette Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Gaufrette Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

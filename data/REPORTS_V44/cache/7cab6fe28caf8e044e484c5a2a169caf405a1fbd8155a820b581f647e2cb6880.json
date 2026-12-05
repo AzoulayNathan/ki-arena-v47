@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 27984,
+        "ns": 0,
+        "title": "Macro (Automate)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1473447,
+        "length": 2758,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Macro_(Automate)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Macro_(Automate)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Macro_(Automate)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Macro (Automate) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Macro (Spacey) Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

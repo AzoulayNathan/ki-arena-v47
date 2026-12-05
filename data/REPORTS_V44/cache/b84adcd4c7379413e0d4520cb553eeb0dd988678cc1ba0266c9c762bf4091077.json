@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "November Rain (chapitre)",
+        "pageid": 8615,
+        "size": 6580,
+        "wordcount": 1129,
+        "snippet": "",
+        "timestamp": "2023-07-31T09:57:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Morio",
+        "pageid": 7780,
+        "size": 51582,
+        "wordcount": 8167,
+        "snippet": "",
+        "timestamp": "2025-12-14T22:29:26Z"
+      }
+    ]
+  }
+}

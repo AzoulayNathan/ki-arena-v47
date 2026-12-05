@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 67041,
+        "ns": 6,
+        "title": "Fichier:Foxy Jolly Roger.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5090,
+            "width": 150,
+            "height": 150,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Foxy_Jolly_Roger.png/revision/latest?cb=20130928192931&path-prefix=fr",
+            "thumbwidth": 150,
+            "thumbheight": 150,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Foxy_Jolly_Roger.png/revision/latest?cb=20130928192931&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Foxy_Jolly_Roger.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=67041",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-09-28T19:29:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Foxy Jolly Roger",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 204807,
+        "ns": 6,
+        "title": "Fichier:Sonier Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 48074,
+            "width": 213,
+            "height": 190,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Sonier_Manga_Infobox.png/revision/latest?cb=20141226122111&path-prefix=fr",
+            "thumbwidth": 213,
+            "thumbheight": 190,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Sonier_Manga_Infobox.png/revision/latest?cb=20141226122111&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sonier_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=204807",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-26T12:21:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sonier Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 341149,
+        "ns": 6,
+        "title": "Fichier:Sonier Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 56320,
+            "width": 184,
+            "height": 184,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/63/Sonier_Portrait.png/revision/latest?cb=20160802131302&path-prefix=fr",
+            "thumbwidth": 184,
+            "thumbheight": 184,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/63/Sonier_Portrait.png/revision/latest?cb=20160802131302&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sonier_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=341149",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-08-02T13:13:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sonier Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

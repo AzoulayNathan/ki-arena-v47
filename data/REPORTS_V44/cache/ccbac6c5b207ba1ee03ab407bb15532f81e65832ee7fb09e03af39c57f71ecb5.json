@@ -1,0 +1,742 @@
+{
+  "continue": {
+    "imcontinue": "311946|Queen_and_Who's-Who_Ambush_Drake.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Kinemon",
+        "to": "Kin'emon"
+      },
+      {
+        "from": "Spaceys",
+        "to": "Automata"
+      },
+      {
+        "from": "Epony",
+        "to": "Époni"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Speed Jill",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Speed_Jill",
+        "editurl": "https://onepiece.fandom.com/wiki/Speed_Jill?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Speed_Jill"
+      },
+      {
+        "ns": 0,
+        "title": "Basilic",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Basilic",
+        "editurl": "https://onepiece.fandom.com/wiki/Basilic?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Basilic"
+      },
+      {
+        "pageid": 1444,
+        "ns": 0,
+        "title": "Monkey D. Luffy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T02:20:26Z",
+        "lastrevid": 2139547,
+        "length": 33540,
+        "fullurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "editurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1558,
+        "ns": 0,
+        "title": "Nico Robin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2136629,
+        "length": 14264,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nico_Robin",
+        "editurl": "https://onepiece.fandom.com/wiki/Nico_Robin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nico_Robin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nico Robin Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nico Robin Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nico Robin Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nico Robin Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1621,
+        "ns": 0,
+        "title": "Sanji",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:33Z",
+        "lastrevid": 2139139,
+        "length": 14408,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sanji",
+        "editurl": "https://onepiece.fandom.com/wiki/Sanji?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sanji",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6911,
+        "ns": 0,
+        "title": "Automata",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T15:04:40Z",
+        "lastrevid": 2112154,
+        "length": 2797,
+        "fullurl": "https://onepiece.fandom.com/wiki/Automata",
+        "editurl": "https://onepiece.fandom.com/wiki/Automata?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Automata",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Automata Eating With Tsukimi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Automata Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cosmo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Galaxy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Macro (Automaton) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spacey Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51520,
+        "ns": 0,
+        "title": "Zodia",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100325,
+        "length": 5767,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zodia",
+        "editurl": "https://onepiece.fandom.com/wiki/Zodia?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zodia",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Zodia Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zodia Breaks Into Tears.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zodia Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zodia Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zodia Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51754,
+        "ns": 0,
+        "title": "Zucca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108361,
+        "length": 3306,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zucca",
+        "editurl": "https://onepiece.fandom.com/wiki/Zucca?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zucca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Whitebeard's Subordinates at Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zucca Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zucca Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zucca full.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141915,
+        "ns": 0,
+        "title": "Kanezenny",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2118482,
+        "length": 2729,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kanezenny",
+        "editurl": "https://onepiece.fandom.com/wiki/Kanezenny?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kanezenny",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kanezenny Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kanezenny Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 195559,
+        "ns": 0,
+        "title": "Mario",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2025105,
+        "length": 1514,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mario",
+        "editurl": "https://onepiece.fandom.com/wiki/Mario?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mario",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mario Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mario Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 255983,
+        "ns": 0,
+        "title": "Wellington",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138717,
+        "length": 3275,
+        "fullurl": "https://onepiece.fandom.com/wiki/Wellington",
+        "editurl": "https://onepiece.fandom.com/wiki/Wellington?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wellington",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wellington's Anime Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wellington's Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wellington Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wellington Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wellington Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 276036,
+        "ns": 0,
+        "title": "Jack",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2119924,
+        "length": 40812,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jack",
+        "editurl": "https://onepiece.fandom.com/wiki/Jack?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jack",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Inuarashi vs. Jack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack's Face Unmasked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack's Shotels.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack's Temper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack And His Crew Defeated By Zunesha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Attacks Mokomo Dukedom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Mammoth Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Punishes Sheepshead.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Recovering.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Temporarily Incapacitated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack at Age 8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Log Jack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mokomo Dukedom Poisoned.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Oden Ittoryu Inu Spire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shutenmaru Attacks Jack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zou Zou no Mi, Model Mammoth Beast Form.png"
+          }
+        ]
+      },
+      {
+        "pageid": 290728,
+        "ns": 0,
+        "title": "Époni",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:33Z",
+        "lastrevid": 2116991,
+        "length": 3608,
+        "fullurl": "https://onepiece.fandom.com/wiki/%C3%89poni",
+        "editurl": "https://onepiece.fandom.com/wiki/%C3%89poni?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/%C3%89poni",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Époni Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Époni Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Époni Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 311946,
+        "ns": 0,
+        "title": "Queen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T18:29:57Z",
+        "lastrevid": 2128383,
+        "length": 83401,
+        "fullurl": "https://onepiece.fandom.com/wiki/Queen",
+        "editurl": "https://onepiece.fandom.com/wiki/Queen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Queen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Mom Attacks Queen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black Coffee.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brachio Launcher.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brachiotoguros.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chopper Hits Queen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Golden Kagura.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MADS Members.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Vs. All Stars.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mummy (Virus) Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Blade Shatters Against Sanji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Gatling Gun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's MADS Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Mechanical Arm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Second MADS Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Third MADS Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen 20 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Chomps on Luffy and Zoro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Neck Extension.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Shocked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Using Armament Haki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen and King Punish Traitors.png"
+          }
+        ]
+      },
+      {
+        "pageid": 321247,
+        "ns": 0,
+        "title": "Taro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131064,
+        "length": 5716,
+        "fullurl": "https://onepiece.fandom.com/wiki/Taro",
+        "editurl": "https://onepiece.fandom.com/wiki/Taro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Taro"
+      },
+      {
+        "pageid": 324999,
+        "ns": 0,
+        "title": "Kin'emon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2133489,
+        "length": 55039,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kin%27emon",
+        "editurl": "https://onepiece.fandom.com/wiki/Kin%27emon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kin%27emon"
+      },
+      {
+        "pageid": 328062,
+        "ns": 0,
+        "title": "Kirintauros",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100979,
+        "length": 2893,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kirintauros",
+        "editurl": "https://onepiece.fandom.com/wiki/Kirintauros?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kirintauros"
+      },
+      {
+        "pageid": 328107,
+        "ns": 0,
+        "title": "Caimanlady",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104909,
+        "length": 3239,
+        "fullurl": "https://onepiece.fandom.com/wiki/Caimanlady",
+        "editurl": "https://onepiece.fandom.com/wiki/Caimanlady?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Caimanlady"
+      },
+      {
+        "pageid": 329422,
+        "ns": 0,
+        "title": "Serizawa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104779,
+        "length": 2084,
+        "fullurl": "https://onepiece.fandom.com/wiki/Serizawa",
+        "editurl": "https://onepiece.fandom.com/wiki/Serizawa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Serizawa"
+      },
+      {
+        "pageid": 348068,
+        "ns": 0,
+        "title": "Redwolf",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122877,
+        "length": 2572,
+        "fullurl": "https://onepiece.fandom.com/wiki/Redwolf",
+        "editurl": "https://onepiece.fandom.com/wiki/Redwolf?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Redwolf"
+      }
+    ]
+  }
+}

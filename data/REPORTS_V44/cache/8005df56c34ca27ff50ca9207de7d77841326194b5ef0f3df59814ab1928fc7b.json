@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Maï",
+        "pageid": 12496,
+        "size": 10355,
+        "wordcount": 1725,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:17:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tout-Puissant",
+        "pageid": 10803,
+        "size": 13649,
+        "wordcount": 2216,
+        "snippet": "",
+        "timestamp": "2026-11-15T07:13:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marron",
+        "pageid": 16804,
+        "size": 2303,
+        "wordcount": 350,
+        "snippet": "",
+        "timestamp": "2026-09-25T15:50:54Z"
+      }
+    ]
+  }
+}

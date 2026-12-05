@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 28264,
+        "ns": 6,
+        "title": "Fichier:Parchemin Explosif.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1289998,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/8/8a/Parchemin_Explosif.png/revision/latest/scale-to-width-down/768?cb=20170114102844&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/naruto/images/8/8a/Parchemin_Explosif.png/revision/latest?cb=20170114102844&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Parchemin_Explosif.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=28264",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-01-14T10:28:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Parchemin Explosif",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

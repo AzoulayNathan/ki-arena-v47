@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 34393,
+        "ns": 6,
+        "title": "Fichier:Armure de Sable.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1841250,
+            "width": 1280,
+            "height": 960,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/d/d5/Armure_de_Sable.png/revision/latest/scale-to-width-down/768?cb=20200703174553&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/naruto/images/d/d5/Armure_de_Sable.png/revision/latest?cb=20200703174553&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Armure_de_Sable.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=34393",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-03T17:45:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Armure de Sable",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

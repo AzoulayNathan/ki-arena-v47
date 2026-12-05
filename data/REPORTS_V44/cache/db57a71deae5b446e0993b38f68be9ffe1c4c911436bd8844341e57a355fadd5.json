@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1578,
+        "ns": 0,
+        "title": "Armure de Sable",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-07T03:31:55Z",
+        "lastrevid": 216402,
+        "length": 1703,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Armure_de_Sable",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Armure_de_Sable?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Armure_de_Sable",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Armure de Sable.png"
+          }
+        ]
+      }
+    ]
+  }
+}

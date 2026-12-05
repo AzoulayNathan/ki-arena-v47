@@ -1,0 +1,25 @@
+import fs from 'node:fs';import path from 'node:path';import {registry25,WORLDS25} from '../src/v25/catalog.js';import {runArenaBattle} from '../src/v22/battle.js';
+import {RELICS25} from '../src/v25/relics.js';import {SIGNATURE_RULES_V28,V28_KEYWORDS,NEW_MECHANICS28} from '../src/v28/effects.js';import {ANCHORS_V28} from '../src/v28/power.js';
+const root=process.cwd(),out=path.join(root,'data','REPORTS_V28');fs.mkdirSync(out,{recursive:true});const catalog=registry25(WORLDS25);
+const byWorld={};const allEffects=[...catalog.heroes,...catalog.items].flatMap(c=>c.effects.map(e=>({...e,world:c.universe,id:c.id,rarity:c.rarity})));
+for(const w of WORLDS25){const h=catalog.heroes.filter(x=>x.universe===w),it=catalog.items.filter(x=>x.universe===w),opCounts={};for(const c of [...h,...it])for(const e of c.effects)opCounts[e.op]=(opCounts[e.op]||0)+1;
+ byWorld[w]={heroes:h.length,equipments:it.length,relics:RELICS25.filter(x=>x.universe===w).length,signatures:h.filter(x=>x.effects.some(e=>e.origin==='V28_GAMEPLAY_CANON_INFORMED')).length,anchored:h.filter(x=>x.powerAnchor28!==null).length,rarity:Object.fromEntries(['common','uncommon','rare','epic','legendary'].map(x=>[x,h.filter(y=>y.rarity===x).length])),topKeywords:Object.entries(opCounts).sort((a,b)=>b[1]-a[1]).slice(0,12)};
+}
+const x={version:'28.0.0',counts:{heroes:catalog.heroes.length,equipments:catalog.items.length,relics:RELICS25.length,all:catalog.heroes.length+catalog.items.length+RELICS25.length,unique_hero_ids:new Set(catalog.heroes.map(x=>x.id)).size,unique_item_ids:new Set(catalog.items.map(x=>x.id)).size},signatureRules:SIGNATURE_RULES_V28,canonAnchors:ANCHORS_V28,newOps:Object.keys(NEW_MECHANICS28).length,totalKeywords:V28_KEYWORDS.length,usedOps:new Set(allEffects.map(x=>x.op)).size,totalHeroEffects:catalog.heroes.reduce((s,h)=>s+h.effects.length,0),totalEquipmentEffects:catalog.items.reduce((s,c)=>s+c.effects.length,0),explicitSignatureHeroCards:catalog.heroes.filter(x=>x.effects.some(e=>e.origin==='V28_GAMEPLAY_CANON_INFORMED')).length,worlds:byWorld};
+let totalBattles=1200,exceptions=[],wins={A:0,B:0,draw:0},roundSum=0,noKoTargets=true,multipleNormalAttacks=false;
+const byPool=Object.fromEntries(WORLDS25.map(w=>[w,catalog.heroes.filter(x=>x.universe===w)]));
+for(let i=0;i<totalBattles;i++){const w1=WORLDS25[i%6],w2=WORLDS25[(i*5+2)%6],a=byPool[w1],b=byPool[w2],teamA=Array.from({length:3},(_,j)=>a[(i*83+j*23)%a.length]),teamB=Array.from({length:3},(_,j)=>b[(i*97+j*31)%b.length]);
+ try{const r=runArenaBattle(teamA,teamB,{seed:'v28-audit-'+i,maxRounds:16});wins[r.winner]++;roundSum+=r.rounds;const used=new Set();for(const ev of r.events.filter(x=>x.type==='attack')){const k=ev.actor+'/'+ev.round;if(used.has(k))multipleNormalAttacks=true;used.add(k);const t=ev.units.find(x=>x.uid===ev.target);if(!t?.alive)noKoTargets=false;}}catch(err){exceptions.push({case:i,message:String(err)});}
+}
+let powerWins=0;for(let i=0;i<90;i++){const a=byPool[WORLDS25[i%6]].slice().sort((x,y)=>y.total-x.total).slice(0,3);const b=byPool[WORLDS25[(i+1)%6]].slice().sort((x,y)=>x.total-y.total).slice(0,3);const rr=runArenaBattle(a,b,{seed:'v28-power-'+i,maxRounds:16});if(rr.winner==='A')powerWins++;}
+let matchedSum=0,matchedMax=0,matchedWin={A:0,B:0,draw:0};
+for(let i=0;i<300;i++){const ai=byPool[WORLDS25[i%6]],bi=byPool[WORLDS25[(i+2)%6]],p=((i%6)+1)/7;
+ const ac=Math.min(ai.length-3,Math.floor(p*ai.length)),bc=Math.min(bi.length-3,Math.floor(p*bi.length));
+ const rr=runArenaBattle(ai.slice(ac,ac+3),bi.slice(bc,bc+3),{seed:'v28-matched-'+i,maxRounds:16});matchedSum+=rr.rounds;matchedMax=Math.max(matchedMax,rr.rounds);matchedWin[rr.winner]++;
+}
+x.combatQA={tests:totalBattles,matchedTests:300,matchedMeanRounds:Math.round(matchedSum/300*100)/100,matchedMaxRounds:matchedMax,matchedWinCounts:matchedWin,exceptions,winCounts:wins,meanRounds:Math.round(roundSum/totalBattles*100)/100,neverAttackedKo:noKoTargets,oneNormalAttackPerActorPerRound:!multipleNormalAttacks,highPowerWins:powerWins,highPowerTotal:90};
+fs.writeFileSync(path.join(out,'AUDIT_TECHNIQUE_V28.json'),JSON.stringify(x,null,2));
+const source=path.join(root,'data/CATALOGUE_V28/AUDIT_VISUELS.csv');
+fs.writeFileSync(path.join(out,'VISUELS_A_REVOIR.md'),`# Audit images V28\n\nLe catalogue contient ${x.counts.all} cartes. Seules 9 nouvelles illustrations ciblées ont été ajoutées à V28 ; elles s'ajoutent aux visuels V27.\n\nLes portraits hérités V25 restent **non vérifiés canoniquement**. Les silhouettes Berserk sont des interprétations non canoniques. Les chemins sont contrôlés mais un chemin correct ne prouve pas l'identité graphique. Voir data/CATALOGUE_V28/AUDIT_VISUELS.csv.\n\nSources artistiques nouvelles : planche de fan art originale générée pour V28, découpée en neuf portraits. Pas de scraping systématique prétendu.\n`);
+console.log(JSON.stringify({cards:x.counts.all,effects:x.totalHeroEffects+x.totalEquipmentEffects,signatures:x.explicitSignatureHeroCards,battles:totalBattles,exceptions:exceptions.length,meanRounds:x.combatQA.meanRounds,highPowerWins:powerWins},null,2));
+if(exceptions.length||!noKoTargets||multipleNormalAttacks||powerWins<60)process.exitCode=1;

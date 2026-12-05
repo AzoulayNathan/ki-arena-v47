@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lame de Chakra",
+        "pageid": 12779,
+        "size": 4712,
+        "wordcount": 740,
+        "snippet": "",
+        "timestamp": "2024-08-11T14:32:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lame de Chakra de Konoha",
+        "pageid": 10052,
+        "size": 1105,
+        "wordcount": 180,
+        "snippet": "",
+        "timestamp": "2022-03-14T13:07:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Technique de Sabre du Samouraï",
+        "pageid": 27358,
+        "size": 2976,
+        "wordcount": 444,
+        "snippet": "",
+        "timestamp": "2025-04-24T23:00:10Z"
+      }
+    ]
+  }
+}

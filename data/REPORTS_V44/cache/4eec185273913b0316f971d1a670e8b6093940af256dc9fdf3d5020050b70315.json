@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rec",
+        "pageid": 603966,
+        "size": 2815,
+        "wordcount": 396,
+        "snippet": "",
+        "timestamp": "2026-11-07T18:32:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mosh",
+        "pageid": 603963,
+        "size": 3009,
+        "wordcount": 433,
+        "snippet": "",
+        "timestamp": "2026-11-07T18:31:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jagger",
+        "pageid": 603959,
+        "size": 2604,
+        "wordcount": 371,
+        "snippet": "",
+        "timestamp": "2026-11-07T18:30:11Z"
+      }
+    ]
+  }
+}

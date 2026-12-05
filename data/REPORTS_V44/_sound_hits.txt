@@ -1,0 +1,5 @@
+ts">${fx.map(e=>`<div class="fx-${effectTone(e)}">${icon(effectIconFor(e))}<span><b>${esc(e.name)}</b><sm
+tion audioContext(){audio??=new (window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});
+;if(ambient&&reduced)return;try{const a=audioContext(),t=a.currentTime;const table={menu:[220,277,330],map:[196,
+);notes.forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain(),at=t+i*(ambient?0.09:0);o.type=type==='h
+if(!S.settings.music)return;try{const a=audioContext();for(const f of [130.81,196,261.63]){const o=a.createOscil

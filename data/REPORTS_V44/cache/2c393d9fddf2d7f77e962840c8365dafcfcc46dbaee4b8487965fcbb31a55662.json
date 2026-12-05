@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Turtle School Uniform",
+        "pageid": 80058,
+        "size": 31198,
+        "wordcount": 5131,
+        "snippet": "",
+        "timestamp": "2026-10-24T20:08:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ginyu Force",
+        "pageid": 2920,
+        "size": 62570,
+        "wordcount": 10252,
+        "snippet": "",
+        "timestamp": "2026-11-20T02:25:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elite Fighters of the Universe... The Ginyu Force",
+        "pageid": 4545,
+        "size": 5871,
+        "wordcount": 956,
+        "snippet": "",
+        "timestamp": "2026-11-10T07:31:53Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 92,
+      "suggestion": "vento de josuke",
+      "suggestionsnippet": "<em>vento</em> de josuke"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/pt-br",
+        "pageid": 169667,
+        "size": 78791,
+        "wordcount": 13077,
+        "snippet": "caso <span class=\"searchmatch\">de</span> Joseph com a mãe <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Josuke</span>, ele ainda cuidou <span class=\"searchmatch\">de</span> seu avô especialmente em sua idade avançada e decidiu proteger a mãe <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Josuke</span> no lugar <span class=\"searchmatch\">de</span> Joseph",
+        "timestamp": "2026-11-22T02:03:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dolomite/fr",
+        "pageid": 194301,
+        "size": 14408,
+        "wordcount": 1900,
+        "snippet": "rasés et ceux <span class=\"searchmatch\">de</span> sa couronne étaient coiffés vers à droite <span class=\"searchmatch\">de</span> son front. Il portait une <span class=\"searchmatch\">veste</span> à rayures <span class=\"searchmatch\">de</span> fauves par dessus une chemise <span class=\"searchmatch\">de</span> couleur sombre",
+        "timestamp": "2026-11-19T20:53:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/pt-br",
+        "pageid": 169663,
+        "size": 78345,
+        "wordcount": 12895,
+        "snippet": "tampa <span class=\"searchmatch\">de</span> uma garrafa <span class=\"searchmatch\">de</span> refrigerante em um policial corrupto e duas rolhas <span class=\"searchmatch\">de</span> tequila contra um par <span class=\"searchmatch\">de</span> soldados nazistas, na forma <span class=\"searchmatch\">de</span> projéteis <span class=\"searchmatch\">de</span> alta",
+        "timestamp": "2026-11-20T01:11:26Z"
+      }
+    ]
+  }
+}

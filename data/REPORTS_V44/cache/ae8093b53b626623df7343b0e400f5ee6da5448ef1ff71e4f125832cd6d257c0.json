@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77924,
+        "ns": 0,
+        "title": "Odessa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424209,
+        "length": 3311,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Odessa",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Odessa?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Odessa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Odessa SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

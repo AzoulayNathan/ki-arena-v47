@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dragon Number Twenty-One",
+        "pageid": 348911,
+        "size": 5302,
+        "wordcount": 779,
+        "snippet": "",
+        "timestamp": "2026-03-03T18:50:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Number Thirteen",
+        "pageid": 314789,
+        "size": 7330,
+        "wordcount": 1123,
+        "snippet": "",
+        "timestamp": "2024-11-06T07:03:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Monkey D. Dragon",
+        "pageid": 1813,
+        "size": 60522,
+        "wordcount": 9705,
+        "snippet": "",
+        "timestamp": "2026-12-04T03:53:08Z"
+      }
+    ]
+  }
+}

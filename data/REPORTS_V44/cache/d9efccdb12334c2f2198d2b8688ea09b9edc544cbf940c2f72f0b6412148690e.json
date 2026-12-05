@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Krillin",
+        "pageid": 2775,
+        "size": 21817,
+        "wordcount": 3526,
+        "snippet": "",
+        "timestamp": "2026-10-21T17:39:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Krillin/Power and Abilities",
+        "pageid": 669930,
+        "size": 23527,
+        "wordcount": 3892,
+        "snippet": "",
+        "timestamp": "2025-12-16T16:09:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Krillin/Biography",
+        "pageid": 669929,
+        "size": 100703,
+        "wordcount": 16641,
+        "snippet": "",
+        "timestamp": "2026-10-17T23:58:15Z"
+      }
+    ]
+  }
+}

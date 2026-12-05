@@ -1,0 +1,708 @@
+{
+  "continue": {
+    "imcontinue": "4793|Dbz198-03.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Aralé Norimaki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Aral%C3%A9_Norimaki",
+        "editurl": "https://dragonball.fandom.com/wiki/Aral%C3%A9_Norimaki?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Aral%C3%A9_Norimaki"
+      },
+      {
+        "ns": 0,
+        "title": "Freezer",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Freezer",
+        "editurl": "https://dragonball.fandom.com/wiki/Freezer?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Freezer"
+      },
+      {
+        "ns": 0,
+        "title": "Dr Rota",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Dr_Rota",
+        "editurl": "https://dragonball.fandom.com/wiki/Dr_Rota?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dr_Rota"
+      },
+      {
+        "ns": 0,
+        "title": "Maître Kaio de l'Ouest",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_de_l%27Ouest",
+        "editurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_de_l%27Ouest?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Ma%C3%AEtre_Kaio_de_l%27Ouest"
+      },
+      {
+        "pageid": 1525,
+        "ns": 0,
+        "title": "Vegeta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-24T20:20:11Z",
+        "lastrevid": 2279862,
+        "length": 55863,
+        "fullurl": "https://dragonball.fandom.com/wiki/Vegeta",
+        "editurl": "https://dragonball.fandom.com/wiki/Vegeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vegeta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Battle of Gods - SSJ2 (Enraged) Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GT clothes Vegeta DBS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Majin vegeta 3.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nekomajinicon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Vegeta artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SSJ Blue Goku and Vegeta design sheet by Akira Toriyama.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screen Shot 2016-05-30 at 9.22.19 AM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:UM Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBigBangArmor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBulmaEp118.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBulmaEp124.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBulmaTrunksEp280.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaMajinSymbol02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaNappaRaditzEp104.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta Original Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta anime profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1708,
+        "ns": 0,
+        "title": "Trunks",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T04:18:56Z",
+        "lastrevid": 2280492,
+        "length": 11532,
+        "fullurl": "https://dragonball.fandom.com/wiki/Trunks",
+        "editurl": "https://dragonball.fandom.com/wiki/Trunks?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Trunks",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Trunks artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Teen Trunks (DBS manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TrunksArt2013.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 2913,
+        "ns": 0,
+        "title": "Mai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2271507,
+        "length": 48815,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mai",
+        "editurl": "https://dragonball.fandom.com/wiki/Mai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mai",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBSD Pilaf Catches Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 89 01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 90 04.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS Emperor Pilaf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DP23.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Db150-17.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DontDoItPilaf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon-ball-super-7102351.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuEmperorPilafShuMaiDBGT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kingpiccoloonthrone.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mai2013.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiBU.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiMeetingFutureTrunks.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiMountFlappe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiShuPianoPilaf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiStealingGokusBall.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MaiTrunksgoten.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mai (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mai DB Episode 10.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mai old.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mai shooting at Goku while running away with Pilaf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Missles launch DB Pilafs tatics.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Oolong&Pilaf(Slmp).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PilafShuMaiVsGoku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PilafTactics9.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pilaf Gang flashback.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pilaf hands the ball to Silver.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pilafgangma.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pilafrunning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Mai ready to shoot Sorbet.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Mai threatening Sorbet.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shu&Mai(DF).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShuMaiDB01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ShuMaiDB02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TrunksHostage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2016-07-12-03h45m22s463.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2016-07-12-03h57m03s781.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2016-07-12-03h58m26s004.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2016-07-12-04h01m58s306.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 3729,
+        "ns": 0,
+        "title": "Mighty Mask",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2254328,
+        "length": 5698,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mighty_Mask",
+        "editurl": "https://dragonball.fandom.com/wiki/Mighty_Mask?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mighty_Mask",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:1031.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:199 20120225-12031553.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:199 20120225-12032512.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:199 20120225-12033144.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:199 20120225-12033689.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:200 20120225-15330185.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:204 20120226-17511250.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:206-(010573)16-29-54-.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku unmask Mighty Mask.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:H343.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MightyMask18.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mighty Mask.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mighty Mask vs 18.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Saiyan Mighty Mask.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TrunksAndGotenMightyMask01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TrunksAndGotenMightyMask02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 4793,
+        "ns": 0,
+        "title": "Maraikoh",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-23T01:28:03Z",
+        "lastrevid": 2237260,
+        "length": 4407,
+        "fullurl": "https://dragonball.fandom.com/wiki/Maraikoh",
+        "editurl": "https://dragonball.fandom.com/wiki/Maraikoh?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Maraikoh",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Buu's Fury - Froug vs. Maraikoh.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 513279,
+        "ns": 0,
+        "title": "Sorbet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T01:11:45Z",
+        "lastrevid": 2280786,
+        "length": 15324,
+        "fullurl": "https://dragonball.fandom.com/wiki/Sorbet",
+        "editurl": "https://dragonball.fandom.com/wiki/Sorbet?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Sorbet"
+      },
+      {
+        "pageid": 520387,
+        "ns": 0,
+        "title": "Shisami",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T01:09:40Z",
+        "lastrevid": 2280785,
+        "length": 12442,
+        "fullurl": "https://dragonball.fandom.com/wiki/Shisami",
+        "editurl": "https://dragonball.fandom.com/wiki/Shisami?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Shisami"
+      },
+      {
+        "pageid": 585013,
+        "ns": 0,
+        "title": "Murichim",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:22:59Z",
+        "lastrevid": 2207703,
+        "length": 6977,
+        "fullurl": "https://dragonball.fandom.com/wiki/Murichim",
+        "editurl": "https://dragonball.fandom.com/wiki/Murichim?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Murichim"
+      },
+      {
+        "pageid": 587219,
+        "ns": 0,
+        "title": "Narirama",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:05Z",
+        "lastrevid": 2280643,
+        "length": 10680,
+        "fullurl": "https://dragonball.fandom.com/wiki/Narirama",
+        "editurl": "https://dragonball.fandom.com/wiki/Narirama?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Narirama"
+      },
+      {
+        "pageid": 591659,
+        "ns": 0,
+        "title": "Majora",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2251305,
+        "length": 5664,
+        "fullurl": "https://dragonball.fandom.com/wiki/Majora",
+        "editurl": "https://dragonball.fandom.com/wiki/Majora?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Majora"
+      },
+      {
+        "pageid": 593473,
+        "ns": 0,
+        "title": "Tupper",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-18T19:51:12Z",
+        "lastrevid": 2272626,
+        "length": 7203,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tupper",
+        "editurl": "https://dragonball.fandom.com/wiki/Tupper?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tupper"
+      },
+      {
+        "pageid": 593475,
+        "ns": 0,
+        "title": "Kettle",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:01Z",
+        "lastrevid": 2207954,
+        "length": 8110,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kettle",
+        "editurl": "https://dragonball.fandom.com/wiki/Kettle?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kettle"
+      },
+      {
+        "pageid": 593481,
+        "ns": 0,
+        "title": "Za Priccio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:06Z",
+        "lastrevid": 2280644,
+        "length": 6147,
+        "fullurl": "https://dragonball.fandom.com/wiki/Za_Priccio",
+        "editurl": "https://dragonball.fandom.com/wiki/Za_Priccio?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Za_Priccio"
+      },
+      {
+        "pageid": 594183,
+        "ns": 0,
+        "title": "Zirloin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2249454,
+        "length": 12038,
+        "fullurl": "https://dragonball.fandom.com/wiki/Zirloin",
+        "editurl": "https://dragonball.fandom.com/wiki/Zirloin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zirloin"
+      },
+      {
+        "pageid": 594198,
+        "ns": 0,
+        "title": "Harmira",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-05T02:05:40Z",
+        "lastrevid": 2276285,
+        "length": 7946,
+        "fullurl": "https://dragonball.fandom.com/wiki/Harmira",
+        "editurl": "https://dragonball.fandom.com/wiki/Harmira?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Harmira"
+      },
+      {
+        "pageid": 594221,
+        "ns": 0,
+        "title": "Koitsukai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:09Z",
+        "lastrevid": 2280647,
+        "length": 8117,
+        "fullurl": "https://dragonball.fandom.com/wiki/Koitsukai",
+        "editurl": "https://dragonball.fandom.com/wiki/Koitsukai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Koitsukai"
+      }
+    ]
+  }
+}

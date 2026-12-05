@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Empire de Kakin",
+        "pageid": 668,
+        "size": 19215,
+        "wordcount": 3171,
+        "snippet": "",
+        "timestamp": "2025-02-06T00:12:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Concours de Succession",
+        "pageid": 16907,
+        "size": 7154,
+        "wordcount": 1108,
+        "snippet": "",
+        "timestamp": "2025-12-27T06:25:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tserriednich Hoicoro",
+        "pageid": 13448,
+        "size": 19741,
+        "wordcount": 3370,
+        "snippet": "",
+        "timestamp": "2026-09-10T22:23:48Z"
+      }
+    ]
+  }
+}

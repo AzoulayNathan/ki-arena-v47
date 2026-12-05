@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Za Priccio",
+        "pageid": 593481,
+        "size": 6147,
+        "wordcount": 931,
+        "snippet": "",
+        "timestamp": "2026-11-28T23:55:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 3",
+        "pageid": 578240,
+        "size": 4205,
+        "wordcount": 616,
+        "snippet": "",
+        "timestamp": "2025-02-18T23:46:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Torbie",
+        "pageid": 4999,
+        "size": 4484,
+        "wordcount": 651,
+        "snippet": "",
+        "timestamp": "2025-08-11T00:21:37Z"
+      }
+    ]
+  }
+}

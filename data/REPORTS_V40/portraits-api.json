@@ -1,0 +1,428 @@
+[
+  {
+    "person": "BERSERK:nico",
+    "name": "Nico",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:thomas",
+    "name": "Thomas",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:roxanne",
+    "name": "Roxanne",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:dieu-epines",
+    "name": "Dieu-Épines",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:savage-garden",
+    "name": "Savage Garden",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:toma",
+    "name": "Toma",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:mary",
+    "name": "Mary",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:hannah",
+    "name": "Hannah",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:jew-wall",
+    "name": "Jew Wall",
+    "world": "ONEPIECE",
+    "title": "Logbook",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/ONEPIECE_jew-wall.webp",
+    "page": "https://onepiece.fandom.com/wiki/Logbook",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Logbook_Infobox.png/revision/latest?cb=20240809224743"
+  },
+  {
+    "person": "HXH:gashita",
+    "name": "Gashita",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:hassan",
+    "name": "Hassan",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:amato",
+    "name": "Amato",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "HXH:ancien-du-clan-kurta",
+    "name": "Ancien du clan Kurta",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:bornnam",
+    "name": "Bornnam",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:hobbes",
+    "name": "Père Hobbes",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:dan-hamar",
+    "name": "Dan Hamar",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:darnley",
+    "name": "Darnley",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:graham-pendleton",
+    "name": "Graham Pendleton",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:cosmo",
+    "name": "Cosmo",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:inspector-archer",
+    "name": "Inspector Archer",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:jeff-back",
+    "name": "Jeff Back",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:jones",
+    "name": "Jones",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:mark-watkin",
+    "name": "Mark Watkin",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:page",
+    "name": "Page",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:plant",
+    "name": "Plant",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:ted",
+    "name": "Ted",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:horace",
+    "name": "Horace",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:pick",
+    "name": "Pick",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:peck",
+    "name": "Peck",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:cherie-polnareff",
+    "name": "Chérie Polnareff",
+    "world": "JOJO",
+    "title": "Sherry Polnareff",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/JOJO_cherie-polnareff.webp",
+    "page": "https://jojo.fandom.com/wiki/Sherry%20Polnareff",
+    "image": "https://static.wikia.nocookie.net/jjba/images/0/0e/SherryPolnareff_anime.png/revision/latest?cb=20140825075658"
+  },
+  {
+    "person": "BERSERK:pack",
+    "name": "Pack",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:eldis",
+    "name": "Eldis",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:garie-moor",
+    "name": "Garie Moor",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:pock",
+    "name": "Pock",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:gelato",
+    "name": "Gelato",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:ghost-alley-residents",
+    "name": "Ghost Alley Residents",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:giorno-s-mother",
+    "name": "Giorno's Mother",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "NARUTO:c",
+    "name": "C",
+    "world": "NARUTO",
+    "title": "C",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/NARUTO_c.webp",
+    "page": "https://naruto.fandom.com/wiki/C",
+    "image": "https://static.wikia.nocookie.net/naruto/images/7/7a/Shee.png/revision/latest?cb=20160124060948"
+  },
+  {
+    "person": "JOJO:innkeeper-of-st-moritz",
+    "name": "Innkeeper of St. Moritz",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:sangre",
+    "name": "Sangre",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:sardinia-fortune-teller",
+    "name": "Sardinia Fortune Teller",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:riguel",
+    "name": "Riguel",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:satanic-indian",
+    "name": "Satanic Indian",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:sorbet",
+    "name": "Sorbet",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:errol",
+    "name": "Errol",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "NARUTO:shikuro-aburame",
+    "name": "Shikuro Aburame",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:dante",
+    "name": "Dante",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:kim",
+    "name": "Kim",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:nichole",
+    "name": "Nichole",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:hail",
+    "name": "Hail",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:dillos",
+    "name": "Dillos",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "JOJO:captain-tennille",
+    "name": "Captain Tennille",
+    "world": "JOJO",
+    "title": "Impostor Captain Tennille",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/JOJO_captain-tennille.webp",
+    "page": "https://jojo.fandom.com/wiki/Impostor%20Captain%20Tennille",
+    "image": "https://static.wikia.nocookie.net/jjba/images/c/c0/CaptainDragonPic.png/revision/latest?cb=20190830190317"
+  },
+  {
+    "person": "BERSERK:mozgus-imp",
+    "name": "Le Diablotin",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:roche-tomson",
+    "name": "Roche Tomson",
+    "world": "ONEPIECE",
+    "title": "Impel Down",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/ONEPIECE_roche-tomson.webp",
+    "page": "https://onepiece.fandom.com/wiki/Impel%20Down",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Impel_Down_Infobox.png/revision/latest?cb=20240228080446"
+  },
+  {
+    "person": "BERSERK:mozgus-bubblehead",
+    "name": "Tête de bulle",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:mozgus-angel-face",
+    "name": "Visage d’ange",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:mozgus-bird",
+    "name": "L’Oiseau",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:d-d-tee",
+    "name": "D. D. Tee",
+    "world": "ONEPIECE",
+    "title": "Giant Warrior Pirates",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/ONEPIECE_d-d-tee.webp",
+    "page": "https://onepiece.fandom.com/wiki/Giant%20Warrior%20Pirates",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Giant_Warrior_Pirates%27_Jolly_Roger.png/revision/latest?cb=20210217030540"
+  },
+  {
+    "person": "BERSERK:valancia",
+    "name": "Valancia",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:moonlight-child",
+    "name": "Enfant démoniaque",
+    "world": "BERSERK",
+    "title": "Demon Child",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/BERSERK_moonlight-child.webp",
+    "page": "https://berserk.fandom.com/wiki/Demon%20Child",
+    "image": "https://static.wikia.nocookie.net/berserk/images/f/f8/Demon_Fetus.jpg/revision/latest?cb=20080611151726"
+  },
+  {
+    "person": "ONEPIECE:george-black",
+    "name": "George Black",
+    "world": "ONEPIECE",
+    "title": "Impel Down",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/ONEPIECE_george-black.webp",
+    "page": "https://onepiece.fandom.com/wiki/Impel%20Down",
+    "image": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Impel_Down_Infobox.png/revision/latest?cb=20240228080446"
+  },
+  {
+    "person": "BERSERK:cherry-priestess",
+    "name": "Prêtresse des cerisiers",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "BERSERK:isma-mother",
+    "name": "Mère d’Isma",
+    "world": "BERSERK",
+    "title": "Isma's Mother",
+    "status": "DOWNLOADED_API_REFERENCE",
+    "path": "assets/v40/portraits/BERSERK_isma-mother.webp",
+    "page": "https://berserk.fandom.com/wiki/Isma%27s%20Mother",
+    "image": "https://static.wikia.nocookie.net/berserk/images/0/08/Isma%27s_Mother.png/revision/latest?cb=20160111184605"
+  },
+  {
+    "person": "DB:zalama",
+    "name": "Zalama",
+    "status": "UNRESOLVED",
+    "error": ""
+  },
+  {
+    "person": "ONEPIECE:clara",
+    "name": "Clara",
+    "status": "UNRESOLVED",
+    "error": ""
+  }
+]

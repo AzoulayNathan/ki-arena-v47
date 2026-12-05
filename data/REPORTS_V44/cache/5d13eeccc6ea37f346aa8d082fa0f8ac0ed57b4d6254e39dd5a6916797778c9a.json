@@ -1,0 +1,594 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Rakuyou",
+        "to": "Rakuyo"
+      },
+      {
+        "from": "Cocofox",
+        "to": "Cocox"
+      },
+      {
+        "from": "Charlotte Dolce",
+        "to": "Charlotte Dolce and Dragée"
+      },
+      {
+        "from": "François",
+        "to": "Francois"
+      },
+      {
+        "from": "Shimotsuki Kozaburo",
+        "to": "Shimotsuki Kouzaburou"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Domo-kun et Nnke-kun",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Domo-kun_et_Nnke-kun",
+        "editurl": "https://onepiece.fandom.com/wiki/Domo-kun_et_Nnke-kun?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Domo-kun_et_Nnke-kun"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Corn Starch",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Corn_Starch",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Corn_Starch?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Corn_Starch"
+      },
+      {
+        "ns": 0,
+        "title": "Roth",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Roth",
+        "editurl": "https://onepiece.fandom.com/wiki/Roth?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Roth"
+      },
+      {
+        "pageid": 8321,
+        "ns": 0,
+        "title": "Cocox",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2022862,
+        "length": 4185,
+        "fullurl": "https://onepiece.fandom.com/wiki/Cocox",
+        "editurl": "https://onepiece.fandom.com/wiki/Cocox?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cocox",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Animal resembling Cocox in Third Movie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cocox Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cocox Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cocox Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cocox Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 33321,
+        "ns": 0,
+        "title": "Roche",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2130978,
+        "length": 2080,
+        "fullurl": "https://onepiece.fandom.com/wiki/Roche",
+        "editurl": "https://onepiece.fandom.com/wiki/Roche?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Roche",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Roche Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roche Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 35457,
+        "ns": 0,
+        "title": "Rakuyo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2124133,
+        "length": 8471,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rakuyo",
+        "editurl": "https://onepiece.fandom.com/wiki/Rakuyo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rakuyo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Rakuyo 30 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rakuyo Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rakuyo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rakuyo Chomp Flail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rakuyo Grieving.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rakuyo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whitebeard Pirates 30 Years Ago.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141254,
+        "ns": 0,
+        "title": "Sancrin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2139226,
+        "length": 5355,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sancrin",
+        "editurl": "https://onepiece.fandom.com/wiki/Sancrin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sancrin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sancrin Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sancrin Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sancrin Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sancrin Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 142030,
+        "ns": 0,
+        "title": "Gode",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2085604,
+        "length": 2154,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gode",
+        "editurl": "https://onepiece.fandom.com/wiki/Gode?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gode",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:God's Shrine Destroyed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gode Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gode Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 291778,
+        "ns": 0,
+        "title": "Charlotte Dolce and Dragée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126044,
+        "length": 4246,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Dolce and Dragée Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Dolce and Dragée Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Charlotte Dolce Anime Concept.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Charlotte Dragée Anime Concept.png"
+          }
+        ]
+      },
+      {
+        "pageid": 305302,
+        "ns": 0,
+        "title": "Charlotte Brownie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126125,
+        "length": 5663,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Brownie",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Brownie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Brownie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Big Mom Pirates View Broadcast.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brownie Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brownie Original Anime Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Brownie Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Brownie Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Enraged Army.png"
+          }
+        ]
+      },
+      {
+        "pageid": 315265,
+        "ns": 0,
+        "title": "Francois",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135847,
+        "length": 5740,
+        "fullurl": "https://onepiece.fandom.com/wiki/Francois",
+        "editurl": "https://onepiece.fandom.com/wiki/Francois?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Francois",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Francois Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Francois Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Francois Without a Shirt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Impel Down Escapees Storm Level 4.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316134,
+        "ns": 0,
+        "title": "Ramen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2111976,
+        "length": 3421,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ramen",
+        "editurl": "https://onepiece.fandom.com/wiki/Ramen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ramen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ramen Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ramen Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ramen Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 317765,
+        "ns": 0,
+        "title": "Shimotsuki Kouzaburou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2134729,
+        "length": 11120,
+        "fullurl": "https://onepiece.fandom.com/wiki/Shimotsuki_Kouzaburou",
+        "editurl": "https://onepiece.fandom.com/wiki/Shimotsuki_Kouzaburou?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Shimotsuki_Kouzaburou",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Human Wado Ichimonji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kouzaburou Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kouzaburou Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shimotsuki Kouzaburou Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shimotsuki Kouzaburou Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shimotsuki Kouzaburou Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329070,
+        "ns": 0,
+        "title": "Tarara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2120607,
+        "length": 2499,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tarara",
+        "editurl": "https://onepiece.fandom.com/wiki/Tarara?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tarara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tarara Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tarara Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329425,
+        "ns": 0,
+        "title": "Sauce",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2118802,
+        "length": 2809,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sauce",
+        "editurl": "https://onepiece.fandom.com/wiki/Sauce?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sauce",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sauce Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sauce Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sauce Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329460,
+        "ns": 0,
+        "title": "Tritobu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2111957,
+        "length": 2542,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tritobu",
+        "editurl": "https://onepiece.fandom.com/wiki/Tritobu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tritobu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tritobu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tritobu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348034,
+        "ns": 0,
+        "title": "Doubt Brothers",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104894,
+        "length": 3023,
+        "fullurl": "https://onepiece.fandom.com/wiki/Doubt_Brothers",
+        "editurl": "https://onepiece.fandom.com/wiki/Doubt_Brothers?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Doubt_Brothers",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beasts Pirates with Wind-Up Keys.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Doubt Brothers Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Doubt Brothers Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348901,
+        "ns": 0,
+        "title": "Vincent",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111958,
+        "length": 1773,
+        "fullurl": "https://onepiece.fandom.com/wiki/Vincent",
+        "editurl": "https://onepiece.fandom.com/wiki/Vincent?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Vincent",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Vincent Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vincent Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vincent Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348904,
+        "ns": 0,
+        "title": "Uraya Mashikatta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104856,
+        "length": 1734,
+        "fullurl": "https://onepiece.fandom.com/wiki/Uraya_Mashikatta",
+        "editurl": "https://onepiece.fandom.com/wiki/Uraya_Mashikatta?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Uraya_Mashikatta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Uraya Mashikatta Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uraya Mashikatta Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 351792,
+        "ns": 0,
+        "title": "Sukune",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2099499,
+        "length": 2196,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sukune",
+        "editurl": "https://onepiece.fandom.com/wiki/Sukune?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sukune",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sukune Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 21490,
+        "ns": 6,
+        "title": "File:Cargo... owned.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 18089,
+            "width": 412,
+            "height": 263,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f9/Cargo..._owned.jpg/revision/latest?cb=20091022025152",
+            "thumbwidth": 412,
+            "thumbheight": 263,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f9/Cargo..._owned.jpg/revision/latest?cb=20091022025152",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Cargo..._owned.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=21490",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-10-22T02:51:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cargo... owned",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 671219,
+        "ns": 6,
+        "title": "File:Cargo.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 45684,
+            "width": 419,
+            "height": 462,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/1/1a/Cargo.jpg/revision/latest?cb=20240204223318",
+            "thumbwidth": 419,
+            "thumbheight": 462,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/1/1a/Cargo.jpg/revision/latest?cb=20240204223318",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Cargo.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=671219",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-04T22:33:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cargo",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

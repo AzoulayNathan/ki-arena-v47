@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Le CP9 hors service",
+        "pageid": 17121,
+        "size": 8326,
+        "wordcount": 1229,
+        "snippet": "",
+        "timestamp": "2026-10-08T22:57:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "CP9",
+        "pageid": 712,
+        "size": 8817,
+        "wordcount": 1343,
+        "snippet": "",
+        "timestamp": "2026-11-09T23:40:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kalifa",
+        "pageid": 2664,
+        "size": 16240,
+        "wordcount": 2547,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:12:22Z"
+      }
+    ]
+  }
+}

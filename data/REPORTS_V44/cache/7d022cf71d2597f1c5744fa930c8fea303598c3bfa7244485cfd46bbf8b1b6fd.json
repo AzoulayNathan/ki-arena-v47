@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 321247,
+        "ns": 0,
+        "title": "Taro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131064,
+        "length": 5716,
+        "fullurl": "https://onepiece.fandom.com/wiki/Taro",
+        "editurl": "https://onepiece.fandom.com/wiki/Taro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Taro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Taro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Taro Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Taro Second Outfit.png"
+          }
+        ]
+      }
+    ]
+  }
+}

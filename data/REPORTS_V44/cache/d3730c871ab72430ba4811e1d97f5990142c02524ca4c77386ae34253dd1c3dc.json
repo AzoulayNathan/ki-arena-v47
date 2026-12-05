@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348099,
+        "ns": 0,
+        "title": "Chokyumei-no Chosuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108003,
+        "length": 2833,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke",
+        "editurl": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chokyumei-no Chosuke Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chokyumei-no Chosuke Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

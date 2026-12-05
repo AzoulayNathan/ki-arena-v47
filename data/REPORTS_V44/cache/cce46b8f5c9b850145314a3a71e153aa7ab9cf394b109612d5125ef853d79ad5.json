@@ -1,0 +1,427 @@
+{
+  "continue": {
+    "imcontinue": "1131|Rikaon_Portrait.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 1131,
+        "ns": 0,
+        "title": "Royaume d'Alabasta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1480829,
+        "length": 21763,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Royaume_d%27Alabasta",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Royaume_d%27Alabasta?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Royaume_d%27Alabasta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Abby Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alabasta Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alabasta Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alabasta Romanisation Chapitre 113.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alabasta Romanisation Chapitre 127.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Alubarna Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Anikin Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Arrow Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Aswa Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Babe Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Banchi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bandit Désert Sandora Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbarossa Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barrel Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bentag Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bourbon Jr Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Brahm Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bulaniki Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bulototo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chaka Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chapitre 611 Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chip Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Collapsing Joe Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Collapsing Jonathan Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Collapsing Joou Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Collapsing Joseph Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Collapsing Josh Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Color Walk 2 Carte de Grand Line.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Cowboy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Crocodile Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dip Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Drapeau Alabasta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Drophy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Elumalu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Emblème Gouvernement Mondial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Erick Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Eternal Log ARABASTA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Farafra Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fasti Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fazaza Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ga Kusha Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gardar Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gedatsu Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gem Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gido Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ginger (Scientifique) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Goro Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Grin Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hikoichi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hyota Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ido infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Igaram Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Image Non Disponible.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Iwan X Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Journaliste Alabasta Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kamonegi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kamyu Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kappa Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Karoo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katorea Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kebi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kentauros Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kochi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kogani Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koza Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krin Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lassou Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lief Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Log Collection ARABASTA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Logo Ile Box L.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Longs-Cils Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mad Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maidy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Margin Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Marianne Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mercenaires de Koala Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mikita Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mitt Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mountain Bandits Vulture Gang Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mourge Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nafk Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nanohana Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Natto Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nefertari Cobra Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nefertari D. Lillie Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nefertari Titi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nefertari Vivi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Okame Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Otogin Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pell Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pincemi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ponéglyphe Alabasta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Popo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Potsun Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rain Dinners Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raniya Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rasa Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

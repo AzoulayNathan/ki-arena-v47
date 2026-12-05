@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Knov",
+        "pageid": 2048,
+        "size": 34614,
+        "wordcount": 5563,
+        "snippet": "",
+        "timestamp": "2026-11-24T18:26:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 106 (2011)",
+        "pageid": 22672,
+        "size": 4837,
+        "wordcount": 722,
+        "snippet": "",
+        "timestamp": "2025-09-01T23:46:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Knov/Image Gallery",
+        "pageid": 20686,
+        "size": 13388,
+        "wordcount": 1964,
+        "snippet": "",
+        "timestamp": "2026-11-01T23:19:18Z"
+      }
+    ]
+  }
+}

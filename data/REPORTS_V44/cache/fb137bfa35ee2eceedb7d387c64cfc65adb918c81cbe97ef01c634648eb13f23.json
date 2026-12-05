@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Esclavage",
+        "pageid": 23750,
+        "size": 8599,
+        "wordcount": 1311,
+        "snippet": "",
+        "timestamp": "2024-01-09T16:54:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 863",
+        "pageid": 379805,
+        "size": 9885,
+        "wordcount": 1546,
+        "snippet": "",
+        "timestamp": "2026-07-21T17:56:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gardien Maléfique",
+        "pageid": 607504,
+        "size": 14990,
+        "wordcount": 2564,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:33:46Z"
+      }
+    ]
+  }
+}

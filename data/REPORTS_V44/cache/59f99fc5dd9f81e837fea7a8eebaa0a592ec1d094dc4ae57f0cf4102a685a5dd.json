@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nico Robin/Gallery",
+        "pageid": 167055,
+        "size": 22175,
+        "wordcount": 3469,
+        "snippet": "",
+        "timestamp": "2026-10-02T15:29:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nico Robin",
+        "pageid": 1558,
+        "size": 14264,
+        "wordcount": 2323,
+        "snippet": "",
+        "timestamp": "2026-10-29T01:12:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Car Navi",
+        "pageid": 74915,
+        "size": 2985,
+        "wordcount": 476,
+        "snippet": "",
+        "timestamp": "2023-05-21T16:46:58Z"
+      }
+    ]
+  }
+}

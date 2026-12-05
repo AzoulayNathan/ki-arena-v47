@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2013-08-25T11:45:20Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 223696,
+        "ns": 6,
+        "title": "File:Headband Catfish Village Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 119593,
+            "width": 466,
+            "height": 323,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/80/Headband_Catfish_Village_Infobox.png/revision/latest?cb=20130825153427",
+            "thumbwidth": 466,
+            "thumbheight": 323,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/80/Headband_Catfish_Village_Infobox.png/revision/latest?cb=20130825153427",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Headband_Catfish_Village_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=223696",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-08-25T15:34:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Headband Catfish Village Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

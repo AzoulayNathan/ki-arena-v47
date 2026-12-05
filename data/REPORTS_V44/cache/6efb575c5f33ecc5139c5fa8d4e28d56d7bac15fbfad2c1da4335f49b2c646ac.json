@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Onde",
+        "pageid": 1207,
+        "size": 24316,
+        "wordcount": 3651,
+        "snippet": "",
+        "timestamp": "2024-05-21T11:15:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "JoJo's Bizarre Adventure : All Star Battle",
+        "pageid": 354,
+        "size": 554944,
+        "wordcount": 83927,
+        "snippet": "",
+        "timestamp": "2023-04-17T09:15:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tamaki Damo",
+        "pageid": 5210,
+        "size": 17511,
+        "wordcount": 2823,
+        "snippet": "",
+        "timestamp": "2025-07-15T21:33:44Z"
+      }
+    ]
+  }
+}

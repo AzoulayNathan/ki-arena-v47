@@ -1,0 +1,224 @@
+
+> ki-arena-arene-local@47.0.0 test
+> node --test tests/v40.test.mjs tests/v43.test.mjs tests/v45-gear.test.mjs tests/v47.test.mjs tests/royal48.test.mjs
+
+TAP version 13
+# Subtest: single first battle, three immediate choices and no invalid route
+ok 1 - single first battle, three immediate choices and no invalid route
+  ---
+  duration_ms: 1.282247
+  type: 'test'
+  ...
+# Subtest: live map for every act, stage and possible lane preserves current, allowed and boss
+ok 2 - live map for every act, stage and possible lane preserves current, allowed and boss
+  ---
+  duration_ms: 137.425534
+  type: 'test'
+  ...
+# Subtest: legacy start has one entry and previous non-central choice is kept in history
+ok 3 - legacy start has one entry and previous non-central choice is kept in history
+  ---
+  duration_ms: 0.583106
+  type: 'test'
+  ...
+# Subtest: 21 isolated frames, exact rarity/finish, stat and effect positions unchanged
+ok 4 - 21 isolated frames, exact rarity/finish, stat and effect positions unchanged
+  ---
+  duration_ms: 29.653792
+  type: 'test'
+  ...
+# Subtest: Catalogue unique : six univers, catalogue assaini et aucune rareté historique dans les cartes actives
+ok 5 - Catalogue unique : six univers, catalogue assaini et aucune rareté historique dans les cartes actives
+  ---
+  duration_ms: 329.848482
+  type: 'test'
+  ...
+# Subtest: Une seed reproduit le draft, la carte et les ennemis; le mode réel crée une nouvelle seed
+ok 6 - Une seed reproduit le draft, la carte et les ennemis; le mode réel crée une nouvelle seed
+  ---
+  duration_ms: 49.601178
+  type: 'test'
+  ...
+# Subtest: Draft : sept choix, cinq identités, deux armes, double choix rejeté
+ok 7 - Draft : sept choix, cinq identités, deux armes, double choix rejeté
+  ---
+  duration_ms: 0.801569
+  type: 'test'
+  ...
+# Subtest: Connectivité de carte : aucun saut d’étape ni de route fermée
+ok 8 - Connectivité de carte : aucun saut d’étape ni de route fermée
+  ---
+  duration_ms: 0.935838
+  type: 'test'
+  ...
+# Subtest: Combat et bilan fonctionnent pour chacun des six mondes et leur mélange
+ok 9 - Combat et bilan fonctionnent pour chacun des six mondes et leur mélange
+  ---
+  duration_ms: 36.610109
+  type: 'test'
+  ...
+# Subtest: Récompenses : tokens consommés une seule fois et fin de cycle correctement appliquée
+ok 10 - Récompenses : tokens consommés une seule fois et fin de cycle correctement appliquée
+  ---
+  duration_ms: 0.848372
+  type: 'test'
+  ...
+# Subtest: Équipement : compatibilité univers, transfert exclusif et consommable consommé une fois
+ok 11 - Équipement : compatibilité univers, transfert exclusif et consommable consommé une fois
+  ---
+  duration_ms: 0.490973
+  type: 'test'
+  ...
+# Subtest: Leveling : 2/5/9/14 victoires, cap cinq et gains sans double bonus
+ok 12 - Leveling : 2/5/9/14 victoires, cap cinq et gains sans double bonus
+  ---
+  duration_ms: 0.519647
+  type: 'test'
+  ...
+# Subtest: Import : validation du roster et migration V39 préservent les statistiques
+ok 13 - Import : validation du roster et migration V39 préservent les statistiques
+  ---
+  duration_ms: 1.906312
+  type: 'test'
+  ...
+# Subtest: Paires terminables et doublons de clics rejetés
+ok 14 - Paires terminables et doublons de clics rejetés
+  ---
+  duration_ms: 1.059424
+  type: 'test'
+  ...
+# Subtest: Intrus et Relais : les six mondes vont jusqu’au résultat
+ok 15 - Intrus et Relais : les six mondes vont jusqu’au résultat
+  ---
+  duration_ms: 13.064441
+  type: 'test'
+  ...
+# Subtest: Draft Budget toujours solvable avec cinq cartes sans budget négatif
+ok 16 - Draft Budget toujours solvable avec cinq cartes sans budget négatif
+  ---
+  duration_ms: 313.341355
+  type: 'test'
+  ...
+# Subtest: Blind Rank : cinq emplacements uniques et résultat; Power Duel : double réponse refusée
+ok 17 - Blind Rank : cinq emplacements uniques et résultat; Power Duel : double réponse refusée
+  ---
+  duration_ms: 0.63691
+  type: 'test'
+  ...
+# Subtest: Enchères 2/3/4 joueurs : budgets positifs, cinq cartes, tous les matchs résolus
+ok 18 - Enchères 2/3/4 joueurs : budgets positifs, cinq cartes, tous les matchs résolus
+  ---
+  duration_ms: 25.152144
+  type: 'test'
+  ...
+# Subtest: Coupe, Garder ou tenter et Préférences : tours complets pour quatre joueurs
+ok 19 - Coupe, Garder ou tenter et Préférences : tours complets pour quatre joueurs
+  ---
+  duration_ms: 97.799172
+  type: 'test'
+  ...
+# Subtest: Régressions V39 : trois jeux mémoire et bilan de défaite Berserk
+ok 20 - Régressions V39 : trois jeux mémoire et bilan de défaite Berserk
+  ---
+  duration_ms: 42.441743
+  type: 'test'
+  ...
+# Subtest: Packs : cinq cartes valides dans six univers, ouvertures atomiques et probabilités exactes
+ok 21 - Packs : cinq cartes valides dans six univers, ouvertures atomiques et probabilités exactes
+  ---
+  duration_ms: 305.265912
+  type: 'test'
+  ...
+# Subtest: Progression : équipements de départ plafonnés à Rare et stock plus riche au chapitre suivant
+ok 22 - Progression : équipements de départ plafonnés à Rare et stock plus riche au chapitre suivant
+  ---
+  duration_ms: 5.595857
+  type: 'test'
+  ...
+# Subtest: Une transformation conserve niveau, victoires et finition spéciale sans changer de personnage
+ok 23 - Une transformation conserve niveau, victoires et finition spéciale sans changer de personnage
+  ---
+  duration_ms: 0.524755
+  type: 'test'
+  ...
+# Subtest: Les communes V40 ont une vraie diversité de rôles éditoriaux et d’effets mineurs
+ok 24 - Les communes V40 ont une vraie diversité de rôles éditoriaux et d’effets mineurs
+  ---
+  duration_ms: 0.672192
+  type: 'test'
+  ...
+# Subtest: La difficulté solo progresse réellement entre début, élite et boss de chapitre avancé
+ok 25 - La difficulté solo progresse réellement entre début, élite et boss de chapitre avancé
+  ---
+  duration_ms: 47.701156
+  type: 'test'
+  ...
+# Subtest: V43: every equipment and relic resolves to a dedicated valid local WebP
+ok 26 - V43: every equipment and relic resolves to a dedicated valid local WebP
+  ---
+  duration_ms: 564.138841
+  type: 'test'
+  ...
+# Subtest: V43: six world images and all 78 mode images exist
+ok 27 - V43: six world images and all 78 mode images exist
+  ---
+  duration_ms: 0.841055
+  type: 'test'
+  ...
+# Subtest: V43: metadata distinguishes provisional illustrations from reviewed sources
+ok 28 - V43: metadata distinguishes provisional illustrations from reviewed sources
+  ---
+  duration_ms: 2.586465
+  type: 'test'
+  ...
+# Subtest: V45: non-consumable gear exposes base stat boosts
+ok 29 - V45: non-consumable gear exposes base stat boosts
+  ---
+  duration_ms: 48.647863
+  type: 'test'
+  ...
+# Subtest: V45: equippedCard applies weapon and armor boosts to ATQ/PV/VIT
+ok 30 - V45: equippedCard applies weapon and armor boosts to ATQ/PV/VIT
+  ---
+  duration_ms: 2.787659
+  type: 'test'
+  ...
+# Subtest: All active cards render with correct local art, actual stats and effects
+ok 31 - All active cards render with correct local art, actual stats and effects
+  ---
+  duration_ms: 82.403757
+  type: 'test'
+  ...
+# Subtest: 21 rarity and material combinations retain the same stat layout
+ok 32 - 21 rarity and material combinations retain the same stat layout
+  ---
+  duration_ms: 0.560081
+  type: 'test'
+  ...
+# Subtest: Equipment boost percentages and current HP are reflected in the card face
+ok 33 - Equipment boost percentages and current HP are reflected in the card face
+  ---
+  duration_ms: 0.254796
+  type: 'test'
+  ...
+# Subtest: Combat profiles distinguish actual tactical and gear events
+ok 34 - Combat profiles distinguish actual tactical and gear events
+  ---
+  duration_ms: 0.815897
+  type: 'test'
+  ...
+# Subtest: Recovered sources never claim identity and rights approval
+ok 35 - Recovered sources never claim identity and rights approval
+  ---
+  duration_ms: 0.296923
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2715.786987

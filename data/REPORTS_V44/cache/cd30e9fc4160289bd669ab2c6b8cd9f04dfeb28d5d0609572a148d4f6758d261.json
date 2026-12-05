@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 30759,
+        "ns": 0,
+        "title": "Nok",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:14Z",
+        "lastrevid": 2276566,
+        "length": 3421,
+        "fullurl": "https://dragonball.fandom.com/wiki/Nok",
+        "editurl": "https://dragonball.fandom.com/wiki/Nok?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Nok",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Knock1.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

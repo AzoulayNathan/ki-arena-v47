@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bergamo",
+        "pageid": 577723,
+        "size": 27849,
+        "wordcount": 4473,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:35:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bergamo the Crusher vs. Goku! Whose Strength Reaches the Wild Blue Yonder?",
+        "pageid": 578868,
+        "size": 10721,
+        "wordcount": 1600,
+        "snippet": "",
+        "timestamp": "2026-10-28T12:28:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Trio of Danger",
+        "pageid": 577732,
+        "size": 4441,
+        "wordcount": 695,
+        "snippet": "",
+        "timestamp": "2025-12-30T05:41:46Z"
+      }
+    ]
+  }
+}

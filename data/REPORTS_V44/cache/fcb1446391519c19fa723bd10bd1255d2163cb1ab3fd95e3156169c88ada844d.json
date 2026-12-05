@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16362,
+        "ns": 6,
+        "title": "Fichier:Smoothie-2-.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 121283,
+            "width": 458,
+            "height": 455,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Smoothie-2-.jpg/revision/latest?cb=20130122205524&path-prefix=fr",
+            "thumbwidth": 458,
+            "thumbheight": 455,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Smoothie-2-.jpg/revision/latest?cb=20130122205524&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Smoothie-2-.jpg",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=16362",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-01-22T20:55:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Smoothie-2-",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 26536,
+        "ns": 6,
+        "title": "Fichier:Smoothie Anime Infobox-1-.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1600126,
+            "width": 834,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Smoothie_Anime_Infobox-1-.png/revision/latest/scale-to-width-down/768?cb=20130421143730&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 663,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Smoothie_Anime_Infobox-1-.png/revision/latest?cb=20130421143730&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Smoothie_Anime_Infobox-1-.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=26536",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-04-21T14:37:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Smoothie Anime Infobox-1-",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 26539,
+        "ns": 6,
+        "title": "Fichier:Smoothie Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 137826,
+            "width": 357,
+            "height": 357,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Smoothie_Portrait.png/revision/latest?cb=20180208160546&path-prefix=fr",
+            "thumbwidth": 357,
+            "thumbheight": 357,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Smoothie_Portrait.png/revision/latest?cb=20180208160546&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Smoothie_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=26539",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-02-08T16:05:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Smoothie Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dyrasem",
+        "pageid": 594181,
+        "size": 5141,
+        "wordcount": 750,
+        "snippet": "",
+        "timestamp": "2026-11-09T08:53:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 10",
+        "pageid": 578133,
+        "size": 6345,
+        "wordcount": 961,
+        "snippet": "",
+        "timestamp": "2025-08-14T00:47:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Quirky Competitors",
+        "pageid": 617482,
+        "size": 9836,
+        "wordcount": 1462,
+        "snippet": "",
+        "timestamp": "2026-02-16T00:54:51Z"
+      }
+    ]
+  }
+}

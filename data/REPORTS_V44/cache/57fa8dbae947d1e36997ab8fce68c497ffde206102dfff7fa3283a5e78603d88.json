@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Risky Brothers (Zombies)",
+        "pageid": 26168,
+        "size": 4145,
+        "wordcount": 608,
+        "snippet": "",
+        "timestamp": "2026-08-16T02:26:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Risky Brothers",
+        "pageid": 10504,
+        "size": 6057,
+        "wordcount": 933,
+        "snippet": "",
+        "timestamp": "2026-09-03T21:38:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Franky Family",
+        "pageid": 1591,
+        "size": 17444,
+        "wordcount": 2884,
+        "snippet": "",
+        "timestamp": "2026-07-30T08:14:59Z"
+      }
+    ]
+  }
+}

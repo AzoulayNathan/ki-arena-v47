@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Krieg",
+        "pageid": 405,
+        "size": 22916,
+        "wordcount": 3662,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:16:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wootz",
+        "pageid": 604119,
+        "size": 1705,
+        "wordcount": 239,
+        "snippet": "",
+        "timestamp": "2022-10-04T19:06:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armada de Don Krieg",
+        "pageid": 406,
+        "size": 6739,
+        "wordcount": 1035,
+        "snippet": "",
+        "timestamp": "2026-11-06T13:40:39Z"
+      }
+    ]
+  }
+}

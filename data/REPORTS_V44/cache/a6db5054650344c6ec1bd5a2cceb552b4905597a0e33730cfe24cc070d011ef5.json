@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Uub",
+        "pageid": 2451,
+        "size": 46382,
+        "wordcount": 7553,
+        "snippet": "",
+        "timestamp": "2026-11-28T18:50:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Return of Uub",
+        "pageid": 6497,
+        "size": 6645,
+        "wordcount": 1066,
+        "snippet": "",
+        "timestamp": "2025-09-14T16:09:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "10 Years After",
+        "pageid": 26833,
+        "size": 7170,
+        "wordcount": 1150,
+        "snippet": "",
+        "timestamp": "2026-10-13T23:48:43Z"
+      }
+    ]
+  }
+}

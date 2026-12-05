@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 326030,
+        "ns": 6,
+        "title": "File:Zangirimaru Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 55250,
+            "width": 267,
+            "height": 355,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Zangirimaru_Manga_Infobox.png/revision/latest?cb=20210718064739",
+            "thumbwidth": 267,
+            "thumbheight": 355,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Zangirimaru_Manga_Infobox.png/revision/latest?cb=20210718064739",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Zangirimaru_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=326030",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-18T06:47:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zangirimaru Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 326031,
+        "ns": 6,
+        "title": "File:Zangirimaru Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 825725,
+            "width": 786,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c3/Zangirimaru_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210718061614",
+            "thumbwidth": 768,
+            "thumbheight": 1055,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c3/Zangirimaru_Anime_Infobox.png/revision/latest?cb=20210718061614",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Zangirimaru_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=326031",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-18T06:16:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zangirimaru Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329778,
+        "ns": 6,
+        "title": "File:Zangirimaru, Hareji, and Hanji Under Hyougoro's Command.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3653558,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/40/Zangirimaru%2C_Hareji%2C_and_Hanji_Under_Hyougoro%27s_Command.png/revision/latest/scale-to-width-down/768?cb=20210718062559",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/40/Zangirimaru%2C_Hareji%2C_and_Hanji_Under_Hyougoro%27s_Command.png/revision/latest?cb=20210718062559",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Zangirimaru,_Hareji,_and_Hanji_Under_Hyougoro%27s_Command.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329778",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-18T06:25:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zangirimaru, Hareji, and Hanji Under Hyougoro's Command",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

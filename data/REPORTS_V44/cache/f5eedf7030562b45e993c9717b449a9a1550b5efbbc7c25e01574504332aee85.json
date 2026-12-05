@@ -1,0 +1,560 @@
+{
+  "continue": {
+    "imcontinue": "979|Appareil_Photo_police_awesome.svg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Might Guy",
+        "to": "Gaï Maito"
+      },
+      {
+        "from": "Jiraiya",
+        "to": "Jiraya"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Hagoromo Ōtsutsuki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Hagoromo_%C5%8Ctsutsuki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Hagoromo_%C5%8Ctsutsuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Hagoromo_%C5%8Ctsutsuki"
+      },
+      {
+        "ns": 0,
+        "title": "Kaguya Ōtsutsuki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kaguya_%C5%8Ctsutsuki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kaguya_%C5%8Ctsutsuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kaguya_%C5%8Ctsutsuki"
+      },
+      {
+        "ns": 0,
+        "title": "Madara Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Madara_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Madara_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Madara_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Sasuke Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Sasuke_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Sasuke_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Sasuke_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Obito Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Obito_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Obito_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Obito_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Hamura Ōtsutsuki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Hamura_%C5%8Ctsutsuki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Hamura_%C5%8Ctsutsuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Hamura_%C5%8Ctsutsuki"
+      },
+      {
+        "pageid": 105,
+        "ns": 0,
+        "title": "Jiraya",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-07T22:51:01Z",
+        "lastrevid": 220930,
+        "length": 63684,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Jiraya",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Jiraya?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Jiraya",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Apparence de Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Art Ninja Estomac du Crapaud.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Scorpio.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gamayu Endan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gardien d'Aiguilles.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Inton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraiya vs Orochimaru.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya, Sasuke et Boruto discutant du déchaînement de Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya blessé par Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya découvre l'identité de Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya et Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya et Sasuke adulte.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya et Sasuke discutant d'Urashiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya fuyant après avoir été repéré.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya meurt le sourire aux lèvres.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya protégeant Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya touchant Urashiki avec son Rasengan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiraya tué par Pain.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koji sans masque.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konan vs Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'infiltration de Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La posture de Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Message codé de Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mode Ermite.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mont Myôboku Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Méga Orbe Tourbillonnant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mémorial de Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Posture de Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Senpô - Goemon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shushuya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stats-Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton - Canon Aqueux.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Urashiki transperçant Jiraya.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yôton (Yang) Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe Hiruzen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe Jiraya.png"
+          }
+        ]
+      },
+      {
+        "pageid": 337,
+        "ns": 0,
+        "title": "Gaï Maito",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-03T22:37:29Z",
+        "lastrevid": 223399,
+        "length": 27905,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ga%C3%AF_Maito",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ga%C3%AF_Maito?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ga%C3%AF_Maito",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Capricorn.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gai Posture.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaï Maito.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaï Maito (Nouvelle ère).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaï protège Lee.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaï vs Kisame.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gôken.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Huit Portes de Gaï.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi contre Gaï.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi durant l'attaque du Démon Renard.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Gaï viennent en aide à Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kisame attaquant l'Équipe Gaï.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stats-Gaï.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sôshûga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tornade Herculéenne de Konoha.png"
+          }
+        ]
+      },
+      {
+        "pageid": 649,
+        "ns": 0,
+        "title": "Kabuto Yakushi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-26T10:06:38Z",
+        "lastrevid": 225204,
+        "length": 42033,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kabuto_Yakushi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kabuto_Yakushi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kabuto_Yakushi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Affrontement entre Shizune et Kabuto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Akatsuki Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Pisces.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Grande Poigne du Serpent Spectral.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Grotte Ryûchi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Inton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Itachi attaque Kabuto et active Izanami.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto Partie II.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto Partie III.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto Yakushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto attaque Yamato.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto négocie avec Tobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto se présentant avant le début des Examens Chûnin.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kekkei Genkai de Sakon et Ukon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kekkei Genkai du Clan de Jûgo Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le pouvoir de Kabuto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Naruto contre Kabuto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nono et Kabuto à l'orphelinat.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Orochimaru et Kabuto se retrouvent.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Orphelinat Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oto Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Racine Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Scapel de Chakra.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Senpô - Hakugeki no Jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shikotsumyaku Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yôton (Yang) Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe Genin de Kabuto.png"
+          }
+        ]
+      },
+      {
+        "pageid": 979,
+        "ns": 0,
+        "title": "Tobirama Senju",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-29T22:13:01Z",
+        "lastrevid": 218785,
+        "length": 26344,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Tobirama_Senju",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Tobirama_Senju?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Tobirama_Senju",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

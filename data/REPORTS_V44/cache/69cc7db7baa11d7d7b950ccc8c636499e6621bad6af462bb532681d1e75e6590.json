@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Neko Neko no Mi, modèle Tigre à dents de sabre",
+        "pageid": 600557,
+        "size": 5495,
+        "wordcount": 805,
+        "snippet": "",
+        "timestamp": "2026-11-23T18:33:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Neko Neko no Mi (Classification)",
+        "pageid": 600570,
+        "size": 1193,
+        "wordcount": 214,
+        "snippet": "",
+        "timestamp": "2026-11-04T20:14:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Neko Neko no Mi, modèle Léopard",
+        "pageid": 716,
+        "size": 13841,
+        "wordcount": 2117,
+        "snippet": "",
+        "timestamp": "2026-11-22T18:05:20Z"
+      }
+    ]
+  }
+}

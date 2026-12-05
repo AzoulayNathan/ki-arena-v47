@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4552,
+        "ns": 0,
+        "title": "Hollow",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T21:05:35Z",
+        "lastrevid": 426824,
+        "length": 10426,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Hollow",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Hollow?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Hollow",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:99 - Hollow attacks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gorilla Mode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Horrow.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Owl Chimera Ant.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

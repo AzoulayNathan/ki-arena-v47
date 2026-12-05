@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4793,
+        "ns": 6,
+        "title": "File:Kuzuko.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13104,
+            "width": 80,
+            "height": 112,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/06/Kuzuko.png/revision/latest?cb=20231012022000",
+            "thumbwidth": 80,
+            "thumbheight": 112,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/06/Kuzuko.png/revision/latest?cb=20231012022000",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Kuzuko.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=4793",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-10-12T02:20:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kuzuko",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 79387,
+        "ns": 6,
+        "title": "File:Cuzco GI Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21069,
+            "width": 110,
+            "height": 110,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a5/Cuzco_GI_Portrait.png/revision/latest?cb=20181225024132",
+            "thumbwidth": 110,
+            "thumbheight": 110,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a5/Cuzco_GI_Portrait.png/revision/latest?cb=20181225024132",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Cuzco_GI_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=79387",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-12-25T02:41:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cuzco GI Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

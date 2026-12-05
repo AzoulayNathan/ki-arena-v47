@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 41
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Koichi Hirose/fr",
+        "pageid": 127144,
+        "size": 32841,
+        "wordcount": 5458,
+        "snippet": "et est venu détester <span class=\"searchmatch\">Koichi</span>, essayant <span class=\"searchmatch\">de</span> le tuer dans un accès <span class=\"searchmatch\">de</span> colère. Kira fut heureux <span class=\"searchmatch\">de</span> la perspective <span class=\"searchmatch\">de</span> la mort <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Koichi</span>. Terunosuke Miyamoto:",
+        "timestamp": "2026-11-20T01:16:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rohan Kishibe/fr",
+        "pageid": 125893,
+        "size": 37354,
+        "wordcount": 6043,
+        "snippet": "l&#039;attitude <span class=\"searchmatch\">de</span> Rohan. À la fin <span class=\"searchmatch\">de</span> Diamond is Unbreakable, un regard <span class=\"searchmatch\">de</span> reproche <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Koichi</span> était suffisant pour que Rohan cède et avoue son attachement à Reimi",
+        "timestamp": "2026-11-20T01:34:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yoshikage Kira/fr",
+        "pageid": 123521,
+        "size": 44899,
+        "wordcount": 7187,
+        "snippet": "statut <span class=\"searchmatch\">de</span> Rohan en tant que mangaka célèbre. Lorsque Rohan a été victime <span class=\"searchmatch\">de</span> Bites the Dust, Kira a été très heureux <span class=\"searchmatch\">de</span> sa mort. <span class=\"searchmatch\">Koichi</span> Hirose: <span class=\"searchmatch\">Koichi</span>, après",
+        "timestamp": "2026-11-20T01:35:11Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte High-Fat",
+        "pageid": 307979,
+        "size": 6457,
+        "wordcount": 952,
+        "snippet": "",
+        "timestamp": "2026-09-20T15:43:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Mont-d'Or",
+        "pageid": 287005,
+        "size": 30478,
+        "wordcount": 4812,
+        "snippet": "",
+        "timestamp": "2026-07-16T16:02:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Hachée",
+        "pageid": 310843,
+        "size": 3262,
+        "wordcount": 459,
+        "snippet": "",
+        "timestamp": "2026-07-16T12:48:03Z"
+      }
+    ]
+  }
+}

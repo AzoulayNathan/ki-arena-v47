@@ -1,0 +1,697 @@
+{
+  "continue": {
+    "imcontinue": "584367|DamomDBS.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Dendé",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Dend%C3%A9",
+        "editurl": "https://dragonball.fandom.com/wiki/Dend%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dend%C3%A9"
+      },
+      {
+        "ns": 0,
+        "title": "Brianne de Château",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Brianne_de_Ch%C3%A2teau",
+        "editurl": "https://dragonball.fandom.com/wiki/Brianne_de_Ch%C3%A2teau?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Brianne_de_Ch%C3%A2teau"
+      },
+      {
+        "ns": 0,
+        "title": "C-19",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/C-19",
+        "editurl": "https://dragonball.fandom.com/wiki/C-19?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/C-19"
+      },
+      {
+        "ns": 0,
+        "title": "Docteur Gero",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Docteur_Gero",
+        "editurl": "https://dragonball.fandom.com/wiki/Docteur_Gero?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Docteur_Gero"
+      },
+      {
+        "ns": 0,
+        "title": "Roi Vegeta",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Roi_Vegeta",
+        "editurl": "https://dragonball.fandom.com/wiki/Roi_Vegeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roi_Vegeta"
+      },
+      {
+        "ns": 0,
+        "title": "Roi Piccolo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Roi_Piccolo",
+        "editurl": "https://dragonball.fandom.com/wiki/Roi_Piccolo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roi_Piccolo"
+      },
+      {
+        "ns": 0,
+        "title": "Tortue Géniale",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Tortue_G%C3%A9niale",
+        "editurl": "https://dragonball.fandom.com/wiki/Tortue_G%C3%A9niale?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tortue_G%C3%A9niale"
+      },
+      {
+        "pageid": 1655,
+        "ns": 0,
+        "title": "Cell",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2274783,
+        "length": 21536,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cell",
+        "editurl": "https://dragonball.fandom.com/wiki/Cell?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cell",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:CellConcepts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cell (DBZ ep 177).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PCFullBodyColored.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Red Ribbon Army DB Ep 68 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TimeBreakerLogo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 513280,
+        "ns": 0,
+        "title": "Tagoma",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T02:07:39Z",
+        "lastrevid": 2280789,
+        "length": 23301,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tagoma",
+        "editurl": "https://dragonball.fandom.com/wiki/Tagoma?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tagoma",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:0f58badda5c92a9d38bd7dcc825b79e8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:10370c2bc975ba9869a52275e63b2cd5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:6ea4929e0e0feaffa900204b133fcbdc.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:7455941bf398cda66049d95ab4b1fe94.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Body of Steel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH - Tagoma (HGD1-47) card.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbh-b-mulhcceaap-ga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle - Tagoma Shot.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:F361b32ac87d9a13c58640e96bd7ded7.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:F7d658cf27d7193f84a04d8f48c3a2d2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza's training for Resurrection 'F' (with Tagoma and Sorbet) by Dragon Garow Lee, April 1st, 2015.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frog Tagoma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginyu takes Tagoma's Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Original Tagoma manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - An angry Sorbet walking to his seat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - Frieza testing his power after being revived.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - Sorbet learning his soldiers can't find New Namek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - Sorbet telling Tagoma he's going to Earth.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Frieza about to kill Tagoma.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Frieza fires energy sphere at Tagoma 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Frieza levitates Tagoma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Sorbet about to make his wish.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma artwork.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma being moved telekinetically by Frieza.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma blasted into space by Frieza.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma blasted into space by Frieza 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma blasted into space by Frieza 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma finds the last Dragon Ball.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma searching for the Pilaf Gang on Earth.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Tagoma trying to get Sorbet to hurry and leave Earth.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH 41 06.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sorbet question Frieza about Earth's Dragon Balls undoing his vengeance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sorbet scared after watching Frieza attack Tagoma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Gotenks' Life-Risking Blow! on Tagoma.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma (manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma Training with Frieza.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma and New Frieza Army during Frieza's countdown.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma attacks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma glaring at Sorbet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma grabbing a Dragon Ball from the ocean.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma powered up.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma powers up against the Z Fighters.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma starting design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma vs Gohan ResF storyboards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagoma vs Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagomaa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagomasuper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tagovo.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Third Stellar Region elites behind Frieza.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 553211,
+        "ns": 0,
+        "title": "Jaco",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T23:52:08Z",
+        "lastrevid": 2280908,
+        "length": 56165,
+        "fullurl": "https://dragonball.fandom.com/wiki/Jaco",
+        "editurl": "https://dragonball.fandom.com/wiki/Jaco?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Jaco",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:015.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:119c36835ef2ddbaba5a0f64603debf6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:8c55a331f54695d8add264aa071a9fed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:C4aeca126ee4c54d6da0287304f1b186.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS50-2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS 67 03.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon-ball-super-036-08-bulma-and-jaco.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Galactic Patrol Earth's Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hgd114.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JacoColored(VomicP1).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JacoHeadingToEarth.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco 3.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco Artwork.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco DBS Ep 24 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco The Galactic Patrolman Chapter 11 Viz.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco Universe Survival Saga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco defeats Geppuman (DBS ep 31 preview).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco fitness.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco hiding from the battle with the Z-Fighters and Tagoma.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco meets Geppuman (DBS ep 31 preview).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco the galactic patrolman011-08.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco the galactic patrolman011-10.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jacojacando.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Hero's Pose.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Jaco shows Bulma a drawing of Frieza.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ - Jaco wanting to a picture of Beerus.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Breakers - Infected Jaco.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaJaco-DBS34.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Jaco Character Scan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV - Jaco.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 584367,
+        "ns": 0,
+        "title": "Damom",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-02T11:27:36Z",
+        "lastrevid": 2275508,
+        "length": 10676,
+        "fullurl": "https://dragonball.fandom.com/wiki/Damom",
+        "editurl": "https://dragonball.fandom.com/wiki/Damom?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Damom",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Damom.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 585982,
+        "ns": 0,
+        "title": "Nigrissi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:04Z",
+        "lastrevid": 2280642,
+        "length": 9094,
+        "fullurl": "https://dragonball.fandom.com/wiki/Nigrissi",
+        "editurl": "https://dragonball.fandom.com/wiki/Nigrissi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Nigrissi"
+      },
+      {
+        "pageid": 590105,
+        "ns": 0,
+        "title": "Cocotte",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-01T06:32:36Z",
+        "lastrevid": 2275147,
+        "length": 9092,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cocotte",
+        "editurl": "https://dragonball.fandom.com/wiki/Cocotte?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cocotte"
+      },
+      {
+        "pageid": 592781,
+        "ns": 0,
+        "title": "Vewon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2250460,
+        "length": 5212,
+        "fullurl": "https://dragonball.fandom.com/wiki/Vewon",
+        "editurl": "https://dragonball.fandom.com/wiki/Vewon?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Vewon"
+      },
+      {
+        "pageid": 593474,
+        "ns": 0,
+        "title": "Zoire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2215858,
+        "length": 7881,
+        "fullurl": "https://dragonball.fandom.com/wiki/Zoire",
+        "editurl": "https://dragonball.fandom.com/wiki/Zoire?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zoire"
+      },
+      {
+        "pageid": 594173,
+        "ns": 0,
+        "title": "K'nsi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2239099,
+        "length": 9051,
+        "fullurl": "https://dragonball.fandom.com/wiki/K%27nsi",
+        "editurl": "https://dragonball.fandom.com/wiki/K%27nsi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/K%27nsi"
+      },
+      {
+        "pageid": 594210,
+        "ns": 0,
+        "title": "Biarra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-29T16:16:05Z",
+        "lastrevid": 2274550,
+        "length": 6733,
+        "fullurl": "https://dragonball.fandom.com/wiki/Biarra",
+        "editurl": "https://dragonball.fandom.com/wiki/Biarra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Biarra"
+      },
+      {
+        "pageid": 594220,
+        "ns": 0,
+        "title": "Pancéa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:08Z",
+        "lastrevid": 2280646,
+        "length": 8367,
+        "fullurl": "https://dragonball.fandom.com/wiki/Panc%C3%A9a",
+        "editurl": "https://dragonball.fandom.com/wiki/Panc%C3%A9a?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Panc%C3%A9a"
+      },
+      {
+        "pageid": 594225,
+        "ns": 0,
+        "title": "Borareta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-29T09:07:24Z",
+        "lastrevid": 2274473,
+        "length": 10078,
+        "fullurl": "https://dragonball.fandom.com/wiki/Borareta",
+        "editurl": "https://dragonball.fandom.com/wiki/Borareta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Borareta"
+      },
+      {
+        "pageid": 594777,
+        "ns": 0,
+        "title": "Gamisalas",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:01Z",
+        "lastrevid": 2207746,
+        "length": 6945,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gamisalas",
+        "editurl": "https://dragonball.fandom.com/wiki/Gamisalas?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gamisalas"
+      }
+    ]
+  }
+}

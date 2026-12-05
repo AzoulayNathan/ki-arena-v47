@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Agar-agar",
+        "pageid": 463610,
+        "size": 4991,
+        "wordcount": 687,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:09:24Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Sucrage",
+        "pageid": 470832,
+        "size": 9569,
+        "wordcount": 1427,
+        "snippet": "",
+        "timestamp": "2026-11-11T18:37:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Ananas",
+        "pageid": 355627,
+        "size": 4433,
+        "wordcount": 646,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:09:40Z"
+      }
+    ]
+  }
+}

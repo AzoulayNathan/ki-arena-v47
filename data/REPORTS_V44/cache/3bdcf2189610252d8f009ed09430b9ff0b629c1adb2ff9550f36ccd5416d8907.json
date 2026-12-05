@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pirate Captain",
+        "pageid": 2082,
+        "size": 9784,
+        "wordcount": 1501,
+        "snippet": "",
+        "timestamp": "2025-10-30T04:36:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Captain (Marine Rank)",
+        "pageid": 33956,
+        "size": 4306,
+        "wordcount": 646,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:34:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Smoker",
+        "pageid": 327207,
+        "size": 57914,
+        "wordcount": 9276,
+        "snippet": "",
+        "timestamp": "2026-12-01T19:41:38Z"
+      }
+    ]
+  }
+}

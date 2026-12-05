@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Miniature Bomb",
+        "pageid": 3135,
+        "size": 1005,
+        "wordcount": 141,
+        "snippet": "",
+        "timestamp": "2025-10-11T00:08:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Throwing Knife",
+        "pageid": 12672,
+        "size": 2483,
+        "wordcount": 386,
+        "snippet": "",
+        "timestamp": "2026-08-12T18:25:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cannon Arm",
+        "pageid": 2180,
+        "size": 3438,
+        "wordcount": 547,
+        "snippet": "",
+        "timestamp": "2025-12-26T15:01:35Z"
+      }
+    ]
+  }
+}

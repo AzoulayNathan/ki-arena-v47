@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Griffon",
+        "pageid": 416027,
+        "size": 1726,
+        "wordcount": 266,
+        "snippet": "",
+        "timestamp": "2025-07-01T20:16:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage du Roux",
+        "pageid": 2207,
+        "size": 11112,
+        "wordcount": 1724,
+        "snippet": "",
+        "timestamp": "2026-11-06T23:54:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shanks",
+        "pageid": 384,
+        "size": 95311,
+        "wordcount": 15322,
+        "snippet": "",
+        "timestamp": "2026-12-03T15:49:29Z"
+      }
+    ]
+  }
+}

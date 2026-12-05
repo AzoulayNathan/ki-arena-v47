@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kureha",
+        "pageid": 1716,
+        "size": 27493,
+        "wordcount": 4391,
+        "snippet": "",
+        "timestamp": "2026-11-29T23:59:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Drum Island",
+        "pageid": 4519,
+        "size": 7357,
+        "wordcount": 1138,
+        "snippet": "",
+        "timestamp": "2026-03-19T03:48:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Drum Island Arc",
+        "pageid": 1547,
+        "size": 15459,
+        "wordcount": 2572,
+        "snippet": "",
+        "timestamp": "2026-10-24T10:44:53Z"
+      }
+    ]
+  }
+}

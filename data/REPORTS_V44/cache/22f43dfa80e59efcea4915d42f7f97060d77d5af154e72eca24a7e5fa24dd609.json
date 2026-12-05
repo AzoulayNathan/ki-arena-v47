@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616272,
+        "ns": 0,
+        "title": "Le Chignon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473093,
+        "length": 5016,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Le_Chignon",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Le_Chignon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Le_Chignon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Le Chignon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Chignon Arashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Chignon Corps Complet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Chignon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Chignon Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

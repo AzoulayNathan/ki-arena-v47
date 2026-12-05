@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 13
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lisa Lisa/fr",
+        "pageid": 125787,
+        "size": 25801,
+        "wordcount": 3786,
+        "snippet": "noirs, une paire <span class=\"searchmatch\">de</span> talons hauts et une longue <span class=\"searchmatch\">écharpe</span> conductrice <span class=\"searchmatch\">de</span> l&#039;Onde. Parfois, elle porte également une paire <span class=\"searchmatch\">de</span> lunettes <span class=\"searchmatch\">de</span> soleil. L&#039;information",
+        "timestamp": "2026-11-20T01:18:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/fr",
+        "pageid": 123006,
+        "size": 69670,
+        "wordcount": 12094,
+        "snippet": "un manteau, un ushanka et une longue <span class=\"searchmatch\">écharpe</span> rayée. Après la mort <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Caesar</span>, Joseph porte son bandeau en mosaïque <span class=\"searchmatch\">de</span> triangles. Au début, Joseph porte une",
+        "timestamp": "2026-11-20T01:11:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Caesar Anthonio Zeppeli/fr",
+        "pageid": 125702,
+        "size": 43530,
+        "wordcount": 6258,
+        "snippet": "marque <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Caesar</span> est son long serre-tête fin à motifs d&#039;une rangée <span class=\"searchmatch\">de</span> triangles tessellés et orné <span class=\"searchmatch\">de</span> deux plumes <span class=\"searchmatch\">de</span> chaque côté <span class=\"searchmatch\">de</span> la tête. Les palettes changent",
+        "timestamp": "2026-11-19T20:35:36Z"
+      }
+    ]
+  }
+}

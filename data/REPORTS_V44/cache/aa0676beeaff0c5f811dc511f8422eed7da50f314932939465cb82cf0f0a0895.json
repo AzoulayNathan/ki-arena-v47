@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kidōmaru",
+        "pageid": 1981,
+        "size": 23785,
+        "wordcount": 3856,
+        "snippet": "",
+        "timestamp": "2026-10-21T23:06:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Spider War Bow: Terrible Split",
+        "pageid": 5504,
+        "size": 3462,
+        "wordcount": 552,
+        "snippet": "",
+        "timestamp": "2025-12-30T20:53:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kyodaigumo",
+        "pageid": 4555,
+        "size": 2149,
+        "wordcount": 320,
+        "snippet": "",
+        "timestamp": "2026-10-28T19:32:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "continue": {
+    "imcontinue": "24075|VegetaVsGokuFirstFightEarth.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Armure capsule de Gohan (Namek)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_capsule_de_Gohan_(Namek)",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_capsule_de_Gohan_(Namek)?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_capsule_de_Gohan_(Namek)"
+      },
+      {
+        "ns": 0,
+        "title": "Tenue de patrouille galactique",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Tenue_de_patrouille_galactique",
+        "editurl": "https://dragonball.fandom.com/wiki/Tenue_de_patrouille_galactique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tenue_de_patrouille_galactique"
+      },
+      {
+        "ns": 0,
+        "title": "Tenue de combat de Freezer",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Freezer",
+        "editurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Freezer?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Freezer"
+      },
+      {
+        "ns": 0,
+        "title": "Armure de Vegeta (Saiyans)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_de_Vegeta_(Saiyans)",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_de_Vegeta_(Saiyans)?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_de_Vegeta_(Saiyans)"
+      },
+      {
+        "ns": 0,
+        "title": "Tenue de combat de Trunks",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Trunks",
+        "editurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Trunks?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Trunks"
+      },
+      {
+        "ns": 0,
+        "title": "Tenue de combat de Gohan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tenue_de_combat_de_Gohan"
+      },
+      {
+        "ns": 0,
+        "title": "Garde du Palais de Zen'ô",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Garde_du_Palais_de_Zen%27%C3%B4",
+        "editurl": "https://dragonball.fandom.com/wiki/Garde_du_Palais_de_Zen%27%C3%B4?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Garde_du_Palais_de_Zen%27%C3%B4"
+      },
+      {
+        "ns": 0,
+        "title": "Armure d’élite de Vegeta",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_d%E2%80%99%C3%A9lite_de_Vegeta",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_d%E2%80%99%C3%A9lite_de_Vegeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_d%E2%80%99%C3%A9lite_de_Vegeta"
+      },
+      {
+        "ns": 0,
+        "title": "Armure de Freezer Force",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_de_Freezer_Force",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_de_Freezer_Force?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_de_Freezer_Force"
+      },
+      {
+        "ns": 0,
+        "title": "Cape du Grand Kaioshin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Cape_du_Grand_Kaioshin",
+        "editurl": "https://dragonball.fandom.com/wiki/Cape_du_Grand_Kaioshin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cape_du_Grand_Kaioshin"
+      },
+      {
+        "ns": 0,
+        "title": "Tenue Saiyan de Gohan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Tenue_Saiyan_de_Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Tenue_Saiyan_de_Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tenue_Saiyan_de_Gohan"
+      },
+      {
+        "ns": 0,
+        "title": "Robe du gardien Namek",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Robe_du_gardien_Namek",
+        "editurl": "https://dragonball.fandom.com/wiki/Robe_du_gardien_Namek?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Robe_du_gardien_Namek"
+      },
+      {
+        "ns": 0,
+        "title": "Armure du Ruban Rouge",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_du_Ruban_Rouge",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_du_Ruban_Rouge?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_du_Ruban_Rouge"
+      },
+      {
+        "ns": 0,
+        "title": "Armure du Roi Vegeta",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_du_Roi_Vegeta",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_du_Roi_Vegeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_du_Roi_Vegeta"
+      },
+      {
+        "ns": 0,
+        "title": "Armure d'élite Ginyu",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_d%27%C3%A9lite_Ginyu",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_d%27%C3%A9lite_Ginyu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_d%27%C3%A9lite_Ginyu"
+      },
+      {
+        "ns": 0,
+        "title": "Combinaison de C-17",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Combinaison_de_C-17",
+        "editurl": "https://dragonball.fandom.com/wiki/Combinaison_de_C-17?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Combinaison_de_C-17"
+      },
+      {
+        "ns": 0,
+        "title": "Armure de Paragus",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_de_Paragus",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_de_Paragus?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_de_Paragus"
+      },
+      {
+        "ns": 0,
+        "title": "Armure de Bardock",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Armure_de_Bardock",
+        "editurl": "https://dragonball.fandom.com/wiki/Armure_de_Bardock?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Armure_de_Bardock"
+      },
+      {
+        "ns": 0,
+        "title": "Vêtement de Whis",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/V%C3%AAtement_de_Whis",
+        "editurl": "https://dragonball.fandom.com/wiki/V%C3%AAtement_de_Whis?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/V%C3%AAtement_de_Whis"
+      },
+      {
+        "pageid": 24075,
+        "ns": 0,
+        "title": "Battle Armor",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-26T01:23:37Z",
+        "lastrevid": 2279333,
+        "length": 50482,
+        "fullurl": "https://dragonball.fandom.com/wiki/Battle_Armor",
+        "editurl": "https://dragonball.fandom.com/wiki/Battle_Armor?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Battle_Armor",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:2015.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BSoldiers33.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock - The Father of Goku - Bardock after landing on Planet Meat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bardock time breaker armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Base Broly Dokkan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Battle Amor Nappa (AoS).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Battle Armor Variants.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bonyu Shonen Jump.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Broly - Cafeteria in Frieza's new spaceship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Broly Saga skipped in manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CSoldiersDeath1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CSoldiersDeath2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CSoldiersDeath3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cabba DBS Ep 36 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Captain-ginyu.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CheelaiUpset.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cold's men sliced by Future Trunks - Xenoverse 2 intro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdElite1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdElite2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdElite3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdJeece&Commannder&Kanazian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdSon&Father.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdSurvivor2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ColdSurvivor4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Collers armord.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cosmic Attack 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ-017 Scarface and Shorty.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ episode 8 storyboard.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Legnds - Shallot and Giblet discuss Super Saiyan God.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DSaiyans8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daigen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daizenshuu 6 Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz060 20120224-14141755.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Xenoverse Male Future Warrior Gold Battle Suit .jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dvd miraitr ep139 scrn12.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Episode of Bardock - Cabira and Tobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FriendlySurprise09.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza's Subordinates charge at Future Trunks (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FriezaNamek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Garana color.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GinyuForceSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanInSaiyanArmorOnEarth.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanInTheHyperbolicTimeChamber.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan and Krillin holding Battle Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan stretching Battle Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku(DBM).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku and Gohan emerge from the Hyperbolic Time Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku and Vegeta joining the Galactic Patrol (manga).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wears armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hj664.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kikono full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Krillin in Armor.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Krillin wearing Battle Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MalakaNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mecha Frieza and King Cold surprised by Future Trunks' claim to kill them (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mecha Frieza commanding his subordinates to kill all humans (manga(.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mecha Frieza orders Iru to deal with Future Trunks (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mecha Frieza orders Iru to deal with Future Trunks (manga) 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nappa&Vegeta(DBSagas).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NappaEarthSaiyanSaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NappaHoldsVegetaArmor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:New-day-armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:New Combatants.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:New Style Armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PTORemBoss(DBO).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz arrives at Kame House.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Recoome suggest fighting naked - Xenoverse 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - New Frieza Army on Earth.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - New Frieza Army on Earth 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - New Frieza Army on Earth 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - New Frieza Army on Earth 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ (manga) - New Frieza Army on Earth 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ bonus postcard.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ manga - Appule's race Frieza Force soldier wearing dual-eye Scouter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ manga - Appule's race and Dodoria's race Frieza Force soliders.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ manga - Cui's race Frieza Force soldier.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Resurrection ‘F’ manga - Ledgic's Race Frieza Force Soldier.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RoF11.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SSJ Goku & SSJ Gohan eating 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SaiyansArcosiansNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SaiyansArcosiansT01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sala-Baker-Deadpool2-Firefist4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shallot full art.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slug soldier race otherworld.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Special Project Toyotarou Drew It!! - Captain Ginyu.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao X art.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TeenGohanInTheHyperbolicTimeChamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Tree of Might - Amond.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Tree of Might - Turles about to battle Great Ape Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VSoldiers3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaBroly68.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaGreatApeEarthVsGoku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaKiBlastRoF.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaVsCaptainGinyuNV.png"
+          }
+        ]
+      }
+    ]
+  }
+}

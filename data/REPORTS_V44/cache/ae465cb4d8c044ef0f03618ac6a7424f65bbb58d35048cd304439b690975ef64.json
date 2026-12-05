@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 21409,
+        "ns": 6,
+        "title": "Fichier:15b5101b943e854.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 85742,
+            "width": 770,
+            "height": 533,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/9e/15b5101b943e854.jpg/revision/latest/scale-to-width-down/768?cb=20170425162945&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 532,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/9e/15b5101b943e854.jpg/revision/latest?cb=20170425162945&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:15b5101b943e854.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=21409",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-04-25T16:29:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "15b5101b943e854",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Puppuh",
+        "to": "Puppu"
+      },
+      {
+        "from": "Koze",
+        "to": "Koze and Packy"
+      },
+      {
+        "from": "Hyota",
+        "to": "Tsumegeri Guards",
+        "tofragment": "Hyota"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Piglion",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Piglion",
+        "editurl": "https://onepiece.fandom.com/wiki/Piglion?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Piglion"
+      },
+      {
+        "ns": 0,
+        "title": "Mugin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mugin",
+        "editurl": "https://onepiece.fandom.com/wiki/Mugin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mugin"
+      },
+      {
+        "ns": 0,
+        "title": "Eggplant",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Eggplant",
+        "editurl": "https://onepiece.fandom.com/wiki/Eggplant?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Eggplant"
+      },
+      {
+        "ns": 0,
+        "title": "Chat Zombie",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Chat_Zombie",
+        "editurl": "https://onepiece.fandom.com/wiki/Chat_Zombie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chat_Zombie"
+      },
+      {
+        "ns": 0,
+        "title": "CB Galant",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/CB_Galant",
+        "editurl": "https://onepiece.fandom.com/wiki/CB_Galant?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/CB_Galant"
+      },
+      {
+        "pageid": 1444,
+        "ns": 0,
+        "title": "Monkey D. Luffy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T02:20:26Z",
+        "lastrevid": 2139547,
+        "length": 33540,
+        "fullurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "editurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6991,
+        "ns": 0,
+        "title": "Tararan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116856,
+        "length": 6265,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tararan",
+        "editurl": "https://onepiece.fandom.com/wiki/Tararan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tararan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hanauta Sancho Yahazu Giri.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tararan Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tararan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tararan Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 7529,
+        "ns": 0,
+        "title": "Tsumegeri Guards",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2127767,
+        "length": 6308,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tsumegeri_Guards",
+        "editurl": "https://onepiece.fandom.com/wiki/Tsumegeri_Guards?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tsumegeri_Guards",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Arrow Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Barrel Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brahm Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyota Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsumegeri Guards Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsumegeri Guards Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8063,
+        "ns": 0,
+        "title": "Puppu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137049,
+        "length": 3481,
+        "fullurl": "https://onepiece.fandom.com/wiki/Puppu",
+        "editurl": "https://onepiece.fandom.com/wiki/Puppu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Puppu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Puppu's Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puppu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puppu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8291,
+        "ns": 0,
+        "title": "Koze and Packy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2128724,
+        "length": 3277,
+        "fullurl": "https://onepiece.fandom.com/wiki/Koze_and_Packy",
+        "editurl": "https://onepiece.fandom.com/wiki/Koze_and_Packy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Koze_and_Packy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Koze Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze and Packy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze and Packy Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze and Packy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Packy Anime Concept Art.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8303,
+        "ns": 0,
+        "title": "Gyoru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T01:10:36Z",
+        "lastrevid": 2139539,
+        "length": 4981,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gyoru",
+        "editurl": "https://onepiece.fandom.com/wiki/Gyoru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gyoru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gyoru Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoru Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoru Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoru in Birth of Luffy's Dream Pirate Crew.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoru in Episode 504.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoru in Episode of East Blue.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8324,
+        "ns": 0,
+        "title": "Okame",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122103,
+        "length": 3294,
+        "fullurl": "https://onepiece.fandom.com/wiki/Okame",
+        "editurl": "https://onepiece.fandom.com/wiki/Okame?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Okame",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Okame Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Okame Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Okame Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Okame Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8690,
+        "ns": 0,
+        "title": "Antonio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1942904,
+        "length": 2675,
+        "fullurl": "https://onepiece.fandom.com/wiki/Antonio",
+        "editurl": "https://onepiece.fandom.com/wiki/Antonio?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Antonio",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Antonio's Graman Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Antonio Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Antonio Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 22958,
+        "ns": 0,
+        "title": "Tibany",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135850,
+        "length": 7213,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tibany",
+        "editurl": "https://onepiece.fandom.com/wiki/Tibany?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tibany",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Elizabeth2YearsLater.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elizabeth Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elizabeth Sanji's imagination.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Chasing Sanji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Post Timeskip Outfit Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Premier Show.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Running Chopper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany Sabaody.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tibany in One Piece Stampede.png"
+          }
+        ]
+      },
+      {
+        "pageid": 33322,
+        "ns": 0,
+        "title": "Zadie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2099096,
+        "length": 2082,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zadie",
+        "editurl": "https://onepiece.fandom.com/wiki/Zadie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zadie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Zadie Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zadie Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 33323,
+        "ns": 0,
+        "title": "Rint",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2064201,
+        "length": 2196,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rint",
+        "editurl": "https://onepiece.fandom.com/wiki/Rint?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rint",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Rint Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rint Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51524,
+        "ns": 0,
+        "title": "Rush",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108360,
+        "length": 3658,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rush",
+        "editurl": "https://onepiece.fandom.com/wiki/Rush?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rush",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Rush Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rush Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rush Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whitebeard Allies vs. Pacifistas.png"
+          }
+        ]
+      },
+      {
+        "pageid": 203415,
+        "ns": 0,
+        "title": "Jean Ango",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107405,
+        "length": 10344,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jean_Ango",
+        "editurl": "https://onepiece.fandom.com/wiki/Jean_Ango?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jean_Ango",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jean Ango's Weapons.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango Hatless.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango Initially in the Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango in the Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Ango with Wide Eyes.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330509,
+        "ns": 0,
+        "title": "Donannoyo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104817,
+        "length": 2223,
+        "fullurl": "https://onepiece.fandom.com/wiki/Donannoyo",
+        "editurl": "https://onepiece.fandom.com/wiki/Donannoyo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Donannoyo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Donannoyo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Donannoyo Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 344336,
+        "ns": 0,
+        "title": "Bulldog",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111987,
+        "length": 2745,
+        "fullurl": "https://onepiece.fandom.com/wiki/Bulldog",
+        "editurl": "https://onepiece.fandom.com/wiki/Bulldog?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bulldog",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bulldog Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bulldog Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bulldog Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

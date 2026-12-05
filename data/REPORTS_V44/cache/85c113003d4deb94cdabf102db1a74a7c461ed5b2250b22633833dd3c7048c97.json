@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347908,
+        "ns": 6,
+        "title": "File:Redwolf Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1396082,
+            "width": 1324,
+            "height": 1075,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/27/Redwolf_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240905142437",
+            "thumbwidth": 768,
+            "thumbheight": 624,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/27/Redwolf_Anime_Infobox.png/revision/latest?cb=20240905142437",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Redwolf_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347908",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-05T14:24:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Redwolf Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348074,
+        "ns": 6,
+        "title": "File:Redwolf Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 106550,
+            "width": 203,
+            "height": 300,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/20/Redwolf_Manga_Infobox.png/revision/latest?cb=20240910184537",
+            "thumbwidth": 203,
+            "thumbheight": 300,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/20/Redwolf_Manga_Infobox.png/revision/latest?cb=20240910184537",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Redwolf_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348074",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-10T18:45:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Redwolf Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

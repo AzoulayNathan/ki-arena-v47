@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 54,
+      "suggestion": "irene part 6 ball",
+      "suggestionsnippet": "irene part 6 <em>ball</em>"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hirohiko Araki",
+        "pageid": 2120,
+        "size": 136329,
+        "wordcount": 14922,
+        "snippet": "has stated that he changes the artwork of each <span class=\"searchmatch\">part</span> of JoJo according to what he wants that particular <span class=\"searchmatch\">part</span> to express. Araki regards paneling as a form",
+        "timestamp": "2026-10-30T06:57:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shueisha",
+        "pageid": 3927,
+        "size": 23433,
+        "wordcount": 2564,
+        "snippet": "Experience, <span class=\"searchmatch\">Part</span> 2, Author&#039;s comment Vento Aureo Chapter 52 (491): The Grateful Dead, <span class=\"searchmatch\">Part</span> 4, Author&#039;s comment Stone Ocean Chapter 15: The Visitor, <span class=\"searchmatch\">Part</span> 5, Author&#039;s",
+        "timestamp": "2026-08-03T03:01:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jolyne Cujoh",
+        "pageid": 2610,
+        "size": 56372,
+        "wordcount": 10298,
+        "snippet": "Visitor, <span class=\"searchmatch\">Part</span> <span class=\"searchmatch\">6</span> Stone Ocean Chapter 17: The Visitor, <span class=\"searchmatch\">Part</span> 7 Stone Ocean Chapter 18: The Visitor, <span class=\"searchmatch\">Part</span> 8 Stone Ocean Chapter 19: The Visitor, <span class=\"searchmatch\">Part</span> 9 Stone",
+        "timestamp": "2026-11-24T16:57:08Z"
+      }
+    ]
+  }
+}

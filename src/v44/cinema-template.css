@@ -1,0 +1,12 @@
+.ka-card{position:relative;display:block;width:100%;aspect-ratio:320/460;overflow:hidden;border-radius:4%;isolation:isolate;box-shadow:0 12px 24px #0005;background:#181920;transition:transform .22s ease,filter .22s ease}.ka-card svg{display:block}.ka-card:hover{transform:translateY(-3px)}.ka-r4:hover,.ka-r5:hover,.ka-r6:hover,.ka-r7:hover{filter:drop-shadow(0 0 8px #d65b6477)}.ka-r6,.ka-r7{box-shadow:0 10px 24px #0009,0 0 14px #c6984c33}.ka-reveal{animation:ka-enter .42s cubic-bezier(.15,.7,.25,1) both}.ka-r3.ka-reveal,.ka-r4.ka-reveal{animation-duration:.65s}.ka-r5.ka-reveal{animation:ka-epic .85s both}.ka-r6.ka-reveal,.ka-r7.ka-reveal{animation:ka-legend 1.15s both}.ka-r5::after,.ka-r6::after,.ka-r7::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(116deg,transparent 30%,#fff0 39%,#fffa 49%,#fff0 58%,transparent 67%);mix-blend-mode:screen;opacity:0;transform:translateX(-130%)}.ka-r5.ka-reveal::after,.ka-r6.ka-reveal::after,.ka-r7.ka-reveal::after{animation:ka-shine .95s .15s ease-out both}@keyframes ka-enter{from{opacity:0;transform:translateY(25px) scale(.93)}to{opacity:1;transform:none}}@keyframes ka-epic{0%{opacity:0;transform:scale(.82) rotate(-5deg);filter:brightness(1.7)}65%{opacity:1;transform:scale(1.025);filter:brightness(1.12)}100%{transform:none;filter:none}}@keyframes ka-legend{0%{opacity:0;transform:scale(.72);filter:brightness(2)}40%{opacity:1;transform:scale(1.035);filter:brightness(1.6)}100%{transform:none;filter:none}}@keyframes ka-shine{20%{opacity:0}45%{opacity:.55}90%,100%{transform:translateX(130%);opacity:0}}@media(prefers-reduced-motion:reduce){.ka-card,.ka-reveal,.ka-card::after{animation:none!important;transition:none!important}}
+
+.ka-card svg{width:100%;height:auto}
+
+
+/* V45 cinema template — isolated, no overlap with .v21-face HUD */
+.ka-card{position:relative;isolation:isolate}
+.ka-card .ka-layer,.ka-card [class^="ka-"]{pointer-events:none}
+.ka-card svg text{paint-order:stroke fill;stroke:#0008;stroke-width:.6px}
+.v21-face .ka-card,.v44-card-shell .ka-card{width:100%;height:100%}
+/* prevent double frames stacking */
+.v21-face > .ka-card{border:0!important;box-shadow:none!important;border-radius:inherit}

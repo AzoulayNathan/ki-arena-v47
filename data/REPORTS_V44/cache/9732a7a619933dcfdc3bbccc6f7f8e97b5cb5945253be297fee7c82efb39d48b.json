@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Smoothie",
+        "pageid": 291332,
+        "size": 32758,
+        "wordcount": 5134,
+        "snippet": "",
+        "timestamp": "2026-09-20T16:34:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Smooge",
+        "pageid": 155941,
+        "size": 3485,
+        "wordcount": 495,
+        "snippet": "",
+        "timestamp": "2026-05-12T07:23:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chadros Higelyges",
+        "pageid": 32175,
+        "size": 24320,
+        "wordcount": 3815,
+        "snippet": "",
+        "timestamp": "2026-07-16T05:15:57Z"
+      }
+    ]
+  }
+}

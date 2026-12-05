@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Killer Queen",
+        "pageid": 339,
+        "size": 9468,
+        "wordcount": 1533,
+        "snippet": "",
+        "timestamp": "2026-10-29T12:42:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killer Queen (JJL)",
+        "pageid": 5175,
+        "size": 5619,
+        "wordcount": 883,
+        "snippet": "",
+        "timestamp": "2025-10-28T22:25:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yoshikage Kira",
+        "pageid": 2440,
+        "size": 55904,
+        "wordcount": 9183,
+        "snippet": "",
+        "timestamp": "2025-12-23T13:16:58Z"
+      }
+    ]
+  }
+}

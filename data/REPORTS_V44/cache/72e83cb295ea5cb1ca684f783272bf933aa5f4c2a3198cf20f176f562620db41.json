@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77881,
+        "ns": 0,
+        "title": "Sarahell",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424067,
+        "length": 10913,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Sarahell",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Sarahell?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Sarahell",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 411 - Nen Lessons Round 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 411 - Sarahell Makeover.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 411 - Sarahell the Guard Captain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 411 - Sarahell the Maid.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unseen Ability.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kale",
+        "pageid": 584381,
+        "size": 61238,
+        "wordcount": 9966,
+        "snippet": "",
+        "timestamp": "2026-11-08T00:02:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kale/Gallery",
+        "pageid": 603205,
+        "size": 6482,
+        "wordcount": 1033,
+        "snippet": "",
+        "timestamp": "2026-12-02T06:00:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Awaken, Super Saiyan Kale",
+        "pageid": 618573,
+        "size": 8982,
+        "wordcount": 1369,
+        "snippet": "",
+        "timestamp": "2026-10-26T20:28:12Z"
+      }
+    ]
+  }
+}

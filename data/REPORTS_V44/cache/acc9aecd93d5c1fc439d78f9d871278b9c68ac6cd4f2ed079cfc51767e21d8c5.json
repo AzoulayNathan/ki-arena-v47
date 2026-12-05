@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bombe Fumigène",
+        "pageid": 30400,
+        "size": 1879,
+        "wordcount": 292,
+        "snippet": "",
+        "timestamp": "2024-12-18T19:41:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bombe Fumigène Lumineuse",
+        "pageid": 37087,
+        "size": 1113,
+        "wordcount": 162,
+        "snippet": "",
+        "timestamp": "2021-12-30T16:09:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Parchemin Fumigène",
+        "pageid": 39885,
+        "size": 645,
+        "wordcount": 97,
+        "snippet": "",
+        "timestamp": "2026-06-05T23:16:45Z"
+      }
+    ]
+  }
+}

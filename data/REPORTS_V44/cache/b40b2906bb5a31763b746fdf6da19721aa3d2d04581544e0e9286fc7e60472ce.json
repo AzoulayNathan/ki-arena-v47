@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jaco",
+        "pageid": 553211,
+        "size": 56165,
+        "wordcount": 9426,
+        "snippet": "",
+        "timestamp": "2026-11-30T23:52:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jaco's Spaceship",
+        "pageid": 543720,
+        "size": 6268,
+        "wordcount": 1010,
+        "snippet": "",
+        "timestamp": "2025-08-13T00:42:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jaco the Galactic Patrolman",
+        "pageid": 474306,
+        "size": 16912,
+        "wordcount": 2644,
+        "snippet": "",
+        "timestamp": "2026-11-06T03:15:49Z"
+      }
+    ]
+  }
+}

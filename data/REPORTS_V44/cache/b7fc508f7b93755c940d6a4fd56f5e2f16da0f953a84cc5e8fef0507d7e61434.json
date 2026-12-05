@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "King Chappa",
+        "pageid": 4722,
+        "size": 8103,
+        "wordcount": 1228,
+        "snippet": "",
+        "timestamp": "2026-05-18T02:18:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "King Kress' Castle",
+        "pageid": 678816,
+        "size": 717,
+        "wordcount": 95,
+        "snippet": "",
+        "timestamp": "2025-05-03T01:49:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fiend Village",
+        "pageid": 292679,
+        "size": 1007,
+        "wordcount": 149,
+        "snippet": "",
+        "timestamp": "2025-05-03T00:48:18Z"
+      }
+    ]
+  }
+}

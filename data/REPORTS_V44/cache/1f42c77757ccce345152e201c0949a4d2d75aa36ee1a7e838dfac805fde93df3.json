@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 582453,
+        "ns": 6,
+        "title": "File:Kahseral2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 237666,
+            "width": 514,
+            "height": 314,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/7e/Kahseral2.png/revision/latest?cb=20170409024457",
+            "thumbwidth": 514,
+            "thumbheight": 314,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/7e/Kahseral2.png/revision/latest?cb=20170409024457",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kahseral2.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=582453",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-04-09T02:44:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kahseral2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 587294,
+        "ns": 6,
+        "title": "File:Kahseral art.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 193943,
+            "width": 600,
+            "height": 1000,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/1/14/Kahseral_art.png/revision/latest?cb=20170610041627",
+            "thumbwidth": 600,
+            "thumbheight": 1000,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/1/14/Kahseral_art.png/revision/latest?cb=20170610041627",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kahseral_art.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=587294",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-10T04:16:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kahseral art",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 593528,
+        "ns": 6,
+        "title": "File:KahseralPT.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1151788,
+            "width": 828,
+            "height": 966,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/5d/KahseralPT.png/revision/latest/scale-to-width-down/768?cb=20170823221229",
+            "thumbwidth": 768,
+            "thumbheight": 896,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/5d/KahseralPT.png/revision/latest?cb=20170823221229",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:KahseralPT.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=593528",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-23T22:12:29Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "KahseralPT",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 602211,
+        "ns": 6,
+        "title": "File:Kahseral and Cocotte.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 54555,
+            "width": 450,
+            "height": 214,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/9b/Kahseral_and_Cocotte.jpg/revision/latest?cb=20171119220532",
+            "thumbwidth": 450,
+            "thumbheight": 214,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/9b/Kahseral_and_Cocotte.jpg/revision/latest?cb=20171119220532",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kahseral_and_Cocotte.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=602211",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-19T22:05:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kahseral and Cocotte",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 617791,
+        "ns": 6,
+        "title": "File:Kaseral.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 89226,
+            "width": 220,
+            "height": 322,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/56/Kaseral.PNG/revision/latest?cb=20180527080413",
+            "thumbwidth": 220,
+            "thumbheight": 322,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/56/Kaseral.PNG/revision/latest?cb=20180527080413",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kaseral.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=617791",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T08:04:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kaseral",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

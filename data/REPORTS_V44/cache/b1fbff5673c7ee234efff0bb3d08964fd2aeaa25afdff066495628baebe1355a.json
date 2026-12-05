@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Battaman",
+        "pageid": 347912,
+        "size": 4001,
+        "wordcount": 532,
+        "snippet": "",
+        "timestamp": "2026-06-26T00:40:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beegirl",
+        "pageid": 347854,
+        "size": 3765,
+        "wordcount": 525,
+        "snippet": "",
+        "timestamp": "2026-06-26T00:39:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Batman",
+        "pageid": 309333,
+        "size": 5304,
+        "wordcount": 779,
+        "snippet": "",
+        "timestamp": "2026-10-02T05:11:15Z"
+      }
+    ]
+  }
+}

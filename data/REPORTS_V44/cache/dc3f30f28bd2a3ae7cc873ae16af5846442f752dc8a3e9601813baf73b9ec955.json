@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kid Pirates",
+        "pageid": 8560,
+        "size": 28711,
+        "wordcount": 4595,
+        "snippet": "",
+        "timestamp": "2026-07-30T08:29:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eustass Kid",
+        "pageid": 8550,
+        "size": 89722,
+        "wordcount": 14748,
+        "snippet": "",
+        "timestamp": "2026-10-25T21:45:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Usopp Pirates",
+        "pageid": 3102,
+        "size": 4614,
+        "wordcount": 678,
+        "snippet": "",
+        "timestamp": "2026-07-30T05:06:22Z"
+      }
+    ]
+  }
+}

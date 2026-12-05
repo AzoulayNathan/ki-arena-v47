@@ -1,0 +1,30 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 2,
+      "suggestion": "garden vampirique",
+      "suggestionsnippet": "<em>garden</em> vampirique"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Stone Mask/fr",
+        "pageid": 122585,
+        "size": 12415,
+        "wordcount": 1568,
+        "snippet": "Phantom Blood et Battle Tendency. Ils étaient introduits parmi un culte <span class=\"searchmatch\">Vampirique</span> caché dans la civilisation Aztèque. Servant de décoration dans le manoir",
+        "timestamp": "2026-08-06T12:08:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dio Brando/fr",
+        "pageid": 121532,
+        "size": 96410,
+        "wordcount": 15480,
+        "snippet": "des balles puis ayant découvert son pouvoir. Pour garder l&#039;avantage, DIO <span class=\"searchmatch\">garde</span> le secret sur le pouvoir de son Stand, l&#039;utilisant rarement et à des moments",
+        "timestamp": "2026-11-23T19:02:10Z"
+      }
+    ]
+  }
+}

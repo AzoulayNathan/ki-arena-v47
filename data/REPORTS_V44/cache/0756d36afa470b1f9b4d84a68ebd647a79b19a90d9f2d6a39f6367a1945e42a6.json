@@ -1,0 +1,72 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 52458,
+        "ns": 0,
+        "title": "Bee Anne",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471920,
+        "length": 11564,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Bee_Anne",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Bee_Anne?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Bee_Anne",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne Colorée dans le Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne Première Apparence.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bee Anne en pirate.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:EC.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Franky et les Nains poussent la Birdcage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mushi Mushi no Mi, modèle Guêpe Forme Hybride Anime Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

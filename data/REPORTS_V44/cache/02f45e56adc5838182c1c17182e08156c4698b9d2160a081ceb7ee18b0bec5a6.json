@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 341181,
+        "ns": 6,
+        "title": "File:Pluming Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 73843,
+            "width": 238,
+            "height": 469,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/70/Pluming_Manga_Infobox.png/revision/latest?cb=20241112162358",
+            "thumbwidth": 238,
+            "thumbheight": 469,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/70/Pluming_Manga_Infobox.png/revision/latest?cb=20241112162358",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Pluming_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=341181",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-12T16:23:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pluming Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347797,
+        "ns": 6,
+        "title": "File:Pluming Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1222510,
+            "width": 1114,
+            "height": 1051,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Pluming_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240901020521",
+            "thumbwidth": 768,
+            "thumbheight": 725,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/90/Pluming_Anime_Infobox.png/revision/latest?cb=20240901020521",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Pluming_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347797",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-01T02:05:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pluming Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

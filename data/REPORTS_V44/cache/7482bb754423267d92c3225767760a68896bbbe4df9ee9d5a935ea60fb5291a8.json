@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Transport Ticket (G.I card)",
+        "pageid": 19335,
+        "size": 3233,
+        "wordcount": 403,
+        "snippet": "",
+        "timestamp": "2026-07-26T16:10:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Origin (G.I card)",
+        "pageid": 19086,
+        "size": 3297,
+        "wordcount": 433,
+        "snippet": "",
+        "timestamp": "2026-07-27T10:05:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Magnetic Force (G.I card)",
+        "pageid": 19071,
+        "size": 3943,
+        "wordcount": 519,
+        "snippet": "",
+        "timestamp": "2026-07-27T09:44:42Z"
+      }
+    ]
+  }
+}

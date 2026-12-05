@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 7,
+      "suggestion": "rock de trish",
+      "suggestionsnippet": "<em>rock</em> de trish"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Trish Una/fr",
+        "pageid": 128045,
+        "size": 48258,
+        "wordcount": 6893,
+        "snippet": "l&#039;âme <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Trish</span> <span class=\"searchmatch\">de</span> retourner son corps et <span class=\"searchmatch\">de</span> lui sauver la vie tout en forçant l&#039;âme <span class=\"searchmatch\">de</span> Diavolo à s&#039;éloigner <span class=\"searchmatch\">de</span> la Flèche. Reprenant conscience, <span class=\"searchmatch\">Trish</span> avertit",
+        "timestamp": "2026-11-20T01:28:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Spice Girl/fr",
+        "pageid": 138911,
+        "size": 13017,
+        "wordcount": 1535,
+        "snippet": "volée <span class=\"searchmatch\">de</span> coups <span class=\"searchmatch\">de</span> poings. <span class=\"searchmatch\">De</span> plus, son pouvoir adoucissant permet à <span class=\"searchmatch\">Trish</span> <span class=\"searchmatch\">de</span> profiter facilement <span class=\"searchmatch\">de</span> l&#039;environnement. Avec la maîtrise ingénieuse <span class=\"searchmatch\">de</span> Trish",
+        "timestamp": "2026-11-20T01:19:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Diavolo/Gallery/pt-br",
+        "pageid": 195644,
+        "size": 14418,
+        "wordcount": 1254,
+        "snippet": "10 Ficha <span class=\"searchmatch\">de</span> Alma Ficha <span class=\"searchmatch\">de</span> Alma Ficha <span class=\"searchmatch\">de</span> Alma Ficha <span class=\"searchmatch\">de</span> Alma Ficha <span class=\"searchmatch\">de</span> Alma Ficha <span class=\"searchmatch\">de</span> Alma Carta <span class=\"searchmatch\">de</span> Perfil Carta <span class=\"searchmatch\">de</span> Perfil Carta <span class=\"searchmatch\">de</span> Perfil Carta <span class=\"searchmatch\">de</span> Perfil Carta",
+        "timestamp": "2026-09-27T19:17:35Z"
+      }
+    ]
+  }
+}

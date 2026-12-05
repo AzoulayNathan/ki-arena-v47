@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Journaux de Bord",
+        "pageid": 603284,
+        "size": 8217,
+        "wordcount": 1313,
+        "snippet": "",
+        "timestamp": "2026-01-13T09:34:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gol D. Roger",
+        "pageid": 709,
+        "size": 51682,
+        "wordcount": 8507,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:17:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Journaux",
+        "pageid": 101080,
+        "size": 10220,
+        "wordcount": 1625,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:30:48Z"
+      }
+    ]
+  }
+}

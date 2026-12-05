@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gambo",
+        "pageid": 341105,
+        "size": 3387,
+        "wordcount": 466,
+        "snippet": "",
+        "timestamp": "2026-11-04T16:08:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jiron",
+        "pageid": 341109,
+        "size": 3658,
+        "wordcount": 512,
+        "snippet": "",
+        "timestamp": "2026-11-04T16:09:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 883",
+        "pageid": 314860,
+        "size": 4863,
+        "wordcount": 693,
+        "snippet": "",
+        "timestamp": "2023-12-02T03:26:04Z"
+      }
+    ]
+  }
+}

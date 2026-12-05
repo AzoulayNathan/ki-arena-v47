@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 121
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sky High",
+        "pageid": 3949,
+        "size": 9029,
+        "wordcount": 1161,
+        "snippet": "Sheets <span class=\"searchmatch\">Rikiel</span> discovering his control over rods <span class=\"searchmatch\">Rikiel</span> controlling rods with <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span> <span class=\"searchmatch\">Rikiel</span> and the rods <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span> manifested <span class=\"searchmatch\">Rikiel&#039;s</span> courage <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span> stats",
+        "timestamp": "2026-11-18T05:49:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rods",
+        "pageid": 139692,
+        "size": 10423,
+        "wordcount": 1264,
+        "snippet": "Chapter 113: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 2 Stone Ocean Chapter 114: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 3 Stone Ocean Chapter 115: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 4 Stone Ocean Chapter 116: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 5",
+        "timestamp": "2026-11-18T05:49:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rikiel",
+        "pageid": 3388,
+        "size": 22903,
+        "wordcount": 3077,
+        "snippet": "Chapter 112: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 1 Stone Ocean Chapter 113: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 2 Stone Ocean Chapter 114: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 3 Stone Ocean Chapter 115: <span class=\"searchmatch\">Sky</span> <span class=\"searchmatch\">High</span>, Part 4",
+        "timestamp": "2026-11-21T21:35:05Z"
+      }
+    ]
+  }
+}

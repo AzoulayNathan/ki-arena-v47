@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "East Blue",
+        "pageid": 404,
+        "size": 5719,
+        "wordcount": 898,
+        "snippet": "",
+        "timestamp": "2026-10-25T22:52:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode d'East Blue",
+        "pageid": 391853,
+        "size": 7333,
+        "wordcount": 1052,
+        "snippet": "",
+        "timestamp": "2026-06-25T22:56:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "La balade sous-marine d'Octy",
+        "pageid": 16773,
+        "size": 10512,
+        "wordcount": 1567,
+        "snippet": "",
+        "timestamp": "2026-10-08T22:56:59Z"
+      }
+    ]
+  }
+}

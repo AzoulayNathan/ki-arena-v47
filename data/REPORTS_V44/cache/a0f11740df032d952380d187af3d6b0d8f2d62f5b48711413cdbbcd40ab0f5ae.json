@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 71397,
+        "ns": 6,
+        "title": "File:372 - Queen Seiko.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 41852,
+            "width": 192,
+            "height": 364,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e4/372_-_Queen_Seiko.png/revision/latest?cb=20240401021803",
+            "thumbwidth": 192,
+            "thumbheight": 364,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e4/372_-_Queen_Seiko.png/revision/latest?cb=20240401021803",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:372_-_Queen_Seiko.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71397",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-04-01T02:18:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "372 - Queen Seiko",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71398,
+        "ns": 6,
+        "title": "File:Seiko Hui Guo Rou SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14190,
+            "width": 155,
+            "height": 155,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d1/Seiko_Hui_Guo_Rou_SC_Portrait.png/revision/latest?cb=20241222204847",
+            "thumbwidth": 155,
+            "thumbheight": 155,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d1/Seiko_Hui_Guo_Rou_SC_Portrait.png/revision/latest?cb=20241222204847",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Seiko_Hui_Guo_Rou_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71398",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-12-22T20:48:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Seiko Hui Guo Rou SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 72150,
+        "ns": 6,
+        "title": "File:Chapter 377.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 993681,
+            "width": 1067,
+            "height": 1600,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e6/Chapter_377.png/revision/latest/scale-to-width-down/768?cb=20210824222144",
+            "thumbwidth": 768,
+            "thumbheight": 1152,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e6/Chapter_377.png/revision/latest?cb=20210824222144",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chapter_377.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=72150",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-08-24T22:21:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chapter 377",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 76043,
+        "ns": 6,
+        "title": "File:Chap 381 - Melody's Hyle's Requiem.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 287043,
+            "width": 1315,
+            "height": 770,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8b/Chap_381_-_Melody%27s_Hyle%27s_Requiem.png/revision/latest/scale-to-width-down/768?cb=20240104173238",
+            "thumbwidth": 768,
+            "thumbheight": 450,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8b/Chap_381_-_Melody%27s_Hyle%27s_Requiem.png/revision/latest?cb=20240104173238",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_381_-_Melody%27s_Hyle%27s_Requiem.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=76043",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-01-04T17:32:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 381 - Melody's Hyle's Requiem",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

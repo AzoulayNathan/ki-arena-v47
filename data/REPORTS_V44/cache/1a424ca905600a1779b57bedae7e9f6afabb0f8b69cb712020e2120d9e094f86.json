@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 478087,
+        "ns": 0,
+        "title": "Épisode de Skypiea",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T14:14:09Z",
+        "lastrevid": 1473296,
+        "length": 11172,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/%C3%89pisode_de_Skypiea",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/%C3%89pisode_de_Skypiea?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/%C3%89pisode_de_Skypiea",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Amuro Namie Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Logo Kana Home Video.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Logo Toei animation.svg.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Namie Amuro Épisode de Skypiea.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Épisode de Skypiea Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

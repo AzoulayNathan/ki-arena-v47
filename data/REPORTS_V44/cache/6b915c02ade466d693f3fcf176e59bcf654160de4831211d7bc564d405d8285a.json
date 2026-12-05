@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 594210,
+        "ns": 0,
+        "title": "Biarra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-29T16:16:05Z",
+        "lastrevid": 2274550,
+        "length": 6733,
+        "fullurl": "https://dragonball.fandom.com/wiki/Biarra",
+        "editurl": "https://dragonball.fandom.com/wiki/Biarra?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Biarra",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Biara vs Shantsa6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biarra3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biarra profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:U03 Biarra.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Viara.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Viara interior.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616596,
+        "ns": 0,
+        "title": "Björn (enfant)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1480609,
+        "length": 9542,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Bj%C3%B6rn_(enfant)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Bj%C3%B6rn_(enfant)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Bj%C3%B6rn_(enfant)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Björn (enfant) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Björn (enfant) Luminous.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Björn (enfant) Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Björn (enfant) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Björn Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Examen Hunter",
+        "pageid": 331,
+        "size": 16280,
+        "wordcount": 2655,
+        "snippet": "",
+        "timestamp": "2025-09-19T11:09:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Association Hunter",
+        "pageid": 289,
+        "size": 21897,
+        "wordcount": 3181,
+        "snippet": "",
+        "timestamp": "2024-08-25T09:19:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Examen des Hunters",
+        "pageid": 16079,
+        "size": 865,
+        "wordcount": 118,
+        "snippet": "",
+        "timestamp": "2022-06-01T16:16:40Z"
+      }
+    ]
+  }
+}

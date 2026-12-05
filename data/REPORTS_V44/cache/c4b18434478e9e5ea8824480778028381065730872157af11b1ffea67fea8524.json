@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 19092,
+        "ns": 0,
+        "title": "Anneau du Temps",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-04T05:59:43Z",
+        "lastrevid": 110703,
+        "length": 3118,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Anneau_du_Temps",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Anneau_du_Temps?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Anneau_du_Temps",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Time Ring Glow.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Time Ring Portal.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Time Rings Image.png"
+          }
+        ]
+      }
+    ]
+  }
+}

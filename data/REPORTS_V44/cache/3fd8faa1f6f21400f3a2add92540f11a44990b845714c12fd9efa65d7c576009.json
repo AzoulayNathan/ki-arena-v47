@@ -1,0 +1,41 @@
+{
+  "continue": {
+    "iistart": "2021-01-13T09:31:21Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 35858,
+        "ns": 6,
+        "title": "Fichier:Évangile de l'Ange.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1355361,
+            "width": 1897,
+            "height": 967,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/3/34/%C3%89vangile_de_l%27Ange.png/revision/latest/scale-to-width-down/768?cb=20210113204617&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 391,
+            "url": "https://static.wikia.nocookie.net/naruto/images/3/34/%C3%89vangile_de_l%27Ange.png/revision/latest?cb=20210113204617&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:%C3%89vangile_de_l%27Ange.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=35858",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-13T20:46:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Évangile de l'Ange",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

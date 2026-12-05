@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Power Up",
+        "pageid": 14477,
+        "size": 22025,
+        "wordcount": 3507,
+        "snippet": "",
+        "timestamp": "2026-11-08T22:38:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ki",
+        "pageid": 3411,
+        "size": 62820,
+        "wordcount": 10114,
+        "snippet": "",
+        "timestamp": "2026-09-27T03:06:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ki Transfer",
+        "pageid": 496026,
+        "size": 12612,
+        "wordcount": 2027,
+        "snippet": "",
+        "timestamp": "2026-02-02T22:02:56Z"
+      }
+    ]
+  }
+}

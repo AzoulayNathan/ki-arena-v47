@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Casca",
+        "pageid": 1919,
+        "size": 39962,
+        "wordcount": 6395,
+        "snippet": "",
+        "timestamp": "2026-06-24T13:48:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 15 (Manga)",
+        "pageid": 4128,
+        "size": 3160,
+        "wordcount": 528,
+        "snippet": "",
+        "timestamp": "2025-11-04T14:11:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Casca",
+        "pageid": 4851,
+        "size": 22504,
+        "wordcount": 3655,
+        "snippet": "",
+        "timestamp": "2026-08-19T11:08:14Z"
+      }
+    ]
+  }
+}

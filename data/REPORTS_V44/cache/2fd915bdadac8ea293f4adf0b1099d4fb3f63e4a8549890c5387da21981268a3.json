@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 580100,
+        "ns": 6,
+        "title": "File:Kuru artwork.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 146650,
+            "width": 1200,
+            "height": 600,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/4a/Kuru_artwork.jpg/revision/latest/scale-to-width-down/768?cb=20170322015926",
+            "thumbwidth": 768,
+            "thumbheight": 384,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/4a/Kuru_artwork.jpg/revision/latest?cb=20170322015926",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kuru_artwork.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=580100",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-22T01:59:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kuru artwork",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 594835,
+        "ns": 6,
+        "title": "File:Kuru.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 552311,
+            "width": 519,
+            "height": 847,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e1/Kuru.png/revision/latest?cb=20170810072623",
+            "thumbwidth": 519,
+            "thumbheight": 847,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e1/Kuru.png/revision/latest?cb=20170810072623",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kuru.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=594835",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-10T07:26:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kuru",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 594837,
+        "ns": 6,
+        "title": "File:Kuru1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2217025,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/7f/Kuru1.png/revision/latest/scale-to-width-down/768?cb=20170810072723",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/7f/Kuru1.png/revision/latest?cb=20170810072723",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kuru1.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=594837",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-10T07:27:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kuru1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 594838,
+        "ns": 6,
+        "title": "File:Kuru2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1900970,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/c/c6/Kuru2.png/revision/latest/scale-to-width-down/768?cb=20170810072755",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/c/c6/Kuru2.png/revision/latest?cb=20170810072755",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kuru2.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=594838",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-10T07:27:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kuru2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 677482,
+        "ns": 6,
+        "title": "File:Kuru (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 365057,
+            "width": 391,
+            "height": 567,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/6a/Kuru_%28manga%29.png/revision/latest?cb=20250219193826",
+            "thumbwidth": 391,
+            "thumbheight": 567,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/6a/Kuru_%28manga%29.png/revision/latest?cb=20250219193826",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kuru_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=677482",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-19T19:38:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kuru (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 553695,
+        "ns": 0,
+        "title": "Potage",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-20T15:15:03Z",
+        "lastrevid": 2110730,
+        "length": 9166,
+        "fullurl": "https://dragonball.fandom.com/wiki/Potage",
+        "editurl": "https://dragonball.fandom.com/wiki/Potage?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Potage",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Awakening Medals Potage (Story Event Vegeta's Demise ! The Secret of Planet Potaufeu).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screen Shot 2016-05-30 at 4.11.45 AM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screen Shot 2016-05-30 at 4.55.31 AM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screenshot 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Screenshot 9.png"
+          }
+        ]
+      }
+    ]
+  }
+}

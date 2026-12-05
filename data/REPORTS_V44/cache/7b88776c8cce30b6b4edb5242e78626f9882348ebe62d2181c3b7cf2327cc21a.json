@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Inuzuka Clan",
+        "pageid": 3639,
+        "size": 3442,
+        "wordcount": 498,
+        "snippet": "",
+        "timestamp": "2025-12-20T03:38:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kiba Inuzuka",
+        "pageid": 1589,
+        "size": 71603,
+        "wordcount": 11744,
+        "snippet": "",
+        "timestamp": "2025-12-15T23:37:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tsume Inuzuka",
+        "pageid": 4153,
+        "size": 6006,
+        "wordcount": 955,
+        "snippet": "",
+        "timestamp": "2026-04-15T12:22:02Z"
+      }
+    ]
+  }
+}

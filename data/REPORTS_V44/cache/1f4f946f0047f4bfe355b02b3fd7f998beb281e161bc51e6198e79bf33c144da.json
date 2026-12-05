@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chopper's",
+        "pageid": 353569,
+        "size": 13686,
+        "wordcount": 1788,
+        "snippet": "",
+        "timestamp": "2026-11-30T03:01:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Chopper Ready-Made Figure",
+        "pageid": 12176,
+        "size": 2296,
+        "wordcount": 312,
+        "snippet": "",
+        "timestamp": "2015-06-11T12:29:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hito Hito no Mi",
+        "pageid": 2632,
+        "size": 52663,
+        "wordcount": 8291,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:07:44Z"
+      }
+    ]
+  }
+}

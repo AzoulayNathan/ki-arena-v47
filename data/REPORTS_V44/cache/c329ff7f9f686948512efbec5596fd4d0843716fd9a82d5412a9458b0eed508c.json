@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sour",
+        "pageid": 578174,
+        "size": 5314,
+        "wordcount": 766,
+        "snippet": "",
+        "timestamp": "2026-10-02T02:13:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Universe 2",
+        "pageid": 578182,
+        "size": 4204,
+        "wordcount": 591,
+        "snippet": "",
+        "timestamp": "2026-08-10T06:27:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Heles",
+        "pageid": 578171,
+        "size": 17350,
+        "wordcount": 2749,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:48:03Z"
+      }
+    ]
+  }
+}

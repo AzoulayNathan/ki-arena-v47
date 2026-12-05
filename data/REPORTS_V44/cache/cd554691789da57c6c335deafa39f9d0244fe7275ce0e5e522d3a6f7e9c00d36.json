@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Top",
+        "pageid": 578170,
+        "size": 43821,
+        "wordcount": 7215,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:43:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Toppo, Universe 11 God of Destruction Candidate!",
+        "pageid": 599499,
+        "size": 12054,
+        "wordcount": 1923,
+        "snippet": "",
+        "timestamp": "2026-10-06T18:24:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Destroyer Form",
+        "pageid": 612170,
+        "size": 6725,
+        "wordcount": 1043,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:43:58Z"
+      }
+    ]
+  }
+}

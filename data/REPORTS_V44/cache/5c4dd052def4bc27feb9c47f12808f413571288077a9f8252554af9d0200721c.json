@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 98244,
+        "ns": 6,
+        "title": "File:Hyuga SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 92325,
+            "width": 306,
+            "height": 306,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/59/Hyuga_SC_Portrait.png/revision/latest?cb=20260801223653",
+            "thumbwidth": 306,
+            "thumbheight": 306,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/59/Hyuga_SC_Portrait.png/revision/latest?cb=20260801223653",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Hyuga_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=98244",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-01T22:36:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hyuga SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 108579,
+        "ns": 6,
+        "title": "File:375 - Tyson's guards.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 66877,
+            "width": 456,
+            "height": 135,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d8/375_-_Tyson%27s_guards.png/revision/latest?cb=20231019052739",
+            "thumbwidth": 456,
+            "thumbheight": 135,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/d8/375_-_Tyson%27s_guards.png/revision/latest?cb=20231019052739",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:375_-_Tyson%27s_guards.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=108579",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-10-19T05:27:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "375 - Tyson's guards",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

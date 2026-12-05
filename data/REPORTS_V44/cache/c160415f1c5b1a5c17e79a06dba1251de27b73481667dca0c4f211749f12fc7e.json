@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 35841,
+        "ns": 0,
+        "title": "Évangile de l'Ange",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-07T03:31:55Z",
+        "lastrevid": 190315,
+        "length": 536,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/%C3%89vangile_de_l%27Ange",
+        "editurl": "https://naruto.fandom.com/fr/wiki/%C3%89vangile_de_l%27Ange?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/%C3%89vangile_de_l%27Ange",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Évangile de l'Ange.png"
+          }
+        ]
+      }
+    ]
+  }
+}

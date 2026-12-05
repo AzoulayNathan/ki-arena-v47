@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gallery:Pippin",
+        "pageid": 7106,
+        "size": 5961,
+        "wordcount": 928,
+        "snippet": "",
+        "timestamp": "2026-03-23T15:58:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pippin",
+        "pageid": 2099,
+        "size": 12561,
+        "wordcount": 2043,
+        "snippet": "",
+        "timestamp": "2025-08-04T16:55:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Judeau",
+        "pageid": 4857,
+        "size": 8917,
+        "wordcount": 1432,
+        "snippet": "",
+        "timestamp": "2026-03-23T15:51:48Z"
+      }
+    ]
+  }
+}

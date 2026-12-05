@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 15148,
+        "ns": 6,
+        "title": "File:Tokharone GI Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 57960,
+            "width": 260,
+            "height": 260,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8d/Tokharone_GI_Portrait.png/revision/latest?cb=20251115180658",
+            "thumbwidth": 260,
+            "thumbheight": 260,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/8d/Tokharone_GI_Portrait.png/revision/latest?cb=20251115180658",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Tokharone_GI_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=15148",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-11-15T18:06:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tokharone GI Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73786,
+        "ns": 6,
+        "title": "File:France Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:France_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:49:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "France Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73812,
+        "ns": 6,
+        "title": "File:The Arab world Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180924,
+            "width": 1200,
+            "height": 800,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest/scale-to-width-down/768?cb=20180627061818",
+            "thumbwidth": 768,
+            "thumbheight": 512,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/85/The_Arab_world_Flag.png/revision/latest?cb=20180627061818",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:The_Arab_world_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73812",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-27T06:18:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Arab world Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

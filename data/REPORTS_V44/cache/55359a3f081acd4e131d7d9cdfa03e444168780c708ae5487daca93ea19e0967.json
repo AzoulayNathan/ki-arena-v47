@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Archaeologist",
+        "pageid": 4187,
+        "size": 9127,
+        "wordcount": 1353,
+        "snippet": "",
+        "timestamp": "2026-10-06T21:05:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nico Olvia",
+        "pageid": 2352,
+        "size": 15070,
+        "wordcount": 2401,
+        "snippet": "",
+        "timestamp": "2026-07-16T03:33:39Z"
+      }
+    ]
+  }
+}

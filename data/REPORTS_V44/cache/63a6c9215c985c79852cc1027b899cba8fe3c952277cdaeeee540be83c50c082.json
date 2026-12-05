@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zunesh",
+        "pageid": 294360,
+        "size": 10430,
+        "wordcount": 1656,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:46:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 821",
+        "pageid": 320283,
+        "size": 7489,
+        "wordcount": 1155,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:25:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 774",
+        "pageid": 366831,
+        "size": 5238,
+        "wordcount": 828,
+        "snippet": "",
+        "timestamp": "2026-06-25T23:35:50Z"
+      }
+    ]
+  }
+}

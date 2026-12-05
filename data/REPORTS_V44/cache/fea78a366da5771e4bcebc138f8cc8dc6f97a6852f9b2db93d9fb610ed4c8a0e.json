@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 190730,
+        "ns": 6,
+        "title": "File:Beli.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 189,
+            "width": 12,
+            "height": 20,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Beli.png/revision/latest?cb=20141206091723",
+            "thumbwidth": 12,
+            "thumbheight": 20,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/de/Beli.png/revision/latest?cb=20141206091723",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Beli.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=190730",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-06T09:17:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Beli",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 315261,
+        "ns": 6,
+        "title": "File:Kinoko Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 142104,
+            "width": 357,
+            "height": 382,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Kinoko_Manga_Infobox.png/revision/latest?cb=20190501184216",
+            "thumbwidth": 357,
+            "thumbheight": 382,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Kinoko_Manga_Infobox.png/revision/latest?cb=20190501184216",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kinoko_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=315261",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-01T18:42:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kinoko Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 315262,
+        "ns": 6,
+        "title": "File:Kinoko Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 347711,
+            "width": 456,
+            "height": 567,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/25/Kinoko_Anime_Infobox.png/revision/latest?cb=20190503183254",
+            "thumbwidth": 456,
+            "thumbheight": 567,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/25/Kinoko_Anime_Infobox.png/revision/latest?cb=20190503183254",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kinoko_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=315262",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-03T18:32:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kinoko Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 315295,
+        "ns": 6,
+        "title": "File:Kinoko Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 315671,
+            "width": 501,
+            "height": 501,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/6f/Kinoko_Portrait.png/revision/latest?cb=20190503141951",
+            "thumbwidth": 501,
+            "thumbheight": 501,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/6f/Kinoko_Portrait.png/revision/latest?cb=20190503141951",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kinoko_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=315295",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-03T14:19:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kinoko Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 341017,
+        "ns": 6,
+        "title": "File:Kinoko Picture Book.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 71755,
+            "width": 110,
+            "height": 200,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/dc/Kinoko_Picture_Book.png/revision/latest?cb=20230425004645",
+            "thumbwidth": 110,
+            "thumbheight": 200,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/dc/Kinoko_Picture_Book.png/revision/latest?cb=20230425004645",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kinoko_Picture_Book.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=341017",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-04-25T00:46:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kinoko Picture Book",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

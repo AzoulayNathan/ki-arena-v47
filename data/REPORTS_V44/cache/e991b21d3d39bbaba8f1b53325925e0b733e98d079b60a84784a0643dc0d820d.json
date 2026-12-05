@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Knuckle Bine",
+        "pageid": 2004,
+        "size": 51180,
+        "wordcount": 8092,
+        "snippet": "",
+        "timestamp": "2026-11-24T18:25:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Knuckle Bine/Image Gallery",
+        "pageid": 8703,
+        "size": 22086,
+        "wordcount": 3065,
+        "snippet": "",
+        "timestamp": "2026-11-01T23:19:47Z"
+      }
+    ]
+  }
+}

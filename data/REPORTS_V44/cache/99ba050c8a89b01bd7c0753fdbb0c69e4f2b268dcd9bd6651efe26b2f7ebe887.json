@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Napoléon",
+        "pageid": 367468,
+        "size": 17083,
+        "wordcount": 2820,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:21:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Big Mom",
+        "pageid": 8682,
+        "size": 69865,
+        "wordcount": 11633,
+        "snippet": "",
+        "timestamp": "2026-11-07T00:01:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Linlin",
+        "pageid": 1928,
+        "size": 9859,
+        "wordcount": 1545,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:33:05Z"
+      }
+    ]
+  }
+}

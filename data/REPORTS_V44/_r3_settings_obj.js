@@ -1,0 +1,1 @@
+settings:{name:'Azoulay',sound:true,music:false,motion:true,creator:true,speed:1,seeded:false,seed:'KI-ARENA',difficulty:'adventure'}

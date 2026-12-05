@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2561,
+        "ns": 0,
+        "title": "Dance Powder",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T01:40:11Z",
+        "lastrevid": 2122894,
+        "length": 4659,
+        "fullurl": "https://onepiece.fandom.com/wiki/Dance_Powder",
+        "editurl": "https://onepiece.fandom.com/wiki/Dance_Powder?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dance_Powder",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Baroque Works Dance Powder Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dance Powder Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Full Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 330428,
+        "ns": 6,
+        "title": "File:Takao Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 57333,
+            "width": 181,
+            "height": 555,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Takao_Manga_Infobox.png/revision/latest?cb=20210904124631",
+            "thumbwidth": 181,
+            "thumbheight": 555,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Takao_Manga_Infobox.png/revision/latest?cb=20210904124631",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Takao_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330428",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-04T12:46:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Takao Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 330429,
+        "ns": 6,
+        "title": "File:Takao Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 756866,
+            "width": 768,
+            "height": 984,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/03/Takao_Anime_Infobox.png/revision/latest?cb=20210904124913",
+            "thumbwidth": 768,
+            "thumbheight": 984,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/03/Takao_Anime_Infobox.png/revision/latest?cb=20210904124913",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Takao_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330429",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-04T12:49:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Takao Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

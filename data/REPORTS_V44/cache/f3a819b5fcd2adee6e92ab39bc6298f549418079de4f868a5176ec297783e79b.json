@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 621020,
+        "ns": 0,
+        "title": "Murlon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1452553,
+        "length": 2217,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Murlon",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Murlon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Murlon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Image Non Disponible.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

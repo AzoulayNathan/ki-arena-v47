@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zamasu (futur)",
+        "pageid": 18854,
+        "size": 8049,
+        "wordcount": 1211,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:08:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zamasu fusionné",
+        "pageid": 33827,
+        "size": 17408,
+        "wordcount": 2660,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:09:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zamasu (Volonté)",
+        "pageid": 22188,
+        "size": 9052,
+        "wordcount": 1392,
+        "snippet": "",
+        "timestamp": "2026-04-23T08:19:24Z"
+      }
+    ]
+  }
+}

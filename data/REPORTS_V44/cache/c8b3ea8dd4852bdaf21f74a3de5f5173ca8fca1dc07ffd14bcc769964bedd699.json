@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Razor",
+        "pageid": 2136,
+        "size": 27788,
+        "wordcount": 4492,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:26:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Razor/Image Gallery",
+        "pageid": 20920,
+        "size": 15695,
+        "wordcount": 2207,
+        "snippet": "",
+        "timestamp": "2026-08-21T22:09:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 69 (2011)",
+        "pageid": 13591,
+        "size": 6035,
+        "wordcount": 943,
+        "snippet": "",
+        "timestamp": "2025-09-01T22:05:32Z"
+      }
+    ]
+  }
+}

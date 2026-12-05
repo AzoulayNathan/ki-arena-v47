@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Tablet",
+        "pageid": 306593,
+        "size": 7911,
+        "wordcount": 1182,
+        "snippet": "",
+        "timestamp": "2026-09-20T15:17:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Mobile",
+        "pageid": 306780,
+        "size": 8881,
+        "wordcount": 1338,
+        "snippet": "",
+        "timestamp": "2026-09-19T14:46:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Basskarte",
+        "pageid": 306076,
+        "size": 9407,
+        "wordcount": 1407,
+        "snippet": "",
+        "timestamp": "2026-09-20T15:20:11Z"
+      }
+    ]
+  }
+}

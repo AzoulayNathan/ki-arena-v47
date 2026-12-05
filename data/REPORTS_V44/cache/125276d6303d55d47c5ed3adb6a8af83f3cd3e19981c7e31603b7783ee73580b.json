@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Octo",
+        "pageid": 721,
+        "size": 15463,
+        "wordcount": 2300,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:17:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rokutoryu",
+        "pageid": 1285,
+        "size": 3122,
+        "wordcount": 417,
+        "snippet": "",
+        "timestamp": "2023-05-22T22:48:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Octopus Mash",
+        "pageid": 104052,
+        "size": 2274,
+        "wordcount": 341,
+        "snippet": "",
+        "timestamp": "2026-06-18T20:17:29Z"
+      }
+    ]
+  }
+}

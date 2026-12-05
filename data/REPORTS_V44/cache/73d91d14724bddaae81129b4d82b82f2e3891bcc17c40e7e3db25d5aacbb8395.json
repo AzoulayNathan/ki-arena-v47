@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 60
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yukako Yamagishi",
+        "pageid": 4950,
+        "size": 56095,
+        "wordcount": 6308,
+        "snippet": "Yukako executing her HHA Yukako during her GHA Default <span class=\"searchmatch\">Costume</span> Special <span class=\"searchmatch\">Costume</span> A Special <span class=\"searchmatch\">Costume</span> B Ora Ora Overdrive; Invincible Love, Yukako Yamagishi",
+        "timestamp": "2026-11-30T03:50:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/fr",
+        "pageid": 113247,
+        "size": 69664,
+        "wordcount": 12276,
+        "snippet": "été capable <span class=\"searchmatch\">de</span> le <span class=\"searchmatch\">dé</span>-chapeauter, <span class=\"searchmatch\">de</span> se suicider pour éviter <span class=\"searchmatch\">de</span> révéler quoique ce soit sur DIO, et a écouté les raisons <span class=\"searchmatch\">de</span> la dévotion <span class=\"searchmatch\">de</span> N&#039;Doul pour DIO",
+        "timestamp": "2026-11-22T02:00:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yoshikage Kira/fr",
+        "pageid": 123521,
+        "size": 44899,
+        "wordcount": 7187,
+        "snippet": "caractère solitaire <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Kira</span> est en partie dû à son dégoût des gens qui ne se comportent pas aussi bien que lui. La marque <span class=\"searchmatch\">de</span> mode préférée <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Kira</span> est Gianfranco",
+        "timestamp": "2026-11-20T01:35:11Z"
+      }
+    ]
+  }
+}

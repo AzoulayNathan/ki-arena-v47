@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Eggplant Soldier",
+        "pageid": 306260,
+        "size": 7788,
+        "wordcount": 1207,
+        "snippet": "",
+        "timestamp": "2026-07-04T03:48:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nasugasira",
+        "pageid": 82187,
+        "size": 1860,
+        "wordcount": 232,
+        "snippet": "",
+        "timestamp": "2025-12-17T03:27:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Whole Cake Chateau",
+        "pageid": 305534,
+        "size": 26584,
+        "wordcount": 4209,
+        "snippet": "",
+        "timestamp": "2026-09-14T13:20:38Z"
+      }
+    ]
+  }
+}

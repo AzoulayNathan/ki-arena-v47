@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Super Mini Orbe de Bijû",
+        "pageid": 11534,
+        "size": 1586,
+        "wordcount": 238,
+        "snippet": "",
+        "timestamp": "2019-02-13T19:26:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Orbe des Démons à Queues",
+        "pageid": 3209,
+        "size": 4853,
+        "wordcount": 772,
+        "snippet": "",
+        "timestamp": "2024-08-24T11:28:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Technique de Bijû",
+        "pageid": 7734,
+        "size": 7342,
+        "wordcount": 1274,
+        "snippet": "",
+        "timestamp": "2024-07-20T19:57:03Z"
+      }
+    ]
+  }
+}

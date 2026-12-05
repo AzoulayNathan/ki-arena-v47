@@ -1,0 +1,443 @@
+{
+  "date": "2026-11-19",
+  "cards": 4867,
+  "universes": {
+    "DB": 583,
+    "HXH": 759,
+    "NARUTO": 429,
+    "ONEPIECE": 2518,
+    "JOJO": 314,
+    "BERSERK": 264
+  },
+  "category": {
+    "personnage": 3136,
+    "arme": 467,
+    "armure": 316,
+    "outil": 316,
+    "bonus": 316,
+    "relique": 316
+  },
+  "images": {
+    "FICHIER_PRESENT_CANON_NON_VERIFIE": 4539,
+    "ILLUSTRATION_ORIGINALE_V27": 328
+  },
+  "original_asset_duplicate_clusters": 68,
+  "per_world": {
+    "BERSERK": {
+      "personnage": {
+        "count": 174,
+        "rarity_counts": {
+          "common": 57,
+          "uncommon": 47,
+          "rare": 37,
+          "epic": 26,
+          "legendary": 7
+        },
+        "avg_effects": 2.3
+      },
+      "arme": {
+        "count": 18,
+        "rarity_counts": {
+          "legendary": 1,
+          "epic": 2,
+          "rare": 4,
+          "uncommon": 5,
+          "common": 6
+        },
+        "avg_effects": 1.44
+      },
+      "armure": {
+        "count": 18,
+        "rarity_counts": {
+          "legendary": 1,
+          "epic": 2,
+          "rare": 4,
+          "uncommon": 5,
+          "common": 6
+        },
+        "avg_effects": 1.44
+      },
+      "outil": {
+        "count": 18,
+        "rarity_counts": {
+          "epic": 2,
+          "legendary": 1,
+          "rare": 4,
+          "uncommon": 5,
+          "common": 6
+        },
+        "avg_effects": 1.44
+      },
+      "bonus": {
+        "count": 18,
+        "rarity_counts": {
+          "legendary": 1,
+          "epic": 2,
+          "rare": 4,
+          "uncommon": 5,
+          "common": 6
+        },
+        "avg_effects": 1.44
+      },
+      "relique": {
+        "count": 18,
+        "rarity_counts": {
+          "common": 6,
+          "uncommon": 5,
+          "rare": 4,
+          "epic": 2,
+          "legendary": 1
+        },
+        "avg_effects": 1.44
+      }
+    },
+    "DB": {
+      "personnage": {
+        "count": 388,
+        "rarity_counts": {
+          "common": 128,
+          "uncommon": 105,
+          "rare": 81,
+          "epic": 58,
+          "legendary": 16
+        },
+        "avg_effects": 2.3
+      },
+      "arme": {
+        "count": 39,
+        "rarity_counts": {
+          "rare": 8,
+          "common": 13,
+          "epic": 6,
+          "legendary": 2,
+          "uncommon": 10
+        },
+        "avg_effects": 1.46
+      },
+      "armure": {
+        "count": 39,
+        "rarity_counts": {
+          "common": 13,
+          "epic": 6,
+          "rare": 8,
+          "uncommon": 10,
+          "legendary": 2
+        },
+        "avg_effects": 1.46
+      },
+      "outil": {
+        "count": 39,
+        "rarity_counts": {
+          "common": 13,
+          "rare": 8,
+          "uncommon": 10,
+          "epic": 6,
+          "legendary": 2
+        },
+        "avg_effects": 1.46
+      },
+      "bonus": {
+        "count": 39,
+        "rarity_counts": {
+          "uncommon": 10,
+          "common": 13,
+          "epic": 6,
+          "rare": 8,
+          "legendary": 2
+        },
+        "avg_effects": 1.46
+      },
+      "relique": {
+        "count": 39,
+        "rarity_counts": {
+          "common": 13,
+          "rare": 8,
+          "epic": 6,
+          "uncommon": 10,
+          "legendary": 2
+        },
+        "avg_effects": 1.46
+      }
+    },
+    "HXH": {
+      "personnage": {
+        "count": 504,
+        "rarity_counts": {
+          "common": 166,
+          "uncommon": 136,
+          "rare": 106,
+          "epic": 76,
+          "legendary": 20
+        },
+        "avg_effects": 2.3
+      },
+      "arme": {
+        "count": 51,
+        "rarity_counts": {
+          "uncommon": 14,
+          "common": 17,
+          "rare": 11,
+          "epic": 7,
+          "legendary": 2
+        },
+        "avg_effects": 1.43
+      },
+      "armure": {
+        "count": 51,
+        "rarity_counts": {
+          "common": 17,
+          "uncommon": 14,
+          "rare": 11,
+          "epic": 7,
+          "legendary": 2
+        },
+        "avg_effects": 1.43
+      },
+      "outil": {
+        "count": 51,
+        "rarity_counts": {
+          "rare": 11,
+          "common": 17,
+          "uncommon": 14,
+          "epic": 7,
+          "legendary": 2
+        },
+        "avg_effects": 1.43
+      },
+      "bonus": {
+        "count": 51,
+        "rarity_counts": {
+          "common": 17,
+          "uncommon": 14,
+          "rare": 11,
+          "epic": 7,
+          "legendary": 2
+        },
+        "avg_effects": 1.43
+      },
+      "relique": {
+        "count": 51,
+        "rarity_counts": {
+          "common": 17,
+          "uncommon": 14,
+          "epic": 7,
+          "rare": 11,
+          "legendary": 2
+        },
+        "avg_effects": 1.43
+      }
+    },
+    "JOJO": {
+      "personnage": {
+        "count": 209,
+        "rarity_counts": {
+          "common": 69,
+          "uncommon": 56,
+          "rare": 44,
+          "epic": 32,
+          "legendary": 8
+        },
+        "avg_effects": 2.3
+      },
+      "arme": {
+        "count": 21,
+        "rarity_counts": {
+          "common": 7,
+          "uncommon": 6,
+          "rare": 4,
+          "epic": 3,
+          "legendary": 1
+        },
+        "avg_effects": 1.43
+      },
+      "armure": {
+        "count": 21,
+        "rarity_counts": {
+          "uncommon": 6,
+          "common": 7,
+          "epic": 3,
+          "legendary": 1,
+          "rare": 4
+        },
+        "avg_effects": 1.43
+      },
+      "outil": {
+        "count": 21,
+        "rarity_counts": {
+          "uncommon": 6,
+          "common": 7,
+          "epic": 3,
+          "rare": 4,
+          "legendary": 1
+        },
+        "avg_effects": 1.43
+      },
+      "bonus": {
+        "count": 21,
+        "rarity_counts": {
+          "uncommon": 6,
+          "common": 7,
+          "epic": 3,
+          "legendary": 1,
+          "rare": 4
+        },
+        "avg_effects": 1.43
+      },
+      "relique": {
+        "count": 21,
+        "rarity_counts": {
+          "common": 7,
+          "rare": 4,
+          "epic": 3,
+          "uncommon": 6,
+          "legendary": 1
+        },
+        "avg_effects": 1.43
+      }
+    },
+    "NARUTO": {
+      "personnage": {
+        "count": 284,
+        "rarity_counts": {
+          "common": 94,
+          "uncommon": 76,
+          "rare": 60,
+          "epic": 43,
+          "legendary": 11
+        },
+        "avg_effects": 2.3
+      },
+      "arme": {
+        "count": 29,
+        "rarity_counts": {
+          "epic": 4,
+          "rare": 6,
+          "common": 10,
+          "uncommon": 8,
+          "legendary": 1
+        },
+        "avg_effects": 1.41
+      },
+      "armure": {
+        "count": 29,
+        "rarity_counts": {
+          "epic": 4,
+          "uncommon": 8,
+          "rare": 6,
+          "common": 10,
+          "legendary": 1
+        },
+        "avg_effects": 1.41
+      },
+      "outil": {
+        "count": 29,
+        "rarity_counts": {
+          "uncommon": 8,
+          "legendary": 1,
+          "epic": 4,
+          "common": 10,
+          "rare": 6
+        },
+        "avg_effects": 1.41
+      },
+      "bonus": {
+        "count": 29,
+        "rarity_counts": {
+          "epic": 4,
+          "uncommon": 8,
+          "common": 10,
+          "rare": 6,
+          "legendary": 1
+        },
+        "avg_effects": 1.41
+      },
+      "relique": {
+        "count": 29,
+        "rarity_counts": {
+          "common": 10,
+          "rare": 6,
+          "epic": 4,
+          "uncommon": 8,
+          "legendary": 1
+        },
+        "avg_effects": 1.41
+      }
+    },
+    "ONEPIECE": {
+      "personnage": {
+        "count": 1577,
+        "rarity_counts": {
+          "common": 520,
+          "uncommon": 426,
+          "rare": 331,
+          "epic": 237,
+          "legendary": 63
+        },
+        "avg_effects": 2.3
+      },
+      "arme": {
+        "count": 309,
+        "rarity_counts": {
+          "epic": 46,
+          "common": 102,
+          "rare": 65,
+          "legendary": 12,
+          "uncommon": 84
+        },
+        "avg_effects": 1.44
+      },
+      "armure": {
+        "count": 158,
+        "rarity_counts": {
+          "common": 52,
+          "uncommon": 43,
+          "rare": 33,
+          "epic": 24,
+          "legendary": 6
+        },
+        "avg_effects": 1.44
+      },
+      "outil": {
+        "count": 158,
+        "rarity_counts": {
+          "rare": 33,
+          "uncommon": 43,
+          "common": 52,
+          "epic": 24,
+          "legendary": 6
+        },
+        "avg_effects": 1.44
+      },
+      "bonus": {
+        "count": 158,
+        "rarity_counts": {
+          "uncommon": 43,
+          "common": 52,
+          "rare": 33,
+          "epic": 24,
+          "legendary": 6
+        },
+        "avg_effects": 1.44
+      },
+      "relique": {
+        "count": 158,
+        "rarity_counts": {
+          "common": 52,
+          "rare": 33,
+          "epic": 24,
+          "uncommon": 43,
+          "legendary": 6
+        },
+        "avg_effects": 1.44
+      }
+    }
+  },
+  "tests": {
+    "node": 9,
+    "simulations": 1200,
+    "errors": 0,
+    "power_extreme_wins": 90,
+    "power_extreme_total": 90,
+    "browser_e2e": "blocked"
+  }
+}

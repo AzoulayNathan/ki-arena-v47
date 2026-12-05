@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Barto Club",
+        "pageid": 201884,
+        "size": 11460,
+        "wordcount": 1774,
+        "snippet": "",
+        "timestamp": "2026-06-30T16:13:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gambia",
+        "pageid": 201887,
+        "size": 9054,
+        "wordcount": 1389,
+        "snippet": "",
+        "timestamp": "2026-05-30T14:11:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bartolomeo",
+        "pageid": 199939,
+        "size": 61484,
+        "wordcount": 9871,
+        "snippet": "",
+        "timestamp": "2026-11-22T14:05:59Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 78
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sports Maxx",
+        "pageid": 3999,
+        "size": 19928,
+        "wordcount": 2741,
+        "snippet": "Gloria Costello witnessing <span class=\"searchmatch\">Sports</span> <span class=\"searchmatch\">Maxx</span> committing murder <span class=\"searchmatch\">Sports</span> <span class=\"searchmatch\">Maxx</span> delicately holds a flower <span class=\"searchmatch\">Limp</span> <span class=\"searchmatch\">Bizkit</span> in effect <span class=\"searchmatch\">Sports</span> <span class=\"searchmatch\">Maxx</span> preys on Ermes Killed by",
+        "timestamp": "2026-12-01T13:57:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Limp Bizkit",
+        "pageid": 2901,
+        "size": 8007,
+        "wordcount": 979,
+        "snippet": "against. <span class=\"searchmatch\">Limp</span> <span class=\"searchmatch\">Bizkit</span> enables <span class=\"searchmatch\">Sports</span> <span class=\"searchmatch\">Maxx</span> to create &quot;zombies&quot; from the corpses of the dead at his command. When <span class=\"searchmatch\">Sports</span> <span class=\"searchmatch\">Maxx</span> activates <span class=\"searchmatch\">Limp</span> <span class=\"searchmatch\">Bizkit</span> upon command",
+        "timestamp": "2026-11-19T10:50:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Stone Ocean",
+        "pageid": 4055,
+        "size": 55663,
+        "wordcount": 6986,
+        "snippet": "that <span class=\"searchmatch\">Maxx</span> escaped. <span class=\"searchmatch\">Maxx</span> notices he&#039;s been killed but resurrected into an invisible zombie thanks to <span class=\"searchmatch\">Limp</span> <span class=\"searchmatch\">Bizkit</span>. Jolyne and Ermes follow <span class=\"searchmatch\">Sports</span> <span class=\"searchmatch\">Maxx</span> up to",
+        "timestamp": "2026-11-03T15:41:12Z"
+      }
+    ]
+  }
+}

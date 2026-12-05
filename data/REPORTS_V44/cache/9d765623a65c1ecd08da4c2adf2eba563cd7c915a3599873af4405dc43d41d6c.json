@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hassaikai",
+        "pageid": 330402,
+        "size": 16366,
+        "wordcount": 2338,
+        "snippet": "",
+        "timestamp": "2026-05-07T03:13:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Takeru",
+        "pageid": 331544,
+        "size": 7908,
+        "wordcount": 1157,
+        "snippet": "",
+        "timestamp": "2026-05-07T03:27:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Weapon",
+        "pageid": 346387,
+        "size": 19832,
+        "wordcount": 3042,
+        "snippet": "",
+        "timestamp": "2026-10-11T23:20:08Z"
+      }
+    ]
+  }
+}

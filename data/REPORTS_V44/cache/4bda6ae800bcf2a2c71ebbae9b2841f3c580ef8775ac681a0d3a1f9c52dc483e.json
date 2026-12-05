@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 134001,
+        "ns": 6,
+        "title": "File:Nami Milky Road.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1725935,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/51/Nami_Milky_Road.png/revision/latest/scale-to-width-down/768?cb=20250501020405",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/51/Nami_Milky_Road.png/revision/latest?cb=20250501020405",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Nami_Milky_Road.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=134001",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-01T02:04:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nami Milky Road",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 164568,
+        "ns": 6,
+        "title": "File:Sorcery Clima-Tact.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 889055,
+            "width": 813,
+            "height": 908,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Sorcery_Clima-Tact.png/revision/latest/scale-to-width-down/768?cb=20250501020343",
+            "thumbwidth": 768,
+            "thumbheight": 858,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Sorcery_Clima-Tact.png/revision/latest?cb=20250501020343",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Sorcery_Clima-Tact.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=164568",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-01T02:03:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sorcery Clima-Tact",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 224647,
+        "ns": 6,
+        "title": "File:Milky Ball.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1949928,
+            "width": 1914,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Milky_Ball.png/revision/latest/scale-to-width-down/768?cb=20250501020350",
+            "thumbwidth": 768,
+            "thumbheight": 433,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Milky_Ball.png/revision/latest?cb=20250501020350",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Milky_Ball.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=224647",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-05-01T02:03:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Milky Ball",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 333874,
+        "ns": 6,
+        "title": "File:SBS99 Clima-Tact.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 272797,
+            "width": 1212,
+            "height": 404,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/61/SBS99_Clima-Tact.png/revision/latest/scale-to-width-down/768?cb=20220806061003",
+            "thumbwidth": 768,
+            "thumbheight": 256,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/61/SBS99_Clima-Tact.png/revision/latest?cb=20220806061003",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:SBS99_Clima-Tact.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=333874",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-08-06T06:10:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SBS99 Clima-Tact",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sasuke Uchiha",
+        "pageid": 1535,
+        "size": 216542,
+        "wordcount": 35119,
+        "snippet": "",
+        "timestamp": "2026-11-06T18:52:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sasuke Recovery Mission",
+        "pageid": 3155,
+        "size": 18960,
+        "wordcount": 3097,
+        "snippet": "",
+        "timestamp": "2025-12-24T08:30:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Only for Sasuke…!!",
+        "pageid": 46068,
+        "size": 1213,
+        "wordcount": 182,
+        "snippet": "",
+        "timestamp": "2024-03-09T22:57:02Z"
+      }
+    ]
+  }
+}

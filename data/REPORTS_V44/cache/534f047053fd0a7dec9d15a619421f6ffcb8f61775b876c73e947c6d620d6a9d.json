@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Katon",
+        "pageid": 140,
+        "size": 4554,
+        "wordcount": 720,
+        "snippet": "",
+        "timestamp": "2025-09-19T15:48:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kabuto Yakushi",
+        "pageid": 649,
+        "size": 42033,
+        "wordcount": 6722,
+        "snippet": "",
+        "timestamp": "2026-10-26T10:06:38Z"
+      }
+    ]
+  }
+}

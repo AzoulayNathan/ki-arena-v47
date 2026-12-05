@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mozgus",
+        "pageid": 2151,
+        "size": 21449,
+        "wordcount": 3407,
+        "snippet": "",
+        "timestamp": "2026-04-09T15:36:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mozgus' Disciples",
+        "pageid": 2250,
+        "size": 14958,
+        "wordcount": 2427,
+        "snippet": "",
+        "timestamp": "2026-04-09T15:37:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pseudo-Apostle",
+        "pageid": 2195,
+        "size": 3277,
+        "wordcount": 472,
+        "snippet": "",
+        "timestamp": "2026-09-04T05:11:57Z"
+      }
+    ]
+  }
+}

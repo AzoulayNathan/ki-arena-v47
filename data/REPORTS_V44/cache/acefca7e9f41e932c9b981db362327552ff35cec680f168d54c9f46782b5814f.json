@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 352797,
+        "ns": 6,
+        "title": "File:Satchels Maffey Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1099225,
+            "width": 647,
+            "height": 1437,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/79/Satchels_Maffey_Manga_Infobox.png/revision/latest?cb=20250928150656",
+            "thumbwidth": 647,
+            "thumbheight": 1437,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/79/Satchels_Maffey_Manga_Infobox.png/revision/latest?cb=20250928150656",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Satchels_Maffey_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352797",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-28T15:06:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Satchels Maffey Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352798,
+        "ns": 6,
+        "title": "File:Maffey Laser Ability.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1394154,
+            "width": 1108,
+            "height": 947,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Maffey_Laser_Ability.png/revision/latest/scale-to-width-down/768?cb=20250928151205",
+            "thumbwidth": 768,
+            "thumbheight": 656,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Maffey_Laser_Ability.png/revision/latest?cb=20250928151205",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Maffey_Laser_Ability.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352798",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-28T15:12:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Maffey Laser Ability",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352799,
+        "ns": 6,
+        "title": "File:Maffey Tries To Kill Dragon.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 300252,
+            "width": 363,
+            "height": 451,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Maffey_Tries_To_Kill_Dragon.png/revision/latest?cb=20250928151422",
+            "thumbwidth": 363,
+            "thumbheight": 451,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Maffey_Tries_To_Kill_Dragon.png/revision/latest?cb=20250928151422",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Maffey_Tries_To_Kill_Dragon.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352799",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-28T15:14:22Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Maffey Tries To Kill Dragon",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

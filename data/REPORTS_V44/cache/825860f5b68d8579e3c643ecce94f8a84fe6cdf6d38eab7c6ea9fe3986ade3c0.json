@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 193763,
+        "ns": 6,
+        "title": "Fichier:Thriller Bark Jolly Roger.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 35001,
+            "width": 642,
+            "height": 642,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/19/Thriller_Bark_Jolly_Roger.png/revision/latest?cb=20141114001335&path-prefix=fr",
+            "thumbwidth": 642,
+            "thumbheight": 642,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/19/Thriller_Bark_Jolly_Roger.png/revision/latest?cb=20141114001335&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Thriller_Bark_Jolly_Roger.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=193763",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-11-14T00:13:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Thriller Bark Jolly Roger",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 200624,
+        "ns": 6,
+        "title": "Fichier:Zebra Roo.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 67956,
+            "width": 196,
+            "height": 221,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Zebra_Roo.png/revision/latest?cb=20141210025452&path-prefix=fr",
+            "thumbwidth": 196,
+            "thumbheight": 221,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Zebra_Roo.png/revision/latest?cb=20141210025452&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Zebra_Roo.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=200624",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-10T02:54:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zebra Roo",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 488543,
+        "ns": 6,
+        "title": "Fichier:Kangourou-Zèbre.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 163629,
+            "width": 600,
+            "height": 337,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/fd/Kangourou-Z%C3%A8bre.png/revision/latest?cb=20181021113918&path-prefix=fr",
+            "thumbwidth": 600,
+            "thumbheight": 337,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/fd/Kangourou-Z%C3%A8bre.png/revision/latest?cb=20181021113918&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Kangourou-Z%C3%A8bre.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=488543",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-21T11:39:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kangourou-Zèbre",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

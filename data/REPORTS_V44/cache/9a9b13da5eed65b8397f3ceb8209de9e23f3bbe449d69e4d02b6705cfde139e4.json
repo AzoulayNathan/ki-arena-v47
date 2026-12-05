@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5139,
+        "ns": 6,
+        "title": "Fichier:200px-Gon and Kon color manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 74268,
+            "width": 200,
+            "height": 200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/04/200px-Gon_and_Kon_color_manga.png/revision/latest?cb=20140531203000&path-prefix=fr",
+            "thumbwidth": 200,
+            "thumbheight": 200,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/04/200px-Gon_and_Kon_color_manga.png/revision/latest?cb=20140531203000&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:200px-Gon_and_Kon_color_manga.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=5139",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-31T20:30:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "200px-Gon and Kon color manga",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 5140,
+        "ns": 6,
+        "title": "Fichier:230px-Kon 1999.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 59074,
+            "width": 230,
+            "height": 260,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1c/230px-Kon_1999.png/revision/latest?cb=20140531203031&path-prefix=fr",
+            "thumbwidth": 230,
+            "thumbheight": 260,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1c/230px-Kon_1999.png/revision/latest?cb=20140531203031&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:230px-Kon_1999.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=5140",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-31T20:30:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "230px-Kon 1999",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

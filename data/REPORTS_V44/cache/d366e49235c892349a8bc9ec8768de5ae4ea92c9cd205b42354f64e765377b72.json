@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pierre",
+        "pageid": 3115,
+        "size": 4939,
+        "wordcount": 760,
+        "snippet": "",
+        "timestamp": "2026-05-05T10:41:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Morgans",
+        "pageid": 295746,
+        "size": 24260,
+        "wordcount": 3850,
+        "snippet": "",
+        "timestamp": "2025-12-28T16:55:10Z"
+      }
+    ]
+  }
+}

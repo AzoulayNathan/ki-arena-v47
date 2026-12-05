@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 189
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Diver Down",
+        "pageid": 1554,
+        "size": 22351,
+        "wordcount": 2272,
+        "snippet": "from Jolyne <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> taking <span class=\"searchmatch\">down</span> two guards <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> connecting a frog&#039;s brain to Yo-Yo Ma&#039;s <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> moving a bottle&#039;s opening <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> phasing through",
+        "timestamp": "2026-11-22T13:54:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Narciso Anasui",
+        "pageid": 3149,
+        "size": 55623,
+        "wordcount": 8806,
+        "snippet": "allies, using <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> as a last line of defense while signaling Jotaro for the right moment to strike Pucci. Main article: <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span> is a close-range",
+        "timestamp": "2026-11-22T21:52:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Necogusa",
+        "pageid": 258927,
+        "size": 7479,
+        "wordcount": 396,
+        "snippet": "(Stand), Emporio Alnino &amp; Burning <span class=\"searchmatch\">Down</span> the House, Weather Report &amp; Weather Report (Stand), <span class=\"searchmatch\">Narciso</span> <span class=\"searchmatch\">Anasui</span> &amp; <span class=\"searchmatch\">Diver</span> <span class=\"searchmatch\">Down</span>, Enrico Pucci &amp; Whitesnake Gallery",
+        "timestamp": "2026-01-10T07:36:51Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Enfant aux cheveux noirs",
+        "pageid": 2667,
+        "size": 228,
+        "wordcount": 37,
+        "snippet": "",
+        "timestamp": "2026-01-24T14:25:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Locus",
+        "pageid": 2721,
+        "size": 440,
+        "wordcount": 79,
+        "snippet": "",
+        "timestamp": "2025-10-28T05:03:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Thomas",
+        "pageid": 2840,
+        "size": 174,
+        "wordcount": 32,
+        "snippet": "",
+        "timestamp": "2025-09-08T18:00:35Z"
+      }
+    ]
+  }
+}

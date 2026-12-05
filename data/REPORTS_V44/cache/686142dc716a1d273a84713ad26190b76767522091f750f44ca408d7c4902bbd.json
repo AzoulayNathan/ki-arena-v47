@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Videl",
+        "pageid": 641,
+        "size": 12314,
+        "wordcount": 2042,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:05:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Avion de Videl",
+        "pageid": 2647,
+        "size": 559,
+        "wordcount": 86,
+        "snippet": "",
+        "timestamp": "2026-05-04T06:51:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mister Popo",
+        "pageid": 11478,
+        "size": 9063,
+        "wordcount": 1439,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:50:27Z"
+      }
+    ]
+  }
+}

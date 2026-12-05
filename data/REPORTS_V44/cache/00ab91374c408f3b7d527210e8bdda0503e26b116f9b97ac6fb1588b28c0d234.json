@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "G-5",
+        "pageid": 7704,
+        "size": 8588,
+        "wordcount": 1406,
+        "snippet": "",
+        "timestamp": "2026-11-09T22:54:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jenfétro",
+        "pageid": 12349,
+        "size": 5640,
+        "wordcount": 901,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:07:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gal",
+        "pageid": 605341,
+        "size": 17874,
+        "wordcount": 2944,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:45:52Z"
+      }
+    ]
+  }
+}

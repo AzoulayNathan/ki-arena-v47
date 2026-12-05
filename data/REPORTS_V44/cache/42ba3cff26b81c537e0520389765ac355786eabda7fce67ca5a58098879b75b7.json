@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Log Pose",
+        "pageid": 1787,
+        "size": 12878,
+        "wordcount": 1978,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:30:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eternal Pose",
+        "pageid": 10132,
+        "size": 11547,
+        "wordcount": 1733,
+        "snippet": "",
+        "timestamp": "2026-11-08T23:27:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 105",
+        "pageid": 530,
+        "size": 4811,
+        "wordcount": 734,
+        "snippet": "",
+        "timestamp": "2026-02-08T10:12:38Z"
+      }
+    ]
+  }
+}

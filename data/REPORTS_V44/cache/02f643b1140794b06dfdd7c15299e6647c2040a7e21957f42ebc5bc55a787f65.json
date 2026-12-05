@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Arc Rêverie",
+        "pageid": 455128,
+        "size": 23974,
+        "wordcount": 3818,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:45:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Barbe Rose",
+        "pageid": 610496,
+        "size": 2995,
+        "wordcount": 435,
+        "snippet": "",
+        "timestamp": "2026-11-06T16:18:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode de Sabo",
+        "pageid": 248894,
+        "size": 5443,
+        "wordcount": 821,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:12:19Z"
+      }
+    ]
+  }
+}

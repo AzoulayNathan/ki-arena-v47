@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 105097,
+        "ns": 0,
+        "title": "Gardien de la forêt",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T03:32:19Z",
+        "lastrevid": 1472424,
+        "length": 2514,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Gardien_de_la_for%C3%AAt",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Gardien_de_la_for%C3%AAt?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Gardien_de_la_for%C3%AAt",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Boss de la Forêt Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boss de la Forêt Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

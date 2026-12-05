@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2327,
+        "ns": 6,
+        "title": "Fichier:Isma Manga.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 27040,
+            "width": 350,
+            "height": 469,
+            "thumburl": "https://static.wikia.nocookie.net/berserk/images/7/76/Isma_Manga.jpg/revision/latest?cb=20201225165036&path-prefix=fr",
+            "thumbwidth": 350,
+            "thumbheight": 469,
+            "url": "https://static.wikia.nocookie.net/berserk/images/7/76/Isma_Manga.jpg/revision/latest?cb=20201225165036&path-prefix=fr",
+            "descriptionurl": "https://berserk.fandom.com/fr/wiki/Fichier:Isma_Manga.jpg",
+            "descriptionshorturl": "https://berserk.fandom.com/fr/index.php?curid=2327",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-12-25T16:50:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Isma Manga",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

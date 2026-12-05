@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Botobai Gigante",
+        "pageid": 3561,
+        "size": 16820,
+        "wordcount": 2581,
+        "snippet": "",
+        "timestamp": "2026-08-23T15:12:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Botobai Gigante/Image Gallery",
+        "pageid": 27456,
+        "size": 5784,
+        "wordcount": 735,
+        "snippet": "",
+        "timestamp": "2026-11-14T03:06:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zodiacs",
+        "pageid": 3209,
+        "size": 64081,
+        "wordcount": 10607,
+        "snippet": "",
+        "timestamp": "2026-11-27T20:56:03Z"
+      }
+    ]
+  }
+}

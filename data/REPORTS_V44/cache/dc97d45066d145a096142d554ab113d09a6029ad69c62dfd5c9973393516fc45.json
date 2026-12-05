@@ -1,0 +1,400 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Commandant Red",
+        "to": "Général Red"
+      },
+      {
+        "from": "Docteur Flappe",
+        "to": "Dr. Flappe"
+      },
+      {
+        "from": "Dr. Flappe",
+        "to": "Dr. Frappé"
+      },
+      {
+        "from": "Général Red",
+        "to": "Red Rybon"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Roi Furry",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Roi_Furry",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Roi_Furry?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Roi_Furry"
+      },
+      {
+        "ns": 0,
+        "title": "Kit de secours du Ruban Rouge",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Kit_de_secours_du_Ruban_Rouge",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Kit_de_secours_du_Ruban_Rouge?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Kit_de_secours_du_Ruban_Rouge"
+      },
+      {
+        "ns": 0,
+        "title": "Sceau Mafūba à usage unique",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Sceau_Maf%C5%ABba_%C3%A0_usage_unique",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Sceau_Maf%C5%ABba_%C3%A0_usage_unique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Sceau_Maf%C5%ABba_%C3%A0_usage_unique"
+      },
+      {
+        "ns": 0,
+        "title": "Recharge de bouclier Saiyan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Recharge_de_bouclier_Saiyan",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Recharge_de_bouclier_Saiyan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Recharge_de_bouclier_Saiyan"
+      },
+      {
+        "ns": 0,
+        "title": "Baume de la planète Yardrat",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Baume_de_la_plan%C3%A8te_Yardrat",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Baume_de_la_plan%C3%A8te_Yardrat?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Baume_de_la_plan%C3%A8te_Yardrat"
+      },
+      {
+        "ns": 0,
+        "title": "Solution anti-poison Namek",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Solution_anti-poison_Namek",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Solution_anti-poison_Namek?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Solution_anti-poison_Namek"
+      },
+      {
+        "ns": 0,
+        "title": "Soin de la machine Namek",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Soin_de_la_machine_Namek",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Soin_de_la_machine_Namek?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Soin_de_la_machine_Namek"
+      },
+      {
+        "ns": 0,
+        "title": "Pot de scellement Mafūba",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Pot_de_scellement_Maf%C5%ABba",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Pot_de_scellement_Maf%C5%ABba?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Pot_de_scellement_Maf%C5%ABba"
+      },
+      {
+        "ns": 0,
+        "title": "Vague d'énergie stockée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Vague_d%27%C3%A9nergie_stock%C3%A9e",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Vague_d%27%C3%A9nergie_stock%C3%A9e?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Vague_d%27%C3%A9nergie_stock%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Injecteur de réparation",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Injecteur_de_r%C3%A9paration",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Injecteur_de_r%C3%A9paration?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Injecteur_de_r%C3%A9paration"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule de récupération",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Capsule_de_r%C3%A9cup%C3%A9ration",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Capsule_de_r%C3%A9cup%C3%A9ration?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Capsule_de_r%C3%A9cup%C3%A9ration"
+      },
+      {
+        "ns": 0,
+        "title": "Stimulateur de gravité",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Stimulateur_de_gravit%C3%A9",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Stimulateur_de_gravit%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Stimulateur_de_gravit%C3%A9"
+      },
+      {
+        "ns": 0,
+        "title": "Sceau papier du Mafūba",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Sceau_papier_du_Maf%C5%ABba",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Sceau_papier_du_Maf%C5%ABba?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Sceau_papier_du_Maf%C5%ABba"
+      },
+      {
+        "ns": 0,
+        "title": "Machine de soins Namek",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Machine_de_soins_Namek",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Machine_de_soins_Namek?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Machine_de_soins_Namek"
+      },
+      {
+        "ns": 0,
+        "title": "Réserve de Kamehameha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/R%C3%A9serve_de_Kamehameha",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/R%C3%A9serve_de_Kamehameha?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/R%C3%A9serve_de_Kamehameha"
+      },
+      {
+        "ns": 0,
+        "title": "Rechange de détecteur",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Rechange_de_d%C3%A9tecteur",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Rechange_de_d%C3%A9tecteur?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Rechange_de_d%C3%A9tecteur"
+      },
+      {
+        "ns": 0,
+        "title": "Poussière d'astéroïde",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Poussi%C3%A8re_d%27ast%C3%A9ro%C3%AFde",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Poussi%C3%A8re_d%27ast%C3%A9ro%C3%AFde?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Poussi%C3%A8re_d%27ast%C3%A9ro%C3%AFde"
+      },
+      {
+        "pageid": 2743,
+        "ns": 0,
+        "title": "Tortue de mer",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 115071,
+        "length": 3250,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Tortue_de_mer",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Tortue_de_mer?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Tortue_de_mer",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Umi Gamé.png"
+          }
+        ]
+      },
+      {
+        "pageid": 7192,
+        "ns": 0,
+        "title": "Dr. Frappé",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T21:41:24Z",
+        "lastrevid": 116899,
+        "length": 3622,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Dr._Frapp%C3%A9",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Dr._Frapp%C3%A9?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Dr._Frapp%C3%A9",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:180px-8Birth-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:8191488-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dr.Flappe-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dr.GeroLives-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HaaaMuraSunoFrappe-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImagesKK10KMFU.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:MurasakiFrappe-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OFrappe-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PleaseLeaveMeAloneFlappe-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedRibbonArmyFlag.png"
+          }
+        ]
+      },
+      {
+        "pageid": 10426,
+        "ns": 0,
+        "title": "Red Rybon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T21:41:24Z",
+        "lastrevid": 117523,
+        "length": 8725,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Red_Rybon",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Red_Rybon?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Red_Rybon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:054 Angry Red-1-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:3593-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Android No. 9-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:BluevsTao-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ColonelSilverRedBlackSoldiers-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CommanderRedOffersGeneralBlueAChanceToLiveByDefeatingMercenaryTao-2-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:CommanderRedRRANV-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DBZRed&Black-2-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon-ball-ruban rouge-2-.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DragonBallARR10-2-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hqdefault-2-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'animal domestique du général en chef Red.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Notre-logo-2-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Red-2-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedExecutedBlack-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RedRibbonArmyFlag.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-08-30-09h20m02s69-1-.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:YPYYzX0-1-.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

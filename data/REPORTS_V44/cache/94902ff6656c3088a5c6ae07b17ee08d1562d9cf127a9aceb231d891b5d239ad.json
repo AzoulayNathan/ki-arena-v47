@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Abaki",
+        "pageid": 57313,
+        "size": 6358,
+        "wordcount": 998,
+        "snippet": "",
+        "timestamp": "2026-11-27T18:33:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Abaki/Image Gallery",
+        "pageid": 77090,
+        "size": 337,
+        "wordcount": 34,
+        "snippet": "",
+        "timestamp": "2023-04-15T20:33:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kishita",
+        "pageid": 74508,
+        "size": 2109,
+        "wordcount": 284,
+        "snippet": "",
+        "timestamp": "2026-11-27T18:29:31Z"
+      }
+    ]
+  }
+}

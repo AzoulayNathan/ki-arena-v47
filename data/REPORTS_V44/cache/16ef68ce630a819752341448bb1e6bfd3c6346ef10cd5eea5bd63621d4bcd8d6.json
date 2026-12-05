@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Good Morningyo",
+        "pageid": 355639,
+        "size": 4440,
+        "wordcount": 554,
+        "snippet": "",
+        "timestamp": "2026-05-25T20:56:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 699",
+        "pageid": 192588,
+        "size": 7150,
+        "wordcount": 1134,
+        "snippet": "",
+        "timestamp": "2024-08-14T04:48:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 482",
+        "pageid": 8840,
+        "size": 3968,
+        "wordcount": 652,
+        "snippet": "",
+        "timestamp": "2026-09-05T18:54:37Z"
+      }
+    ]
+  }
+}

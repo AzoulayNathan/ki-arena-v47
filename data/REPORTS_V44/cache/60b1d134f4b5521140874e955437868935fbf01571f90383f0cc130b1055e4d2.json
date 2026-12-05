@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 463610,
+        "ns": 0,
+        "title": "Charlotte Agar-agar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475853,
+        "length": 4991,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Agar-agar",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Agar-agar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Agar-agar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Agar-agar Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Agar-agar Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Agar-agar Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Agar-agar Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

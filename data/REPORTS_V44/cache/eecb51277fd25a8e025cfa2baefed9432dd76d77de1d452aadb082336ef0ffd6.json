@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zabo",
+        "pageid": 316075,
+        "size": 4260,
+        "wordcount": 684,
+        "snippet": "",
+        "timestamp": "2026-01-31T11:01:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 155",
+        "pageid": 11346,
+        "size": 6352,
+        "wordcount": 1026,
+        "snippet": "",
+        "timestamp": "2024-03-12T17:25:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ubau",
+        "pageid": 329376,
+        "size": 2766,
+        "wordcount": 395,
+        "snippet": "",
+        "timestamp": "2026-10-16T19:34:57Z"
+      }
+    ]
+  }
+}

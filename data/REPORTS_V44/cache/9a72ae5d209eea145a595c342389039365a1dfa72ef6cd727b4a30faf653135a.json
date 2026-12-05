@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 31987,
+        "ns": 0,
+        "title": "Majordome du Roi Vegeta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T12:44:31Z",
+        "lastrevid": 118881,
+        "length": 1661,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Majordome_du_Roi_Vegeta",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Majordome_du_Roi_Vegeta?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Majordome_du_Roi_Vegeta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Majordome du Roi Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tori Bot 2.png"
+          }
+        ]
+      }
+    ]
+  }
+}

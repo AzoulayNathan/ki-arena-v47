@@ -1,0 +1,109 @@
+{
+  "ranks": [
+    "common",
+    "uncommon",
+    "rare",
+    "super_rare",
+    "epic",
+    "legendary",
+    "divine"
+  ],
+  "finishes": [
+    "black",
+    "white",
+    "gold"
+  ],
+  "rarityColors": {
+    "common": "#aeb8c9",
+    "uncommon": "#65d7a4",
+    "rare": "#428cff",
+    "super_rare": "#ae6bff",
+    "epic": "#ff3f55",
+    "legendary": "#ffc05b",
+    "divine": "#fff1c8"
+  },
+  "mapBackgrounds": [
+    {
+      "act": 1,
+      "path": "assets/v48/maps/act-01.webp",
+      "origin": "v24/scenes/act-verdant.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 2,
+      "path": "assets/v48/maps/act-02.webp",
+      "origin": "v14/maps/act-02-desert.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 3,
+      "path": "assets/v48/maps/act-03.webp",
+      "origin": "v24/scenes/act-islands.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 4,
+      "path": "assets/v48/maps/act-04.webp",
+      "origin": "v24/scenes/act-moons.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 5,
+      "path": "assets/v48/maps/act-05.webp",
+      "origin": "v24/scenes/act-celestial.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 6,
+      "path": "assets/v48/maps/act-06.webp",
+      "origin": "v24/scenes/act-storm.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 7,
+      "path": "assets/v48/maps/act-07.webp",
+      "origin": "v24/scenes/act-forge.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 8,
+      "path": "assets/v48/maps/act-08.webp",
+      "origin": "v14/maps/act-05-citadelle-celeste.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 9,
+      "path": "assets/v48/maps/act-09.webp",
+      "origin": "v14/maps/act-06-ruines-orages.webp",
+      "status": "V47_SOURCE_REUSED"
+    },
+    {
+      "act": 10,
+      "path": "assets/v48/maps/act-10.webp",
+      "origin": "v14/maps/act-04-monde-alien.webp",
+      "status": "V47_SOURCE_REUSED"
+    }
+  ],
+  "endlessFromAct": 10,
+  "references": "Visual references only; baked paths are not used in game.",
+  "artWindowHeightPercent": [
+    49,
+    56,
+    63,
+    71,
+    80,
+    90,
+    99
+  ],
+  "frameMaterialIndependence": true,
+  "frameFormats": [
+    "SVG",
+    "PNG RGBA 640x920"
+  ],
+  "iconFormats": [
+    "SVG",
+    "PNG RGBA 128x128"
+  ],
+  "mapStageStates": 10,
+  "mapSourcesStatus": "Clean backgrounds reused from V47; generated Royal map concept images contain baked paths and are reference only."
+}

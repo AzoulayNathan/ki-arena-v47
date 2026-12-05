@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gun",
+        "pageid": 14276,
+        "size": 30688,
+        "wordcount": 5003,
+        "snippet": "",
+        "timestamp": "2026-09-22T03:11:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mai",
+        "pageid": 2913,
+        "size": 48815,
+        "wordcount": 8206,
+        "snippet": "",
+        "timestamp": "2026-10-13T15:58:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball: Season 1 (Quotes)",
+        "pageid": 407410,
+        "size": 48213,
+        "wordcount": 7858,
+        "snippet": "",
+        "timestamp": "2023-04-18T03:23:26Z"
+      }
+    ]
+  }
+}

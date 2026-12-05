@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Redwolf",
+        "pageid": 348068,
+        "size": 2572,
+        "wordcount": 363,
+        "snippet": "",
+        "timestamp": "2026-06-26T00:31:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wolf (Disambiguation)",
+        "pageid": 26935,
+        "size": 1416,
+        "wordcount": 213,
+        "snippet": "",
+        "timestamp": "2026-04-29T21:36:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beetleman",
+        "pageid": 348036,
+        "size": 2812,
+        "wordcount": 380,
+        "snippet": "",
+        "timestamp": "2026-07-19T01:41:23Z"
+      }
+    ]
+  }
+}

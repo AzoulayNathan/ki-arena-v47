@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Needle People",
+        "pageid": 95068,
+        "size": 4584,
+        "wordcount": 694,
+        "snippet": "",
+        "timestamp": "2023-03-28T01:30:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Illumi Zoldyck",
+        "pageid": 2032,
+        "size": 47531,
+        "wordcount": 7326,
+        "snippet": "",
+        "timestamp": "2026-11-29T19:44:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 94 (2011)",
+        "pageid": 19379,
+        "size": 7200,
+        "wordcount": 1154,
+        "snippet": "",
+        "timestamp": "2025-02-06T06:15:07Z"
+      }
+    ]
+  }
+}

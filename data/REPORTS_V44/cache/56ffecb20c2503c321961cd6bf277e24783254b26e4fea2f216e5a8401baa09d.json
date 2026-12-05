@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 67
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kenny G.",
+        "pageid": 2782,
+        "size": 10601,
+        "wordcount": 1374,
+        "snippet": "summon Emperor. Even then, <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>. doesn&#039;t deign to appear in front of Hol Horse. Main article: <span class=\"searchmatch\">Tenore</span> <span class=\"searchmatch\">Sax</span> <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>.&#039;s Stand <span class=\"searchmatch\">Tenore</span> <span class=\"searchmatch\">Sax</span> is capable of generating",
+        "timestamp": "2026-11-21T21:55:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tenore Sax",
+        "pageid": 4156,
+        "size": 6072,
+        "wordcount": 775,
+        "snippet": "defeat its user, <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>. <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>. was defeated due to the Stand not producing olfactory illusions, as Iggy was able to detect <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>.&#039;s presence by scent",
+        "timestamp": "2026-11-19T10:54:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kenny G./fr",
+        "pageid": 164070,
+        "size": 8555,
+        "wordcount": 1048,
+        "snippet": "Emperor. Même après ceci, <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>. ne daigne pas se montrer à Hol Horse. Main article: <span class=\"searchmatch\">Tenore</span> <span class=\"searchmatch\">Sax</span> Le Stand de <span class=\"searchmatch\">Kenny</span> <span class=\"searchmatch\">G</span>. est <span class=\"searchmatch\">Tenore</span> <span class=\"searchmatch\">Sax</span>, une capacité qui lui",
+        "timestamp": "2026-11-20T01:15:17Z"
+      }
+    ]
+  }
+}

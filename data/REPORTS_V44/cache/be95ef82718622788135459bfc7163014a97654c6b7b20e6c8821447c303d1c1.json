@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4656,
+        "ns": 0,
+        "title": "Maenole",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-11T12:26:42Z",
+        "lastrevid": 424372,
+        "length": 4092,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Maenole",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Maenole?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Maenole",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Maenole CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Maenore.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spain Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

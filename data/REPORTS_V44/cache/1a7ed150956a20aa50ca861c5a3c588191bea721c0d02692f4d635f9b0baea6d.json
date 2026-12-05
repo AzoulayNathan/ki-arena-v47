@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 21673,
+        "ns": 6,
+        "title": "Fichier:Jaco.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 48140,
+            "width": 210,
+            "height": 500,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/c/c1/Jaco.png/revision/latest?cb=20170510125112&path-prefix=fr",
+            "thumbwidth": 210,
+            "thumbheight": 500,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/c/c1/Jaco.png/revision/latest?cb=20170510125112&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Jaco.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=21673",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-05-10T12:51:12Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jaco",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 31822,
+        "ns": 6,
+        "title": "Fichier:Merus.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 121641,
+            "width": 419,
+            "height": 869,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/71/Merus.png/revision/latest?cb=20181123000258&path-prefix=fr",
+            "thumbwidth": 419,
+            "thumbheight": 869,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/71/Merus.png/revision/latest?cb=20181123000258&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Merus.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=31822",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-23T00:02:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Merus",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 32457,
+        "ns": 6,
+        "title": "Fichier:QG de la Patrouille Galactique.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 93268,
+            "width": 692,
+            "height": 331,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/8/84/QG_de_la_Patrouille_Galactique.png/revision/latest?cb=20190220001242&path-prefix=fr",
+            "thumbwidth": 692,
+            "thumbheight": 331,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/8/84/QG_de_la_Patrouille_Galactique.png/revision/latest?cb=20190220001242&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:QG_de_la_Patrouille_Galactique.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=32457",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-02-20T00:12:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "QG de la Patrouille Galactique",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

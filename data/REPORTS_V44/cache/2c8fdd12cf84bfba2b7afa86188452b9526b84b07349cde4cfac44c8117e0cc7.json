@@ -1,0 +1,719 @@
+{
+  "continue": {
+    "imcontinue": "1574|TaoLegend.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Tao Pai Pai",
+        "to": "Mercenary Tao"
+      },
+      {
+        "from": "Shen",
+        "to": "Hero"
+      },
+      {
+        "from": "Jirasen",
+        "to": "Dyrasem"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Muri",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Muri",
+        "editurl": "https://dragonball.fandom.com/wiki/Muri?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Muri"
+      },
+      {
+        "ns": 0,
+        "title": "Grand-père Gohan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Grand-p%C3%A8re_Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Grand-p%C3%A8re_Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Grand-p%C3%A8re_Gohan"
+      },
+      {
+        "ns": 0,
+        "title": "Puntar",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Puntar",
+        "editurl": "https://dragonball.fandom.com/wiki/Puntar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Puntar"
+      },
+      {
+        "pageid": 1572,
+        "ns": 0,
+        "title": "Killa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2230468,
+        "length": 5594,
+        "fullurl": "https://dragonball.fandom.com/wiki/Killa",
+        "editurl": "https://dragonball.fandom.com/wiki/Killa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Killa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:200 20120225-15321185.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:200 20120225-15324622.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:200 20120225-15340223.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Z - Buu's Fury 1402644415921.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killa.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Knuckle Blow.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Knuckle Blow 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1574,
+        "ns": 0,
+        "title": "Mercenary Tao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2272177,
+        "length": 59402,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mercenary_Tao",
+        "editurl": "https://dragonball.fandom.com/wiki/Mercenary_Tao?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mercenary_Tao",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Advanced Adventure - Mercenary Tao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AfraidTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AralaGatchTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BlueAndTao.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BluevsTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoraHelpless.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CommanderRedMeetsMTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CoolTao5-2(O2).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CyborgTao(DBO).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CyborgTao.Ep.134.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cyborg Tao Pai Pai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cyborgmerctao.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBO - Tao X 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daimao23.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon-ball-origins-2-nintendo-ds-218.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GeneralTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GeneralTaoMysticalAdventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:General Tao SDBH.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuShattersTaosSwordWithThePowerPole.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuVSTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku Hit by Tao's Dodon-Pa 06.13.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuattacksTao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:KICK!.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Mercenary Tao.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kill You.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:LastOfTao.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MTaoflying.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mercenary-TaoRevengeKP.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoArrivesOnTheScene.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoCellGamesSaga..png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoCellGamesSaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoClotheDesign.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoDBZCellSaga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoGeneralBluePressurePointAttackEp59.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoPaiPaiEp59.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoVs.GeneralBlue..png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoVsAraleTwins.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MercenaryTaoVsBora.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mercenary Tao's defeat.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mercenary Tao (Full Color Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mercenary Tao (Kanzenban Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mercenary Tao Dragon Ball Episode 59.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mercenarytao1.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mystical Adventure - Gigantic Rock Throw.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Notorious.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Red Ribbon Army DB Ep 68 001.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Red Ribbon Army Heroes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SW5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Special Project Toyotarou Drew It!! - Mercenary Tao.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dodon Wave.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dodon Wave (DBZ).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dodon Wave 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dodon Wave 2 (DBZ).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dodon Wave 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dodon Wave 3 (DBZ).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Goku overpowering Mercenary Tao in round 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Hero - Red Ribbon Army 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Space-Time Tournament Various Battles.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao!!!.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao&Bourbon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao&Bourbon1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao&Bourbon2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao's alive.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao-pie-pie in DBZ Tenkaichi 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao.Ep.059.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao.Ep.060.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao.Ep.60.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao11.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tao3s(MA).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoAboutToTakeOff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoAdvertisement.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoAndTailor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoAndTsuruSennin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoAtChazke.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoAtKorinTower.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoBathTub.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoDodonpa.Ep.060.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoDrinkingSacredWater.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoFightingGoku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoFiresDodonpa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoFlashback.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoGokuFighting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoHoldingGokusPhoto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoIsAboutToKillPilafGang.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoKillingBora.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoKillsBora.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TaoKillsTailor.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1650,
+        "ns": 0,
+        "title": "Gohan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2274275,
+        "length": 28649,
+        "fullurl": "https://dragonball.fandom.com/wiki/Gohan",
+        "editurl": "https://dragonball.fandom.com/wiki/Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Gohan"
+      },
+      {
+        "pageid": 1703,
+        "ns": 0,
+        "title": "Nappa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2279764,
+        "length": 98785,
+        "fullurl": "https://dragonball.fandom.com/wiki/Nappa",
+        "editurl": "https://dragonball.fandom.com/wiki/Nappa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Nappa"
+      },
+      {
+        "pageid": 2806,
+        "ns": 0,
+        "title": "Yamu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2271921,
+        "length": 13245,
+        "fullurl": "https://dragonball.fandom.com/wiki/Yamu",
+        "editurl": "https://dragonball.fandom.com/wiki/Yamu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yamu"
+      },
+      {
+        "pageid": 2818,
+        "ns": 0,
+        "title": "Cymbal",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2275475,
+        "length": 7369,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cymbal",
+        "editurl": "https://dragonball.fandom.com/wiki/Cymbal?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cymbal"
+      },
+      {
+        "pageid": 2829,
+        "ns": 0,
+        "title": "Kibito",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2259590,
+        "length": 18902,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kibito",
+        "editurl": "https://dragonball.fandom.com/wiki/Kibito?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kibito"
+      },
+      {
+        "pageid": 3559,
+        "ns": 0,
+        "title": "Goz",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-20T02:30:53Z",
+        "lastrevid": 2279318,
+        "length": 5567,
+        "fullurl": "https://dragonball.fandom.com/wiki/Goz",
+        "editurl": "https://dragonball.fandom.com/wiki/Goz?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Goz"
+      },
+      {
+        "pageid": 3942,
+        "ns": 0,
+        "title": "Spice",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-22T19:52:31Z",
+        "lastrevid": 2260637,
+        "length": 14056,
+        "fullurl": "https://dragonball.fandom.com/wiki/Spice",
+        "editurl": "https://dragonball.fandom.com/wiki/Spice?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Spice"
+      },
+      {
+        "pageid": 4111,
+        "ns": 0,
+        "title": "Hero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:10Z",
+        "lastrevid": 2236099,
+        "length": 7624,
+        "fullurl": "https://dragonball.fandom.com/wiki/Hero",
+        "editurl": "https://dragonball.fandom.com/wiki/Hero?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Hero"
+      },
+      {
+        "pageid": 30750,
+        "ns": 0,
+        "title": "Barry Kahn",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:14Z",
+        "lastrevid": 2271561,
+        "length": 15711,
+        "fullurl": "https://dragonball.fandom.com/wiki/Barry_Kahn",
+        "editurl": "https://dragonball.fandom.com/wiki/Barry_Kahn?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Barry_Kahn"
+      },
+      {
+        "pageid": 474324,
+        "ns": 0,
+        "title": "Tights",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T01:48:59Z",
+        "lastrevid": 2280959,
+        "length": 12781,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tights",
+        "editurl": "https://dragonball.fandom.com/wiki/Tights?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tights"
+      },
+      {
+        "pageid": 590513,
+        "ns": 0,
+        "title": "Shosa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2249323,
+        "length": 7532,
+        "fullurl": "https://dragonball.fandom.com/wiki/Shosa",
+        "editurl": "https://dragonball.fandom.com/wiki/Shosa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Shosa"
+      },
+      {
+        "pageid": 594181,
+        "ns": 0,
+        "title": "Dyrasem",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-09T08:53:12Z",
+        "lastrevid": 2277313,
+        "length": 5141,
+        "fullurl": "https://dragonball.fandom.com/wiki/Dyrasem",
+        "editurl": "https://dragonball.fandom.com/wiki/Dyrasem?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dyrasem"
+      },
+      {
+        "pageid": 594182,
+        "ns": 0,
+        "title": "Bikal",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-29T06:09:34Z",
+        "lastrevid": 2274422,
+        "length": 7206,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bikal",
+        "editurl": "https://dragonball.fandom.com/wiki/Bikal?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bikal"
+      },
+      {
+        "pageid": 594191,
+        "ns": 0,
+        "title": "Zarbuto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2207811,
+        "length": 7940,
+        "fullurl": "https://dragonball.fandom.com/wiki/Zarbuto",
+        "editurl": "https://dragonball.fandom.com/wiki/Zarbuto?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Zarbuto"
+      },
+      {
+        "pageid": 594212,
+        "ns": 0,
+        "title": "Rubalt",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:01Z",
+        "lastrevid": 2207699,
+        "length": 5856,
+        "fullurl": "https://dragonball.fandom.com/wiki/Rubalt",
+        "editurl": "https://dragonball.fandom.com/wiki/Rubalt?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Rubalt"
+      }
+    ]
+  }
+}

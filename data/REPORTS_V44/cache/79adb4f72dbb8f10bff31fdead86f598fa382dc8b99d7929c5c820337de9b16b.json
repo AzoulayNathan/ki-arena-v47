@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Samouraï",
+        "pageid": 20466,
+        "size": 4294,
+        "wordcount": 652,
+        "snippet": "",
+        "timestamp": "2025-07-04T03:09:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alliance des Ninjas-Pirates-Minks-Samouraïs",
+        "pageid": 487360,
+        "size": 34112,
+        "wordcount": 5179,
+        "snippet": "",
+        "timestamp": "2026-11-09T20:30:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Neuf fourreaux rouges",
+        "pageid": 512728,
+        "size": 24159,
+        "wordcount": 3896,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:59:49Z"
+      }
+    ]
+  }
+}

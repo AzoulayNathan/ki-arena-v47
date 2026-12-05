@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vegapunk",
+        "pageid": 7898,
+        "size": 96486,
+        "wordcount": 15334,
+        "snippet": "",
+        "timestamp": "2026-11-22T13:29:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vegapunk/Shaka",
+        "pageid": 337360,
+        "size": 17651,
+        "wordcount": 2723,
+        "snippet": "",
+        "timestamp": "2026-11-17T03:29:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vegapunk/Atlas",
+        "pageid": 337361,
+        "size": 17856,
+        "wordcount": 2740,
+        "snippet": "",
+        "timestamp": "2026-11-17T03:28:29Z"
+      }
+    ]
+  }
+}

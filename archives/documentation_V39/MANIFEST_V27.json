@@ -1,0 +1,12 @@
+{
+  "release": "KI ARENA V27",
+  "main_archive": "KI_ARENA_V27_PLAYABLE_COMPLETE.zip",
+  "base_files_unchanged": 6079,
+  "files_changed_or_added": 404,
+  "new_files": 384,
+  "all_files": 6483,
+  "total_cards": 4867,
+  "content_created": "2026-11-19",
+  "tests": "node 9/9, 1200 combat simulations (0 engine exceptions), browser QA blocked",
+  "limitations": "legacy art not certified canonically; silhouette fallbacks are not exact portraits"
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Arabasta Kingdom",
+        "pageid": 2202,
+        "size": 17195,
+        "wordcount": 2558,
+        "snippet": "",
+        "timestamp": "2026-10-12T20:42:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Shirts",
+        "pageid": 333442,
+        "size": 24042,
+        "wordcount": 3500,
+        "snippet": "",
+        "timestamp": "2023-06-27T03:40:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Royal Guard",
+        "pageid": 6344,
+        "size": 14493,
+        "wordcount": 2124,
+        "snippet": "",
+        "timestamp": "2026-10-07T02:52:59Z"
+      }
+    ]
+  }
+}

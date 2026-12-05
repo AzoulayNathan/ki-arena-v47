@@ -1,0 +1,64 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 617403,
+        "ns": 0,
+        "title": "Astrid",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471574,
+        "length": 10104,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Astrid",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Astrid?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Astrid",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Astrid Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrid Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrid et Harald se rencontrent.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrid il y a 62 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrid il y a 63 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrid il y a 81 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Funérailles d'Astrid.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jupe fleurie Astrid.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La vraie personnalité d'Astrid.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

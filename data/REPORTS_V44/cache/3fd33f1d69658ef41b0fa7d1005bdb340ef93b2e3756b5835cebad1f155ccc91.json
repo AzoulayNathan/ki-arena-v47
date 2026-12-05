@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nickes",
+        "pageid": 2651,
+        "size": 9512,
+        "wordcount": 1495,
+        "snippet": "",
+        "timestamp": "2026-08-11T09:58:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nickes' Alliance",
+        "pageid": 73046,
+        "size": 11635,
+        "wordcount": 1895,
+        "snippet": "",
+        "timestamp": "2026-11-27T23:53:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nickes/Image Gallery",
+        "pageid": 33543,
+        "size": 3101,
+        "wordcount": 359,
+        "snippet": "",
+        "timestamp": "2024-08-14T01:39:27Z"
+      }
+    ]
+  }
+}

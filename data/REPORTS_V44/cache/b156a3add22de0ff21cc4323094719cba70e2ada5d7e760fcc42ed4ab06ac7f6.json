@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hitsughiskhan",
+        "pageid": 547089,
+        "size": 3563,
+        "wordcount": 512,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:38:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tribu des Minks",
+        "pageid": 96838,
+        "size": 6617,
+        "wordcount": 989,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:40:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Torasaburo",
+        "pageid": 601838,
+        "size": 2382,
+        "wordcount": 329,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:50:24Z"
+      }
+    ]
+  }
+}

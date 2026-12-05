@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77279,
+        "ns": 0,
+        "title": "Sumidori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424012,
+        "length": 9263,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Sumidori",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Sumidori?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Sumidori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 375 - Halkenburg's power.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 386 - Halkenburg analyzing the situation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sumidori SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

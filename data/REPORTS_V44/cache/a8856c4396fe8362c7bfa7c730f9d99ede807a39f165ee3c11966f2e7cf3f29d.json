@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 594008,
+        "ns": 0,
+        "title": "Legendary Super Saiyan 2",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T21:29:42Z",
+        "lastrevid": 2257653,
+        "length": 3428,
+        "fullurl": "https://dragonball.fandom.com/wiki/Legendary_Super_Saiyan_2",
+        "editurl": "https://dragonball.fandom.com/wiki/Legendary_Super_Saiyan_2?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Legendary_Super_Saiyan_2",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kefla SS2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:LSS2 Broly.png"
+          }
+        ]
+      }
+    ]
+  }
+}

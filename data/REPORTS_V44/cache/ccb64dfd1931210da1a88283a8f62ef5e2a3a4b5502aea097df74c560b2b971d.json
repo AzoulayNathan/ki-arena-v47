@@ -1,0 +1,427 @@
+{
+  "continue": {
+    "imcontinue": "327|Van_Gogh_questioning_Weather.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 327,
+        "ns": 0,
+        "title": "Bohemian Rhapsody",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359263,
+        "length": 14377,
+        "fullurl": "https://jojowiki.com/Bohemian_Rhapsody",
+        "editurl": "https://jojowiki.com/index.php?title=Bohemian_Rhapsody&action=edit",
+        "canonicalurl": "https://jojowiki.com/Bohemian_Rhapsody",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:AladdinAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnasuiTransforming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnasuiWolf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anasui & mother goat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AppleDwarfs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AstroBoyAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AstroBoyAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astro Boy, Mazinger Z and Tetsujin 28-go.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astro Boy, Mazinger Z and Tetsujin 28-go anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BadWolfBite.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BadWolfDeath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BigBadWolfAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BigBadWolfAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Bad Wolf Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Bad Wolf Bohemian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bohemian Rhapsody Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bohemian Rhapsody Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bohemian rhapsody powa 01.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bohemian rhapsody powa 02.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaUngalo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diver Down Grabs Pinocchio.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diver Down Punches Pinocchio.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GenieAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Girl With A Pearl Earring Av.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goats1ts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Heracles Av.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-804.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:KenshiroAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:LittleRedRidingHoodAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:LittleRedRidingHoodAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Little Red Riding Hood Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MazingerZAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MazingerZAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mickey Mouse.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mickey Mouse Av.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MonaLisaAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MotherGoatAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MotherGoatAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mother Goat and Kids.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mother Goat and Kids anime.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:NoPicAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pedestrian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PeterPanAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Peter Pan and Tinker Bell.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PinocchioAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PinocchioAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinocchio Explains Bohemian Rhapsody.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinocchio Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinocchio Nose Stabs Anasui.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pinocchio anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PinochioDeath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PrinceCharmingAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prince Charming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prince Charming Av.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prince Charming anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PtN Model BRBabyGoat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PtN Model BRMotherGoat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PtN Model BRPinocchio.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PutBackAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PutBackAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Put Back Hero.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Put Back Hero anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Put Back Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Put Back power.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PutbackDrawn.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Quote.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Riding Hood.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SOSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SOSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 105.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 106 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 107 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 108 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 108 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 109.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SO Chapter 110 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SevenDwarfsAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SevenDwarfsAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SevenYoungGoatsAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SevenYoungGoatsAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SnowWhiteAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SnowWhiteAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snow White 7 Dwarves.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snow White 7 Dwarves anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spiderman.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SpidermanAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:StickFigureAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stick Figure Av.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tetsujin28GoAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tetsujin28GoAvAnim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TinkerBellAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:UngaloPeterpan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VanGoghSelf-PortraitAnimeAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VanGoghSelf-PortraitAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Van Gogh Self-Portrait Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

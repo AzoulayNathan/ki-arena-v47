@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rosward Shalria",
+        "pageid": 8499,
+        "size": 8023,
+        "wordcount": 1207,
+        "snippet": "",
+        "timestamp": "2026-09-14T13:53:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rosward Rosward",
+        "pageid": 8494,
+        "size": 11214,
+        "wordcount": 1690,
+        "snippet": "",
+        "timestamp": "2026-11-02T18:16:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rosward Charlos",
+        "pageid": 8878,
+        "size": 18754,
+        "wordcount": 2994,
+        "snippet": "",
+        "timestamp": "2026-08-31T19:04:05Z"
+      }
+    ]
+  }
+}

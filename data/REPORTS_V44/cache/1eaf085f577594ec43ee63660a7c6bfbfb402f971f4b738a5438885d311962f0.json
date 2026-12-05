@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 116643,
+        "ns": 6,
+        "title": "File:Lizlura SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21791,
+            "width": 158,
+            "height": 158,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/22/Lizlura_SC_Portrait.png/revision/latest?cb=20260629005259",
+            "thumbwidth": 158,
+            "thumbheight": 158,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/22/Lizlura_SC_Portrait.png/revision/latest?cb=20260629005259",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Lizlura_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=116643",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-06-29T00:52:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lizlura SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

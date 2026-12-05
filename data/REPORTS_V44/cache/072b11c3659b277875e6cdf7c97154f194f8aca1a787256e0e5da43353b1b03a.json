@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 37697,
+        "ns": 0,
+        "title": "Domo-kun and Nnke-kun",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2134310,
+        "length": 3710,
+        "fullurl": "https://onepiece.fandom.com/wiki/Domo-kun_and_Nnke-kun",
+        "editurl": "https://onepiece.fandom.com/wiki/Domo-kun_and_Nnke-kun?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Domo-kun_and_Nnke-kun",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Domo-kun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Domo-kun and Nnke-kun Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pandapanda.png"
+          }
+        ]
+      }
+    ]
+  }
+}

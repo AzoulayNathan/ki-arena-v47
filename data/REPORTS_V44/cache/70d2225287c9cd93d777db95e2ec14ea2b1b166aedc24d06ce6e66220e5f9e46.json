@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 589942,
+        "ns": 6,
+        "title": "File:Whis (DBS ep67).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 231902,
+            "width": 332,
+            "height": 560,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/bd/Whis_%28DBS_ep67%29.png/revision/latest?cb=20170629161500",
+            "thumbwidth": 332,
+            "thumbheight": 560,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/bd/Whis_%28DBS_ep67%29.png/revision/latest?cb=20170629161500",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Whis_(DBS_ep67).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=589942",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-29T16:15:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Whis (DBS ep67)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 619359,
+        "ns": 6,
+        "title": "File:Whis (Resurrection ‘F’ manga).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 68534,
+            "width": 226,
+            "height": 468,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/c/c6/Whis_%28Resurrection_%E2%80%98F%E2%80%99_manga%29.jpg/revision/latest?cb=20180711061130",
+            "thumbwidth": 226,
+            "thumbheight": 468,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/c/c6/Whis_%28Resurrection_%E2%80%98F%E2%80%99_manga%29.jpg/revision/latest?cb=20180711061130",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Whis_(Resurrection_%E2%80%98F%E2%80%99_manga).jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=619359",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-07-11T06:11:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Whis (Resurrection ‘F’ manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

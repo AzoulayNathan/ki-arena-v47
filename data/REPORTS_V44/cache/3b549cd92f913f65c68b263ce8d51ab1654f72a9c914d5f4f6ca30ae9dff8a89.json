@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Poor Man's Rose",
+        "pageid": 3518,
+        "size": 6295,
+        "wordcount": 956,
+        "snippet": "",
+        "timestamp": "2026-11-29T19:35:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 298",
+        "pageid": 16815,
+        "size": 3550,
+        "wordcount": 531,
+        "snippet": "",
+        "timestamp": "2023-06-06T22:34:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 126 (2011)",
+        "pageid": 26209,
+        "size": 4409,
+        "wordcount": 683,
+        "snippet": "",
+        "timestamp": "2025-09-01T23:49:16Z"
+      }
+    ]
+  }
+}

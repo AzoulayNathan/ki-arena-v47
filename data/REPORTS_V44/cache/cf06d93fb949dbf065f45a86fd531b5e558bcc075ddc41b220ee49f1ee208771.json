@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Luven",
+        "pageid": 621014,
+        "size": 10231,
+        "wordcount": 1660,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:53:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1186",
+        "pageid": 622202,
+        "size": 7345,
+        "wordcount": 1191,
+        "snippet": "",
+        "timestamp": "2026-11-03T14:55:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Royaume d'Esperia",
+        "pageid": 621027,
+        "size": 7938,
+        "wordcount": 1211,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:47:13Z"
+      }
+    ]
+  }
+}

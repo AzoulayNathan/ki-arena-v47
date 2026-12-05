@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Abyss",
+        "pageid": 350110,
+        "size": 8244,
+        "wordcount": 1269,
+        "snippet": "",
+        "timestamp": "2026-09-29T13:41:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hira Hira no Mi",
+        "pageid": 239548,
+        "size": 7846,
+        "wordcount": 1186,
+        "snippet": "",
+        "timestamp": "2025-10-30T04:59:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kote Kote no Mi",
+        "pageid": 338957,
+        "size": 3288,
+        "wordcount": 478,
+        "snippet": "",
+        "timestamp": "2026-04-03T22:55:50Z"
+      }
+    ]
+  }
+}

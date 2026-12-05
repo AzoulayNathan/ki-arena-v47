@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "key": "final-worlds",
+      "passed": true
+    },
+    {
+      "key": "final-modes",
+      "passed": true
+    },
+    {
+      "key": "final-collection",
+      "passed": true
+    },
+    {
+      "key": "inspection-toutes-capacites-reliques",
+      "id": "v25:DB:7",
+      "expected": 4,
+      "shown": 4,
+      "passed": true
+    },
+    {
+      "key": "inspection-finition-speciale-bonus",
+      "expected": [
+        1059,
+        578,
+        288
+      ],
+      "shown": [
+        1059,
+        578,
+        288
+      ],
+      "passed": true
+    },
+    {
+      "key": "atelier-21-finitions",
+      "passed": true
+    },
+    {
+      "key": "decor-chapitre-1",
+      "scene": "url('http://127.0.0.1:4173/assets/v33/solo/acts/act-01-vallees.webp')",
+      "passed": true
+    },
+    {
+      "key": "decor-chapitre-2",
+      "scene": "url('http://127.0.0.1:4173/assets/v33/solo/acts/act-02-desert.webp')",
+      "passed": true
+    },
+    {
+      "key": "decor-chapitre-3",
+      "scene": "url('http://127.0.0.1:4173/assets/v33/solo/acts/act-03-archipel.webp')",
+      "passed": true
+    },
+    {
+      "key": "decor-chapitre-4",
+      "scene": "url('http://127.0.0.1:4173/assets/v33/solo/acts/act-04-monde-alien.webp')",
+      "passed": true
+    },
+    {
+      "key": "decor-chapitre-5",
+      "scene": "url('http://127.0.0.1:4173/assets/v33/solo/acts/act-05-citadelle-celeste.webp')",
+      "passed": true
+    },
+    {
+      "key": "decor-chapitre-6",
+      "scene": "url('http://127.0.0.1:4173/assets/v33/solo/acts/act-06-ruines-orages.webp')",
+      "passed": true
+    },
+    {
+      "key": "choix-de-la-deuxieme-offre",
+      "passed": true
+    },
+    {
+      "key": "nouvelles-familles-objets",
+      "passed": true
+    },
+    {
+      "key": "final-mobile-390",
+      "passed": true
+    },
+    {
+      "key": "inspection-tactile-320",
+      "passed": true
+    },
+    {
+      "key": "abandon-sans-combat-aucun-pack",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

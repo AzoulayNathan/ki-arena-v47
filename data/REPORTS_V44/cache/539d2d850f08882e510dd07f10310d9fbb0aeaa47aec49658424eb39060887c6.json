@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 57313,
+        "ns": 0,
+        "title": "Abaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T18:33:25Z",
+        "lastrevid": 426311,
+        "length": 6358,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Abaki",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Abaki?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Abaki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Abaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Abaki appearence.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Abaki uses Ten.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

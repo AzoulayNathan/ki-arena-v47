@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 153
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ghiaccio",
+        "pageid": 1902,
+        "size": 53348,
+        "wordcount": 7023,
+        "snippet": "Card; <span class=\"searchmatch\">Ghiaccio</span> <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> Short-tempered, <span class=\"searchmatch\">Ghiaccio</span> Weiß Schwarz; Freezing World, <span class=\"searchmatch\">Ghiaccio</span> &amp; <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> Freezing World, <span class=\"searchmatch\">Ghiaccio</span> &amp; <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> (JoJo Rare)",
+        "timestamp": "2026-11-22T14:21:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "White Album",
+        "pageid": 4838,
+        "size": 17935,
+        "wordcount": 1835,
+        "snippet": "Card; <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> Weiß Schwarz; Freezing World, <span class=\"searchmatch\">Ghiaccio</span> &amp; <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> Freezing World, <span class=\"searchmatch\">Ghiaccio</span> &amp; <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> (JoJo Rare) <span class=\"searchmatch\">Ghiaccio</span> &amp; <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> Gently",
+        "timestamp": "2026-11-22T14:22:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "GW Episode 19",
+        "pageid": 1846,
+        "size": 14270,
+        "wordcount": 2297,
+        "snippet": "with parts of Chapter 508. Giorno and Mista are attacked by <span class=\"searchmatch\">Ghiaccio</span>. <span class=\"searchmatch\">Ghiaccio&#039;s</span> <span class=\"searchmatch\">White</span> <span class=\"searchmatch\">Album</span> is a dense armor of ice that is impervious to all but the most",
+        "timestamp": "2026-10-19T19:38:13Z"
+      }
+    ]
+  }
+}

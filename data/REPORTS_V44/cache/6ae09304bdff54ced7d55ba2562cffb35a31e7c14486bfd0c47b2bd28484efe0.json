@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jōnin",
+        "pageid": 1629,
+        "size": 2468,
+        "wordcount": 390,
+        "snippet": "",
+        "timestamp": "2026-11-22T13:49:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Finally a clash! Jōnin vs. Genin!! Indiscriminate Grand Melee Tournament Meeting!!",
+        "pageid": 19701,
+        "size": 2515,
+        "wordcount": 345,
+        "snippet": "",
+        "timestamp": "2025-12-24T23:29:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jōnin Standby Station",
+        "pageid": 68872,
+        "size": 1631,
+        "wordcount": 242,
+        "snippet": "",
+        "timestamp": "2026-02-18T06:25:05Z"
+      }
+    ]
+  }
+}

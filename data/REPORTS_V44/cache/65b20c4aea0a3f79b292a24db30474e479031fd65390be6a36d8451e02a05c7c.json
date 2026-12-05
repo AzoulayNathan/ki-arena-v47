@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 591714,
+        "ns": 6,
+        "title": "File:Jium.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 669769,
+            "width": 1358,
+            "height": 698,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/7b/Jium.png/revision/latest/scale-to-width-down/768?cb=20170716092825",
+            "thumbwidth": 768,
+            "thumbheight": 395,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/7b/Jium.png/revision/latest?cb=20170716092825",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Jium.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=591714",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-16T09:28:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jium",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 592437,
+        "ns": 6,
+        "title": "File:Jiumshocked.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 733154,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/3b/Jiumshocked.png/revision/latest/scale-to-width-down/768?cb=20170717112140",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/3b/Jiumshocked.png/revision/latest?cb=20170717112140",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Jiumshocked.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=592437",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-17T11:21:40Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jiumshocked",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 592438,
+        "ns": 6,
+        "title": "File:Jiumkiblast.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 800710,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a0/Jiumkiblast.png/revision/latest/scale-to-width-down/768?cb=20170717112157",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a0/Jiumkiblast.png/revision/latest?cb=20170717112157",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Jiumkiblast.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=592438",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-17T11:21:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jiumkiblast",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 592441,
+        "ns": 6,
+        "title": "File:U10lost.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1636426,
+            "width": 1366,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/68/U10lost.png/revision/latest/scale-to-width-down/768?cb=20170717112226",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/68/U10lost.png/revision/latest?cb=20170717112226",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:U10lost.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=592441",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-17T11:22:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "U10lost",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 610624,
+        "ns": 6,
+        "title": "File:Zium Manga.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 46379,
+            "width": 335,
+            "height": 196,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/33/Zium_Manga.jpg/revision/latest?cb=20180222205705",
+            "thumbwidth": 335,
+            "thumbheight": 196,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/33/Zium_Manga.jpg/revision/latest?cb=20180222205705",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Zium_Manga.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=610624",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-02-22T20:57:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zium Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

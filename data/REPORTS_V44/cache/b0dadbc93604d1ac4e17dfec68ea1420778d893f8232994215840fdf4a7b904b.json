@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Goz",
+        "pageid": 2611,
+        "size": 5926,
+        "wordcount": 854,
+        "snippet": "",
+        "timestamp": "2026-08-22T13:53:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Goz/Image Gallery",
+        "pageid": 21944,
+        "size": 3127,
+        "wordcount": 409,
+        "snippet": "",
+        "timestamp": "2024-12-05T21:57:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeno Zoldyck",
+        "pageid": 1968,
+        "size": 34251,
+        "wordcount": 5320,
+        "snippet": "",
+        "timestamp": "2026-11-24T18:22:37Z"
+      }
+    ]
+  }
+}

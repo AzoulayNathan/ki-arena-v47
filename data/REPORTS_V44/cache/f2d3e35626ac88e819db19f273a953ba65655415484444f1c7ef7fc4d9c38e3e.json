@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 102728,
+        "ns": 6,
+        "title": "File:Tsuno1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 655932,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/51/Tsuno1.png/revision/latest/scale-to-width-down/768?cb=20110528232342",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/51/Tsuno1.png/revision/latest?cb=20110528232342",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Tsuno1.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=102728",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-05-28T23:23:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tsuno1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 102755,
+        "ns": 6,
+        "title": "File:Tsuno3.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1801076,
+            "width": 1437,
+            "height": 1078,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/6e/Tsuno3.png/revision/latest/scale-to-width-down/768?cb=20260118011239",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/6e/Tsuno3.png/revision/latest?cb=20260118011239",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Tsuno3.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=102755",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-01-18T01:12:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tsuno3",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 102810,
+        "ns": 6,
+        "title": "File:Tsuno4.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 671535,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/75/Tsuno4.png/revision/latest/scale-to-width-down/768?cb=20110529010843",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/75/Tsuno4.png/revision/latest?cb=20110529010843",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Tsuno4.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=102810",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-05-29T01:08:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tsuno4",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 102811,
+        "ns": 6,
+        "title": "File:Tsuno5.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 580535,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/79/Tsuno5.png/revision/latest/scale-to-width-down/768?cb=20110529010843",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/79/Tsuno5.png/revision/latest?cb=20110529010843",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Tsuno5.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=102811",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-05-29T01:08:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tsuno5",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 102818,
+        "ns": 6,
+        "title": "File:Tsuno6.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 551842,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/52/Tsuno6.png/revision/latest/scale-to-width-down/768?cb=20110529011547",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/52/Tsuno6.png/revision/latest?cb=20110529011547",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Tsuno6.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=102818",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-05-29T01:15:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tsuno6",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

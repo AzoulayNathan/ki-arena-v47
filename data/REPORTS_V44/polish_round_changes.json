@@ -1,0 +1,20 @@
+{
+  "changes": [
+    "home remove choisir monde",
+    "setup remove mode reel",
+    "setup remove facts",
+    "setup difficulty unique labels",
+    "mystery v28",
+    "draft power=atk vitalite=hp",
+    "details no palier power=atk",
+    "details drop power sum",
+    "inspect remove artCaption",
+    "artCaption forced empty",
+    "inventoryReturn flag",
+    "inspect from inventory flag",
+    "close back to inventory",
+    "backdrop back to inventory",
+    "paintBattle v21-hp",
+    "duel power=atk"
+  ]
+}

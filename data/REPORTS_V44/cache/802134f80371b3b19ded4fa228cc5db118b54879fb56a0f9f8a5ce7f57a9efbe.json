@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armée du Red Ribon",
+        "pageid": 37187,
+        "size": 9704,
+        "wordcount": 1694,
+        "snippet": "",
+        "timestamp": "2026-11-26T17:48:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "QG de l'armée du Red Ribbon",
+        "pageid": 7416,
+        "size": 3810,
+        "wordcount": 681,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:16:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saga de l'armée du Red Ribon",
+        "pageid": 1078,
+        "size": 6686,
+        "wordcount": 1081,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:58:39Z"
+      }
+    ]
+  }
+}

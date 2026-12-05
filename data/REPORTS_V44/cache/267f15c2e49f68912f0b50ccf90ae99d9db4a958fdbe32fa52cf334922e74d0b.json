@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 75755,
+        "ns": 0,
+        "title": "Orzny",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424199,
+        "length": 2361,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Orzny",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Orzny?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Orzny",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Orzny SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

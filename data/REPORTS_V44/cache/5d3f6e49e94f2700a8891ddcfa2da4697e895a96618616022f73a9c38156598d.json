@@ -1,0 +1,715 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Packi",
+        "to": "Koze and Packy"
+      },
+      {
+        "from": "Esther",
+        "to": "Esta"
+      },
+      {
+        "from": "Bogart",
+        "to": "Bogard"
+      },
+      {
+        "from": "Howling Gab",
+        "to": "Gab"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Kourbett",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kourbett",
+        "editurl": "https://onepiece.fandom.com/wiki/Kourbett?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kourbett"
+      },
+      {
+        "ns": 0,
+        "title": "Reforto",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Reforto",
+        "editurl": "https://onepiece.fandom.com/wiki/Reforto?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Reforto"
+      },
+      {
+        "pageid": 7619,
+        "ns": 0,
+        "title": "Bogard",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107952,
+        "length": 10108,
+        "fullurl": "https://onepiece.fandom.com/wiki/Bogard",
+        "editurl": "https://onepiece.fandom.com/wiki/Bogard?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bogard",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bogard Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard God Valley.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard Smoking Kiseru.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard Using His Sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard and Garp 25 years ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard as a Young Marine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bogard at Water 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buggys big mistake.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marines Arrive At God Valley.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8291,
+        "ns": 0,
+        "title": "Koze and Packy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2128724,
+        "length": 3277,
+        "fullurl": "https://onepiece.fandom.com/wiki/Koze_and_Packy",
+        "editurl": "https://onepiece.fandom.com/wiki/Koze_and_Packy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Koze_and_Packy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Koze Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze and Packy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze and Packy Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koze and Packy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Packy Anime Concept Art.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8745,
+        "ns": 0,
+        "title": "Bimine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132125,
+        "length": 2159,
+        "fullurl": "https://onepiece.fandom.com/wiki/Bimine",
+        "editurl": "https://onepiece.fandom.com/wiki/Bimine?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bimine",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bimine Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bimine in Digital Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 12469,
+        "ns": 0,
+        "title": "Cyrano",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2099080,
+        "length": 5643,
+        "fullurl": "https://onepiece.fandom.com/wiki/Cyrano",
+        "editurl": "https://onepiece.fandom.com/wiki/Cyrano?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cyrano",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Cyrano Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cyrano Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cyrano Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cyrano Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ryuma kills Cyrano.png"
+          }
+        ]
+      },
+      {
+        "pageid": 45159,
+        "ns": 0,
+        "title": "Delacuaji",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2117755,
+        "length": 4231,
+        "fullurl": "https://onepiece.fandom.com/wiki/Delacuaji",
+        "editurl": "https://onepiece.fandom.com/wiki/Delacuaji?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Delacuaji",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Delacuaji Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Delacuaji Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Delacuaji Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Delacuaji Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 55341,
+        "ns": 0,
+        "title": "Nika",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T21:59:11Z",
+        "lastrevid": 2139467,
+        "length": 19325,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nika",
+        "editurl": "https://onepiece.fandom.com/wiki/Nika?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nika",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bonney Luffy Nika Poses.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Egghead Nika Dance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gear 5 Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu no Mi Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy Fighting DF For Control.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy Monkey Form Nika Similarity.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nightmare Nika.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nika Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nika Elbaph Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nika Elbaph History.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nika Figurine Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nika Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141165,
+        "ns": 0,
+        "title": "MocDonald",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2086547,
+        "length": 3533,
+        "fullurl": "https://onepiece.fandom.com/wiki/MocDonald",
+        "editurl": "https://onepiece.fandom.com/wiki/MocDonald?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/MocDonald",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:MocDonald Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MocDonald Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141303,
+        "ns": 0,
+        "title": "Judy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2086318,
+        "length": 3786,
+        "fullurl": "https://onepiece.fandom.com/wiki/Judy",
+        "editurl": "https://onepiece.fandom.com/wiki/Judy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Judy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Judy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Judy Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Judy Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Judy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Takes Judy to the Hospital.png"
+          }
+        ]
+      },
+      {
+        "pageid": 155931,
+        "ns": 0,
+        "title": "Smiley",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116762,
+        "length": 11135,
+        "fullurl": "https://onepiece.fandom.com/wiki/Smiley",
+        "editurl": "https://onepiece.fandom.com/wiki/Smiley?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Smiley",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mysterious Slime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley Eats Candy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley Exploding.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smiley vs. G-5 Marines.png"
+          }
+        ]
+      },
+      {
+        "pageid": 221386,
+        "ns": 0,
+        "title": "Esta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2043488,
+        "length": 1657,
+        "fullurl": "https://onepiece.fandom.com/wiki/Esta",
+        "editurl": "https://onepiece.fandom.com/wiki/Esta?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Esta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Esta Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Esta Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 285973,
+        "ns": 0,
+        "title": "Nitro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116092,
+        "length": 4839,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nitro",
+        "editurl": "https://onepiece.fandom.com/wiki/Nitro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nitro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Pudding Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nitro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nitro Locks Reiju.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nitro Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pudding Chocolat Town Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pudding Halloween Thousand Storm.png"
+          }
+        ]
+      },
+      {
+        "pageid": 308327,
+        "ns": 0,
+        "title": "Raccoon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2044487,
+        "length": 2522,
+        "fullurl": "https://onepiece.fandom.com/wiki/Raccoon",
+        "editurl": "https://onepiece.fandom.com/wiki/Raccoon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Raccoon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310846,
+        "ns": 0,
+        "title": "Charlotte Effilée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2133058,
+        "length": 8221,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Effil%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Effil%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Effil%C3%A9e",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Effilée Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Effilée Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Family Surrounds the Vinsmokes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Effilée Panics.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Effilée Pistols.png"
+          }
+        ]
+      },
+      {
+        "pageid": 315034,
+        "ns": 0,
+        "title": "Saki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1971517,
+        "length": 1859,
+        "fullurl": "https://onepiece.fandom.com/wiki/Saki",
+        "editurl": "https://onepiece.fandom.com/wiki/Saki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Saki Anime Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329406,
+        "ns": 0,
+        "title": "Moqueca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111971,
+        "length": 2461,
+        "fullurl": "https://onepiece.fandom.com/wiki/Moqueca",
+        "editurl": "https://onepiece.fandom.com/wiki/Moqueca?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Moqueca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Moqueca Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moqueca Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330580,
+        "ns": 0,
+        "title": "Inukai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104825,
+        "length": 2108,
+        "fullurl": "https://onepiece.fandom.com/wiki/Inukai",
+        "editurl": "https://onepiece.fandom.com/wiki/Inukai?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Inukai",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Inukai Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Inukai Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 331581,
+        "ns": 0,
+        "title": "Gab",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2123992,
+        "length": 6117,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gab",
+        "editurl": "https://onepiece.fandom.com/wiki/Gab?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gab",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Film Red Howling Gab Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gab's Ability.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gab Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gab Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gab Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Howling Gab 12 Years Ago.png"
+          }
+        ]
+      },
+      {
+        "pageid": 344339,
+        "ns": 0,
+        "title": "Conney",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111944,
+        "length": 5655,
+        "fullurl": "https://onepiece.fandom.com/wiki/Conney",
+        "editurl": "https://onepiece.fandom.com/wiki/Conney?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Conney",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bonney Birthday.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bonney and Conney.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Conney Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Conney Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Conney Bonney Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Conney Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Conney Six Years Ago.png"
+          }
+        ]
+      }
+    ]
+  }
+}

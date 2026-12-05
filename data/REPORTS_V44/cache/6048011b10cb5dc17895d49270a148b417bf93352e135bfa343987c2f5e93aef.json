@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 596382,
+        "ns": 6,
+        "title": "File:Caway-1.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 194204,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/44/Caway-1.jpg/revision/latest/scale-to-width-down/768?cb=20170827230406",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/44/Caway-1.jpg/revision/latest?cb=20170827230406",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Caway-1.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596382",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-27T23:04:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caway-1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 596383,
+        "ns": 6,
+        "title": "File:Caway-2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 194090,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/24/Caway-2.jpg/revision/latest/scale-to-width-down/768?cb=20170827230502",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/24/Caway-2.jpg/revision/latest?cb=20170827230502",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Caway-2.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596383",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-27T23:05:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caway-2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 596384,
+        "ns": 6,
+        "title": "File:Caway-3.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 113276,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/df/Caway-3.jpg/revision/latest/scale-to-width-down/768?cb=20170827230613",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/df/Caway-3.jpg/revision/latest?cb=20170827230613",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Caway-3.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596384",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-27T23:06:13Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caway-3",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 596386,
+        "ns": 6,
+        "title": "File:Caway-4.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 216037,
+            "width": 1360,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/54/Caway-4.jpg/revision/latest/scale-to-width-down/768?cb=20170827230931",
+            "thumbwidth": 768,
+            "thumbheight": 434,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/54/Caway-4.jpg/revision/latest?cb=20170827230931",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Caway-4.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=596386",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-08-27T23:09:31Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caway-4",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 617761,
+        "ns": 6,
+        "title": "File:Caway.PNG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 28781,
+            "width": 121,
+            "height": 208,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/2f/Caway.PNG/revision/latest?cb=20180527074946",
+            "thumbwidth": 121,
+            "thumbheight": 208,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/2f/Caway.PNG/revision/latest?cb=20180527074946",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Caway.PNG",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=617761",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-05-27T07:49:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caway",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

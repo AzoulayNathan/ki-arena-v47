@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nagi",
+        "pageid": 592347,
+        "size": 5181,
+        "wordcount": 790,
+        "snippet": "",
+        "timestamp": "2026-11-04T20:50:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nagi Nagi no Mi",
+        "pageid": 185913,
+        "size": 6194,
+        "wordcount": 976,
+        "snippet": "",
+        "timestamp": "2026-07-12T22:16:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Courtier de l'équipage des Cent Bêtes",
+        "pageid": 611469,
+        "size": 1579,
+        "wordcount": 218,
+        "snippet": "",
+        "timestamp": "2026-11-04T14:10:53Z"
+      }
+    ]
+  }
+}

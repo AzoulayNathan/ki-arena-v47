@@ -1,0 +1,284 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1672,
+        "ns": 0,
+        "title": "Burter",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2274693,
+        "length": 35031,
+        "fullurl": "https://dragonball.fandom.com/wiki/Burter",
+        "editurl": "https://dragonball.fandom.com/wiki/Burter?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Burter",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:A fighter training on Grand Kai's planet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AngryBurter.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BJGFIGHT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Blue Snake Guy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Broly - Frieza introduces the Scouters to the Saiyans.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Broly - King Cold's spaceship heading towards Planet Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burta dbz-663.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter&Jeice1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter&Jeice2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter(BoZ).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter-Character-Art-DBZUT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter4.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter5.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter8.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterBrokenNeck.Ep.DBZK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterCharge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterEnergyBall1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterExplPose(BoZ).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterJeiceVsGokuNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterNotImpressed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterPast.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterPoseVsGokuNamek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterPosing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BurterTheGinyuForce.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter & Jeice.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter Ultimate Butoden.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ButtaOnKaioPlanet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cell and Frieza Force in jail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Crasher Cannon2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions - Burce.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep63cap16.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep64cap13.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fusionreborn12.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fusionreborn6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GinyuForceFlight.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GinyuForceInBloodyPond.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GinyuForceSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginyu Force & Dr. Gero and Ogres in Hell.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginyu Force in Thier Prime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuDefeatsBurterEp67.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuDodgesJeice&Burter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HurricaneAttack2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HurricaneAttack3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jeice&BurterFingerBeams2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Burter.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Recooter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RedCometFinish.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH - EP41 16.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SW27.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:SpaceMach1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SpinARoonie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheGinyuForce02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta kills Burter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-22-09h14m11s462.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WA-118.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Burter Character Scan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Burter and Jeice acquiring Villainous Mode after eating Demon-enhanced fruit of the Tree of Might.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xenoverse 2 - Burter says that Ginyu gave him a Scouter that can see through clothes.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

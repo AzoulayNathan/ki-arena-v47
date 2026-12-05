@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Greed Island",
+        "pageid": 2273,
+        "size": 23736,
+        "wordcount": 3669,
+        "snippet": "",
+        "timestamp": "2026-11-11T00:42:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Greed Island/Image Gallery",
+        "pageid": 67227,
+        "size": 3898,
+        "wordcount": 545,
+        "snippet": "",
+        "timestamp": "2025-09-28T20:13:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Greed Island arc",
+        "pageid": 7677,
+        "size": 37337,
+        "wordcount": 6007,
+        "snippet": "",
+        "timestamp": "2026-07-26T14:39:39Z"
+      }
+    ]
+  }
+}

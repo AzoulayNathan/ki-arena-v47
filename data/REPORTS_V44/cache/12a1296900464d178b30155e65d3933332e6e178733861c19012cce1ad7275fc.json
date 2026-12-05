@@ -1,0 +1,496 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Romeo Jisso",
+        "to": "Roméo Jisso"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Chérie Polnareff",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Ch%C3%A9rie_Polnareff",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Ch%C3%A9rie_Polnareff?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Ch%C3%A9rie_Polnareff"
+      },
+      {
+        "ns": 0,
+        "title": "Invisible Baby",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Invisible_Baby",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Invisible_Baby?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Invisible_Baby"
+      },
+      {
+        "ns": 0,
+        "title": "Nijimura Father",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Nijimura_Father",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Nijimura_Father?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Nijimura_Father"
+      },
+      {
+        "ns": 0,
+        "title": "Poco’s Sister",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Poco%E2%80%99s_Sister",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Poco%E2%80%99s_Sister?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Poco%E2%80%99s_Sister"
+      },
+      {
+        "ns": 0,
+        "title": "Father Styx",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Father_Styx",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Father_Styx?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Father_Styx"
+      },
+      {
+        "pageid": 1928,
+        "ns": 0,
+        "title": "Danny",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28408,
+        "length": 3967,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Danny",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Danny?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Danny",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:DannyManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Danny (anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tombeau de Danny.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1989,
+        "ns": 0,
+        "title": "Tattoo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27189,
+        "length": 4805,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Tattoo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Tattoo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Tattoo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Speedwagon et sa bande.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tattoo.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 2018,
+        "ns": 0,
+        "title": "Doobie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27774,
+        "length": 3040,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Doobie",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Doobie?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Doobie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Doobie Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doobie mangé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doobie serpent.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Visage Doobie.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2128,
+        "ns": 0,
+        "title": "Donovan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27085,
+        "length": 4452,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Donovan",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Donovan?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Donovan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Donovan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Donovan Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Donovan cactus.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hello Adolph.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2249,
+        "ns": 0,
+        "title": "Holy Kujo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27307,
+        "length": 8796,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Holy_Kujo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Holy_Kujo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Holy_Kujo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:150px-HolyStandManga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HollyChild.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holly avec jotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holly full stand.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HolyStand.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holy Kujo (OAV).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holy Kujo (anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holy Kujo (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holy et jeune Jotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OAV Holy.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2924,
+        "ns": 0,
+        "title": "Oingo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27062,
+        "length": 8112,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Oingo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Oingo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Oingo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:OingoAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OingoBoingo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3271,
+        "ns": 0,
+        "title": "Tomoko Higashikata",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28185,
+        "length": 7803,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Tomoko_Higashikata",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Tomoko_Higashikata?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Tomoko_Higashikata",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:MMM.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tomoko-san-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tomoko Film.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3331,
+        "ns": 0,
+        "title": "Reimi Sugimoto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28191,
+        "length": 13723,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Reimi_Sugimoto",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Reimi_Sugimoto?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Reimi_Sugimoto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ReimiAnime.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 5348,
+        "ns": 0,
+        "title": "Luca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27723,
+        "length": 4198,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Luca",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Luca?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Luca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Luca Anime Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 5681,
+        "ns": 0,
+        "title": "Shinobu Kawajiri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28304,
+        "length": 6891,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Shinobu_Kawajiri",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Shinobu_Kawajiri?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Shinobu_Kawajiri",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ShinobuAnimeInfobox.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 5687,
+        "ns": 0,
+        "title": "Hayato Kawajiri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26491,
+        "length": 7873,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Hayato_Kawajiri",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Hayato_Kawajiri?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Hayato_Kawajiri",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:HayatoAnimeInfobox.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 5815,
+        "ns": 0,
+        "title": "Roméo Jisso",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27375,
+        "length": 4429,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Rom%C3%A9o_Jisso",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Rom%C3%A9o_Jisso?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Rom%C3%A9o_Jisso",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Roméo Jisso.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roméo Jisso Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6181,
+        "ns": 0,
+        "title": "Roses",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26764,
+        "length": 3017,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Roses",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Roses?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Roses",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Roses Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roses Frappe un Yakuza.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Roses Frappe un Yakuza Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6854,
+        "ns": 0,
+        "title": "Mary Joestar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26126,
+        "length": 1606,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Mary_Joestar",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Mary_Joestar?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Mary_Joestar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:MaryJoestarFilm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mary JoestarAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maryjoestarcolor.png"
+          }
+        ]
+      },
+      {
+        "pageid": 7813,
+        "ns": 0,
+        "title": "Donatella Una",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26834,
+        "length": 3752,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Donatella_Una",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Donatella_Una?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Donatella_Una",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:DonatellaUnaAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DonatellaUnaManga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

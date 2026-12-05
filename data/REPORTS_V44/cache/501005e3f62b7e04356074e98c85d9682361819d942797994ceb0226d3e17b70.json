@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Son Gohan",
+        "pageid": 361,
+        "size": 89706,
+        "wordcount": 15000,
+        "snippet": "",
+        "timestamp": "2026-11-04T12:28:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armures de combat",
+        "pageid": 9966,
+        "size": 9868,
+        "wordcount": 1571,
+        "snippet": "",
+        "timestamp": "2026-12-01T15:29:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gokuhan",
+        "pageid": 17685,
+        "size": 1990,
+        "wordcount": 308,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:56:37Z"
+      }
+    ]
+  }
+}

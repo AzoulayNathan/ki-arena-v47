@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sceau d'Armure de Fer",
+        "pageid": 37910,
+        "size": 1630,
+        "wordcount": 256,
+        "snippet": "",
+        "timestamp": "2022-05-12T19:38:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kumo",
+        "pageid": 194,
+        "size": 7319,
+        "wordcount": 1198,
+        "snippet": "",
+        "timestamp": "2025-12-21T20:27:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armure Infinie",
+        "pageid": 34387,
+        "size": 2592,
+        "wordcount": 433,
+        "snippet": "",
+        "timestamp": "2025-09-24T17:35:50Z"
+      }
+    ]
+  }
+}

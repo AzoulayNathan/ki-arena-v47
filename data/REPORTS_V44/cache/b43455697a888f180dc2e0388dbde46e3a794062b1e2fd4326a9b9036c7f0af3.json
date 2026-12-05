@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Collier du Premier Hokage",
+        "pageid": 10590,
+        "size": 4473,
+        "wordcount": 704,
+        "snippet": "",
+        "timestamp": "2025-11-10T15:15:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gilet de Protection",
+        "pageid": 8114,
+        "size": 19991,
+        "wordcount": 3380,
+        "snippet": "",
+        "timestamp": "2025-11-09T21:59:14Z"
+      }
+    ]
+  }
+}

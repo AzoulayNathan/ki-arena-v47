@@ -1,0 +1,361 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Shaiapouf",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Shaiapouf",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Shaiapouf?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Shaiapouf"
+      },
+      {
+        "pageid": 230,
+        "ns": 0,
+        "title": "Gon Freecss",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-01-08T00:30:09Z",
+        "lastrevid": 53072,
+        "length": 80524,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Gon_Freecss",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Gon_Freecss?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Gon_Freecss",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:200px-Gon-2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:250px-Gon 1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:300px-Jajanken-7.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:87 - Knuckle vs. Killua and Gon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Adult Gon Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Biscuit appears.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon's crit condition.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon's speed.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon-ova.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonAnticipation1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonBeat.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonCrying2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonHand.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonJaken.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonPowerUp.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonSacrifice.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GonStrikesTheStamp.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon & Genthru final.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon & co.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon Finish off Pitou.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon Scissors attack.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon and Killua captured by the Phantom Troupe.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon and Killua talking with Kite.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon and Yusukue Transformation.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon beaten up.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon bids farewell to Killua.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon capture le maître de l'étang.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon et kirua.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon excité.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon gives Ging's Hunter license back.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon killua, g.i. end.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon meets killua 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon menaçant Pitou.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon punches Hisoka in da face.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon trick tower.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon vows to return.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon vs Hanzo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Guides de l'examen Hunter.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HisokaChokingGon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hisoka gon bungee gum.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hisoka punches Gon episode 16.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HxHep80.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jajanken Pa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jin porte gon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaito sauve Gon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika corrigeant Gon en calcul.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Late.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lates.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Latest.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Latest.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Latest2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nenene.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Paku Gon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Passing the 3rd exam HxH 2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Scissor 2011.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Scène du jus de Gon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Showdown On The Airship Netero, Gon, and Killua.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tante Mito câline Gon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Victor x And x Loser.png"
+          }
+        ]
+      },
+      {
+        "pageid": 270,
+        "ns": 0,
+        "title": "Feitan Portor",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-11T23:10:54Z",
+        "lastrevid": 53211,
+        "length": 76792,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Feitan_Portor",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Feitan_Portor?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Feitan_Portor",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan's concealed sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan-2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FeitanDesign1999.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FeitanDesign2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FeitanMangaFull.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan during the Shadow Beasts fight.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan et Shalnark taquinent Phinks.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan parlant dans sa langue inversée.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan using Ko against Zazan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Feitan vs Zazan.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Phantom Troupe In Greed Island.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Phinks and Feitan met Gon and Killua.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:The Phantom Troupe arrive at Meteor City.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Young feitan.png"
+          }
+        ]
+      }
+    ]
+  }
+}

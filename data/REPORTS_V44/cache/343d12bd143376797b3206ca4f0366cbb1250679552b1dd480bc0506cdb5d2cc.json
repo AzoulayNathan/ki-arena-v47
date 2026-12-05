@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Poudre Incendiaire Bleue",
+        "pageid": 34614,
+        "size": 2253,
+        "wordcount": 362,
+        "snippet": "",
+        "timestamp": "2022-01-19T20:32:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Katon - Nuées Ardentes",
+        "pageid": 10270,
+        "size": 2473,
+        "wordcount": 376,
+        "snippet": "",
+        "timestamp": "2021-04-17T22:05:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "La Régénération",
+        "pageid": 37123,
+        "size": 4257,
+        "wordcount": 733,
+        "snippet": "",
+        "timestamp": "2025-07-03T23:15:28Z"
+      }
+    ]
+  }
+}

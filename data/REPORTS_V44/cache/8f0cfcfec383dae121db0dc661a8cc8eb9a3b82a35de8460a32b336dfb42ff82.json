@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347024,
+        "ns": 6,
+        "title": "File:Beak Remark Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 52326,
+            "width": 205,
+            "height": 262,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Beak_Remark_Manga_Infobox.png/revision/latest?cb=20240704161039",
+            "thumbwidth": 205,
+            "thumbheight": 262,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Beak_Remark_Manga_Infobox.png/revision/latest?cb=20240704161039",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Beak_Remark_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347024",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-04T16:10:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Beak Remark Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347025,
+        "ns": 6,
+        "title": "File:Beak Remark Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 482290,
+            "width": 574,
+            "height": 882,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Beak_Remark_Anime_Infobox.png/revision/latest?cb=20240704205424",
+            "thumbwidth": 574,
+            "thumbheight": 882,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/14/Beak_Remark_Anime_Infobox.png/revision/latest?cb=20240704205424",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Beak_Remark_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347025",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-04T20:54:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Beak Remark Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

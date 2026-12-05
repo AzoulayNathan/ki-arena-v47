@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Baburu",
+        "pageid": 348887,
+        "size": 4137,
+        "wordcount": 614,
+        "snippet": "",
+        "timestamp": "2026-03-15T17:42:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gaburu",
+        "pageid": 197551,
+        "size": 4843,
+        "wordcount": 665,
+        "snippet": "",
+        "timestamp": "2026-02-18T16:56:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Caribou's Kehihihihi in the New World",
+        "pageid": 164085,
+        "size": 16226,
+        "wordcount": 2494,
+        "snippet": "",
+        "timestamp": "2026-02-18T17:05:51Z"
+      }
+    ]
+  }
+}

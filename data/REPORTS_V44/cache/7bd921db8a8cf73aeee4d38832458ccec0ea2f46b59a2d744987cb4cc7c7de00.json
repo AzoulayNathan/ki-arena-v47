@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4646,
+        "ns": 0,
+        "title": "Tokharone",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:45:13Z",
+        "lastrevid": 423957,
+        "length": 2075,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Tokharone",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Tokharone?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Tokharone",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tokharone GI Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

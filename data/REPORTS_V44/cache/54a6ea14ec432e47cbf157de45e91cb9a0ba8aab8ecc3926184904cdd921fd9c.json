@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Arqua",
+        "pageid": 3916,
+        "size": 4914,
+        "wordcount": 716,
+        "snippet": "",
+        "timestamp": "2026-11-25T02:17:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Flooding Technique",
+        "pageid": 302027,
+        "size": 1356,
+        "wordcount": 184,
+        "snippet": "",
+        "timestamp": "2026-11-05T01:31:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Water Fight",
+        "pageid": 4421,
+        "size": 6705,
+        "wordcount": 976,
+        "snippet": "",
+        "timestamp": "2026-09-27T02:55:23Z"
+      }
+    ]
+  }
+}

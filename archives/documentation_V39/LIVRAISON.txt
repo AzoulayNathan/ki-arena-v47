@@ -1,0 +1,15 @@
+KI ARENA V25 — export jouable (ZIP ≤ 512 Mo)
+==========================================
+
+Inclus : index.html, src/, vendor/, data/, fixtures/, assets utiles V25
+Portraits : assets/v25/portraits (+ portraits-jojo + reviewed/v21/v23)
+Équipements : assets/equipment (illustrations scrapées)
+
+Exclus pour tenir 512 Mo :
+- portraits-onepiece / portraits-db / portraits-hxh / portraits-naruto (doublons legacy)
+- music/, stylized/, packs cards-* non utilisés par le rendu V25
+
+assets files: 5852
+equipment: 2024
+v25 portraits: 3178
+portraits-jojo: 240

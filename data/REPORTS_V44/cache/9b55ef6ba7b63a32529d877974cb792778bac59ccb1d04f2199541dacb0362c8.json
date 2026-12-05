@@ -1,0 +1,711 @@
+{
+  "continue": {
+    "imcontinue": "311946|Queen_defeated.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Barbell",
+        "to": "Barbel"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Terry (Barman)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Terry_(Barman)",
+        "editurl": "https://onepiece.fandom.com/wiki/Terry_(Barman)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Terry_(Barman)"
+      },
+      {
+        "ns": 0,
+        "title": "Prince Gles",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Prince_Gles",
+        "editurl": "https://onepiece.fandom.com/wiki/Prince_Gles?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Prince_Gles"
+      },
+      {
+        "ns": 0,
+        "title": "L'Écaillé",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/L%27%C3%89caill%C3%A9",
+        "editurl": "https://onepiece.fandom.com/wiki/L%27%C3%89caill%C3%A9?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/L%27%C3%89caill%C3%A9"
+      },
+      {
+        "ns": 0,
+        "title": "Fugah",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Fugah",
+        "editurl": "https://onepiece.fandom.com/wiki/Fugah?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fugah"
+      },
+      {
+        "ns": 0,
+        "title": "Billy le Yabuki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Billy_le_Yabuki",
+        "editurl": "https://onepiece.fandom.com/wiki/Billy_le_Yabuki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Billy_le_Yabuki"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Numéro Vingt-et-un",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dragon_Num%C3%A9ro_Vingt-et-un",
+        "editurl": "https://onepiece.fandom.com/wiki/Dragon_Num%C3%A9ro_Vingt-et-un?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dragon_Num%C3%A9ro_Vingt-et-un"
+      },
+      {
+        "ns": 0,
+        "title": "Don Quichotte Doflamingo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Don_Quichotte_Doflamingo",
+        "editurl": "https://onepiece.fandom.com/wiki/Don_Quichotte_Doflamingo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Don_Quichotte_Doflamingo"
+      },
+      {
+        "pageid": 1520,
+        "ns": 0,
+        "title": "Roronoa Zoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137443,
+        "length": 17152,
+        "fullurl": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",
+        "editurl": "https://onepiece.fandom.com/wiki/Roronoa_Zoro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2078,
+        "ns": 0,
+        "title": "Kaku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2138880,
+        "length": 57697,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kaku",
+        "editurl": "https://onepiece.fandom.com/wiki/Kaku?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kaku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:CP0 Command Seraphim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP0 Mission.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP0 at the Levely.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9 Early.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9 Invades the Warehouse.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early W7 designs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giraffe Kaku Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Iceburg Interrogated By CP9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku's CP0 Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku's San Faldo Mask.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku CP0 Mask.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku CP0 Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku CP9 Independent Report Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Eating Ushi Ushi no Mi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Egghead Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Evaluating the Merry.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Gives Luffy And Nami Sad News.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Human-Beast Form One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Hybrid Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Hybrid Form Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku One Piece Ambition.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku One Py Berry Match.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Pirate Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku and Fukurou Earning Money for Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaku as a Shipwright.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mouchikirin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rankyaku Amane Dachi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:S-Bear using Beams.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ushi Ushi no Mi Model Giraffe Awakened Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro & Kaku Team.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Defeating Kaku with Asura.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Faces Awakened Kaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro vs. Human Kaku.png"
+          }
+        ]
+      },
+      {
+        "pageid": 7763,
+        "ns": 0,
+        "title": "Spoil",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138628,
+        "length": 4418,
+        "fullurl": "https://onepiece.fandom.com/wiki/Spoil",
+        "editurl": "https://onepiece.fandom.com/wiki/Spoil?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Spoil",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Spoil Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spoil Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spoil Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spoil Requests Help.png"
+          }
+        ]
+      },
+      {
+        "pageid": 48534,
+        "ns": 0,
+        "title": "Palms",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108354,
+        "length": 4834,
+        "fullurl": "https://onepiece.fandom.com/wiki/Palms",
+        "editurl": "https://onepiece.fandom.com/wiki/Palms?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Palms",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Palms's Ship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Palms Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Palms Battle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Palms Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Palms Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Palms full appearance.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51696,
+        "ns": 0,
+        "title": "Brocca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2128035,
+        "length": 3523,
+        "fullurl": "https://onepiece.fandom.com/wiki/Brocca",
+        "editurl": "https://onepiece.fandom.com/wiki/Brocca?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Brocca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Brocca Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brocca Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brocca Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brocca Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 308557,
+        "ns": 0,
+        "title": "Tama (Sphinx)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2124171,
+        "length": 2047,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tama_(Sphinx)",
+        "editurl": "https://onepiece.fandom.com/wiki/Tama_(Sphinx)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tama_(Sphinx)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tama (Sphinx) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tama (Sphinx) Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 308930,
+        "ns": 0,
+        "title": "Oliva",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2073981,
+        "length": 1958,
+        "fullurl": "https://onepiece.fandom.com/wiki/Oliva",
+        "editurl": "https://onepiece.fandom.com/wiki/Oliva?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Oliva",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 311946,
+        "ns": 0,
+        "title": "Queen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T18:29:57Z",
+        "lastrevid": 2128383,
+        "length": 83401,
+        "fullurl": "https://onepiece.fandom.com/wiki/Queen",
+        "editurl": "https://onepiece.fandom.com/wiki/Queen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Queen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Mom Attacks Queen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black Coffee.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brachio Launcher.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brachiotoguros.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chopper Hits Queen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Golden Kagura.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MADS Members.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marco Vs. All Stars.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mummy (Virus) Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Blade Shatters Against Sanji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Gatling Gun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's MADS Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Mechanical Arm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Second MADS Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen's Third MADS Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen 20 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Chomps on Luffy and Zoro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Neck Extension.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Shocked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen Using Armament Haki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen and King Punish Traitors.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen and Who's-Who Ambush Drake.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Queen as a Child.png"
+          }
+        ]
+      },
+      {
+        "pageid": 324831,
+        "ns": 0,
+        "title": "Crocodile",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135312,
+        "length": 71029,
+        "fullurl": "https://onepiece.fandom.com/wiki/Crocodile",
+        "editurl": "https://onepiece.fandom.com/wiki/Crocodile?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Crocodile"
+      },
+      {
+        "pageid": 329476,
+        "ns": 0,
+        "title": "Tabuhachiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104795,
+        "length": 5753,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tabuhachiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Tabuhachiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tabuhachiro"
+      },
+      {
+        "pageid": 347912,
+        "ns": 0,
+        "title": "Battaman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122881,
+        "length": 4001,
+        "fullurl": "https://onepiece.fandom.com/wiki/Battaman",
+        "editurl": "https://onepiece.fandom.com/wiki/Battaman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Battaman"
+      },
+      {
+        "pageid": 348099,
+        "ns": 0,
+        "title": "Chokyumei-no Chosuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108003,
+        "length": 2833,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke",
+        "editurl": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke"
+      },
+      {
+        "pageid": 352226,
+        "ns": 0,
+        "title": "Barbel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2130204,
+        "length": 6810,
+        "fullurl": "https://onepiece.fandom.com/wiki/Barbel",
+        "editurl": "https://onepiece.fandom.com/wiki/Barbel?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Barbel"
+      }
+    ]
+  }
+}

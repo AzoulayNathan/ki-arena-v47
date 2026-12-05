@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 59
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Manhattan Transfer",
+        "pageid": 3007,
+        "size": 7224,
+        "wordcount": 730,
+        "snippet": "Stand, <span class=\"searchmatch\">Manhattan</span> <span class=\"searchmatch\">Transfer</span>... is completely tracking your movements inside that meeting room! ” —<span class=\"searchmatch\">Johngalli</span> <span class=\"searchmatch\">A</span>., SO Chapter 14 <span class=\"searchmatch\">Manhattan</span> <span class=\"searchmatch\">Transfer</span> (マンハッタン・トランスファー",
+        "timestamp": "2026-11-19T10:50:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Johngalli A.",
+        "pageid": 2553,
+        "size": 16798,
+        "wordcount": 1917,
+        "snippet": "inside the prison. <span class=\"searchmatch\">Johngalli</span> <span class=\"searchmatch\">A</span>. is <span class=\"searchmatch\">a</span> Stand user, and he tries to snipe the Kujos with the help of his <span class=\"searchmatch\">Manhattan</span> <span class=\"searchmatch\">Transfer</span>. <span class=\"searchmatch\">Johngalli</span> <span class=\"searchmatch\">A</span>. is <span class=\"searchmatch\">a</span> man of above-average",
+        "timestamp": "2026-11-19T09:13:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "SO Chapter 15",
+        "pageid": 3695,
+        "size": 3815,
+        "wordcount": 402,
+        "snippet": "revealing Emporio. <span class=\"searchmatch\">Johngalli</span> <span class=\"searchmatch\">A</span>. aims for his heart, but Jolyne stops him by using Stone Free to create <span class=\"searchmatch\">a</span> net over <span class=\"searchmatch\">Manhattan</span> <span class=\"searchmatch\">Transfer</span>. <span class=\"searchmatch\">Johngalli</span> shifts his target",
+        "timestamp": "2026-02-17T05:48:49Z"
+      }
+    ]
+  }
+}

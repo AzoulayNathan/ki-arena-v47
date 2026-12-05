@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Île de Drum",
+        "pageid": 8797,
+        "size": 4087,
+        "wordcount": 650,
+        "snippet": "",
+        "timestamp": "2026-10-09T14:12:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Royaume de Drum",
+        "pageid": 29269,
+        "size": 14824,
+        "wordcount": 2583,
+        "snippet": "",
+        "timestamp": "2025-05-08T19:24:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Château de l'Île de Drum",
+        "pageid": 16294,
+        "size": 4987,
+        "wordcount": 812,
+        "snippet": "",
+        "timestamp": "2026-01-12T15:32:39Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dragon Ball Super Divers",
+        "pageid": 672228,
+        "size": 50277,
+        "wordcount": 6762,
+        "snippet": "",
+        "timestamp": "2026-11-19T20:44:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Master Roshi",
+        "pageid": 1835,
+        "size": 15618,
+        "wordcount": 2493,
+        "snippet": "",
+        "timestamp": "2026-10-21T18:02:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "List of Bruce Faulconer Track Usages",
+        "pageid": 626651,
+        "size": 147206,
+        "wordcount": 22443,
+        "snippet": "",
+        "timestamp": "2026-07-28T02:05:27Z"
+      }
+    ]
+  }
+}

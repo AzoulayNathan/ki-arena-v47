@@ -1,0 +1,496 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Hyo",
+        "to": "Hyougoro"
+      },
+      {
+        "from": "Hanko",
+        "to": "Han"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Pinnacle",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Pinnacle",
+        "editurl": "https://onepiece.fandom.com/wiki/Pinnacle?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pinnacle"
+      },
+      {
+        "ns": 0,
+        "title": "Kief",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kief",
+        "editurl": "https://onepiece.fandom.com/wiki/Kief?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kief"
+      },
+      {
+        "ns": 0,
+        "title": "Jade Ormami",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Jade_Ormami",
+        "editurl": "https://onepiece.fandom.com/wiki/Jade_Ormami?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jade_Ormami"
+      },
+      {
+        "ns": 0,
+        "title": "Chef des Shandias",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Chef_des_Shandias",
+        "editurl": "https://onepiece.fandom.com/wiki/Chef_des_Shandias?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chef_des_Shandias"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Nyûshi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBshi",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBshi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBshi"
+      },
+      {
+        "ns": 0,
+        "title": "Kobby",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kobby",
+        "editurl": "https://onepiece.fandom.com/wiki/Kobby?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kobby"
+      },
+      {
+        "ns": 0,
+        "title": "Tony-Tony Chopper",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper",
+        "editurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper"
+      },
+      {
+        "ns": 0,
+        "title": "Bushon et Stevie",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Bushon_et_Stevie",
+        "editurl": "https://onepiece.fandom.com/wiki/Bushon_et_Stevie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bushon_et_Stevie"
+      },
+      {
+        "ns": 0,
+        "title": "Sirènes Quintuplées",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sir%C3%A8nes_Quintupl%C3%A9es",
+        "editurl": "https://onepiece.fandom.com/wiki/Sir%C3%A8nes_Quintupl%C3%A9es?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sir%C3%A8nes_Quintupl%C3%A9es"
+      },
+      {
+        "pageid": 8688,
+        "ns": 0,
+        "title": "Saru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126449,
+        "length": 1960,
+        "fullurl": "https://onepiece.fandom.com/wiki/Saru",
+        "editurl": "https://onepiece.fandom.com/wiki/Saru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Saru Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saru Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 10325,
+        "ns": 0,
+        "title": "Shion",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2117608,
+        "length": 1259,
+        "fullurl": "https://onepiece.fandom.com/wiki/Shion",
+        "editurl": "https://onepiece.fandom.com/wiki/Shion?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Shion",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 155942,
+        "ns": 0,
+        "title": "Fen Bock",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2101935,
+        "length": 4482,
+        "fullurl": "https://onepiece.fandom.com/wiki/Fen_Bock",
+        "editurl": "https://onepiece.fandom.com/wiki/Fen_Bock?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fen_Bock",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Fen Bock Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fen Bock Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 155943,
+        "ns": 0,
+        "title": "Chappe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2101079,
+        "length": 3464,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chappe",
+        "editurl": "https://onepiece.fandom.com/wiki/Chappe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chappe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chappe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chappe Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chappe Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 312137,
+        "ns": 0,
+        "title": "Hyougoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126911,
+        "length": 33821,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hyougoro",
+        "editurl": "https://onepiece.fandom.com/wiki/Hyougoro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hyougoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hyougoro's Disgust at the Miwarigumi and Oniwanbanshu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Attacks Alpacaman.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Ice Oni.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro at Age 29.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro at Age 50.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyougoro in Final Saga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy's Advanced Armament Haki Training.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy's Group Fights in Udon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy Saves Hyougoro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy and Hyougoro in the Sumo Inferno.png"
+          }
+        ]
+      },
+      {
+        "pageid": 315024,
+        "ns": 0,
+        "title": "Bongo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2018348,
+        "length": 4299,
+        "fullurl": "https://onepiece.fandom.com/wiki/Bongo",
+        "editurl": "https://onepiece.fandom.com/wiki/Bongo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bongo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bongo 13 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bongo Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bongo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bongo Before Poverty.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bongo Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 315037,
+        "ns": 0,
+        "title": "Han",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1924456,
+        "length": 1550,
+        "fullurl": "https://onepiece.fandom.com/wiki/Han",
+        "editurl": "https://onepiece.fandom.com/wiki/Han?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Han",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Han Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Han Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316125,
+        "ns": 0,
+        "title": "Tea IV",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111983,
+        "length": 2946,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tea_IV",
+        "editurl": "https://onepiece.fandom.com/wiki/Tea_IV?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tea_IV",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tea IV Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tea IV Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tea IV Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329951,
+        "ns": 0,
+        "title": "Wanyudo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2124727,
+        "length": 4662,
+        "fullurl": "https://onepiece.fandom.com/wiki/Wanyudo",
+        "editurl": "https://onepiece.fandom.com/wiki/Wanyudo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wanyudo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Furisode Wanyudo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wanyudo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wanyudo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wanyudo Pug Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wanyudo in the Digitally Colored Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 347984,
+        "ns": 0,
+        "title": "Saitank",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122884,
+        "length": 5113,
+        "fullurl": "https://onepiece.fandom.com/wiki/Saitank",
+        "editurl": "https://onepiece.fandom.com/wiki/Saitank?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saitank",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Saitank Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saitank Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saitank Full Body Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saitank Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saitank from behind.png"
+          }
+        ]
+      },
+      {
+        "pageid": 356363,
+        "ns": 0,
+        "title": "Alvar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2129455,
+        "length": 1457,
+        "fullurl": "https://onepiece.fandom.com/wiki/Alvar",
+        "editurl": "https://onepiece.fandom.com/wiki/Alvar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Alvar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Alvar Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Alvar Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

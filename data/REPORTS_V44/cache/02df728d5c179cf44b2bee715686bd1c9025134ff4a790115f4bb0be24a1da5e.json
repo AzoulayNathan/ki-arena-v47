@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gon Freecss",
+        "pageid": 87205,
+        "size": 199518,
+        "wordcount": 32986,
+        "snippet": "",
+        "timestamp": "2026-11-28T00:06:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 211",
+        "pageid": 16531,
+        "size": 6126,
+        "wordcount": 987,
+        "snippet": "",
+        "timestamp": "2022-10-29T21:58:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nen",
+        "pageid": 1966,
+        "size": 143871,
+        "wordcount": 21911,
+        "snippet": "",
+        "timestamp": "2026-11-24T01:01:27Z"
+      }
+    ]
+  }
+}

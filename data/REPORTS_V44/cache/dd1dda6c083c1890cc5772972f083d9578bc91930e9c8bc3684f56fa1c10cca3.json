@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Clochettes",
+        "pageid": 19505,
+        "size": 836,
+        "wordcount": 124,
+        "snippet": "",
+        "timestamp": "2019-05-01T10:50:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Test des Clochettes",
+        "pageid": 20459,
+        "size": 6270,
+        "wordcount": 1023,
+        "snippet": "",
+        "timestamp": "2024-05-16T12:48:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Clochette Mystique",
+        "pageid": 10205,
+        "size": 858,
+        "wordcount": 142,
+        "snippet": "",
+        "timestamp": "2020-11-21T22:17:24Z"
+      }
+    ]
+  }
+}

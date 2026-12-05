@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Coco Jumbo",
+        "pageid": 3955,
+        "size": 7904,
+        "wordcount": 1187,
+        "snippet": "",
+        "timestamp": "2026-10-31T07:15:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mr. President",
+        "pageid": 3852,
+        "size": 5571,
+        "wordcount": 851,
+        "snippet": "",
+        "timestamp": "2025-01-19T11:54:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Allons voir les montres de luxe",
+        "pageid": 8621,
+        "size": 5717,
+        "wordcount": 969,
+        "snippet": "",
+        "timestamp": "2023-10-11T10:01:21Z"
+      }
+    ]
+  }
+}

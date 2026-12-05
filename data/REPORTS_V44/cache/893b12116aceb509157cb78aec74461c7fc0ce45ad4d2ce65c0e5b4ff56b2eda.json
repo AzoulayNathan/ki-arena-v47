@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kaiô Shin du Sud",
+        "pageid": 14129,
+        "size": 3708,
+        "wordcount": 584,
+        "snippet": "",
+        "timestamp": "2026-04-22T21:07:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dai Kaio Shin",
+        "pageid": 14135,
+        "size": 6702,
+        "wordcount": 1086,
+        "snippet": "",
+        "timestamp": "2026-10-21T19:42:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kaiô Shin du Nord",
+        "pageid": 14124,
+        "size": 2273,
+        "wordcount": 339,
+        "snippet": "",
+        "timestamp": "2026-04-22T20:56:41Z"
+      }
+    ]
+  }
+}

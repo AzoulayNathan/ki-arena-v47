@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Royaume de Botte",
+        "pageid": 605815,
+        "size": 2464,
+        "wordcount": 326,
+        "snippet": "",
+        "timestamp": "2026-06-15T13:21:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bérets Blancs",
+        "pageid": 36229,
+        "size": 4846,
+        "wordcount": 744,
+        "snippet": "",
+        "timestamp": "2026-06-15T16:34:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 901",
+        "pageid": 533196,
+        "size": 9038,
+        "wordcount": 1485,
+        "snippet": "",
+        "timestamp": "2026-06-26T14:41:18Z"
+      }
+    ]
+  }
+}

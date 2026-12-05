@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sky Island Saga",
+        "pageid": 1549,
+        "size": 2122,
+        "wordcount": 289,
+        "snippet": "",
+        "timestamp": "2026-11-22T23:24:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cosette",
+        "pageid": 290256,
+        "size": 6217,
+        "wordcount": 986,
+        "snippet": "",
+        "timestamp": "2026-06-30T16:13:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Candelle",
+        "pageid": 355590,
+        "size": 6903,
+        "wordcount": 1029,
+        "snippet": "",
+        "timestamp": "2026-08-30T20:24:10Z"
+      }
+    ]
+  }
+}

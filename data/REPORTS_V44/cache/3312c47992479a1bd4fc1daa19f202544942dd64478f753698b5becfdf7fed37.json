@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 615491,
+        "ns": 0,
+        "title": "Dragon Numéro Vingt-et-un",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472413,
+        "length": 5323,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Dragon_Num%C3%A9ro_Vingt-et-un",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Dragon_Num%C3%A9ro_Vingt-et-un?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Dragon_Num%C3%A9ro_Vingt-et-un",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Numéro Vingt-et-un Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Numéro Vingt-et-un Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Numéro Vingt-un Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

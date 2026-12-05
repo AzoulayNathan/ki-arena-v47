@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vincent",
+        "pageid": 65654,
+        "size": 9426,
+        "wordcount": 1442,
+        "snippet": "",
+        "timestamp": "2026-08-29T12:19:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vincent/Image Gallery",
+        "pageid": 65785,
+        "size": 1193,
+        "wordcount": 163,
+        "snippet": "",
+        "timestamp": "2023-10-29T20:10:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 364",
+        "pageid": 65782,
+        "size": 4797,
+        "wordcount": 694,
+        "snippet": "",
+        "timestamp": "2026-07-06T19:29:32Z"
+      }
+    ]
+  }
+}

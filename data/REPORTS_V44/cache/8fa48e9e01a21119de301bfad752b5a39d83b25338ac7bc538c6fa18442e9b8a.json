@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347040,
+        "ns": 0,
+        "title": "Hippan Natte",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104839,
+        "length": 2529,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hippan_Natte",
+        "editurl": "https://onepiece.fandom.com/wiki/Hippan_Natte?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hippan_Natte",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hippan Natte Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hippan Natte Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kawamatsu Defeats Waiters.png"
+          }
+        ]
+      }
+    ]
+  }
+}

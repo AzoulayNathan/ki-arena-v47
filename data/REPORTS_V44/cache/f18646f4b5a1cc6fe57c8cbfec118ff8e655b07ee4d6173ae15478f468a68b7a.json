@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 116636,
+        "ns": 0,
+        "title": "Naipei",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424252,
+        "length": 3107,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Naipei",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Naipei?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Naipei",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naipei SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fugetsu Kisaburo",
+        "pageid": 346964,
+        "size": 1222,
+        "wordcount": 148,
+        "snippet": "",
+        "timestamp": "2025-12-08T07:20:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fugetsu Family",
+        "pageid": 320201,
+        "size": 2118,
+        "wordcount": 275,
+        "snippet": "",
+        "timestamp": "2024-08-14T02:43:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yakuza Kasen",
+        "pageid": 346954,
+        "size": 4535,
+        "wordcount": 638,
+        "snippet": "",
+        "timestamp": "2025-12-08T07:43:34Z"
+      }
+    ]
+  }
+}

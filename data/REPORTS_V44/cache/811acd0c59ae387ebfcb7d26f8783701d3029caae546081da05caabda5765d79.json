@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2023-03-01T10:30:56Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 340062,
+        "ns": 6,
+        "title": "File:Shimotsuki Furiko Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19049,
+            "width": 120,
+            "height": 120,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/11/Shimotsuki_Furiko_Portrait.png/revision/latest?cb=20230420195044",
+            "thumbwidth": 120,
+            "thumbheight": 120,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/11/Shimotsuki_Furiko_Portrait.png/revision/latest?cb=20230420195044",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Shimotsuki_Furiko_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=340062",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-04-20T19:50:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Shimotsuki Furiko Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

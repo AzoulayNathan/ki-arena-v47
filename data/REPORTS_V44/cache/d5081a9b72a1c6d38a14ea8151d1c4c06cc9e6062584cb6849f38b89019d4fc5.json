@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Squala",
+        "pageid": 4056,
+        "size": 17676,
+        "wordcount": 2789,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:04:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Squala/Image Gallery",
+        "pageid": 22040,
+        "size": 11550,
+        "wordcount": 1539,
+        "snippet": "",
+        "timestamp": "2026-06-02T01:57:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 112",
+        "pageid": 16036,
+        "size": 7174,
+        "wordcount": 1148,
+        "snippet": "",
+        "timestamp": "2025-08-31T20:48:04Z"
+      }
+    ]
+  }
+}

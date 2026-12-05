@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tera",
+        "pageid": 340068,
+        "size": 1537,
+        "wordcount": 197,
+        "snippet": "",
+        "timestamp": "2026-06-04T19:17:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Roronoa Arashi",
+        "pageid": 340067,
+        "size": 2209,
+        "wordcount": 272,
+        "snippet": "",
+        "timestamp": "2026-07-16T03:45:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shimotsuki Family",
+        "pageid": 317501,
+        "size": 5271,
+        "wordcount": 739,
+        "snippet": "",
+        "timestamp": "2026-09-20T13:53:45Z"
+      }
+    ]
+  }
+}

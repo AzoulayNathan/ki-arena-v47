@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Asashichi",
+        "pageid": 330784,
+        "size": 2066,
+        "wordcount": 304,
+        "snippet": "",
+        "timestamp": "2026-03-15T17:39:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Home",
+        "pageid": 330466,
+        "size": 1863,
+        "wordcount": 266,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:17:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Azuki",
+        "pageid": 330556,
+        "size": 3313,
+        "wordcount": 476,
+        "snippet": "",
+        "timestamp": "2026-04-13T12:29:41Z"
+      }
+    ]
+  }
+}

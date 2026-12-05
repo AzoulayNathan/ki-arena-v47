@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Borizoi",
+        "pageid": 74509,
+        "size": 3051,
+        "wordcount": 447,
+        "snippet": "",
+        "timestamp": "2026-11-27T18:28:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mike",
+        "pageid": 2157,
+        "size": 6281,
+        "wordcount": 924,
+        "snippet": "",
+        "timestamp": "2026-08-11T11:59:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hisoka's Past",
+        "pageid": 57142,
+        "size": 6583,
+        "wordcount": 1025,
+        "snippet": "",
+        "timestamp": "2022-11-25T21:57:58Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Scouter",
+        "pageid": 3466,
+        "size": 85978,
+        "wordcount": 13835,
+        "snippet": "",
+        "timestamp": "2026-11-14T01:17:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Radar",
+        "pageid": 3437,
+        "size": 19363,
+        "wordcount": 3201,
+        "snippet": "",
+        "timestamp": "2026-11-09T04:18:43Z"
+      }
+    ]
+  }
+}

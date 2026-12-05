@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 106647,
+        "ns": 0,
+        "title": "Vic",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425451,
+        "length": 3942,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Vic",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Vic?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Vic",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:C384 vic in meeting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 380 - Phinks and Nobunaga meet Tsudonke.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vic SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

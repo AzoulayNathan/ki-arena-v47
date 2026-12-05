@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rayon Laser",
+        "pageid": 2652,
+        "size": 1178,
+        "wordcount": 175,
+        "snippet": "",
+        "timestamp": "2025-08-29T06:10:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Capsule Hop-Pop",
+        "pageid": 18764,
+        "size": 1088,
+        "wordcount": 173,
+        "snippet": "",
+        "timestamp": "2026-10-20T10:40:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Œil des Ténèbres",
+        "pageid": 39540,
+        "size": 5693,
+        "wordcount": 969,
+        "snippet": "",
+        "timestamp": "2021-05-15T10:20:04Z"
+      }
+    ]
+  }
+}

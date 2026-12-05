@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bubbly Coral",
+        "pageid": 72121,
+        "size": 2457,
+        "wordcount": 377,
+        "snippet": "",
+        "timestamp": "2026-01-03T04:42:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Coating",
+        "pageid": 50749,
+        "size": 11832,
+        "wordcount": 1905,
+        "snippet": "",
+        "timestamp": "2025-04-21T15:52:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 559",
+        "pageid": 164902,
+        "size": 6483,
+        "wordcount": 1052,
+        "snippet": "",
+        "timestamp": "2025-02-16T02:42:33Z"
+      }
+    ]
+  }
+}

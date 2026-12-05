@@ -1,0 +1,734 @@
+{
+  "continue": {
+    "imcontinue": "8550|Kid_Super_Grand_Battle_X.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Mozu",
+        "to": "Mozu and Kiwi"
+      },
+      {
+        "from": "Pauly",
+        "to": "Paulie"
+      },
+      {
+        "from": "Gimlett",
+        "to": "Gimlet"
+      },
+      {
+        "from": "Charlotte Uiro",
+        "to": "Charlotte Wiro"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Eyri",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Eyri",
+        "editurl": "https://onepiece.fandom.com/wiki/Eyri?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Eyri"
+      },
+      {
+        "ns": 0,
+        "title": "Noble Croco",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Noble_Croco",
+        "editurl": "https://onepiece.fandom.com/wiki/Noble_Croco?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Noble_Croco"
+      },
+      {
+        "pageid": 1444,
+        "ns": 0,
+        "title": "Monkey D. Luffy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T02:20:26Z",
+        "lastrevid": 2139547,
+        "length": 33540,
+        "fullurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "editurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monkey D. Luffy Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2691,
+        "ns": 0,
+        "title": "Paulie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2113365,
+        "length": 19817,
+        "fullurl": "https://onepiece.fandom.com/wiki/Paulie",
+        "editurl": "https://onepiece.fandom.com/wiki/Paulie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Paulie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Early W7 designs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Outrunning the Aqua Laguna.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie's Outfit Post-Enies Lobby Arc.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Digitally Colored Post Timeskip.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Episode of Merry Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Fan Letter Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Outraged at Nami.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie W.A.T.N.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie Where Are They Now Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie and Zambai Separate Baskerville.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paulie at Age 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rope Action Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Straw Hat, Galley-La, and Franky Family Alliance Formed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Watchdog Unit Stabs Paulie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Young Paulie at Puffing Tom's Opening.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3116,
+        "ns": 0,
+        "title": "Holy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2077388,
+        "length": 8665,
+        "fullurl": "https://onepiece.fandom.com/wiki/Holy",
+        "editurl": "https://onepiece.fandom.com/wiki/Holy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Holy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Holy Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Holy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Holy Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Holy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Holy Punches at Zoro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raki and Shandia Fight Holy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Commands Holy to Knock Himself Out.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4345,
+        "ns": 0,
+        "title": "Mozu and Kiwi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2115708,
+        "length": 21623,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mozu_and_Kiwi",
+        "editurl": "https://onepiece.fandom.com/wiki/Mozu_and_Kiwi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mozu_and_Kiwi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Franky's Full Introduction.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiwi, Tilestone, and Franky Family Defeat Jurymen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiwi Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiwi Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiwi Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiwi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu, Lulu, and Franky Family Defeat Jurymen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu and Kiwi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu and Kiwi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu and Kiwi Boss Luffy Historical Special.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mozu and Kiwi Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rolling Pirates Post Timeskip.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Water7oharaconcepts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Young Mozu and Kiwi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Younger Square Sisters.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8026,
+        "ns": 0,
+        "title": "Lines",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2129584,
+        "length": 2142,
+        "fullurl": "https://onepiece.fandom.com/wiki/Lines",
+        "editurl": "https://onepiece.fandom.com/wiki/Lines?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lines",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lines Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lines Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8550,
+        "ns": 0,
+        "title": "Eustass Kid",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2136479,
+        "length": 89722,
+        "fullurl": "https://onepiece.fandom.com/wiki/Eustass_Kid",
+        "editurl": "https://onepiece.fandom.com/wiki/Eustass_Kid?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Eustass_Kid",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Assign.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early Kid.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid's Episode 917 Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid's Third Wanter Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid's Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Animal Coat Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Armament Haki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid One Py Berry Match.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Post Timeskip Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Pre Timeskip Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Pre Timeskip Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid White Day Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid as a Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid in the New World.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eustass Kid timeskip Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HEADLINERS.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Heart and Kid Pirates vs. Pacifista.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid's Name Romanization.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid, Hawkins, and Apoo Meeting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Arm Stump.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Bounty.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Captain Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Everyday.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Jumputi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid One Piece Stampede.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Pirates Face Kaidou.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Premier Show.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Slams Big Mom.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51762,
+        "ns": 0,
+        "title": "Julius",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108363,
+        "length": 4317,
+        "fullurl": "https://onepiece.fandom.com/wiki/Julius",
+        "editurl": "https://onepiece.fandom.com/wiki/Julius?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Julius"
+      },
+      {
+        "pageid": 259914,
+        "ns": 0,
+        "title": "Gimlet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2115869,
+        "length": 2498,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gimlet",
+        "editurl": "https://onepiece.fandom.com/wiki/Gimlet?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gimlet"
+      },
+      {
+        "pageid": 301729,
+        "ns": 0,
+        "title": "Ossamondo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1850661,
+        "length": 4119,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ossamondo",
+        "editurl": "https://onepiece.fandom.com/wiki/Ossamondo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ossamondo"
+      },
+      {
+        "pageid": 301733,
+        "ns": 0,
+        "title": "Kukai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2099494,
+        "length": 3893,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kukai",
+        "editurl": "https://onepiece.fandom.com/wiki/Kukai?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kukai"
+      },
+      {
+        "pageid": 312816,
+        "ns": 0,
+        "title": "Rakuda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104821,
+        "length": 2441,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rakuda",
+        "editurl": "https://onepiece.fandom.com/wiki/Rakuda?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rakuda"
+      },
+      {
+        "pageid": 313356,
+        "ns": 0,
+        "title": "Charlotte Wiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126047,
+        "length": 2026,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Wiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Wiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Wiro"
+      },
+      {
+        "pageid": 315539,
+        "ns": 0,
+        "title": "Victoria Shiruton Doruyanaika",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2136784,
+        "length": 2578,
+        "fullurl": "https://onepiece.fandom.com/wiki/Victoria_Shiruton_Doruyanaika",
+        "editurl": "https://onepiece.fandom.com/wiki/Victoria_Shiruton_Doruyanaika?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Victoria_Shiruton_Doruyanaika"
+      },
+      {
+        "pageid": 328907,
+        "ns": 0,
+        "title": "Giro Chintaro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104776,
+        "length": 2351,
+        "fullurl": "https://onepiece.fandom.com/wiki/Giro_Chintaro",
+        "editurl": "https://onepiece.fandom.com/wiki/Giro_Chintaro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Giro_Chintaro"
+      },
+      {
+        "pageid": 329031,
+        "ns": 0,
+        "title": "Hana",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2120030,
+        "length": 2028,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hana",
+        "editurl": "https://onepiece.fandom.com/wiki/Hana?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hana"
+      },
+      {
+        "pageid": 330455,
+        "ns": 0,
+        "title": "Akudai Kanzaburo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2125960,
+        "length": 2895,
+        "fullurl": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo",
+        "editurl": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo"
+      },
+      {
+        "pageid": 347457,
+        "ns": 0,
+        "title": "Hippie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126548,
+        "length": 2167,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hippie",
+        "editurl": "https://onepiece.fandom.com/wiki/Hippie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hippie"
+      },
+      {
+        "pageid": 348918,
+        "ns": 0,
+        "title": "Sukare Tainen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132702,
+        "length": 3543,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sukare_Tainen",
+        "editurl": "https://onepiece.fandom.com/wiki/Sukare_Tainen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sukare_Tainen"
+      }
+    ]
+  }
+}

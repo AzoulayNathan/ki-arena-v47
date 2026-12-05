@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Soto Muso",
+        "pageid": 525434,
+        "size": 1419,
+        "wordcount": 185,
+        "snippet": "",
+        "timestamp": "2026-11-04T20:37:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kawamatsu",
+        "pageid": 488018,
+        "size": 29392,
+        "wordcount": 4711,
+        "snippet": "",
+        "timestamp": "2026-11-04T16:16:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kappa-ryu",
+        "pageid": 605636,
+        "size": 2414,
+        "wordcount": 315,
+        "snippet": "",
+        "timestamp": "2023-05-22T22:49:57Z"
+      }
+    ]
+  }
+}

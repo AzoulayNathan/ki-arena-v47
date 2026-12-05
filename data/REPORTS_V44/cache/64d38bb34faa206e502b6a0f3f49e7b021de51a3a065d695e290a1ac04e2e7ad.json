@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Évangile de l'Ange",
+        "pageid": 35841,
+        "size": 536,
+        "wordcount": 75,
+        "snippet": "",
+        "timestamp": "2021-01-13T23:41:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "L'Ange de la mort",
+        "pageid": 32842,
+        "size": 3081,
+        "wordcount": 505,
+        "snippet": "",
+        "timestamp": "2026-05-12T23:08:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Souffle Dévastateur des Trois Trésors",
+        "pageid": 9369,
+        "size": 2198,
+        "wordcount": 315,
+        "snippet": "",
+        "timestamp": "2022-10-29T13:46:22Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 7
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rohan Kishibe (TV Drama)",
+        "pageid": 284510,
+        "size": 90501,
+        "wordcount": 13333,
+        "snippet": "and Kyoka wait as <span class=\"searchmatch\">Tonio</span> gives her medicine. <span class=\"searchmatch\">Tonio</span> asks Rohan if he&#039;ll come with him to harvest the abalones. Rohan reiterates that <span class=\"searchmatch\">Tonio</span> is both breaking",
+        "timestamp": "2026-11-05T19:11:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Takuma Hasumi/fr",
+        "pageid": 182001,
+        "size": 21209,
+        "wordcount": 3187,
+        "snippet": "(et a fortiori The Book), Takuma a choisi <span class=\"searchmatch\">de</span> mener une vie <span class=\"searchmatch\">de</span> reclus, vivant seul et essayant <span class=\"searchmatch\">de</span> faire le moins <span class=\"searchmatch\">de</span> choses possible. Il suit une routine stricte",
+        "timestamp": "2026-11-20T01:23:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rohan Kishibe/Gallery",
+        "pageid": 3425,
+        "size": 98491,
+        "wordcount": 7151,
+        "snippet": "Pearl Jam Eyes rested Expressing his interest in joining <span class=\"searchmatch\">Tonio</span> Trussardi Abalone found with <span class=\"searchmatch\">Tonio</span> Shocked at the masses of abalone Yelling in awe Surrounded",
+        "timestamp": "2026-11-22T14:52:54Z"
+      }
+    ]
+  }
+}

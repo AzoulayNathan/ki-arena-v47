@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jonathan Joestar",
+        "pageid": 395,
+        "size": 62032,
+        "wordcount": 10064,
+        "snippet": "",
+        "timestamp": "2026-11-05T12:18:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Anciens amis de Jonathan",
+        "pageid": 8373,
+        "size": 1181,
+        "wordcount": 176,
+        "snippet": "",
+        "timestamp": "2023-09-30T11:08:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Une lettre du passé",
+        "pageid": 2195,
+        "size": 5082,
+        "wordcount": 866,
+        "snippet": "",
+        "timestamp": "2022-10-12T07:55:46Z"
+      }
+    ]
+  }
+}

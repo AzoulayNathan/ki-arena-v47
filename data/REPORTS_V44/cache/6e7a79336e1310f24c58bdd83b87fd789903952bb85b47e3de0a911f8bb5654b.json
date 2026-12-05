@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 39
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wilson Phillips",
+        "pageid": 4868,
+        "size": 15233,
+        "wordcount": 1916,
+        "snippet": "Battle Ora Ora Overdrive; <span class=\"searchmatch\">Senator</span>, Wilson <span class=\"searchmatch\">Phillips</span> FigurinesCardsOther Ichiban Kuji Adventure Battle Card; <span class=\"searchmatch\">Senator</span> Wilson <span class=\"searchmatch\">Phillips</span> Ichiban Kuji Playing Cards",
+        "timestamp": "2026-11-21T21:58:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ora Ora Overdrive/Wilson Phillips",
+        "pageid": 288549,
+        "size": 6284,
+        "wordcount": 894,
+        "snippet": "Supporter. <span class=\"searchmatch\">Phillips</span> was first introduced on September 25, 2025 as part of the game&#039;s starting roster of Supporters. ID 11440101 <span class=\"searchmatch\">Senator</span>, Wilson <span class=\"searchmatch\">Phillips</span> 【上院議員】ウィルソン・フィリップス",
+        "timestamp": "2026-10-19T17:48:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Daiki Shirakawa",
+        "pageid": 327526,
+        "size": 17938,
+        "wordcount": 2047,
+        "snippet": "pleased when Komatsu was approved. Similarly, he had envisioned Chō as <span class=\"searchmatch\">Senator</span> <span class=\"searchmatch\">Phillips</span> after reading the manga, a choice that also matched director Kenichi",
+        "timestamp": "2026-11-25T07:45:58Z"
+      }
+    ]
+  }
+}

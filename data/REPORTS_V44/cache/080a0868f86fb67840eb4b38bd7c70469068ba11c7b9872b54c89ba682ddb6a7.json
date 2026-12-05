@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hit",
+        "pageid": 537513,
+        "size": 63716,
+        "wordcount": 10820,
+        "snippet": "",
+        "timestamp": "2026-10-21T18:11:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Assassin's Domain",
+        "pageid": 599494,
+        "size": 1883,
+        "wordcount": 281,
+        "snippet": "",
+        "timestamp": "2026-03-27T22:55:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "The 6th Universe's Mightiest Warrior! Engage the Assassin Hit!!",
+        "pageid": 544773,
+        "size": 9465,
+        "wordcount": 1439,
+        "snippet": "",
+        "timestamp": "2026-07-07T04:25:25Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 328908,
+        "ns": 6,
+        "title": "File:Giro Chintaro Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 273502,
+            "width": 327,
+            "height": 638,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Giro_Chintaro_Manga_Infobox.png/revision/latest?cb=20210502145003",
+            "thumbwidth": 327,
+            "thumbheight": 638,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e3/Giro_Chintaro_Manga_Infobox.png/revision/latest?cb=20210502145003",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Giro_Chintaro_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328908",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-02T14:50:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Giro Chintaro Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 328909,
+        "ns": 6,
+        "title": "File:Giro Chintaro Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1291938,
+            "width": 981,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/43/Giro_Chintaro_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210502145051",
+            "thumbwidth": 768,
+            "thumbheight": 846,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/43/Giro_Chintaro_Anime_Infobox.png/revision/latest?cb=20210502145051",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Giro_Chintaro_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=328909",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-02T14:50:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Giro Chintaro Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

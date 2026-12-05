@@ -1,0 +1,645 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Meleoron",
+        "to": "Meleolon"
+      },
+      {
+        "from": "Basho",
+        "to": "Bashô"
+      },
+      {
+        "from": "Pariston Hill",
+        "to": "Parisuton Hill"
+      },
+      {
+        "from": "Canary",
+        "to": "Kanaria"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Bloster",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Bloster",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Bloster?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Bloster"
+      },
+      {
+        "ns": 0,
+        "title": "Welfin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Welfin",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Welfin?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Welfin"
+      },
+      {
+        "ns": 0,
+        "title": "Sub",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Sub",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Sub?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Sub"
+      },
+      {
+        "ns": 0,
+        "title": "Lynch Fullbokko",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Lynch_Fullbokko",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Lynch_Fullbokko?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Lynch_Fullbokko"
+      },
+      {
+        "ns": 0,
+        "title": "Rammot",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Rammot",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Rammot?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Rammot"
+      },
+      {
+        "ns": 0,
+        "title": "Kortopi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Kortopi",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Kortopi?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Kortopi"
+      },
+      {
+        "ns": 0,
+        "title": "Zakuro Custard",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Zakuro_Custard",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Zakuro_Custard?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Zakuro_Custard"
+      },
+      {
+        "ns": 0,
+        "title": "Ikalgo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Ikalgo",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Ikalgo?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Ikalgo"
+      },
+      {
+        "pageid": 256,
+        "ns": 0,
+        "title": "Kurapika",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-11T17:21:33Z",
+        "lastrevid": 53199,
+        "length": 78630,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Kurapika",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Kurapika?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Kurapika",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:180px-Neons bodyguards01.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:200px-EmperorTime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:5iaj.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chain Jail 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ChrolloKurapika.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dowsing chain 2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon & co.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hisoka vs Kurapika.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Holly Chain.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Judgement chain 2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika, Gon, and Leorio cooking test.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika-12.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika-chains2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika2011.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika98.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KurapikaDesign2011 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KurapikaManga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika 1999 Design.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika Design.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika KO's Majitani.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika and gon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika blocks Leorio's attack.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika captures uvo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika ep 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika et Pairo lisant Dino Hunter.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika kicks Tonpa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika kills Uvogin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika passe le test final.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika strikes the Kiriko disguised as Leorio.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika talking to Light.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika tome33.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika zoldyck arc.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kuraswag.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Massacre du clan Kuruta.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Passing the 3rd exam HxH 2011.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Py save Kura.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Steal Chain.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Steal Dolphin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Watch Hunter X Hunter (2011) Episode 47 Online Sub - Hunter X Hunter (2011) Episode 47.mp4 snapshot 04.44 -2013.01.28 09.48.08-.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yorknew 1st september.png"
+          }
+        ]
+      },
+      {
+        "pageid": 325,
+        "ns": 0,
+        "title": "Abengane",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-27T21:02:13Z",
+        "lastrevid": 53023,
+        "length": 19549,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Abengane",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Abengane?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Abengane",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abengame 1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abengane 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abengane G.I Design (2011 Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Abengane anime.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 512,
+        "ns": 0,
+        "title": "Mike",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2022-12-02T22:45:15Z",
+        "lastrevid": 48684,
+        "length": 3992,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Mike",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Mike?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Mike",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Design de Mike.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Full Mike 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mike-manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mike2.png"
+          }
+        ]
+      },
+      {
+        "pageid": 564,
+        "ns": 0,
+        "title": "Kastro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-01-05T13:41:45Z",
+        "lastrevid": 52759,
+        "length": 15122,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Kastro",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Kastro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Kastro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:DoppelGanger.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kastro-manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kastro.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kastro 1999 Design.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Morsure du tigre.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vraie morsure du tigre.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 571,
+        "ns": 0,
+        "title": "Bashô",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-07-24T05:30:22Z",
+        "lastrevid": 52939,
+        "length": 18307,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Bash%C3%B4",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Bash%C3%B4?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Bash%C3%B4",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Basho-manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bashô.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Other bashou.gif"
+          }
+        ]
+      },
+      {
+        "pageid": 580,
+        "ns": 0,
+        "title": "Kanaria",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-08-22T12:28:26Z",
+        "lastrevid": 52609,
+        "length": 16144,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Kanaria",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Kanaria?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Kanaria",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:180px-Canary 100.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:208px-23 - Canary knocked out.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Canary (Official Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kanaria.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KanariaDesign1999.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KanariaDesign2011.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KanariaManga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 708,
+        "ns": 0,
+        "title": "Bara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2022-12-02T22:45:15Z",
+        "lastrevid": 45772,
+        "length": 1777,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Bara",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Bara?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Bara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Bara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bara2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bara Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bara hunter.jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 802,
+        "ns": 0,
+        "title": "Meleolon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-03-10T06:30:56Z",
+        "lastrevid": 52238,
+        "length": 4209,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Meleolon",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Meleolon?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Meleolon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Complice Dieu 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kimera mereoron.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Meleolon manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Perfect Plan 2011.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2027,
+        "ns": 0,
+        "title": "Parisuton Hill",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-12-10T22:16:52Z",
+        "lastrevid": 52747,
+        "length": 30485,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Parisuton_Hill",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Parisuton_Hill?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Parisuton_Hill",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:ParistonDesign.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pariston manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 13239,
+        "ns": 0,
+        "title": "Longhi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-02-07T21:51:49Z",
+        "lastrevid": 52860,
+        "length": 18380,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Longhi",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Longhi?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Longhi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chap 369 - Longhi.png"
+          }
+        ]
+      },
+      {
+        "pageid": 13998,
+        "ns": 0,
+        "title": "Don Freecss",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-06-28T20:57:10Z",
+        "lastrevid": 52463,
+        "length": 1549,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Don_Freecss",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Don_Freecss?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Don_Freecss",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Don freecss.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 16126,
+        "ns": 0,
+        "title": "Balsamilco Might",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2022-12-02T22:45:15Z",
+        "lastrevid": 49048,
+        "length": 997,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Balsamilco_Might",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Balsamilco_Might?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Balsamilco_Might",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Balsamilco Might SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Île des Hommes-Poissons",
+        "pageid": 9370,
+        "size": 10546,
+        "wordcount": 1661,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:15:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nourritures et Boissons du Monde de One Piece/Boissons",
+        "pageid": 368797,
+        "size": 12946,
+        "wordcount": 2078,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:43:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Île des Hommes-Poissons",
+        "pageid": 89410,
+        "size": 169030,
+        "wordcount": 29307,
+        "snippet": "",
+        "timestamp": "2026-07-06T06:28:58Z"
+      }
+    ]
+  }
+}

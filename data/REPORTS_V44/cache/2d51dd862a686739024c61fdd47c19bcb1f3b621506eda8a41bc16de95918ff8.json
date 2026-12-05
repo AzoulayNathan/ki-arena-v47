@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 615365,
+        "ns": 0,
+        "title": "Saint Don Quichotte Shivercalero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471964,
+        "length": 2425,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Saint_Don_Quichotte_Shivercalero",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Saint_Don_Quichotte_Shivercalero?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Saint_Don_Quichotte_Shivercalero",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Emblème Gouvernement Mondial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saint Don Quichotte Shivercalero Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saint Don Quichotte Shivercalero Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Saint Don Quichotte Shivercalero Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

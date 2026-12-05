@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tenten",
+        "pageid": 1584,
+        "size": 58137,
+        "wordcount": 9606,
+        "snippet": "",
+        "timestamp": "2026-09-19T20:44:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Guy",
+        "pageid": 3163,
+        "size": 4695,
+        "wordcount": 722,
+        "snippet": "",
+        "timestamp": "2026-03-09T13:57:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Way ~ to you all",
+        "pageid": 14905,
+        "size": 4871,
+        "wordcount": 685,
+        "snippet": "",
+        "timestamp": "2026-09-15T16:04:27Z"
+      }
+    ]
+  }
+}

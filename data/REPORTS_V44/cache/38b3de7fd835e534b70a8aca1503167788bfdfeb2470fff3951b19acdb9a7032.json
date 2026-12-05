@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hanarr",
+        "pageid": 24106,
+        "size": 1644,
+        "wordcount": 247,
+        "snippet": "",
+        "timestamp": "2026-01-01T20:08:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 361 (Manga)",
+        "pageid": 24101,
+        "size": 3859,
+        "wordcount": 609,
+        "snippet": "",
+        "timestamp": "2026-02-14T14:43:32Z"
+      }
+    ]
+  }
+}

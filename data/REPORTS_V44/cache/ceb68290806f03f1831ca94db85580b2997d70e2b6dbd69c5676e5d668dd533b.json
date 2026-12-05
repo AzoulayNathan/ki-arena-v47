@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Saber",
+        "pageid": 402375,
+        "size": 5263,
+        "wordcount": 835,
+        "snippet": "",
+        "timestamp": "2026-11-07T22:00:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sabre de Xebec",
+        "pageid": 493720,
+        "size": 3586,
+        "wordcount": 569,
+        "snippet": "",
+        "timestamp": "2025-07-26T23:46:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage des Pirates du Sable",
+        "pageid": 14948,
+        "size": 2312,
+        "wordcount": 356,
+        "snippet": "",
+        "timestamp": "2026-11-07T23:25:39Z"
+      }
+    ]
+  }
+}

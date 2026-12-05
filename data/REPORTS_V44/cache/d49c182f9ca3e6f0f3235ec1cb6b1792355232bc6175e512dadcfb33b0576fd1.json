@@ -1,0 +1,28 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 2
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Will Anthonio Zeppeli/fr",
+        "pageid": 125202,
+        "size": 42507,
+        "wordcount": 5250,
+        "snippet": "écharpe. Onde collante et onde repoussante(くっつく波紋とはじく波紋, Kuttsuku <span class=\"searchmatch\">Hamon</span> to Hajiku <span class=\"searchmatch\">Hamon</span>) User(s): Will Anthonio Zeppeli, Jonathan Joestar, Lisa Lisa, Caesar",
+        "timestamp": "2026-11-20T01:32:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "JoJo's Bizarre Adventure (Bunkoban Edition)/fr",
+        "pageid": 155769,
+        "size": 63815,
+        "wordcount": 18295,
+        "snippet": "Overdrive, Part 1 (波紋疾走(ハモン・オーバードライブ) その①, <span class=\"searchmatch\">Hamon</span> Ōbādoraibu Sono 1) Ripple Overdrive, Part 2 (波紋疾走(ハモン・オーバードライブ) その②, <span class=\"searchmatch\">Hamon</span> Ōbādoraibu Sono 2) Ripple Overdrive",
+        "timestamp": "2026-07-03T13:53:56Z"
+      }
+    ]
+  }
+}

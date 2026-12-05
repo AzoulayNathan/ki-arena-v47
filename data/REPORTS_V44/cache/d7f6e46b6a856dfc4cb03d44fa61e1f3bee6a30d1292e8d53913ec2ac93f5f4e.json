@@ -1,0 +1,76 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5005,
+        "ns": 0,
+        "title": "Hoop Slap",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481156,
+        "length": 9562,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hoop_Slap",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hoop_Slap?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hoop_Slap",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept Art Hoop Slap Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept des habitants de Fuchsia.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Départ de Luffy Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap 12 Ans Auparavant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap 22 Ans Auparavant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Anime Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoop Slap Tenue pendant l'arc Egghead.png"
+          }
+        ]
+      }
+    ]
+  }
+}

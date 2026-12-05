@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5082,
+        "ns": 0,
+        "title": "Pisac",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T20:49:46Z",
+        "lastrevid": 424164,
+        "length": 4153,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Pisac",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Pisac?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Pisac",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pisac.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pisac Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pisaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

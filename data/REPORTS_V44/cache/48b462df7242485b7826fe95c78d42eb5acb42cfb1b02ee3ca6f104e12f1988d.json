@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 20388,
+        "ns": 0,
+        "title": "Armée de Freezer",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-14T11:37:51Z",
+        "lastrevid": 115941,
+        "length": 6950,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Arm%C3%A9e_de_Freezer",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Arm%C3%A9e_de_Freezer?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Arm%C3%A9e_de_Freezer",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:AppuleVegetaRT.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dbzeob-028.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Frieza and his elites.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Garana-sees-vados-and-champa-200x204.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Soldats de Freezer lors de la destruction.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vegeta-scouter-dbz-google-glass.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

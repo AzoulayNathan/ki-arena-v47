@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4234,
+        "ns": 0,
+        "title": "Garlic",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-20T15:08:13Z",
+        "lastrevid": 2208264,
+        "length": 5300,
+        "fullurl": "https://dragonball.fandom.com/wiki/Garlic",
+        "editurl": "https://dragonball.fandom.com/wiki/Garlic?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Garlic",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Garlic's Seal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Garlic and his demons defeated by Earth's previous Guardian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Garlic angry.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Garlic being sealed away.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Garlic not chosen to become Earth's Guardian.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Garlic summons his demons.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

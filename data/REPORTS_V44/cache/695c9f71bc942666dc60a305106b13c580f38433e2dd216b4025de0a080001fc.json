@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Machines médicales",
+        "pageid": 10558,
+        "size": 1657,
+        "wordcount": 257,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:51:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Combattant Namek Vêtu de Noir",
+        "pageid": 42337,
+        "size": 3446,
+        "wordcount": 503,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:19:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sauveur Namek",
+        "pageid": 33869,
+        "size": 2814,
+        "wordcount": 425,
+        "snippet": "",
+        "timestamp": "2021-12-18T14:19:37Z"
+      }
+    ]
+  }
+}

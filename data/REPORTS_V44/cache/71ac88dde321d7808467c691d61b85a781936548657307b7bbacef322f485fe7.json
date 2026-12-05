@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Queen of Midland",
+        "pageid": 2093,
+        "size": 7368,
+        "wordcount": 1138,
+        "snippet": "",
+        "timestamp": "2025-12-03T23:53:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Charlotte",
+        "pageid": 4865,
+        "size": 4018,
+        "wordcount": 580,
+        "snippet": "",
+        "timestamp": "2024-08-24T02:08:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte",
+        "pageid": 2090,
+        "size": 32076,
+        "wordcount": 5198,
+        "snippet": "",
+        "timestamp": "2026-03-25T21:01:27Z"
+      }
+    ]
+  }
+}

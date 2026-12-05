@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Frères Risky",
+        "pageid": 8747,
+        "size": 3636,
+        "wordcount": 549,
+        "snippet": "",
+        "timestamp": "2026-05-14T17:24:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Frères Risky/Forme Zombie",
+        "pageid": 138339,
+        "size": 4324,
+        "wordcount": 652,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:50:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 475",
+        "pageid": 1022,
+        "size": 6022,
+        "wordcount": 962,
+        "snippet": "",
+        "timestamp": "2026-03-20T07:05:56Z"
+      }
+    ]
+  }
+}

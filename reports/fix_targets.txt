@@ -1,0 +1,332 @@
+
+==== cards.css dual/play ====
+--- dual-cta[^{]*\{[^}]+\} @ 17364
+where */\n}\n\n\n/* Dual CTA: same shape as Jouer, alternate color only */\n.actions.dual-cta{\n  display:flex!important;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:center;\n}\n.button.primary.play-xl.play-alt,\nbutton.primary.play-xl.play-alt{\n  background:linear-gradient(110deg,#1e3a5fee,#3d6dbbdd 50%,#1a3355ed)!important;\n  border-color:#a8c4ff!important;\n  box-shadow:inset 0 0 14px #7eb0ff4a,0 0 12px #4a7fff45!important;\n  color:#eef5ff!important;\n  text-shadow:0 2px 3px #0a1830!important;\n}\n.button.primary.play-xl.play-alt:hover:not(:disabled){\n  filter:brightness(1
+--- dual-cta[^{]*\{[^}]+\} @ 18004
+  position:sticky;\n  top:12px;\n  z-index:5;\n}\n.world-detail.sticky-cta .actions.dual-cta{\n  margin:12px 0 16px!important;\n  order:-1;\n}\n.world-detail .world-landscape{\n  max-height:200px;\n  width:100%;\n  object-fit:cover;\n  border-radius:10px;\n  margin:12px 0;\n}\n.setup-panel.sticky-cta .actions.dual-cta{\n  margin-top:18px;\n}\n\n/* Mystery V28 validated */\n.a-mystery.v28-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  padding:18px 14px;\n  text-align:
+--- dual-cta[^{]*\{[^}]+\} @ 18220
+over;\n  border-radius:10px;\n  margin:12px 0;\n}\n.setup-panel.sticky-cta .actions.dual-cta{\n  margin-top:18px;\n}\n\n/* Mystery V28 validated */\n.a-mystery.v28-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  padding:18px 14px;\n  text-align:center;\n  border:4px solid #c3a56a!important;\n  border-radius:15px;\n  background:radial-gradient(ellipse at 50% 35%,#3a3b61,#0a1128 65%)!important;\n  color:#e6cc98;\n  box-shadow:0 0 0 2px #08
+--- dual-cta[^{]*\{[^}]+\} @ 21524
+a1e)!important;\n  border-color:#f0d48a!important;\n  color:#1a1208!important;\n}\n.dual-cta{\n  display:flex!important;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:center;\n  justify-content:center;\n}\n.sticky-cta{\n  position:sticky;\n  top:12px;\n  z-index:8;\n  align-self:start;\n}\n.world-detail.sticky-cta,\n.setup-panel.sticky-cta{\n  max-height:calc(100vh - 24px);\n  overflow:auto;\n}\n.world-detail .dual-cta,\n.setup-panel .dual-cta,\n.mode-focus .dual-cta{\n  order:-1;\n  margin-bottom:14px;\n}\n.pick-reveal{\n  display:flex!important;\n  flex-direction:column!important;\n  align-items:center!important;\n  
+--- dual-cta[^{]*\{[^}]+\} @ 21837
+.sticky-cta{\n  max-height:calc(100vh - 24px);\n  overflow:auto;\n}\n.world-detail .dual-cta,\n.setup-panel .dual-cta,\n.mode-focus .dual-cta{\n  order:-1;\n  margin-bottom:14px;\n}\n.pick-reveal{\n  display:flex!important;\n  flex-direction:column!important;\n  align-items:center!important;\n  justify-content:center!important;\n}\n.pick-reveal .reveal-card-wrap,\n.pick-reveal > .v44-card-shell,\n.pick-reveal > .v21-face,\n.pick-reveal > .card{\n  margin-left:auto!important;\n  margin-right:auto!important;\n  display:block!important;\n}\n.pick-reveal .v21-face,\n.pick-reveal .v44-card-shell
+--- dual-cta[^{]*\{[^}]+\} @ 26067
+e,\n.pack-result .v21-face,\n.pick-reveal .v21-face{\n  width:100%;\n}\n.mode-focus .dual-cta{width:100%;justify-content:center}\n\n\n\n/* === ROUND 3 polish === */\n/* remove blur bar on card tops */\n.v21-face .v21-card-top{\n  backdrop-filter:none!important;\n  -webkit-backdrop-filter:none!important;\n  background:transparent!important;\n}\n.v22-special-mark, .v21-special-mark{display:none!important}\n\n/* home pack shiny */\n.home-pack-shiny{\n  position:relative;\n  overflow:hidden;\n  animation:pack-float 3.2s ease-in-out infinite;\n}
+--- dual-cta[^{]*\{[^}]+\} @ 29060
+y-cta, .setup-panel.sticky-cta{\n  position:sticky;\n  top:16px;\n}\n.world-detail .dual-cta, .mode-focus .dual-cta, .setup-panel .dual-cta{\n  justify-content:center!important;\n  width:100%;\n}\n.mode-focus{\n  display:grid!important;\n  grid-template-columns:140px 1fr!important;\n  gap:18px!important;\n  align-items:center!important;\n  max-width:1000px;\n  margin:22px auto 0!important;\n  scroll-margin-top:20px;\n}\n.mode-focus .actions, .mode-focus .dual-cta{\n  grid-column:1/-1;\n}\n\n/* mystery V14 */\n.v14-mystery, .a-mystery.v14-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:colu
+--- dual-cta[^{]*\{[^}]+\} @ 29422
+uto 0!important;\n  scroll-margin-top:20px;\n}\n.mode-focus .actions, .mode-focus .dual-cta{\n  grid-column:1/-1;\n}\n\n/* mystery V14 */\n.v14-mystery, .a-mystery.v14-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  text-align:center;\n  padding:18px 14px;\n  border:3px solid #d7b56a;\n  border-radius:14px;\n  background:\n    radial-gradient(circle at 50% 30%,#3a4d6288,transparent 55%),\n    linear-gradient(160deg,#1a2430,#0b121a 75%);\n
+--- play-xl[^{]*\{[^}]+\} @ 8683
+1fr}\n  .team-panel{display:none}\n}\n\n\n/* Explicit XL play CTA */\n.button.primary.play-xl,\nbutton.primary.play-xl{\n  min-width:min(380px,92vw)!important;\n  font-size:1.4rem!important;\n  padding:18px 40px!important;\n  margin-left:auto!important;\n  margin-right:auto!important;\n  display:inline-flex!important;\n  justify-content:center!important;\n  align-items:center!important;\n}\n\n.v44-card-shell{position:relative;width:100%;display:block}\n.v44-card-shell.compact{max-width:140px}\n.v44-card-shell .card-level{\n  position:absolute;right:8px;top:8px;z-index:8;\n  background:#0c1218cc;color:#f0e2c4;border:1px solid #c9b08966;\n  border-radius:999px;padding:2px 8px;font-size:.75rem;\n}\n.v44-card-shell[data-action="inspect"]{cursor:pointer}\n\n\n/* —— Round polish: draft dezoom, myste
+--- play-xl[^{]*\{[^}]+\} @ 17470
+mportant;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:center;\n}\n.button.primary.play-xl.play-alt,\nbutton.primary.play-xl.play-alt{\n  background:linear-gradient(110deg,#1e3a5fee,#3d6dbbdd 50%,#1a3355ed)!important;\n  border-color:#a8c4ff!important;\n  box-shadow:inset 0 0 14px #7eb0ff4a,0 0 12px #4a7fff45!important;\n  color:#eef5ff!important;\n  text-shadow:0 2px 3px #0a1830!important;\n}\n.button.primary.play-xl.play-alt:hover:not(:disabled){\n  filter:brightness(1.12);\n}\n\n/* Worlds/setup: CTA in front, no scroll hunt */\n.sticky-cta{\n  position:sticky;\n  top:12px;\n  z-index:5;\n}\n.world-detail.sticky-cta .actions.dual-cta{\n  margin:12px 0 16px!important;\n  order:-1;\n}\n.world-detail .world-landscape{\n  max-height:200px;\n  width:100%;\n  object-fit:cover;\n  border-radius:10px;\n  margin
+--- play-xl[^{]*\{[^}]+\} @ 17793
+#eef5ff!important;\n  text-shadow:0 2px 3px #0a1830!important;\n}\n.button.primary.play-xl.play-alt:hover:not(:disabled){\n  filter:brightness(1.12);\n}\n\n/* Worlds/setup: CTA in front, no scroll hunt */\n.sticky-cta{\n  position:sticky;\n  top:12px;\n  z-index:5;\n}\n.world-detail.sticky-cta .actions.dual-cta{\n  margin:12px 0 16px!important;\n  order:-1;\n}\n.world-detail .world-landscape{\n  max-height:200px;\n  width:100%;\n  object-fit:cover;\n  border-radius:10px;\n  margin:12px 0;\n}\n.setup-panel.sticky-cta .actions.dual-cta{\n  margin-top:18px;\n}\n\n/* Myste
+--- play-xl[^{]*\{[^}]+\} @ 20957
+0px,1fr));\n  gap:16px;\n}\n\n\n\n/* === V44 coherence round 2 === */\n.button.primary.play-xl.play-alt,\nbutton.primary.play-xl.play-alt{\n  background: linear-gradient(135deg,#2a6f8f,#1a3d55)!important;\n  border-color:#7ec8e8!important;\n  color:#e8f6ff!important;\n  box-shadow:0 8px 24px #0a304488, inset 0 1px 0 #ffffff33!important;\n}\n.button.primary.play-xl.play-alt:hover:not(:disabled){\n  background: linear-gradient(135deg,#3589ad,#214d6a)!important;\n  filter:brightness(1.06);\n}\n.button.primary.play-xl:not(.play-alt){\n  background: linear-gradient(135deg,#c9a24a,#8a5a1e)!important;\n  border-color:#f0d48a!important;\n  color:#1a1208!important;\n}\n.dual-cta{\n  display:flex!important;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:c
+--- play-xl[^{]*\{[^}]+\} @ 21222
+adow:0 8px 24px #0a304488, inset 0 1px 0 #ffffff33!important;\n}\n.button.primary.play-xl.play-alt:hover:not(:disabled){\n  background: linear-gradient(135deg,#3589ad,#214d6a)!important;\n  filter:brightness(1.06);\n}\n.button.primary.play-xl:not(.play-alt){\n  background: linear-gradient(135deg,#c9a24a,#8a5a1e)!important;\n  border-color:#f0d48a!important;\n  color:#1a1208!important;\n}\n.dual-cta{\n  display:flex!important;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:center;\n  justify-content:center;\n}\n.sticky-cta{\n  position:sticky;\n  top:12px;\n  z-index:8;\n  align-self:start;\n}\n.world-detail.sticky-cta,\n.setup-pa
+--- play-xl[^{]*\{[^}]+\} @ 21371
+135deg,#3589ad,#214d6a)!important;\n  filter:brightness(1.06);\n}\n.button.primary.play-xl:not(.play-alt){\n  background: linear-gradient(135deg,#c9a24a,#8a5a1e)!important;\n  border-color:#f0d48a!important;\n  color:#1a1208!important;\n}\n.dual-cta{\n  display:flex!important;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:center;\n  justify-content:center;\n}\n.sticky-cta{\n  position:sticky;\n  top:12px;\n  z-index:8;\n  align-self:start;\n}\n.world-detail.sticky-cta,\n.setup-panel.sticky-cta{\n  max-height:calc(100vh - 24px);\n  overflow:auto;\n}\n.world-detail .dual-cta,\n.setup-panel .dual-cta,\n.mode-focus .dual-cta{\n  order:-1;\n  margin-bottom:
+--- \.actions[^{]*\{[^}]+\} @ 17355
+ate everywhere */\n}\n\n\n/* Dual CTA: same shape as Jouer, alternate color only */\n.actions.dual-cta{\n  display:flex!important;\n  flex-wrap:wrap;\n  gap:14px;\n  align-items:center;\n}\n.button.primary.play-xl.play-alt,\nbutton.primary.play-xl.play-alt{\n  background:linear-gradient(110deg,#1e3a5fee,#3d6dbbdd 50%,#1a3355ed)!important;\n  border-color:#a8c4ff!important;\n  box-shadow:inset 0 0 14px #7eb0ff4a,0 0 12px #4a7fff45!important;\n  color:#eef5ff!important;\n  text-shadow:0 2px 3px #0a1830!important;\n}\n.button.primary.play-xl.play-alt:hover:not(:disabled){\n  filter:brightness(1
+--- \.actions[^{]*\{[^}]+\} @ 17995
+cky-cta{\n  position:sticky;\n  top:12px;\n  z-index:5;\n}\n.world-detail.sticky-cta .actions.dual-cta{\n  margin:12px 0 16px!important;\n  order:-1;\n}\n.world-detail .world-landscape{\n  max-height:200px;\n  width:100%;\n  object-fit:cover;\n  border-radius:10px;\n  margin:12px 0;\n}\n.setup-panel.sticky-cta .actions.dual-cta{\n  margin-top:18px;\n}\n\n/* Mystery V28 validated */\n.a-mystery.v28-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  padding:18px 14px;\n  text-align:
+--- \.actions[^{]*\{[^}]+\} @ 18211
+ect-fit:cover;\n  border-radius:10px;\n  margin:12px 0;\n}\n.setup-panel.sticky-cta .actions.dual-cta{\n  margin-top:18px;\n}\n\n/* Mystery V28 validated */\n.a-mystery.v28-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  padding:18px 14px;\n  text-align:center;\n  border:4px solid #c3a56a!important;\n  border-radius:15px;\n  background:radial-gradient(ellipse at 50% 35%,#3a3b61,#0a1128 65%)!important;\n  color:#e6cc98;\n  box-shadow:0 0 0 2px #08
+--- \.actions[^{]*\{[^}]+\} @ 29399
+1000px;\n  margin:22px auto 0!important;\n  scroll-margin-top:20px;\n}\n.mode-focus .actions, .mode-focus .dual-cta{\n  grid-column:1/-1;\n}\n\n/* mystery V14 */\n.v14-mystery, .a-mystery.v14-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  text-align:center;\n  padding:18px 14px;\n  border:3px solid #d7b56a;\n  border-radius:14px;\n  background:\n    radial-gradient(circle at 50% 30%,#3a4d6288,transparent 55%),\n    linear-gradient(160deg,#1a2430,#0b121a 75%);\n
+--- mode-focus[^{]*\{[^}]+\} @ 4856
+ct{display:none!important}\n\n/* —— Modes: pick on top, Jouer big centered —— */\n.mode-focus{\n  display:flex!important;\n  flex-direction:column!important;\n  align-items:center!important;\n  text-align:center!important;\n  gap:16px!important;\n  padding:22px 18px 28px!important;\n}\n.mode-focus .mode-focus-art{\n  order:-2;\n  width:min(720px,100%);\n  aspect-ratio:21/9;\n  border-radius:14px;\n  background-size:cover;\n  background-position:center;\n}\n.mode-focus>div:not(.mode-focus-art){\n  order:-1;\n  max-width:640px;\n}\n.mode-focus .button.primary,\n.mode-focus button.primary{\n  order:3;\n  min-width:min(360px,90vw);\n  font-size:1.35rem!important;\n  padding:16px 36px!important;\n  m
+--- mode-focus[^{]*\{[^}]+\} @ 5053
+:center!important;\n  gap:16px!important;\n  padding:22px 18px 28px!important;\n}\n.mode-focus .mode-focus-art{\n  order:-2;\n  width:min(720px,100%);\n  aspect-ratio:21/9;\n  border-radius:14px;\n  background-size:cover;\n  background-position:center;\n}\n.mode-focus>div:not(.mode-focus-art){\n  order:-1;\n  max-width:640px;\n}\n.mode-focus .button.primary,\n.mode-focus button.primary{\n  order:3;\n  min-width:min(360px,90vw);\n  font-size:1.35rem!important;\n  padding:16px 36px!important;\n  margin:8px auto 0!important;\n  display:inline-flex!important;\n  justify-content:center;\n}\n.mode-grid{order:0}\n\n/* Worlds: Jouer / Explorer gros et centré ; sélection e
+--- mode-focus[^{]*\{[^}]+\} @ 5219
+  border-radius:14px;\n  background-size:cover;\n  background-position:center;\n}\n.mode-focus>div:not(.mode-focus-art){\n  order:-1;\n  max-width:640px;\n}\n.mode-focus .button.primary,\n.mode-focus button.primary{\n  order:3;\n  min-width:min(360px,90vw);\n  font-size:1.35rem!important;\n  padding:16px 36px!important;\n  margin:8px auto 0!important;\n  display:inline-flex!important;\n  justify-content:center;\n}\n.mode-grid{order:0}\n\n/* Worlds: Jouer / Explorer gros et centré ; sélection en haut */\n.world-layout{\n  display:flex!important;\n  flex-direction:col
+--- mode-focus[^{]*\{[^}]+\} @ 5290
+nter;\n}\n.mode-focus>div:not(.mode-focus-art){\n  order:-1;\n  max-width:640px;\n}\n.mode-focus .button.primary,\n.mode-focus button.primary{\n  order:3;\n  min-width:min(360px,90vw);\n  font-size:1.35rem!important;\n  padding:16px 36px!important;\n  margin:8px auto 0!important;\n  display:inline-flex!important;\n  justify-content:center;\n}\n.mode-grid{order:0}\n\n/* Worlds: Jouer / Explorer gros et centré ; sélection en haut */\n.world-layout{\n  display:flex!important;\n  flex-direction:column!important;\n  gap:18px!important;\n}\n.world-layout>.world-grid{\n  order:-1;\n}\n.world-detail{\n  order:2;\n  display:flex!important;\n  flex-direction:column!important;\n  align-items:center!important;\n  text-align:center!important;\n  gap:14px!important;
+--- mode-focus[^{]*\{[^}]+\} @ 21872
+h - 24px);\n  overflow:auto;\n}\n.world-detail .dual-cta,\n.setup-panel .dual-cta,\n.mode-focus .dual-cta{\n  order:-1;\n  margin-bottom:14px;\n}\n.pick-reveal{\n  display:flex!important;\n  flex-direction:column!important;\n  align-items:center!important;\n  justify-content:center!important;\n}\n.pick-reveal .reveal-card-wrap,\n.pick-reveal > .v44-card-shell,\n.pick-reveal > .v21-face,\n.pick-reveal > .card{\n  margin-left:auto!important;\n  margin-right:auto!important;\n  display:block!important;\n}\n.pick-reveal .v21-face,\n.pick-reveal .v44-card-shell
+--- mode-focus[^{]*\{[^}]+\} @ 26055
+ers .v21-face,\n.pack-result .v21-face,\n.pick-reveal .v21-face{\n  width:100%;\n}\n.mode-focus .dual-cta{width:100%;justify-content:center}\n\n\n\n/* === ROUND 3 polish === */\n/* remove blur bar on card tops */\n.v21-face .v21-card-top{\n  backdrop-filter:none!important;\n  -webkit-backdrop-filter:none!important;\n  background:transparent!important;\n}\n.v22-special-mark, .v21-special-mark{display:none!important}\n\n/* home pack shiny */\n.home-pack-shiny{\n  position:relative;\n  overflow:hidden;\n  animation:pack-float 3.2s ease-in-out infinite;\n}
+--- mode-focus[^{]*\{[^}]+\} @ 28921
+important;\n  max-width:1200px;\n  margin:0 auto;\n}\n.world-detail, .setup-panel, .mode-focus{\n  scroll-margin-top:24px;\n}\n.world-detail.sticky-cta, .setup-panel.sticky-cta{\n  position:sticky;\n  top:16px;\n}\n.world-detail .dual-cta, .mode-focus .dual-cta, .setup-panel .dual-cta{\n  justify-content:center!important;\n  width:100%;\n}\n.mode-focus{\n  display:grid!important;\n  grid-template-columns:140px 1fr!important;\n  gap:18px!important;\n  align-items:center!important;\n  max-width:1000px;\n  margin:22px auto 0!important;\n 
+--- mode-focus[^{]*\{[^}]+\} @ 29071
+up-panel.sticky-cta{\n  position:sticky;\n  top:16px;\n}\n.world-detail .dual-cta, .mode-focus .dual-cta, .setup-panel .dual-cta{\n  justify-content:center!important;\n  width:100%;\n}\n.mode-focus{\n  display:grid!important;\n  grid-template-columns:140px 1fr!important;\n  gap:18px!important;\n  align-items:center!important;\n  max-width:1000px;\n  margin:22px auto 0!important;\n  scroll-margin-top:20px;\n}\n.mode-focus .actions, .mode-focus .dual-cta{\n  grid-column:1/-1;\n}\n\n/* mystery V14 */\n.v14-mystery, .a-mystery.v14-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:colu
+--- mode-focus[^{]*\{[^}]+\} @ 29170
+a, .setup-panel .dual-cta{\n  justify-content:center!important;\n  width:100%;\n}\n.mode-focus{\n  display:grid!important;\n  grid-template-columns:140px 1fr!important;\n  gap:18px!important;\n  align-items:center!important;\n  max-width:1000px;\n  margin:22px auto 0!important;\n  scroll-margin-top:20px;\n}\n.mode-focus .actions, .mode-focus .dual-cta{\n  grid-column:1/-1;\n}\n\n/* mystery V14 */\n.v14-mystery, .a-mystery.v14-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  text-align:center;\n  padding:18px 14px;\n  border:3px solid #d7b56a;\n  border-radius:14px;\n  background:\n    radial-gradient(circle at 50% 30%,#3a4d6288,
+--- mode-focus[^{]*\{[^}]+\} @ 29388
+ max-width:1000px;\n  margin:22px auto 0!important;\n  scroll-margin-top:20px;\n}\n.mode-focus .actions, .mode-focus .dual-cta{\n  grid-column:1/-1;\n}\n\n/* mystery V14 */\n.v14-mystery, .a-mystery.v14-mystery{\n  aspect-ratio:2/3;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  gap:10px;\n  text-align:center;\n  padding:18px 14px;\n  border:3px solid #d7b56a;\n  border-radius:14px;\n  background:\n    radial-gradient(circle at 50% 30%,#3a4d6288,transparent 55%),\n    linear-gradient(160deg,#1a2430,#0b121a 75%);\n
+
+## cards near dual-cta
+ same template everywhere */
+}
+
+
+/* Dual CTA: same shape as Jouer, alternate color only */
+.actions.dual-cta{
+  display:flex!important;
+  flex-wrap:wrap;
+  gap:14px;
+  align-items:center;
+}
+.button.primary.play-xl.play-alt,
+button.primary.play-xl.play-alt{
+  background:linear-gradient(110deg,#1e3a5fee,#3d6dbbdd 50%,#1a3355ed)!important;
+  border-color:#a8c4ff!important;
+  box-shadow:inset 0 0 14px #7eb0ff4a,0 0 12px #4a7fff45!important;
+  color:#eef5ff!important;
+  text-shadow:0 2px 3px #0a1830!important;
+}
+.button.primary.play-xl.play-alt:hover:not(:disabled){
+  filter:brightness(1.12);
+}
+
+/*
+
+## cards near play-xl
+id-template-columns:1fr}
+  .team-panel{display:none}
+}
+
+
+/* Explicit XL play CTA */
+.button.primary.play-xl,
+button.primary.play-xl{
+  min-width:min(380px,92vw)!important;
+  font-size:1.4rem!important;
+  padding:18px 40px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  display:inline-flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+}
+
+.v44-card-shell{position:relative;width:100%;display:block}
+.v44-card-shell.compact{max-width:140px}
+.v44-card-shell .card-level{
+  position:absolute;right:8px;top:8px;z-index:8;
+  background:#0c1218cc;
+
+## cards near mode-focus
+tart;
+}
+.offer-inspect{display:none!important}
+
+/* —— Modes: pick on top, Jouer big centered —— */
+.mode-focus{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  text-align:center!important;
+  gap:16px!important;
+  padding:22px 18px 28px!important;
+}
+.mode-focus .mode-focus-art{
+  order:-2;
+  width:min(720px,100%);
+  aspect-ratio:21/9;
+  border-radius:14px;
+  background-size:cover;
+  background-position:center;
+}
+.mode-focus>div:not(.mode-focus-art){
+  order:-1;
+  max-width:640px;
+}
+.mode-focus .button.primary,
+.mode-focus button.primary{
+  order:3;
+
+## game40 near .fighter.fallen
+ransform}.fighter .card{aspect-ratio:2/2.65}.fighter .card-copy{padding-top:16%}.fighter.fallen{opacity:.38;filter:grayscale(1)}.fighter.fallen .status-list b{color:#ffb1b8;font-size:16px}.battle-hp{height:7px;margin-top:6px;background:#612a3a;border-radius:6px;border:1px solid #ffffff3d;overflow:hidden}.battle-hp i{display:block;height:100%;background:linear-gradient(90deg,#279f7b,#a4e5ac);transition:width .32s ease}.enemy .battle-hp i{background:linear-gradient(90deg,#b13a52,#ff9a96)}.fighter-meta{display:flex;justify-content:space-between;font-size:9px;color:#eff2ff;margin-top:3px}.shield-number{color:#96dcff}.battle-seal{text-align:center;color:#dbc99d8c;font:italic 8
+
+## game40 near fallen
+.fighter .card{aspect-ratio:2/2.65}.fighter .card-copy{padding-top:16%}.fighter.fallen{opacity:.38;filter:grayscale(1)}.fighter.fallen .status-list b{color:#ffb1b8;font-size:16px}.battle-hp{height:7px;margin-top:6px;background:#612a3a;border-radius:6px;border:1px solid #ffffff3d;overflow:hidden}.battle-hp i{display:block;height:100%;background:linear-gradient(90deg,#279f7b,#a4e5ac);transition:width .32s ease}.enemy .battle-hp i{background:linear-gradient(90deg,#b13a52,#ff9a96)}.fighter-meta{display:flex;justify-content:space-between;font-size:9px;color:#eff2ff;margin-top:3px}.shield-number{color:#96dcff}.battle-seal{text-align:center;color:#dbc99d8c;font:italic 800 32px/1
+
+## game40 near pack-choice
+ttom:22px}.pack-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.pack-choice{background:transparent;border:1px solid transparent;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding:12px 4px;min-width:0}.pack-choice.selected{border-color:var(--gold);background:#cd9f3410}.pack-choice img{width:100%;max-width:145px;aspect-ratio:2/3;object-fit:contain;filter:drop-shadow(0 7px 8px #000a)}.pack-choice:hover img{transform:translateY(-8px) rotate(-3deg)}.pack-choice b{font-size:12px;white-space:nowrap}.pack-choice span{font-size:9px;color:#c0cce2}.pack-rates{font-size:12px;color:#b7c8e3;border-top:1px sol
+
+## game40 near mode-focus
+color:#ffe6a2;box-shadow:0 0 0 1px #e8bc6f,0 0 19px #edbd514b;translate:0 -3px}.mode-focus{display:grid;grid-template-columns:200px 1fr auto;gap:26px;align-items:center;margin-top:26px;padding:14px}.mode-focus-art{height:145px;background-size:cover;background-position:center;border:1px solid var(--line);border-radius:6px}.mode-focus h2{font-size:30px;margin-bottom:11px}.mode-focus>.button{margin:0 20px}.setup-layout{display:grid;grid-template-columns:2fr 1fr;gap:24px}.setup-world{position:relative;isolation:isolate;min-height:210px;overflow:hidden;border:1px solid #8794b866;border-radius:8px;display:flex;justify-content:flex-end;align-items:center;padding:13px;gap:4px;cur
+
+## game40 near inventory
+dow:0 0 20px #ffc36588}
+/* One face across draft, collection, combat, packs and inventory. */
+.r-common{--r:#bcc5d4;--glow:#aab8d725;--foot:30%}.r-uncommon{--r:#6edf99;--glow:#50ff992b;--foot:28%}.r-rare{--r:#64c3ff;--glow:#40aaff55;--foot:27%}.r-super_rare{--r:#ca8dff;--glow:#ad50ff66;--foot:25%}.r-epic{--r:#ff5064;--glow:#e7205266;--foot:24%}.r-legendary{--r:#ffda7e;--glow:#ffa62d88;--foot:22%}.r-divine{--r:#fff6e3;--glow:#d6c3ff99;--foot:21%}.card{--r:#c5ccdd;--glow:#ffffff18;--foot:29%;position:relative;isolation:isolate;width:100%;aspect-ratio:2/3;border:2px solid var(--r);border-radius:9px 15px 9px 15px;background:#080e1d;box-shadow:0 0 0 2px #08122c,inset 0 0 0 2px
+
+## game47 near .fighter.fallen
+w47 1s ease-in-out infinite}.fighter.low47 .cin47{box-shadow:0 0 12px #f34e5b99}.fighter.fallen .cin47{filter:grayscale(.95) brightness(.46)}.fighter.fallen .battle-hp i{width:0!important}
+@keyframes low47{50%{opacity:.45}}
+.fx47-layer{position:fixed;inset:0;pointer-events:none;z-index:100;overflow:hidden}.fx47-hit{position:absolute;border-radius:50%;width:var(--size);height:var(--size);background:radial-gradient(circle,#fff 0%,var(--color) 20%,transparent 66%);transform:translate(-50%,-50%);animation:hit47 var(--dur) ease-out both;mix-blend-mode:screen}.fx47-ring{position:absolute;width:var(--size);height:var(--size);border:3px solid var(--color);border-radius:50%;box-sh
+
+## game47 near fallen
+se-in-out infinite}.fighter.low47 .cin47{box-shadow:0 0 12px #f34e5b99}.fighter.fallen .cin47{filter:grayscale(.95) brightness(.46)}.fighter.fallen .battle-hp i{width:0!important}
+@keyframes low47{50%{opacity:.45}}
+.fx47-layer{position:fixed;inset:0;pointer-events:none;z-index:100;overflow:hidden}.fx47-hit{position:absolute;border-radius:50%;width:var(--size);height:var(--size);background:radial-gradient(circle,#fff 0%,var(--color) 20%,transparent 66%);transform:translate(-50%,-50%);animation:hit47 var(--dur) ease-out both;mix-blend-mode:screen}.fx47-ring{position:absolute;width:var(--size);height:var(--size);border:3px solid var(--color);border-radius:50%;box-shadow:0 0 
+
+## game47 near fx47
+hter.fallen .battle-hp i{width:0!important}
+@keyframes low47{50%{opacity:.45}}
+.fx47-layer{position:fixed;inset:0;pointer-events:none;z-index:100;overflow:hidden}.fx47-hit{position:absolute;border-radius:50%;width:var(--size);height:var(--size);background:radial-gradient(circle,#fff 0%,var(--color) 20%,transparent 66%);transform:translate(-50%,-50%);animation:hit47 var(--dur) ease-out both;mix-blend-mode:screen}.fx47-ring{position:absolute;width:var(--size);height:var(--size);border:3px solid var(--color);border-radius:50%;box-shadow:0 0 16px var(--color),inset 0 0 10px var(--color);animation:ring47 var(--dur) ease-out both}.fx47-ray{position:absolute;transform-origin:0 5
+
+## game47 near pack-choice
+drop-shadow(0 0 35px var(--pack-color))}100%{transform:scale(1.04);opacity:1}}
+.pack-choice{position:relative;overflow:hidden}.pack-choice img,.big-pack{filter:drop-shadow(0 10px 12px #0009);transition:transform .35s}.pack-choice:hover img{transform:translateY(-8px) rotate(-3deg)}.pack-choice.selected img{animation:pack47-idle 3s ease-in-out infinite}
+@keyframes pack47-idle{50%{transform:translateY(-5px)}}
+.pack-result .back{border:2px solid var(--pack-color,#c4ab90)!important;box-shadow:inset 0 0 18px var(--pack-color,#c4ab90);background:radial-gradient(ellipse,var(--pack-color,#c4ab90) 0%,#21171f 55%,#111016 100%)!important}
+.pack-result.revealed{filter:drop-shadow(0 0 
+
+## app near function modes(
+function modes(){const list=E.MODES.filter(m=>modeFilter==='all'||m[3]===modeFilter),visible=expanded?list:list.slice(0,8),m=E.MODES.find(m=>m[0]===S.mode)||E.MODES[0];return `${brand()}${heading('Choix des modes','Chaque mode a ses règles. Trouve ton prochain défi.')}<div class="tabs">${[['all','Tous'],['solo','Solo'],['arcade','Arcade'],['multi','Entre amis']].map(([v,n])=>button(n,'mode-filter',`data-filter="${v}" aria-pressed="${modeFilter===v}"`,modeFilter===v?'active':'')).join('')}</div><div class="mode-grid">${visible.map(modeTile).join('')}</div>${list.length>8?button(expanded?'Réduire les modes':'Afficher tous les modes','expand','','quiet center'):''}<div class="mode-focus panel"><div class="mode-focus-art" style="background-image:url('${MODE_ART[m[0]]()}')"></div><div><h2>${icon(m[3]==='multi'?'profile':'modes')}${m[1]}</h2><p>${m[2]}</p><div class="pills"><span>${m[3]==='mul
+
+## app near function home(
+function home(){return `${brand()}<section class="home-hero" style="--world-scene:url('${bg()}')"><div class="hero-person">${face(hero(S.world))}</div><div class="hero-shade"></div><div class="hero-copy"><span class="eyebrow">SIX MONDES · UNE ARÈNE</span><h1>Écris ta<br><em>légende.</em></h1><p>Compose ton équipe, traverse les mondes<br>et fais vibrer tes cartes.</p><div class="actions dual-cta">${button('Jouer','page','data-page="modes"','primary play-xl')}${R()&&R().phase!=='end'?button('Reprendre','page','data-page="run"','primary play-xl play-alt'):button('Nouvelle aventure','page','data-page="setup"','primary play-xl play-alt')}</div></div><div class="hero-side"><span class="eyebrow">À L’AFFICHE</span><b>${esc(hero(S.world).name)}</b><span>${esc(hero(S.world).form)}</span><button data-action="page" data-page="packs" class="home-pack home-pack-shiny"><img src="assets/worlds/${worldSl
+
+## app near function cue(
+function cue(type){if(!S.settings.sound)return;try{if(sound47(audioContext(),type))return}catch{}const reduced=!S.settings.motion||matchMedia('(prefers-reduced-motion: reduce)').matches;const ambient=['menu','map','combat','boss','rest'].includes(type);if(ambient&&reduced)return;try{const a=audioContext(),t=a.currentTime;const table={menu:[220,277,330],map:[196,247,294],combat:[165,220],boss:[98,147,196],rest:[262,330,392],reward:[660,1040],heal:[520,390],ko:[100,35],hit:[180,90],click:[360,100]};const notes=table[type]||table.click;const bus=a.createGain();bus.gain.setValueAtTime(ambient?0.018:0.035,t);bus.gain.exponentialRampToValueAtTime(.001,t+(ambient?0.42:0.24));bus.connect(a.destination);notes.forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain(),at=t+i*(ambient?0.09:0);o.type=type==='hit'||type==='boss'?'triangle':type==='ko'?'sawtooth':'sine';o.frequency.setValueAtTime(f
+
+## app near function fightUnit
+function fightUnit(f){const h=ALL.byId.get(f.cardId);return `<div class="fighter ${!f.alive?'fallen':''} ${f.team==='B'?'enemy':''}" data-unit="${f.uid}">${card(h,{unit:{attack:f.atk,maxHp:f.maxHp,hp:f.hp,speed:f.speed},compact:true,inspect:false})}<div class="battle-hp"><i style="width:${f.hp/f.maxHp*100}%"></i></div><div class="fighter-meta"><span class="hp-number">${f.hp}/${f.maxHp}</span><span class="shield-number">${f.shield?'⬡ '+f.shield:''}</span></div><div class="status-list">${(f.statuses||[]).slice(0,5).map(s=>`<span title="${esc(s.type)}">${statusName(s.type)}</span>`).join('')}${!f.alive?'<b>K.O.</b>':''}</div></div>`}
+function statusName(s){return ({dot:'Brûlure',weaken:'ATQ −',expose:'Exposé',t24_slow:'VIT −',t24_haste:'VIT +',t24_silence:'Silence',t24_mark:'Traqué',t24_retaliate:'Riposte',t27_bleed:'Saignement',taunt:'Provocation',t24_rally:'ATQ +',t24_inspire:'Inspiration
+
+## app near type==='ko'
+type==='ko'?'sawtooth':'sine';o.frequency.setValueAtTime(f,at);if(notes[i+1]||type==='reward'||type==='ko'||type==='hit')o.frequency.exponentialRampToValueAtTime(Math.max(30,(notes[i+1]||f*.45)),at+(ambient?0.28:0.18));g.gain.setValueAtTime(.001,at);g.gain.linearRampToValueAtTime(ambient?0.12:0.22,at+.01);g.gain.exponentialRampToValueAtTime(.001,at+(ambient?0.32:0.22));o.connect(g).connect(bus);o.start(at);o.stop(at+(ambient?0.36:0.26));});}catch{}}
+function music(){for(const n of musicNodes)try{n.stop()}catch{}musicNodes=[];if(!S.settings.music)return;try{const a=audioContext();for(const f of [130.81,196,261.63]){const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;g.gain.value=.006;o.connect(g).connect(a.destination);o.start();musicNodes.push(o)}}catch{}}
+const battleOwner=()=>S.page==='party'?S.party:S.page==='mini'?S.mini:R();
+function scheduleBattle(){clea
+
+## app near function inventory
+function inventoryMarkup(){const r=R(),c=E.catalog(r.worlds);return `<div class="inventory-layout"><section><h2>Équipe active & réserve</h2><div class="inventory-units">${r.units.map((u,i)=>`<article class="inventory-unit ${pendingEquip?'equip-target':''}"><button data-action="${pendingEquip?'equip-to':'inspect-unit'}" data-uid="${u.uid}">${card(c.byId.get(u.cardId),{finish:u.finish||'black',unit:u,inspect:false,compact:true})}<span><b>${esc(c.byId.get(u.cardId).name)}</b><small>${i<5?'Actif '+(i+1):'Réserve'} · Niv. ${u.level}</small><small>${u.hp}/${u.maxHp} PV · ${u.attack} ATQ</small></span></button><div class="unit-gear">${['weapon','armor'].map(slot=>{const it=r.items.find(g=>g.uid===u[slot]);return it?`<button data-action="unequip" data-uid="${it.uid}">${icon(slot==='weapon'?'sword':'shield')}${esc(c.byId.get(it.cardId)?.name)} ×</button>`:`<span>${slot==='weapon'?'Arme / outil':'
+
+## app near pack-closed
+pack-closed.webp" alt="Pack ${E.NAMES[S.world]}"><span>Packs à découvrir ${icon('arrow')}</span></button></div></section><div class="section-top"><h2>Choisis ton univers</h2>${small('Tous les mondes →','page','data-page="worlds"')}</div><div class="world-strip">${E.WORLDS.map(w=>worldTile(w,true)).join('')}</div><div class="section-top"><h2>Une autre façon de jouer</h2>${small('Tous les modes →','page','data-page="modes"')}</div><div class="quick-modes">${['solo','draft','pairs','auction'].map(id=>modeTile(E.MODES.find(x=>x[0]===id))).join('')}</div>`}
+function worldTile(w,mini=false){return `<button class="world-tile ${S.world===w?'selected':''} ${mini?'mini':''}" data-action="world" data-world="${w}" aria-pressed="${S.world===w}" style="--art:url('assets/v43/worlds/${w}.webp');--accent:${{DB:'#efb353',HXH:'#79df9e',NARUTO:'#ff9865',ONEPIECE:'#56c5f9',JOJO:'#b97ef5',BERSERK:'#ed6676'}[w
+
+## experience.js full
+// Presentation only: never changes damage, RNG, rewards or the combat event stream.
+const palettes={DB:'#73ccff',ONEPIECE:'#ffc16b',NARUTO:'#f6a14a',HXH:'#87e4c2',JOJO:'#d1a0ff',BERSERK:'#f07870'};
+export const packColors=['#adb3bb','#73c6a2','#66b0ff','#b59aeb','#f05267','#e9bb60','#fff0c7'];
+export const rankOf=r=>Math.max(0,['common','uncommon','rare','super_rare','epic','legendary','divine'].indexOf(r));
+export function attackProfile(e,h={}){
+ const op=String(e.tactic||e.visual||e.effect||'').toLowerCase(),n=String(e.message||'').toLowerCase();
+ const tag=op+' '+n, t=e.type;
+ const world=h.universe||String(h.id||'').split(':')[0],color=palettes[world]||'#e5b981',weapon=/:g\d+:/.test(e.effect||'');
+ let family='punch';
+ if(t==='ko')family='ko';else if(t==='revive')family='revive';else if(t==='heal')family='heal';else if(t==='shield')family='shield';else if(t==='dot')family='dot';else if(t==='skip'||t==='dodge')family='control';
+ else if(/kamehameha|garlic|galick|final flash|rayon|beam|masenko|makank|getsuga/.test(tag))family='beam';
+ else if(/barrage|multi|echo|clone|chain|rafale|rebond|frappe écho/.test(tag))family='multi';
+ else if(weapon||/slash|shatter|pierce|sever|lame|tranch|épée|sabre|katana|fracture/.test(tag))family='slash';
+ else if(/poison|burn|bleed|saignement|brûlure|toxin/.test(tag))family='dot';
+ else if(t==='critical')family='critical';else if(t==='counter_hit')family='counter';
+ else if(t==='buff'||/haste|rally|transform|inspire|accélération/.test(tag))family='buff';
+ else if(t==='status'||/silence|stun|slow|mark|weaken|time|contrôle/.test(tag))family='control';
+ else if(t==='skill'||t==='ultimate'||t==='phase')family='aura';
+ else if(t==='skill_hit')family='blast';
+ const colors={heal:'#79f0ac',revive:'#dcfca7',shield:'#70d9ff',dot:'#de8dd8',control:'#b7a5ff',ko:'#ff676b',critical:'#ffda7c',counter:'#ffb56d'};
+ return {family,color:colors[family]||color,weapon,rank:rankOf(h.rarity7||h.rarity),heavy:t==='critical'||t==='ko'||t==='ultimate'||Number(e.damage)>100};
+}
+const sfx={
+ punch:[['triangle',155,42,.16,.17]],slash:[['sawtooth',780,130,.15,.06],['triangle',100,36,.12,.1]],beam:[['sine',180,970,.23,.09],['triangle',430,110,.3,.08]],multi:[['square',240,95,.075,.035],['triangle',330,90,.09,.08,.08],['triangle',120,40,.12,.12,.17]],blast:[['sawtooth',140,36,.24,.1],['triangle',430,60,.18,.1]],critical:[['triangle',320,42,.23,.15],['sine',820,134,.13,.08]],counter:[['triangle',250,110,.13,.1],['sine',520,210,.16,.07]],heal:[['sine',330,660,.22,.07],['sine',495,990,.26,.05,.08]],shield:[['sine',840,330,.18,.07],['triangle',240,180,.21,.08]],dot:[['triangle',190,65,.2,.05]],control:[['sine',680,170,.24,.07],['triangle',280,250,.19,.04]],buff:[['triangle',196,392,.22,.06],['sine',392,784,.25,.06,.08]],aura:[['sine',120,480,.35,.08],['triangle',240,720,.28,.05]],ko:[['triangle',115,29,.46,.13],['sine',80,35,.42,.09]],revive:[['sine',220,880,.4,.09]],low:[['sine',92,70,.15,.07],['sine',92,68,.15,.06,.24]],combat:[['triangle',98,49,.33,.13],['sine',196,392,.32,.08,.12],['triangle',330,440,.25,.06,.25]],boss:[['sawtooth',98,44,.4,.08],['triangle',147,73,.4,.08,.15]],event:[['sine',349,523,.27,.06],['sine',440,659,.25,.05,.14]],reward:[['sine',392,523,.23,.07],['sine',523,784,.24,.06,.09]],pack:[['triangle',110,250,.32,.1],['sine',260,920,.42,.06,.14],['triangle',660,140,.18,.13,.56]],reveal0:[['sine',440,660,.19,.07]],reveal1:[['sine',440,880,.24,.08]],reveal2:[['triangle',330,660,.22,.07],['sine',520,1040,.25,.06,.1]],reveal3:[['sine',392,784,.24,.08],['triangle',523,1046,.27,.06,.13]],reveal4:[['triangle',220,440,.32,.08],['sine',523,1046,.36,.07,.17]],reveal5:[['triangle',196,392,.36,.1],['sine',392,784,.32,.08,.12],['sine',587,1174,.35,.06,.25]],reveal6:[['triangle',130,260,.4,.1],['sine',392,784,.35,.08,.12],['sine',523,1046,.35,.08,.25],['sine',784,1568,.45,.06,.38]]};
+export function sound47(ctx,type){const notes=sfx[type];if(!ctx||!notes)return false;const time=ctx.currentTime;
+ const bus=ctx.createGain();bus.gain.value=.5;bus.connect(ctx.destination);
+ let end=0;
+ for(const [shape,start,finish,len,amp,delay=0] of notes){const t=time+delay,o=ctx.createOscillator(),g=ctx.createGain();o.type=shape;o.frequency.setValueAtTime(start,t);o.frequency.exponentialRampToValueAtTime(Math.max(25,finish),t+len*.85);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(amp,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g).connect(bus);o.start(t);o.stop(t+len+.02);end=Math.max(end,delay+len);}
+ setTimeout(()=>{try{bus.disconnect()}catch{}},Math.ceil(end*1000)+100);return true;}
+export function atmosphere(act=0){const v=((act%6)+6)%6;return `<div class="v47-atmosphere env47-${v}" aria-hidden="true">${Array.from({length:18},(_,i)=>`<i style="--x:${(i*37+11)%100}%;--y:${(i*23+17)%100}%;--s:${2+i%4}px;--d:${7+i%7}s;--delay:-${i*.6}s"></i>`).join('')}</div>`}
+const center=el=>{const r=el.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height*.46}};
+export function animate47(e,actor,target,profile,{speed=1,motion=true}={}){
+ if(!motion||!target)return;
+ const pos=center(target),src=actor?center(actor):pos,f=profile.family,scale=profile.heavy?1.4:1, duration=Math.max(140,650/speed);
+ const layer=document.createElement('div');layer.className='fx47-layer';document.body.append(layer);
+ const spawn=(cls,x,y,extra={})=>{const el=document.createElement('span');el.className=cls;Object.assign(el.style,{left:x+'px',top:y+'px'});el.style.setProperty('--color',profile.color);el.style.setProperty('--dur',duration+'ms');for(const [k,v] of Object.entries(extra))el.style.setProperty(k,v);layer.append(el);return el};
+ const size=Math.round((profile.heavy?150:95)*scale)+'px';
+ const positive=['heal','shield','buff','aura','revive','control'].includes(f);
+ if(actor&&actor!==target&&!positive&&!['beam','dot','ko'].includes(f)&&actor.animate){const dx=(pos.x-src.x)*.66,dy=(pos.y-src.y)*.45;actor.style.zIndex='25';const anim=actor.animate([{transform:'none'},{transform:`translate(${dx}px,${dy}px) scale(${profile.heavy?1.16:1.07})`,offset:.35},{transform:'none'}],{duration,easing:'cubic-bezier(.15,.7,.25,1)'});anim.onfinish=anim.oncancel=()=>actor.style.zIndex='';}
+ if(f==='beam'){const dx=pos.x-src.x,dy=pos.y-src.y;const ray=spawn('fx47-ray',src.x,src.y,{'--thick':(profile.heavy?25:13)+'px'});ray.style.width=Math.hypot(dx,dy)+'px';ray.style.transform=`rotate(${Math.atan2(dy,dx)}rad)`;}
+ if(f==='slash'||f==='counter')spawn('fx47-slash',pos.x,pos.y,{'--size':size});
+ if(positive||f==='critical'||f==='blast'||f==='ko')spawn('fx47-ring',pos.x,pos.y,{'--size':size});
+ if(!positive||f==='revive')spawn('fx47-hit',pos.x,pos.y,{'--size':size});
+ if(f==='multi'){for(let i=0;i<3;i++){const hit=spawn('fx47-hit',pos.x+(i-1)*23,pos.y+(i%2)*18,{'--size':'72px'});hit.style.animationDelay=(i*100/speed)+'ms';}} // visual echoes only, no extra damage
+ for(let i=0;i<(profile.heavy?14:7);i++){const angle=i*2.399,dist=(profile.heavy?85:55)+i*2;spawn('fx47-spark',pos.x,pos.y,{'--dx':Math.cos(angle)*dist+'px','--dy':Math.sin(angle)*dist+'px'});}
+ if(profile.weapon||e.tactic||f==='ko'||f==='critical'){const cap=spawn('fx47-caption',pos.x,pos.y-30);cap.textContent=f==='ko'?'K.O.':profile.weapon?'ÉQUIPEMENT':String(e.message||'').split(' · ')[1]?.split(' : ')[0]||'';}
+ if(target.animate){if(f==='ko'){target.animate([{filter:'brightness(1.7)',transform:'scale(1.03)'},{filter:'grayscale(1) brightness(.6)',transform:'translateY(12px) scale(.96)'},{transform:'none',filter:'none'}],{duration});}else if(!positive){target.animate([{transform:'none'},{transform:'translateX(9px)',filter:'brightness(1.8)'},{transform:'translateX(-5px)'},{transform:'none'}],{duration:duration*.75});}}
+ setTimeout(()=>layer.remove(),duration+250);
+}
+
+
+## sfx files
+arcade-loop.wav 384044
+charge.wav 18604
+energy.wav 11884
+heal.wav 17964
+impact.wav 9324
+ko.wav 25644
+shield.wav 12204
+tap.wav 3244
+ultimate.wav 35244
+whoosh.wav 7724
+
+## assets/v47/recovered (34 files)
+assets\v47\recovered\087c006e08ab7befd8e38434.webp
+assets\v47\recovered\0eef8572ea1cdcf34771c4bc.webp
+assets\v47\recovered\189a66f8538c1a1f6999af9e.webp
+assets\v47\recovered\18a6726a2cbc1d4dfd183670.webp
+assets\v47\recovered\1f6c5e6b10f8abdf41c6e182.webp
+assets\v47\recovered\22133d7b138cff4b0807d366.webp
+assets\v47\recovered\23c0373d9beaaebae233feff.webp
+assets\v47\recovered\2534768abfec2f29879bc1b9.webp
+assets\v47\recovered\2aee818a26b05483f32a9356.webp
+assets\v47\recovered\33fcc07c9d63deb4e46a0c8d.webp
+assets\v47\recovered\359a38dfdc3573667263584a.webp
+assets\v47\recovered\3d0e780b2c6e9d11e4c5c4ea.webp
+assets\v47\recovered\429df46feac88aee1bc24a3f.webp
+assets\v47\recovered\45c140071887a539cb7d0364.webp
+assets\v47\recovered\48505c5c92c5de035ac8d4bc.webp
+assets\v47\recovered\4f5419652d12d7b598ed2b1f.webp
+assets\v47\recovered\736188122c52259381846358.webp
+assets\v47\recovered\73ecce1ae6275b9d2afb14cb.webp
+assets\v47\recovered\7dc8c1749475d398879b41df.webp
+assets\v47\recovered\7fb3449e5837b261eb41b47d.webp
+assets\v47\recovered\84e72f0c2be4ac77e4fa5833.webp
+assets\v47\recovered\9f33055f36108b6ac54e2917.webp
+assets\v47\recovered\9f6923ad29c04cd2e2b8d360.webp
+assets\v47\recovered\a15f7c3f532bc0d42eb440c0.webp
+assets\v47\recovered\a534df8e2741d7876b87beaf.webp
+assets\v47\recovered\b5dbdb70f601828f9b9387e0.webp
+assets\v47\recovered\c14d27bb0214464b8ddd6788.webp
+assets\v47\recovered\c92890984ed4d8ff6d8ecf5b.webp
+assets\v47\recovered\d559ad49b406851355de5b9e.webp
+assets\v47\recovered\d5ce3fed914239a1ded5de06.webp
+
+## assets/equipment (2075 files)
+assets\equipment\armor.svg
+assets\equipment\assault.svg
+assets\equipment\berserk
+assets\equipment\blade.svg
+assets\equipment\blaster.svg
+assets\equipment\bow.svg
+assets\equipment\cloak.svg
+assets\equipment\compass.svg
+assets\equipment\db
+assets\equipment\gauntlet.svg
+assets\equipment\gun.svg
+assets\equipment\hammer.svg
+assets\equipment\heal.svg
+assets\equipment\helm.svg
+assets\equipment\hxh
+assets\equipment\jojo
+assets\equipment\lens.svg
+assets\equipment\naruto
+assets\equipment\onepiece
+assets\equipment\orb.svg
+assets\equipment\ration.svg
+assets\equipment\rifle.svg
+assets\equipment\shield.svg
+assets\equipment\staff.svg
+assets\equipment\star.svg
+assets\equipment\tool.svg
+assets\equipment\weapon.svg
+assets\equipment\berserk\berserk-arme-arbalete-a-repetition.webp
+assets\equipment\berserk\berserk-arme-baton-dazan.webp
+assets\equipment\berserk\berserk-arme-chakrams-de-silat.webp

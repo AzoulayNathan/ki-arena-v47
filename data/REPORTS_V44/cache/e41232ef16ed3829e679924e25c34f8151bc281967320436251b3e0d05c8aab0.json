@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 29485,
+        "ns": 0,
+        "title": "Frères Mizuta",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T07:55:16Z",
+        "lastrevid": 1477587,
+        "length": 3156,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Fr%C3%A8res_Mizuta",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Fr%C3%A8res_Mizuta?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Fr%C3%A8res_Mizuta",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Madaisuki Mizuta Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mawaritosuki Mizuta Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mizuta Madaisuki Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mizuta Mawaritosuki Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mizuta Mawaritosuki Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Restes de Mizuta Madaisuki Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Restes de Mizuta Madaisuki Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rumbar Jolly Roger.png"
+          }
+        ]
+      }
+    ]
+  }
+}

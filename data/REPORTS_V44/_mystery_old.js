@@ -1,0 +1,1 @@
+if(hidden)return `<div class="v44-card-shell a-mystery v28-mystery ${cls}" data-face="v28-mystery" role="img" aria-label="Proposition mystère"><div class="v14-mystery-orbit" aria-hidden="true"><span>?</span></div><small>UN DESTIN INCONNU</small><h2 class="mystery-title">Le choix du mystère</h2><p class="mystery-text">Il attend ta décision pour se révéler.</p></div>`

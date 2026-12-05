@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Battle Armor",
+        "pageid": 24075,
+        "size": 50482,
+        "wordcount": 8277,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:43:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Energy Shield",
+        "pageid": 6094,
+        "size": 28065,
+        "wordcount": 4369,
+        "snippet": "",
+        "timestamp": "2026-11-13T06:53:06Z"
+      }
+    ]
+  }
+}

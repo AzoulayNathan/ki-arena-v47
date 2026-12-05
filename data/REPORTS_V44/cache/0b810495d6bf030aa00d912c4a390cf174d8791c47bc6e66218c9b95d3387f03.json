@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Inu Inu no Mi, Model: Dachshund",
+        "pageid": 2644,
+        "size": 4884,
+        "wordcount": 741,
+        "snippet": "",
+        "timestamp": "2025-02-10T20:10:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Inu Inu no Mi, Model: Jackal",
+        "pageid": 2642,
+        "size": 4004,
+        "wordcount": 584,
+        "snippet": "",
+        "timestamp": "2025-02-10T00:51:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Inu Inu no Mi, Model: Hound",
+        "pageid": 348830,
+        "size": 1802,
+        "wordcount": 250,
+        "snippet": "",
+        "timestamp": "2026-03-28T17:31:33Z"
+      }
+    ]
+  }
+}

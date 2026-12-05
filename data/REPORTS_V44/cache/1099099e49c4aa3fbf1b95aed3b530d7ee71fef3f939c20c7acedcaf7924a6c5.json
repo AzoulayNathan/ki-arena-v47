@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wapol",
+        "pageid": 596,
+        "size": 24765,
+        "wordcount": 3990,
+        "snippet": "",
+        "timestamp": "2026-11-06T20:47:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage du Bliking",
+        "pageid": 25202,
+        "size": 3322,
+        "wordcount": 488,
+        "snippet": "",
+        "timestamp": "2026-11-06T16:19:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baku Baku no Mi",
+        "pageid": 2162,
+        "size": 13741,
+        "wordcount": 2165,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:29:13Z"
+      }
+    ]
+  }
+}

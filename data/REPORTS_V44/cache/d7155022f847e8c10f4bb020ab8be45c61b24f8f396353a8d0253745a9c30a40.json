@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 589324,
+        "ns": 6,
+        "title": "File:Screen Shot 2017-06-25 at 3.07.12 PM.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2307296,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/72/Screen_Shot_2017-06-25_at_3.07.12_PM.png/revision/latest/scale-to-width-down/768?cb=20170717231400",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/72/Screen_Shot_2017-06-25_at_3.07.12_PM.png/revision/latest?cb=20170717231400",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Screen_Shot_2017-06-25_at_3.07.12_PM.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=589324",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-07-17T23:14:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Screen Shot 2017-06-25 at 3.07.12 PM",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 643514,
+        "ns": 6,
+        "title": "File:Special Project Toyotarou Drew It!! - Belmod's past.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 360466,
+            "width": 717,
+            "height": 1024,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/51/Special_Project_Toyotarou_Drew_It%21%21_-_Belmod%27s_past.png/revision/latest?cb=20191027034621",
+            "thumbwidth": 717,
+            "thumbheight": 1024,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/51/Special_Project_Toyotarou_Drew_It%21%21_-_Belmod%27s_past.png/revision/latest?cb=20191027034621",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Special_Project_Toyotarou_Drew_It!!_-_Belmod%27s_past.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=643514",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-27T03:46:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Special Project Toyotarou Drew It!! - Belmod's past",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

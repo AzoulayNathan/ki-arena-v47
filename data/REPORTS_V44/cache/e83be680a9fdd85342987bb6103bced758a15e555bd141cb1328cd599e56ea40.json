@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 42
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "GW Episode 36",
+        "pageid": 1867,
+        "size": 14496,
+        "wordcount": 2248,
+        "snippet": "Coco Jumbo, leaving only <span class=\"searchmatch\">Mista</span> able to protect him. <span class=\"searchmatch\">Mista</span> draws his <span class=\"searchmatch\">revolver</span> but it has inexplicably broken. Fortunately, <span class=\"searchmatch\">Mista</span> draws another gun he&#039;s stolen",
+        "timestamp": "2026-10-19T19:39:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sale/fr",
+        "pageid": 169146,
+        "size": 19319,
+        "wordcount": 2538,
+        "snippet": "balles. Le <span class=\"searchmatch\">revolver</span> <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Mista</span> est alors vide et ce dernier réalise aussi qu&#039;il est collé à la poignée. En effet, Sale a figé <span class=\"searchmatch\">Mista</span> et le conducteur <span class=\"searchmatch\">de</span> camion",
+        "timestamp": "2026-11-20T01:15:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Guido Mista/fr",
+        "pageid": 127770,
+        "size": 66996,
+        "wordcount": 10767,
+        "snippet": "l&#039;île. <span class=\"searchmatch\">Mista</span> et Giorno se chargent <span class=\"searchmatch\">de</span> le vaincre et <span class=\"searchmatch\">Mista</span> révèle son Stand Sex Pistols, capable <span class=\"searchmatch\">de</span> rediriger les balles tirées <span class=\"searchmatch\">de</span> son <span class=\"searchmatch\">revolver</span> pratique",
+        "timestamp": "2026-11-22T10:50:16Z"
+      }
+    ]
+  }
+}

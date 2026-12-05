@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ratatoskr",
+        "pageid": 354144,
+        "size": 3007,
+        "wordcount": 444,
+        "snippet": "",
+        "timestamp": "2026-07-26T19:47:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Risu Risu no Mi, Model: Ratatoskr",
+        "pageid": 355470,
+        "size": 6143,
+        "wordcount": 884,
+        "snippet": "",
+        "timestamp": "2026-08-02T19:00:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ragnir",
+        "pageid": 350494,
+        "size": 17784,
+        "wordcount": 2799,
+        "snippet": "",
+        "timestamp": "2026-11-26T05:41:15Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sanji",
+        "pageid": 1621,
+        "size": 14408,
+        "wordcount": 2364,
+        "snippet": "",
+        "timestamp": "2026-12-01T21:33:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Loki",
+        "pageid": 87509,
+        "size": 70933,
+        "wordcount": 11743,
+        "snippet": "",
+        "timestamp": "2026-12-03T22:05:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Elbaph Arc",
+        "pageid": 348250,
+        "size": 106150,
+        "wordcount": 17891,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:39:14Z"
+      }
+    ]
+  }
+}

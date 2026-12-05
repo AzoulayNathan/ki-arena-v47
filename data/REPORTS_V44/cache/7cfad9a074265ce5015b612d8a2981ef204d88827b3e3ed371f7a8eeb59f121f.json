@@ -1,0 +1,28 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 2
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "D an G/fr",
+        "pageid": 174164,
+        "size": 9017,
+        "wordcount": 1140,
+        "snippet": "automatique Yo-Yo Ma pour essayer <span class=\"searchmatch\">de</span> lentement tuer <span class=\"searchmatch\">Jolyne</span> et Narciso Anasui dans les marais près <span class=\"searchmatch\">de</span> la Prison <span class=\"searchmatch\">de</span> Green Dolphin Street. D an G est un homme",
+        "timestamp": "2026-11-19T20:46:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Polpo/fr",
+        "pageid": 160116,
+        "size": 17653,
+        "wordcount": 2493,
+        "snippet": "porte une sorte <span class=\"searchmatch\">de</span> bonnet couverte <span class=\"searchmatch\">de</span> protrusions en forme <span class=\"searchmatch\">de</span> champignons allongé, un bracelet au poignet droit, et une sorte <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">tunique</span> en deux couches",
+        "timestamp": "2026-11-20T01:31:25Z"
+      }
+    ]
+  }
+}

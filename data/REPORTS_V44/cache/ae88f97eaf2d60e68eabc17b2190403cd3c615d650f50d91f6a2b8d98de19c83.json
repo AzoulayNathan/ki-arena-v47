@@ -1,0 +1,434 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Joz",
+        "to": "Jozu"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Mamy Mee et Daddy Dee",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Mamy_Mee_et_Daddy_Dee",
+        "editurl": "https://onepiece.fandom.com/wiki/Mamy_Mee_et_Daddy_Dee?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mamy_Mee_et_Daddy_Dee"
+      },
+      {
+        "ns": 0,
+        "title": "Pythagore",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Pythagore",
+        "editurl": "https://onepiece.fandom.com/wiki/Pythagore?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pythagore"
+      },
+      {
+        "ns": 0,
+        "title": "Ministre dextre",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Ministre_dextre",
+        "editurl": "https://onepiece.fandom.com/wiki/Ministre_dextre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ministre_dextre"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Laurique",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Laurique",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Laurique?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Laurique"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Dechat",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Dechat",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Dechat?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Dechat"
+      },
+      {
+        "ns": 0,
+        "title": "Soo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Soo",
+        "editurl": "https://onepiece.fandom.com/wiki/Soo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Soo"
+      },
+      {
+        "ns": 0,
+        "title": "Breuvage de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Breuvage_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Breuvage_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Breuvage_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Huile de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Huile_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Huile_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Huile_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Graine de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Graine_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Graine_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Graine_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Charge de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charge_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Charge_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charge_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Talisman de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Talisman_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Talisman_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Talisman_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Sérum de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/S%C3%A9rum_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/S%C3%A9rum_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/S%C3%A9rum_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Cristal de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Cristal_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Cristal_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cristal_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Encens de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Encens_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Encens_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Encens_de_la_perc%C3%A9e"
+      },
+      {
+        "ns": 0,
+        "title": "Poudre de la percée",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Poudre_de_la_perc%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Poudre_de_la_perc%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Poudre_de_la_perc%C3%A9e"
+      },
+      {
+        "pageid": 2592,
+        "ns": 0,
+        "title": "Jozu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2137519,
+        "length": 21171,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jozu",
+        "editurl": "https://onepiece.fandom.com/wiki/Jozu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jozu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Armless Jozu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Brilliant Punk.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu's second appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu 22 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Frozen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Hurls an Iceberg.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu One day.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Original Anime Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Pirate Warriors 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Unlimited Cruise SP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu Wax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu at Age 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jozu at Age 22.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kira Kira no Mi Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Burning Blood Diamond Jozu (Artwork).png"
+          }
+        ]
+      },
+      {
+        "pageid": 6518,
+        "ns": 0,
+        "title": "Mr. Mellow",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2130922,
+        "length": 7132,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mr._Mellow",
+        "editurl": "https://onepiece.fandom.com/wiki/Mr._Mellow?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mr._Mellow",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Baroque Works Dance Powder Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mellow Aims Gun At 11.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Mellow's Gang.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Mellow Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Mellow Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Mellow Flashback Digitally Colored.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Mellow Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Mellow Two Years Before Arabasta Arc.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SBS Vol 19 3.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8747,
+        "ns": 0,
+        "title": "Yamenahare",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132127,
+        "length": 1802,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yamenahare",
+        "editurl": "https://onepiece.fandom.com/wiki/Yamenahare?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yamenahare",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Yamenahare Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamenahare in Digital Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 312788,
+        "ns": 0,
+        "title": "Kumagoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104820,
+        "length": 2090,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kumagoro",
+        "editurl": "https://onepiece.fandom.com/wiki/Kumagoro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kumagoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kumagoro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumagoro Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329721,
+        "ns": 0,
+        "title": "Kinbo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104788,
+        "length": 1604,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kinbo",
+        "editurl": "https://onepiece.fandom.com/wiki/Kinbo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kinbo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kinbo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinbo Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

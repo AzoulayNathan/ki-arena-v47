@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sources Chaudes de Konoha",
+        "pageid": 9475,
+        "size": 359,
+        "wordcount": 56,
+        "snippet": "",
+        "timestamp": "2022-03-08T19:39:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Naruto aux sources thermales",
+        "pageid": 18554,
+        "size": 2101,
+        "wordcount": 295,
+        "snippet": "",
+        "timestamp": "2025-11-06T23:12:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Konoha",
+        "pageid": 84,
+        "size": 12276,
+        "wordcount": 1933,
+        "snippet": "",
+        "timestamp": "2026-04-22T14:56:37Z"
+      }
+    ]
+  }
+}

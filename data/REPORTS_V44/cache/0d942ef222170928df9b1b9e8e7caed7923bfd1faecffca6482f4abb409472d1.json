@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tournoi du plus fort",
+        "pageid": 22395,
+        "size": 25537,
+        "wordcount": 3341,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:20:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super tournoi spatio-temporel",
+        "pageid": 42811,
+        "size": 4282,
+        "wordcount": 543,
+        "snippet": "",
+        "timestamp": "2026-05-31T12:07:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vados",
+        "pageid": 14495,
+        "size": 3185,
+        "wordcount": 481,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:54:19Z"
+      }
+    ]
+  }
+}

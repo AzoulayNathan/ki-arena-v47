@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shihael",
+        "pageid": 4975,
+        "size": 4135,
+        "wordcount": 582,
+        "snippet": "",
+        "timestamp": "2026-08-10T10:32:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shihael/Image Gallery",
+        "pageid": 67883,
+        "size": 680,
+        "wordcount": 65,
+        "snippet": "",
+        "timestamp": "2025-11-16T05:12:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Contarch",
+        "pageid": 75841,
+        "size": 6418,
+        "wordcount": 945,
+        "snippet": "",
+        "timestamp": "2026-08-23T14:57:50Z"
+      }
+    ]
+  }
+}

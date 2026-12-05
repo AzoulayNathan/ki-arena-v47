@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Likke",
+        "pageid": 38976,
+        "size": 2258,
+        "wordcount": 300,
+        "snippet": "",
+        "timestamp": "2026-08-23T12:43:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 234",
+        "pageid": 16653,
+        "size": 8207,
+        "wordcount": 1300,
+        "snippet": "",
+        "timestamp": "2025-09-01T05:01:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "List of Hunter × Hunter Characters",
+        "pageid": 1932,
+        "size": 2145,
+        "wordcount": 236,
+        "snippet": "",
+        "timestamp": "2025-12-30T19:10:41Z"
+      }
+    ]
+  }
+}

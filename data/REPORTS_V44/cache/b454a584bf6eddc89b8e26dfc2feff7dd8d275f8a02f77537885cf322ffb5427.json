@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kaiô de l'Ouest",
+        "pageid": 14119,
+        "size": 3197,
+        "wordcount": 514,
+        "snippet": "",
+        "timestamp": "2026-06-04T06:13:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kaiô Shin de l'Ouest",
+        "pageid": 14132,
+        "size": 2359,
+        "wordcount": 356,
+        "snippet": "",
+        "timestamp": "2026-09-11T16:20:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kaio du Nord",
+        "pageid": 8844,
+        "size": 11528,
+        "wordcount": 1940,
+        "snippet": "",
+        "timestamp": "2026-10-24T07:11:02Z"
+      }
+    ]
+  }
+}

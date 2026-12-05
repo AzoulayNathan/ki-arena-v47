@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 312806,
+        "ns": 6,
+        "title": "File:Tokijiro Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39667,
+            "width": 175,
+            "height": 160,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Tokijiro_Manga_Infobox.png/revision/latest?cb=20190107200442",
+            "thumbwidth": 175,
+            "thumbheight": 160,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Tokijiro_Manga_Infobox.png/revision/latest?cb=20190107200442",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Tokijiro_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=312806",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-01-07T20:04:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tokijiro Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 320509,
+        "ns": 6,
+        "title": "File:Tokijiro Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 825407,
+            "width": 760,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Tokijiro_Anime_Infobox.png/revision/latest?cb=20200216051722",
+            "thumbwidth": 760,
+            "thumbheight": 1200,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Tokijiro_Anime_Infobox.png/revision/latest?cb=20200216051722",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Tokijiro_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=320509",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-02-16T05:17:22Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tokijiro Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

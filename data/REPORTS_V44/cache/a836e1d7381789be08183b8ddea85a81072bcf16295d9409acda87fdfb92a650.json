@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Samurai",
+        "pageid": 133521,
+        "size": 12208,
+        "wordcount": 1894,
+        "snippet": "",
+        "timestamp": "2026-07-25T01:16:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Samurai Batts",
+        "pageid": 8342,
+        "size": 1969,
+        "wordcount": 254,
+        "snippet": "",
+        "timestamp": "2026-07-16T02:46:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shimotsuki Ryuma",
+        "pageid": 5599,
+        "size": 20606,
+        "wordcount": 3298,
+        "snippet": "",
+        "timestamp": "2026-12-02T15:29:55Z"
+      }
+    ]
+  }
+}

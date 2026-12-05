@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Planète Vegeta",
+        "pageid": 2295,
+        "size": 5293,
+        "wordcount": 858,
+        "snippet": "",
+        "timestamp": "2026-11-17T08:50:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fausse nouvelle Planète Vegeta",
+        "pageid": 20249,
+        "size": 3427,
+        "wordcount": 542,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:01:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vegeta",
+        "pageid": 303,
+        "size": 108489,
+        "wordcount": 18174,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:43:25Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 93,
+      "suggestion": "battles de stroheim",
+      "suggestionsnippet": "<em>battles</em> de stroheim"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Santana/fr",
+        "pageid": 158745,
+        "size": 24495,
+        "wordcount": 3096,
+        "snippet": "scène et protège Speedwagon, <span class=\"searchmatch\">Stroheim</span> et lui-même <span class=\"searchmatch\">de</span> l&#039;attaque <span class=\"searchmatch\">de</span> Santana en canalisant l&#039;Onde dans les cheveux <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Stroheim</span> et en les jetant pour créer",
+        "timestamp": "2026-11-20T01:16:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rudol von Stroheim/fr",
+        "pageid": 126627,
+        "size": 40488,
+        "wordcount": 5583,
+        "snippet": "mitrailleuse à l&#039;intérieur <span class=\"searchmatch\">de</span> l&#039;estomac <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Stroheim</span>, capable <span class=\"searchmatch\">de</span> tirer 600 <span class=\"searchmatch\">balles</span> perce-armure par minute et capable <span class=\"searchmatch\">de</span> percer une plaque d&#039;acier <span class=\"searchmatch\">de</span> 30 millimètres",
+        "timestamp": "2026-11-20T01:15:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pillar Men/fr",
+        "pageid": 123982,
+        "size": 21263,
+        "wordcount": 2817,
+        "snippet": "détecter combien <span class=\"searchmatch\">de</span> personnes il y avait dans une pièce via leurs signatures thermiques. <span class=\"searchmatch\">De</span> même, la corne <span class=\"searchmatch\">de</span> Wham lui permet <span class=\"searchmatch\">de</span> lire le vent et <span class=\"searchmatch\">de</span> détecter d&#039;autres",
+        "timestamp": "2026-07-03T14:16:09Z"
+      }
+    ]
+  }
+}

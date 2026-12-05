@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Evil Containment Wave",
+        "pageid": 2965,
+        "size": 15893,
+        "wordcount": 2523,
+        "snippet": "",
+        "timestamp": "2026-04-27T06:32:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Evil Containment Wave Reflection",
+        "pageid": 393208,
+        "size": 2980,
+        "wordcount": 411,
+        "snippet": "",
+        "timestamp": "2026-10-28T01:44:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Mafū-Ba",
+        "pageid": 292707,
+        "size": 3855,
+        "wordcount": 519,
+        "snippet": "",
+        "timestamp": "2026-03-11T08:32:08Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 498689,
+        "ns": 6,
+        "title": "File:LSS2 Broly.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1954835,
+            "width": 683,
+            "height": 1000,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/02/LSS2_Broly.png/revision/latest?cb=20140609095052",
+            "thumbwidth": 683,
+            "thumbheight": 1000,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/02/LSS2_Broly.png/revision/latest?cb=20140609095052",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:LSS2_Broly.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=498689",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-09T09:50:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "LSS2 Broly",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 602137,
+        "ns": 6,
+        "title": "File:Kefla SS2.jpeg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 223368,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/48/Kefla_SS2.jpeg/revision/latest/scale-to-width-down/768?cb=20171119113601",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/48/Kefla_SS2.jpeg/revision/latest?cb=20171119113601",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Kefla_SS2.jpeg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=602137",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-19T11:36:01Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kefla SS2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

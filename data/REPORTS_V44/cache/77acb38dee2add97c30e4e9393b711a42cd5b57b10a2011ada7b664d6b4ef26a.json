@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Roi Chapa",
+        "pageid": 15003,
+        "size": 4386,
+        "wordcount": 702,
+        "snippet": "",
+        "timestamp": "2026-11-28T21:55:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball épisode 86",
+        "pageid": 13303,
+        "size": 1385,
+        "wordcount": 197,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:58:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hasshuken",
+        "pageid": 15010,
+        "size": 1430,
+        "wordcount": 219,
+        "snippet": "",
+        "timestamp": "2026-11-28T14:07:39Z"
+      }
+    ]
+  }
+}

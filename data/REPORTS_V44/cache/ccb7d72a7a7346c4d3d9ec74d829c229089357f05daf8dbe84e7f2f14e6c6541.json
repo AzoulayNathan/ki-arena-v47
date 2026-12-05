@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 615119,
+        "ns": 0,
+        "title": "Mugin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472484,
+        "length": 2100,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Mugin",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Mugin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Mugin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Mugin Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mugin Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mugin Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

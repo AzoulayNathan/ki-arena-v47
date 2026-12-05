@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 80
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Imposter Captain Tennille",
+        "pageid": 2202,
+        "size": 16305,
+        "wordcount": 2058,
+        "snippet": "unknown! The card of the <span class=\"searchmatch\">moon</span>... <span class=\"searchmatch\">Dark</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Moon</span>! ” —Imposter <span class=\"searchmatch\">Captain</span> <span class=\"searchmatch\">Tennille</span>, Stardust Crusaders Chapter 15 (128): <span class=\"searchmatch\">Dark</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Moon</span>, Part 2 “ Come, follow",
+        "timestamp": "2026-11-21T21:55:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bandai Candy",
+        "pageid": 208870,
+        "size": 32018,
+        "wordcount": 1244,
+        "snippet": "Hol Horse (Emperor), Rubber Soul (Yellow Temperance), <span class=\"searchmatch\">Dark</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Moon</span>, Imposter <span class=\"searchmatch\">Captain</span> <span class=\"searchmatch\">Tennille</span> Jotaro Kujo Star Platinum Wheel of Fortune Enya the Hag",
+        "timestamp": "2026-08-19T10:37:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chara Heroes",
+        "pageid": 1210,
+        "size": 18778,
+        "wordcount": 1301,
+        "snippet": "Kujo Star Platinum Noriaki Kakyoin Hierophant Green Imposter <span class=\"searchmatch\">Captain</span> <span class=\"searchmatch\">Tennille</span> <span class=\"searchmatch\">Dark</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Moon</span> Strength J. Geil Hanged Man The Sun Yellow Temperance Devo the",
+        "timestamp": "2026-06-08T23:45:09Z"
+      }
+    ]
+  }
+}

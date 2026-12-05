@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ivona Kawski",
+        "pageid": 4765,
+        "size": 2559,
+        "wordcount": 339,
+        "snippet": "",
+        "timestamp": "2026-08-20T10:43:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Owl NPC",
+        "pageid": 6461,
+        "size": 1544,
+        "wordcount": 225,
+        "snippet": "",
+        "timestamp": "2026-06-06T23:02:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bubble Horse",
+        "pageid": 6415,
+        "size": 2445,
+        "wordcount": 375,
+        "snippet": "",
+        "timestamp": "2026-07-20T11:23:17Z"
+      }
+    ]
+  }
+}

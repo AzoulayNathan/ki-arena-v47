@@ -1,0 +1,54 @@
+{
+  "format": "KI_ARENA_COLLECTION_STATE",
+  "version": 1,
+  "key": "kiarena:collection:rewards:v20",
+  "note": "Sauvegarde de test anonymisée — IDs catalogue V25",
+  "state": {
+    "cards": [
+      {
+        "id": "DB:db-goku-adulte-saiyans",
+        "finish": "black",
+        "seed": "TEST-SEED-A",
+        "count": 2,
+        "key": "DB:db-goku-adulte-saiyans|black"
+      },
+      {
+        "id": "DB:db-vegeta-super-saiyan",
+        "finish": "gold",
+        "seed": "TEST-SEED-B",
+        "count": 1,
+        "key": "DB:db-vegeta-super-saiyan|gold"
+      },
+      {
+        "id": "JOJO:jojo-jotaro-kujo-star-platinum-partie-4",
+        "finish": "gold",
+        "seed": "TEST-SEED-F",
+        "count": 1,
+        "key": "JOJO:jojo-jotaro-kujo-star-platinum-partie-4|gold"
+      },
+      {
+        "id": "BERSERK:berserk-guts-guerrier-noir-dragon-slayer",
+        "finish": "black",
+        "seed": "TEST-SEED-G",
+        "count": 1,
+        "key": "BERSERK:berserk-guts-guerrier-noir-dragon-slayer|black"
+      },
+      {
+        "id": "BERSERK:berserk-casca-bande-du-faucon",
+        "finish": "white",
+        "seed": "TEST-SEED-H",
+        "count": 1,
+        "key": "BERSERK:berserk-casca-bande-du-faucon|white"
+      },
+      {
+        "id": "DB:db-arme-epee-z",
+        "finish": "black",
+        "seed": "TEST-SEED-EQ",
+        "count": 1,
+        "key": "DB:db-arme-epee-z|black"
+      }
+    ],
+    "packs": [],
+    "unlocked": true
+  }
+}

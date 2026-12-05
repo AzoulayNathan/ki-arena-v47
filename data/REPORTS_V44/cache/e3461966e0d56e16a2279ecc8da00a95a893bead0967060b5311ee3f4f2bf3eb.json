@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Beasts Pirates",
+        "pageid": 279360,
+        "size": 98426,
+        "wordcount": 15305,
+        "snippet": "",
+        "timestamp": "2026-10-12T07:05:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 978",
+        "pageid": 321503,
+        "size": 6977,
+        "wordcount": 1052,
+        "snippet": "",
+        "timestamp": "2026-01-21T15:43:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Who's-Who",
+        "pageid": 321781,
+        "size": 37972,
+        "wordcount": 5890,
+        "snippet": "",
+        "timestamp": "2026-07-28T16:59:13Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Baratie",
+        "pageid": 306,
+        "size": 10864,
+        "wordcount": 1734,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:15:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Faux Baratie",
+        "pageid": 625339,
+        "size": 5338,
+        "wordcount": 876,
+        "snippet": "",
+        "timestamp": "2026-10-26T15:19:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Baratie",
+        "pageid": 777,
+        "size": 14835,
+        "wordcount": 2451,
+        "snippet": "",
+        "timestamp": "2026-10-08T22:38:41Z"
+      }
+    ]
+  }
+}

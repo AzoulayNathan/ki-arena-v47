@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 617404,
+        "ns": 0,
+        "title": "Asura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472377,
+        "length": 2339,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Asura",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Asura?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Asura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Asura Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Asura Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Goro Goro no Mi",
+        "pageid": 787,
+        "size": 21931,
+        "wordcount": 3369,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:37:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Brook/Aptitudes et Compétences",
+        "pageid": 19085,
+        "size": 16346,
+        "wordcount": 2642,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:57:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Raizo",
+        "pageid": 286037,
+        "size": 31017,
+        "wordcount": 5113,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:40:41Z"
+      }
+    ]
+  }
+}

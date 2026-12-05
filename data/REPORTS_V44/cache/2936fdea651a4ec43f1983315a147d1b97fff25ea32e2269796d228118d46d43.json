@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Juhnde",
+        "pageid": 29474,
+        "size": 1528,
+        "wordcount": 209,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:44:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "289th Hunter Exam",
+        "pageid": 65499,
+        "size": 5736,
+        "wordcount": 829,
+        "snippet": "",
+        "timestamp": "2024-08-29T00:29:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "List of Hunter × Hunter Characters",
+        "pageid": 1932,
+        "size": 2145,
+        "wordcount": 236,
+        "snippet": "",
+        "timestamp": "2025-12-30T19:10:41Z"
+      }
+    ]
+  }
+}

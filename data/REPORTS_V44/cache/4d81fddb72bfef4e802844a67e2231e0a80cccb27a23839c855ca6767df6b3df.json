@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 604725,
+        "ns": 6,
+        "title": "Fichier:Sugamichi Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 114288,
+            "width": 385,
+            "height": 279,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/0a/Sugamichi_Anime_Infobox.png/revision/latest?cb=20220703010705&path-prefix=fr",
+            "thumbwidth": 385,
+            "thumbheight": 279,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/0a/Sugamichi_Anime_Infobox.png/revision/latest?cb=20220703010705&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sugamichi_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=604725",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-07-03T01:07:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sugamichi Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 604726,
+        "ns": 6,
+        "title": "Fichier:Sugamichi et Warazane Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 125025,
+            "width": 562,
+            "height": 376,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Sugamichi_et_Warazane_Manga_Infobox.png/revision/latest?cb=20220703014325&path-prefix=fr",
+            "thumbwidth": 562,
+            "thumbheight": 376,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Sugamichi_et_Warazane_Manga_Infobox.png/revision/latest?cb=20220703014325&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sugamichi_et_Warazane_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=604726",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-07-03T01:43:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sugamichi et Warazane Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 611419,
+        "ns": 6,
+        "title": "Fichier:Sugamichi Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 286874,
+            "width": 600,
+            "height": 600,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b9/Sugamichi_Portrait.png/revision/latest?cb=20241008075244&path-prefix=fr",
+            "thumbwidth": 600,
+            "thumbheight": 600,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b9/Sugamichi_Portrait.png/revision/latest?cb=20241008075244&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Sugamichi_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=611419",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-08T07:52:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sugamichi Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

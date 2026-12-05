@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sabaody Archipelago",
+        "pageid": 8161,
+        "size": 21276,
+        "wordcount": 3372,
+        "snippet": "",
+        "timestamp": "2026-11-29T22:39:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sabaody Park",
+        "pageid": 54344,
+        "size": 2431,
+        "wordcount": 344,
+        "snippet": "",
+        "timestamp": "2026-11-26T23:39:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shakky's Rip-off Bar",
+        "pageid": 10847,
+        "size": 3322,
+        "wordcount": 490,
+        "snippet": "",
+        "timestamp": "2026-12-02T00:29:42Z"
+      }
+    ]
+  }
+}

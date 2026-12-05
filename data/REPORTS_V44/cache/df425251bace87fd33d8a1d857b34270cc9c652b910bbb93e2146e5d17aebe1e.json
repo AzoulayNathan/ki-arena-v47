@@ -1,0 +1,540 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Hoichael",
+        "to": "Michael and Hoichael"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Bee Anne",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Bee_Anne",
+        "editurl": "https://onepiece.fandom.com/wiki/Bee_Anne?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bee_Anne"
+      },
+      {
+        "ns": 0,
+        "title": "Astrid",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Astrid",
+        "editurl": "https://onepiece.fandom.com/wiki/Astrid?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Astrid"
+      },
+      {
+        "ns": 0,
+        "title": "Alpagaman",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Alpagaman",
+        "editurl": "https://onepiece.fandom.com/wiki/Alpagaman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Alpagaman"
+      },
+      {
+        "ns": 0,
+        "title": "Nefertari D. Lillie",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Nefertari_D._Lillie",
+        "editurl": "https://onepiece.fandom.com/wiki/Nefertari_D._Lillie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nefertari_D._Lillie"
+      },
+      {
+        "ns": 0,
+        "title": "Tony-Tony Chopper",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper",
+        "editurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tony-Tony_Chopper"
+      },
+      {
+        "pageid": 1953,
+        "ns": 0,
+        "title": "Sam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2087966,
+        "length": 5458,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sam",
+        "editurl": "https://onepiece.fandom.com/wiki/Sam?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sam",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sam Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sam Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sam Egghead Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sam Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2196,
+        "ns": 0,
+        "title": "Monda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107809,
+        "length": 2815,
+        "fullurl": "https://onepiece.fandom.com/wiki/Monda",
+        "editurl": "https://onepiece.fandom.com/wiki/Monda?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Monda",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Monda Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monda Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monda Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monda Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Porche, Capote, and Monda in Cutie Wagon.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3094,
+        "ns": 0,
+        "title": "Goro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2092311,
+        "length": 4065,
+        "fullurl": "https://onepiece.fandom.com/wiki/Goro",
+        "editurl": "https://onepiece.fandom.com/wiki/Goro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Goro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Goro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goro Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goro Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6583,
+        "ns": 0,
+        "title": "Michael and Hoichael",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108191,
+        "length": 6690,
+        "fullurl": "https://onepiece.fandom.com/wiki/Michael_and_Hoichael",
+        "editurl": "https://onepiece.fandom.com/wiki/Michael_and_Hoichael?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Michael_and_Hoichael",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hoichael Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michael and Hoichael Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michael and Hoichael Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michaell Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SBS39 3 Michael and Hoichael.png"
+          }
+        ]
+      },
+      {
+        "pageid": 10324,
+        "ns": 0,
+        "title": "Kiku (Kuja)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2117607,
+        "length": 1237,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kiku_(Kuja)",
+        "editurl": "https://onepiece.fandom.com/wiki/Kiku_(Kuja)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kiku_(Kuja)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 50273,
+        "ns": 0,
+        "title": "Elmy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108353,
+        "length": 5272,
+        "fullurl": "https://onepiece.fandom.com/wiki/Elmy",
+        "editurl": "https://onepiece.fandom.com/wiki/Elmy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Elmy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Elmy's Golem.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elmy's Golem in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elmy Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elmy Battle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elmy Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elmy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elmy full appearance.png"
+          }
+        ]
+      },
+      {
+        "pageid": 71854,
+        "ns": 0,
+        "title": "Sarfunkel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2109167,
+        "length": 2673,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sarfunkel",
+        "editurl": "https://onepiece.fandom.com/wiki/Sarfunkel?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sarfunkel",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gaimon and Sarfunkel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sarfunkel Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sarfunkel Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sarfunkel Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 140423,
+        "ns": 0,
+        "title": "Seagull Guns Nozdon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131062,
+        "length": 6368,
+        "fullurl": "https://onepiece.fandom.com/wiki/Seagull_Guns_Nozdon",
+        "editurl": "https://onepiece.fandom.com/wiki/Seagull_Guns_Nozdon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Seagull_Guns_Nozdon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Nozdon Anime Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nozdon Episode 0 Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seagull Guns Nozdon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seagull Guns Nozdon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seagull Guns Nozdon concept art.png"
+          }
+        ]
+      },
+      {
+        "pageid": 142045,
+        "ns": 0,
+        "title": "Moyle",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2020153,
+        "length": 3224,
+        "fullurl": "https://onepiece.fandom.com/wiki/Moyle",
+        "editurl": "https://onepiece.fandom.com/wiki/Moyle?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Moyle",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Moyle Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moyle Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moyle Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310849,
+        "ns": 0,
+        "title": "Charlotte Mash",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132896,
+        "length": 4534,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Mash",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Mash?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Mash",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Mash Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Mash Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Mash Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 313351,
+        "ns": 0,
+        "title": "Charlotte Nougat",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126046,
+        "length": 4274,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Nougat",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Nougat?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Nougat",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Nougat Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Nougat Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nougat Full Body.png"
+          }
+        ]
+      },
+      {
+        "pageid": 319578,
+        "ns": 0,
+        "title": "Gama Pyonnosuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116826,
+        "length": 1734,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gama_Pyonnosuke",
+        "editurl": "https://onepiece.fandom.com/wiki/Gama_Pyonnosuke?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gama_Pyonnosuke",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gama Pyonnosuke Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gama Pyonnosuke Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 328061,
+        "ns": 0,
+        "title": "Hyoutauros",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100978,
+        "length": 4379,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hyoutauros",
+        "editurl": "https://onepiece.fandom.com/wiki/Hyoutauros?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hyoutauros",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hyoutauros Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyoutauros Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyoutauros Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy and Hyoutauros.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330566,
+        "ns": 0,
+        "title": "Genrin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104831,
+        "length": 2158,
+        "fullurl": "https://onepiece.fandom.com/wiki/Genrin",
+        "editurl": "https://onepiece.fandom.com/wiki/Genrin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Genrin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Genrin Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Genrin Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348079,
+        "ns": 0,
+        "title": "Chochinman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108002,
+        "length": 2543,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chochinman",
+        "editurl": "https://onepiece.fandom.com/wiki/Chochinman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chochinman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chochinman Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chochinman Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

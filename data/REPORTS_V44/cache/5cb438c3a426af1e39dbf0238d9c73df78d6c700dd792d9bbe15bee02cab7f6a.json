@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616269,
+        "ns": 6,
+        "title": "Fichier:L'Écaillé Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 697706,
+            "width": 1149,
+            "height": 612,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f4/L%27%C3%89caill%C3%A9_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20250215125519&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 409,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f4/L%27%C3%89caill%C3%A9_Anime_Infobox.png/revision/latest?cb=20250215125519&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:L%27%C3%89caill%C3%A9_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616269",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T12:55:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "L'Écaillé Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616270,
+        "ns": 6,
+        "title": "Fichier:L'Écaillé Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 426363,
+            "width": 476,
+            "height": 451,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/78/L%27%C3%89caill%C3%A9_Manga_Infobox.png/revision/latest?cb=20250215125611&path-prefix=fr",
+            "thumbwidth": 476,
+            "thumbheight": 451,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/78/L%27%C3%89caill%C3%A9_Manga_Infobox.png/revision/latest?cb=20250215125611&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:L%27%C3%89caill%C3%A9_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616270",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T12:56:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "L'Écaillé Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616277,
+        "ns": 6,
+        "title": "Fichier:L'Écaillé Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 488507,
+            "width": 680,
+            "height": 680,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/18/L%27%C3%89caill%C3%A9_Portrait.png/revision/latest?cb=20250215155225&path-prefix=fr",
+            "thumbwidth": 680,
+            "thumbheight": 680,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/18/L%27%C3%89caill%C3%A9_Portrait.png/revision/latest?cb=20250215155225&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:L%27%C3%89caill%C3%A9_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616277",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-15T15:52:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "L'Écaillé Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 616289,
+        "ns": 6,
+        "title": "Fichier:L'Écaillé Corps Complet.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 349440,
+            "width": 1040,
+            "height": 306,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/35/L%27%C3%89caill%C3%A9_Corps_Complet.png/revision/latest/scale-to-width-down/768?cb=20250217173411&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 226,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/35/L%27%C3%89caill%C3%A9_Corps_Complet.png/revision/latest?cb=20250217173411&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:L%27%C3%89caill%C3%A9_Corps_Complet.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=616289",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-02-17T17:34:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "L'Écaillé Corps Complet",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

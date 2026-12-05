@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Trafalgar D. Water Law",
+        "pageid": 8554,
+        "size": 16147,
+        "wordcount": 2639,
+        "snippet": "",
+        "timestamp": "2026-11-07T14:40:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Heart Pirates",
+        "pageid": 8606,
+        "size": 31955,
+        "wordcount": 4783,
+        "snippet": "",
+        "timestamp": "2026-03-05T21:30:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Trafalgar D. Water Law/Personality and Relationships",
+        "pageid": 288650,
+        "size": 54778,
+        "wordcount": 9065,
+        "snippet": "",
+        "timestamp": "2026-05-28T15:47:48Z"
+      }
+    ]
+  }
+}

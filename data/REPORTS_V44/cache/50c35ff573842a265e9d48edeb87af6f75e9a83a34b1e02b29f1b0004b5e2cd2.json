@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 113740,
+        "ns": 6,
+        "title": "File:GohanVs.Spice.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 605017,
+            "width": 1280,
+            "height": 719,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/b8/GohanVs.Spice.jpg/revision/latest/scale-to-width-down/768?cb=20180423182927",
+            "thumbwidth": 768,
+            "thumbheight": 431,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/b8/GohanVs.Spice.jpg/revision/latest?cb=20180423182927",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:GohanVs.Spice.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=113740",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-23T18:29:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "GohanVs.Spice",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 437435,
+        "ns": 6,
+        "title": "File:Spice defeated.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 33086,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/0a/Spice_defeated.jpg/revision/latest?cb=20130322003127",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/0a/Spice_defeated.jpg/revision/latest?cb=20130322003127",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Spice_defeated.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=437435",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-03-22T00:31:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spice defeated",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 477651,
+        "ns": 6,
+        "title": "File:Spice transforming.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 334012,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/be/Spice_transforming.png/revision/latest?cb=20131025212659",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/be/Spice_transforming.png/revision/latest?cb=20131025212659",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Spice_transforming.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=477651",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-10-25T21:26:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spice transforming",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 478734,
+        "ns": 6,
+        "title": "File:Spice transformed.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 304555,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/4c/Spice_transformed.png/revision/latest?cb=20131104041007",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/4c/Spice_transformed.png/revision/latest?cb=20131104041007",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Spice_transformed.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=478734",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-11-04T04:10:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spice transformed",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 615706,
+        "ns": 6,
+        "title": "File:Spice.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1284604,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/97/Spice.png/revision/latest/scale-to-width-down/768?cb=20250324225506",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/97/Spice.png/revision/latest?cb=20250324225506",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Spice.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=615706",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-24T22:55:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Spice",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

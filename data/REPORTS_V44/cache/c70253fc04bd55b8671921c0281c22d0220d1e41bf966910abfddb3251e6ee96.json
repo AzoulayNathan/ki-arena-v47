@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 578183,
+        "ns": 0,
+        "title": "Pride Troopers",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2246507,
+        "length": 6142,
+        "fullurl": "https://dragonball.fandom.com/wiki/Pride_Troopers",
+        "editurl": "https://dragonball.fandom.com/wiki/Pride_Troopers?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Pride_Troopers",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Screen Shot 2017-06-25 at 3.07.12 PM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Special Project Toyotarou Drew It!! - Belmod's past.png"
+          }
+        ]
+      }
+    ]
+  }
+}

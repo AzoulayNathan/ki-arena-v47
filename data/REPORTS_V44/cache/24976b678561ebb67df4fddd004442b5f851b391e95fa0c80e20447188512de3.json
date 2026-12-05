@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 6748,
+        "ns": 0,
+        "title": "Blue Planet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-29T19:02:41Z",
+        "lastrevid": 425306,
+        "length": 1868,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Blue_Planet",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Blue_Planet?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Blue_Planet",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BluePlanet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Planet (G.I card).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Planet 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Planet Manga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

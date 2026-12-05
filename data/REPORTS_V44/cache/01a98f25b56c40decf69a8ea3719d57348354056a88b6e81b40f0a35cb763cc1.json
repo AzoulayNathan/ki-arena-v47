@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 593225,
+        "ns": 0,
+        "title": "Kakunsa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:38:49Z",
+        "lastrevid": 2278964,
+        "length": 16073,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kakunsa",
+        "editurl": "https://dragonball.fandom.com/wiki/Kakunsa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kakunsa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Legends Kakunsa (DBL16-08S) Flash Claw (Special Move Arts - Character Illustration).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakunsa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakunsa3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakunsa manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanka2.png"
+          }
+        ]
+      }
+    ]
+  }
+}

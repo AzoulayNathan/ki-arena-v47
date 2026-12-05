@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kunaï",
+        "pageid": 1618,
+        "size": 11214,
+        "wordcount": 1749,
+        "snippet": "",
+        "timestamp": "2026-07-13T12:39:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Étui à Shuriken",
+        "pageid": 67,
+        "size": 327,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2020-08-14T14:14:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lame de Kunaï",
+        "pageid": 25575,
+        "size": 2236,
+        "wordcount": 357,
+        "snippet": "",
+        "timestamp": "2024-07-28T17:36:29Z"
+      }
+    ]
+  }
+}

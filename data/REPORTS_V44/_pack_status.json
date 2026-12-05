@@ -1,0 +1,86 @@
+[
+  {
+    "world": "berserk",
+    "file": "pack-closed.webp",
+    "exists": true,
+    "size": 158060,
+    "md5": "41c8bafdcd"
+  },
+  {
+    "world": "berserk",
+    "file": "pack-open.webp",
+    "exists": true,
+    "size": 168752,
+    "md5": "f306d90116"
+  },
+  {
+    "world": "db",
+    "file": "pack-closed.webp",
+    "exists": true,
+    "size": 45566,
+    "md5": "6dd6efbb42"
+  },
+  {
+    "world": "db",
+    "file": "pack-open.webp",
+    "exists": true,
+    "size": 45036,
+    "md5": "d664163269"
+  },
+  {
+    "world": "hxh",
+    "file": "pack-closed.webp",
+    "exists": true,
+    "size": 53418,
+    "md5": "bbf2e0411c"
+  },
+  {
+    "world": "hxh",
+    "file": "pack-open.webp",
+    "exists": true,
+    "size": 49970,
+    "md5": "f6772a1d89"
+  },
+  {
+    "world": "jojo",
+    "file": "pack-closed.webp",
+    "exists": true,
+    "size": 188198,
+    "md5": "43fa9563bd"
+  },
+  {
+    "world": "jojo",
+    "file": "pack-open.webp",
+    "exists": true,
+    "size": 240494,
+    "md5": "2f0fe0885f"
+  },
+  {
+    "world": "naruto",
+    "file": "pack-closed.webp",
+    "exists": true,
+    "size": 44186,
+    "md5": "9aaf124044"
+  },
+  {
+    "world": "naruto",
+    "file": "pack-open.webp",
+    "exists": true,
+    "size": 43520,
+    "md5": "64b3d93615"
+  },
+  {
+    "world": "onepiece",
+    "file": "pack-closed.webp",
+    "exists": true,
+    "size": 49962,
+    "md5": "5b581a9ef1"
+  },
+  {
+    "world": "onepiece",
+    "file": "pack-open.webp",
+    "exists": true,
+    "size": 48346,
+    "md5": "a9c2dabfa8"
+  }
+]

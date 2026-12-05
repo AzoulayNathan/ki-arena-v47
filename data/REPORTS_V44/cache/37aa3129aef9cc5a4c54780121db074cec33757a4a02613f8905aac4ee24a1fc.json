@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pippin",
+        "pageid": 2629,
+        "size": 723,
+        "wordcount": 119,
+        "snippet": "",
+        "timestamp": "2025-09-05T13:06:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rickert",
+        "pageid": 2313,
+        "size": 1077,
+        "wordcount": 184,
+        "snippet": "",
+        "timestamp": "2025-09-09T16:03:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bazuso",
+        "pageid": 2770,
+        "size": 199,
+        "wordcount": 33,
+        "snippet": "",
+        "timestamp": "2025-10-19T21:57:46Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zeno Zoldik",
+        "pageid": 560,
+        "size": 29899,
+        "wordcount": 4821,
+        "snippet": "",
+        "timestamp": "2026-01-08T00:59:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zzigg Zoldik",
+        "pageid": 5555,
+        "size": 5503,
+        "wordcount": 864,
+        "snippet": "",
+        "timestamp": "2024-07-28T23:20:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Silva Zoldik",
+        "pageid": 360,
+        "size": 21370,
+        "wordcount": 3434,
+        "snippet": "",
+        "timestamp": "2026-01-08T20:53:29Z"
+      }
+    ]
+  }
+}

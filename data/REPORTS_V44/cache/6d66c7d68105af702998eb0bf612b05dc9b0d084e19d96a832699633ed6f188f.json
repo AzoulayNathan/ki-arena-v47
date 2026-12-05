@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kinoko",
+        "pageid": 315263,
+        "size": 5766,
+        "wordcount": 862,
+        "snippet": "",
+        "timestamp": "2026-02-28T16:33:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kinoko Island",
+        "pageid": 280505,
+        "size": 2226,
+        "wordcount": 312,
+        "snippet": "",
+        "timestamp": "2026-04-29T19:39:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kinoko Islands",
+        "pageid": 355207,
+        "size": 1687,
+        "wordcount": 245,
+        "snippet": "",
+        "timestamp": "2026-04-29T19:38:52Z"
+      }
+    ]
+  }
+}

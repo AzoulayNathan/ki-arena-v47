@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zaza",
+        "pageid": 355466,
+        "size": 4299,
+        "wordcount": 665,
+        "snippet": "",
+        "timestamp": "2026-11-22T17:51:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 1182",
+        "pageid": 355039,
+        "size": 9247,
+        "wordcount": 1505,
+        "snippet": "",
+        "timestamp": "2026-05-13T22:37:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 1198",
+        "pageid": 357330,
+        "size": 6138,
+        "wordcount": 996,
+        "snippet": "",
+        "timestamp": "2026-11-29T15:31:38Z"
+      }
+    ]
+  }
+}

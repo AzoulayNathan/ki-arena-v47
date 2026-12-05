@@ -1,0 +1,715 @@
+{
+  "continue": {
+    "imcontinue": "336|DR2017BoingoPreview.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Senator Phillips",
+        "to": "Wilson Phillips"
+      },
+      {
+        "from": "Luca",
+        "to": "Leaky-Eye Luca"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Invisible Baby",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Invisible_Baby",
+        "editurl": "https://jojowiki.com/index.php?title=Invisible_Baby&action=edit",
+        "canonicalurl": "https://jojowiki.com/Invisible_Baby"
+      },
+      {
+        "ns": 0,
+        "title": "Nijimura Father",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Nijimura_Father",
+        "editurl": "https://jojowiki.com/index.php?title=Nijimura_Father&action=edit",
+        "canonicalurl": "https://jojowiki.com/Nijimura_Father"
+      },
+      {
+        "ns": 0,
+        "title": "Poco’s Sister",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Poco%E2%80%99s_Sister",
+        "editurl": "https://jojowiki.com/index.php?title=Poco%E2%80%99s_Sister&action=edit",
+        "canonicalurl": "https://jojowiki.com/Poco%E2%80%99s_Sister"
+      },
+      {
+        "pageid": 135,
+        "ns": 0,
+        "title": "Adams",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362949,
+        "length": 11453,
+        "fullurl": "https://jojowiki.com/Adams",
+        "editurl": "https://jojowiki.com/index.php?title=Adams&action=edit",
+        "canonicalurl": "https://jojowiki.com/Adams",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Adam anime ref1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adam ref anime2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AdamsDeathAnime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AdamsDeathManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AdamsHeadTwist.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:AdamsTongueManipulation.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Attacks Poco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Cow Impersonation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Cow Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Face Melting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Head Twist.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Head Twist Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Long Tongue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Scolding Poco Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Tongue Stepped On.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Zombie Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Zombie Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams Zombie Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams attacks Jonathan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams attacks Jonathan Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adams jumping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Brazil.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Croatia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Greece.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Israel.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Mexico.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Russia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of South Korea.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Thailand.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Turkey.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Ukraine.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the Arab League.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the Czech Republic.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the People's Republic of China.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United Kingdom.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-054.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JumpShopPBPinSet1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MrAdamsPS2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 1 Adams 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 1 Adams 1A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 1 Adams 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 1 Adams 2A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PBMovieJackTheRipperBack-MS.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PBMovieJackTheRipperFront-MS.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PBSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PBSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PS2 Mr. Adams Render.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Quote.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SS Adams Story1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unit Adams.png"
+          }
+        ]
+      },
+      {
+        "pageid": 336,
+        "ns": 0,
+        "title": "Boingo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1366151,
+        "length": 41159,
+        "fullurl": "https://jojowiki.com/Boingo",
+        "editurl": "https://jojowiki.com/index.php?title=Boingo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Boingo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:10thAnniTapeSC.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni MobileTumbler3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime 10th Anniversary Exhibition13.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo's new leaf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoFirstAppManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoIggyManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoNewLeafManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoPPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoStandPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BoingoSuitcaseManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo EOH.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo Infobox Anime.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo Infobox Spinoff.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo explains how to kill Jotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo full color.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo personality.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo retires.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo revenge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo suitcase.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo under box.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo under crate.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingo watches.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boingodetermined.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDHSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDH Boingo Hiding Under Desk.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDH Chapter 11 Cover.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDH Chapter 12 Cover.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDH Chapter 1 Cover B Volume.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDH Chapter 6 Cover.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CDDH Volume 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CandyToyMiniFigure2-3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CandyToyMiniFigure2-3alt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 189.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 190.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 219.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 220 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 220 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaBoingo.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 1426,
+        "ns": 0,
+        "title": "Danny",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1366875,
+        "length": 15310,
+        "fullurl": "https://jojowiki.com/Danny",
+        "editurl": "https://jojowiki.com/index.php?title=Danny&action=edit",
+        "canonicalurl": "https://jojowiki.com/Danny"
+      },
+      {
+        "pageid": 1565,
+        "ns": 0,
+        "title": "Donatella Una",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367653,
+        "length": 7386,
+        "fullurl": "https://jojowiki.com/Donatella_Una",
+        "editurl": "https://jojowiki.com/index.php?title=Donatella_Una&action=edit",
+        "canonicalurl": "https://jojowiki.com/Donatella_Una"
+      },
+      {
+        "pageid": 1788,
+        "ns": 0,
+        "title": "Father Styx",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1362953,
+        "length": 11632,
+        "fullurl": "https://jojowiki.com/Father_Styx",
+        "editurl": "https://jojowiki.com/index.php?title=Father_Styx&action=edit",
+        "canonicalurl": "https://jojowiki.com/Father_Styx"
+      },
+      {
+        "pageid": 1935,
+        "ns": 0,
+        "title": "Gloria Costello",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359198,
+        "length": 11261,
+        "fullurl": "https://jojowiki.com/Gloria_Costello",
+        "editurl": "https://jojowiki.com/index.php?title=Gloria_Costello&action=edit",
+        "canonicalurl": "https://jojowiki.com/Gloria_Costello"
+      },
+      {
+        "pageid": 2040,
+        "ns": 0,
+        "title": "Hayato Kawajiri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367500,
+        "length": 28733,
+        "fullurl": "https://jojowiki.com/Hayato_Kawajiri",
+        "editurl": "https://jojowiki.com/index.php?title=Hayato_Kawajiri&action=edit",
+        "canonicalurl": "https://jojowiki.com/Hayato_Kawajiri"
+      },
+      {
+        "pageid": 2165,
+        "ns": 0,
+        "title": "Holy Kujo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363323,
+        "length": 23666,
+        "fullurl": "https://jojowiki.com/Holy_Kujo",
+        "editurl": "https://jojowiki.com/index.php?title=Holy_Kujo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Holy_Kujo"
+      },
+      {
+        "pageid": 2861,
+        "ns": 0,
+        "title": "Leaky-Eye Luca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363628,
+        "length": 15736,
+        "fullurl": "https://jojowiki.com/Leaky-Eye_Luca",
+        "editurl": "https://jojowiki.com/index.php?title=Leaky-Eye_Luca&action=edit",
+        "canonicalurl": "https://jojowiki.com/Leaky-Eye_Luca"
+      },
+      {
+        "pageid": 3023,
+        "ns": 0,
+        "title": "Mary Joestar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1355758,
+        "length": 6085,
+        "fullurl": "https://jojowiki.com/Mary_Joestar",
+        "editurl": "https://jojowiki.com/index.php?title=Mary_Joestar&action=edit",
+        "canonicalurl": "https://jojowiki.com/Mary_Joestar"
+      },
+      {
+        "pageid": 3376,
+        "ns": 0,
+        "title": "Reimi Sugimoto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1367501,
+        "length": 26299,
+        "fullurl": "https://jojowiki.com/Reimi_Sugimoto",
+        "editurl": "https://jojowiki.com/index.php?title=Reimi_Sugimoto&action=edit",
+        "canonicalurl": "https://jojowiki.com/Reimi_Sugimoto"
+      },
+      {
+        "pageid": 3443,
+        "ns": 0,
+        "title": "Romeo Jisso",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1359188,
+        "length": 8142,
+        "fullurl": "https://jojowiki.com/Romeo_Jisso",
+        "editurl": "https://jojowiki.com/index.php?title=Romeo_Jisso&action=edit",
+        "canonicalurl": "https://jojowiki.com/Romeo_Jisso"
+      },
+      {
+        "pageid": 3445,
+        "ns": 0,
+        "title": "Roses",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363325,
+        "length": 9685,
+        "fullurl": "https://jojowiki.com/Roses",
+        "editurl": "https://jojowiki.com/index.php?title=Roses&action=edit",
+        "canonicalurl": "https://jojowiki.com/Roses"
+      },
+      {
+        "pageid": 3920,
+        "ns": 0,
+        "title": "Shinobu Kawajiri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363561,
+        "length": 16043,
+        "fullurl": "https://jojowiki.com/Shinobu_Kawajiri",
+        "editurl": "https://jojowiki.com/index.php?title=Shinobu_Kawajiri&action=edit",
+        "canonicalurl": "https://jojowiki.com/Shinobu_Kawajiri"
+      },
+      {
+        "pageid": 4148,
+        "ns": 0,
+        "title": "Tattoo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362962,
+        "length": 9641,
+        "fullurl": "https://jojowiki.com/Tattoo",
+        "editurl": "https://jojowiki.com/index.php?title=Tattoo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Tattoo"
+      },
+      {
+        "pageid": 4598,
+        "ns": 0,
+        "title": "Tomoko Higashikata",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363552,
+        "length": 19812,
+        "fullurl": "https://jojowiki.com/Tomoko_Higashikata",
+        "editurl": "https://jojowiki.com/index.php?title=Tomoko_Higashikata&action=edit",
+        "canonicalurl": "https://jojowiki.com/Tomoko_Higashikata"
+      },
+      {
+        "pageid": 4868,
+        "ns": 0,
+        "title": "Wilson Phillips",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363356,
+        "length": 15233,
+        "fullurl": "https://jojowiki.com/Wilson_Phillips",
+        "editurl": "https://jojowiki.com/index.php?title=Wilson_Phillips&action=edit",
+        "canonicalurl": "https://jojowiki.com/Wilson_Phillips"
+      }
+    ]
+  }
+}

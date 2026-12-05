@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Evil Containment Wave",
+        "pageid": 2965,
+        "size": 15893,
+        "wordcount": 2523,
+        "snippet": "",
+        "timestamp": "2026-04-27T06:32:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Mafū-Ba",
+        "pageid": 292707,
+        "size": 3855,
+        "wordcount": 519,
+        "snippet": "",
+        "timestamp": "2026-03-11T08:32:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yuri Sanan",
+        "pageid": 681413,
+        "size": 4782,
+        "wordcount": 661,
+        "snippet": "",
+        "timestamp": "2026-07-03T01:21:39Z"
+      }
+    ]
+  }
+}

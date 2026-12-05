@@ -1,0 +1,433 @@
+{
+  "version": "28.0.0",
+  "counts": {
+    "heroes": 3136,
+    "equipments": 1415,
+    "relics": 316,
+    "all": 4867,
+    "unique_hero_ids": 3136,
+    "unique_item_ids": 1415
+  },
+  "signatureRules": 166,
+  "canonAnchors": 176,
+  "newOps": 19,
+  "totalKeywords": 63,
+  "usedOps": 63,
+  "totalHeroEffects": 7212,
+  "totalEquipmentEffects": 2033,
+  "explicitSignatureHeroCards": 194,
+  "worlds": {
+    "DB": {
+      "heroes": 388,
+      "equipments": 156,
+      "relics": 39,
+      "signatures": 42,
+      "anchored": 45,
+      "rarity": {
+        "common": 128,
+        "uncommon": 105,
+        "rare": 81,
+        "epic": 58,
+        "legendary": 16
+      },
+      "topKeywords": [
+        [
+          "retaliate",
+          127
+        ],
+        [
+          "ward",
+          125
+        ],
+        [
+          "pierce",
+          115
+        ],
+        [
+          "silence",
+          111
+        ],
+        [
+          "haste",
+          101
+        ],
+        [
+          "mark",
+          88
+        ],
+        [
+          "expose",
+          86
+        ],
+        [
+          "aid",
+          85
+        ],
+        [
+          "rescue",
+          27
+        ],
+        [
+          "barrage",
+          21
+        ],
+        [
+          "guardian",
+          20
+        ],
+        [
+          "shatter",
+          17
+        ]
+      ]
+    },
+    "HXH": {
+      "heroes": 504,
+      "equipments": 204,
+      "relics": 51,
+      "signatures": 21,
+      "anchored": 15,
+      "rarity": {
+        "common": 166,
+        "uncommon": 136,
+        "rare": 106,
+        "epic": 76,
+        "legendary": 20
+      },
+      "topKeywords": [
+        [
+          "haste",
+          164
+        ],
+        [
+          "retaliate",
+          163
+        ],
+        [
+          "silence",
+          159
+        ],
+        [
+          "ward",
+          157
+        ],
+        [
+          "aid",
+          151
+        ],
+        [
+          "mark",
+          150
+        ],
+        [
+          "pierce",
+          145
+        ],
+        [
+          "expose",
+          122
+        ],
+        [
+          "rescue",
+          31
+        ],
+        [
+          "purify",
+          20
+        ],
+        [
+          "mend",
+          19
+        ],
+        [
+          "shatter",
+          18
+        ]
+      ]
+    },
+    "NARUTO": {
+      "heroes": 284,
+      "equipments": 116,
+      "relics": 29,
+      "signatures": 29,
+      "anchored": 34,
+      "rarity": {
+        "common": 94,
+        "uncommon": 77,
+        "rare": 60,
+        "epic": 42,
+        "legendary": 11
+      },
+      "topKeywords": [
+        [
+          "ward",
+          90
+        ],
+        [
+          "silence",
+          89
+        ],
+        [
+          "pierce",
+          86
+        ],
+        [
+          "haste",
+          82
+        ],
+        [
+          "retaliate",
+          82
+        ],
+        [
+          "aid",
+          81
+        ],
+        [
+          "expose",
+          73
+        ],
+        [
+          "mark",
+          70
+        ],
+        [
+          "rescue",
+          19
+        ],
+        [
+          "shatter",
+          15
+        ],
+        [
+          "guardian",
+          14
+        ],
+        [
+          "mend",
+          13
+        ]
+      ]
+    },
+    "ONEPIECE": {
+      "heroes": 1577,
+      "equipments": 783,
+      "relics": 158,
+      "signatures": 36,
+      "anchored": 34,
+      "rarity": {
+        "common": 520,
+        "uncommon": 426,
+        "rare": 331,
+        "epic": 237,
+        "legendary": 63
+      },
+      "topKeywords": [
+        [
+          "mark",
+          504
+        ],
+        [
+          "haste",
+          498
+        ],
+        [
+          "ward",
+          497
+        ],
+        [
+          "pierce",
+          488
+        ],
+        [
+          "aid",
+          465
+        ],
+        [
+          "expose",
+          458
+        ],
+        [
+          "retaliate",
+          447
+        ],
+        [
+          "silence",
+          437
+        ],
+        [
+          "rescue",
+          111
+        ],
+        [
+          "shatter",
+          75
+        ],
+        [
+          "guardian",
+          73
+        ],
+        [
+          "purify",
+          55
+        ]
+      ]
+    },
+    "JOJO": {
+      "heroes": 209,
+      "equipments": 84,
+      "relics": 21,
+      "signatures": 31,
+      "anchored": 19,
+      "rarity": {
+        "common": 69,
+        "uncommon": 57,
+        "rare": 44,
+        "epic": 31,
+        "legendary": 8
+      },
+      "topKeywords": [
+        [
+          "mark",
+          69
+        ],
+        [
+          "ward",
+          61
+        ],
+        [
+          "retaliate",
+          54
+        ],
+        [
+          "aid",
+          53
+        ],
+        [
+          "pierce",
+          52
+        ],
+        [
+          "silence",
+          52
+        ],
+        [
+          "haste",
+          44
+        ],
+        [
+          "expose",
+          43
+        ],
+        [
+          "rescue",
+          20
+        ],
+        [
+          "reverberation",
+          12
+        ],
+        [
+          "barrage",
+          11
+        ],
+        [
+          "mend",
+          11
+        ]
+      ]
+    },
+    "BERSERK": {
+      "heroes": 174,
+      "equipments": 72,
+      "relics": 18,
+      "signatures": 35,
+      "anchored": 24,
+      "rarity": {
+        "common": 57,
+        "uncommon": 47,
+        "rare": 37,
+        "epic": 26,
+        "legendary": 7
+      },
+      "topKeywords": [
+        [
+          "retaliate",
+          41
+        ],
+        [
+          "ward",
+          32
+        ],
+        [
+          "haste",
+          32
+        ],
+        [
+          "pierce",
+          32
+        ],
+        [
+          "mark",
+          29
+        ],
+        [
+          "expose",
+          29
+        ],
+        [
+          "aid",
+          28
+        ],
+        [
+          "silence",
+          25
+        ],
+        [
+          "guardian",
+          25
+        ],
+        [
+          "rescue",
+          22
+        ],
+        [
+          "shatter",
+          17
+        ],
+        [
+          "barrage",
+          13
+        ]
+      ]
+    }
+  },
+  "combatQA": {
+    "tests": 1200,
+    "matchedTests": 300,
+    "matchedMeanRounds": 6.29,
+    "matchedMaxRounds": 12,
+    "matchedWinCounts": {
+      "A": 183,
+      "B": 117,
+      "draw": 0
+    },
+    "exceptions": [],
+    "winCounts": {
+      "A": 622,
+      "B": 578,
+      "draw": 0
+    },
+    "meanRounds": 3.5,
+    "neverAttackedKo": true,
+    "oneNormalAttackPerActorPerRound": true,
+    "highPowerWins": 90,
+    "highPowerTotal": 90
+  },
+  "totalEffectsIncludingRelics": 9699,
+  "visualStatusCounts": {
+    "FICHIER_PRESENT_CANON_NON_VERIFIE": 4530,
+    "ILLUSTRATION_ORIGINALE_V27": 328,
+    "ILLUSTRATION_ORIGINALE_V28": 9
+  }
+}

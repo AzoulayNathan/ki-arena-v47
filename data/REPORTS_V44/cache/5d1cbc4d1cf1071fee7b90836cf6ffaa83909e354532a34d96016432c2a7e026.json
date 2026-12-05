@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Piccolo/Power and Abilities",
+        "pageid": 669918,
+        "size": 39226,
+        "wordcount": 6441,
+        "snippet": "",
+        "timestamp": "2026-11-11T19:21:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Piccolo/Misc",
+        "pageid": 669919,
+        "size": 29276,
+        "wordcount": 4432,
+        "snippet": "",
+        "timestamp": "2026-10-14T06:02:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Piccolo",
+        "pageid": 1813,
+        "size": 19956,
+        "wordcount": 3155,
+        "snippet": "",
+        "timestamp": "2026-09-22T03:11:56Z"
+      }
+    ]
+  }
+}

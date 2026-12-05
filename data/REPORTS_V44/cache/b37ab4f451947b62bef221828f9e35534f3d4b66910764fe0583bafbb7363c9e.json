@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 578671,
+        "ns": 6,
+        "title": "File:Liqueur.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 239140,
+            "width": 272,
+            "height": 420,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/65/Liqueur.png/revision/latest?cb=20170225094752",
+            "thumbwidth": 272,
+            "thumbheight": 420,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/65/Liqueur.png/revision/latest?cb=20170225094752",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Liqueur.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=578671",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-02-25T09:47:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Liqueur",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 588233,
+        "ns": 6,
+        "title": "File:Liquir 2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 240049,
+            "width": 1280,
+            "height": 719,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/b3/Liquir_2.jpg/revision/latest/scale-to-width-down/768?cb=20170618023744",
+            "thumbwidth": 768,
+            "thumbheight": 431,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/b3/Liquir_2.jpg/revision/latest?cb=20170618023744",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Liquir_2.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=588233",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-18T02:37:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Liquir 2",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 627190,
+        "ns": 6,
+        "title": "File:Nine-Tailed Liquiir.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 235399,
+            "width": 273,
+            "height": 285,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/06/Nine-Tailed_Liquiir.png/revision/latest?cb=20200919210116",
+            "thumbwidth": 273,
+            "thumbheight": 285,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/06/Nine-Tailed_Liquiir.png/revision/latest?cb=20200919210116",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Nine-Tailed_Liquiir.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=627190",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-19T21:01:16Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nine-Tailed Liquiir",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 653284,
+        "ns": 6,
+        "title": "File:Liquiir character sheet.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64302,
+            "width": 700,
+            "height": 499,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/04/Liquiir_character_sheet.jpg/revision/latest?cb=20200729201749",
+            "thumbwidth": 700,
+            "thumbheight": 499,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/04/Liquiir_character_sheet.jpg/revision/latest?cb=20200729201749",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Liquiir_character_sheet.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=653284",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-29T20:17:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Liquiir character sheet",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 674378,
+        "ns": 6,
+        "title": "File:Liquiir (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 447792,
+            "width": 437,
+            "height": 554,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/ae/Liquiir_%28manga%29.png/revision/latest?cb=20240911153042",
+            "thumbwidth": 437,
+            "thumbheight": 554,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/ae/Liquiir_%28manga%29.png/revision/latest?cb=20240911153042",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Liquiir_(manga).png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=674378",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-11T15:30:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Liquiir (manga)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

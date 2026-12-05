@@ -1,0 +1,64 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 611705,
+        "ns": 0,
+        "title": "Krap",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472102,
+        "length": 5226,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Krap",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Krap?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Krap",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Famille de Kuma.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap Esclave Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap Nika.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap avant l'esclavage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Krap tué par un Dragon Céleste.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tenue d'église de Krap.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hana",
+        "pageid": 329031,
+        "size": 2028,
+        "wordcount": 283,
+        "snippet": "",
+        "timestamp": "2026-06-03T15:53:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hana Hana no Mi",
+        "pageid": 2118,
+        "size": 58681,
+        "wordcount": 9043,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:08:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Iguchi Kameko",
+        "pageid": 352850,
+        "size": 4315,
+        "wordcount": 653,
+        "snippet": "",
+        "timestamp": "2025-12-24T12:05:54Z"
+      }
+    ]
+  }
+}

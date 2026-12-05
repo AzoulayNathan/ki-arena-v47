@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Escargophones",
+        "pageid": 1793,
+        "size": 20177,
+        "wordcount": 2891,
+        "snippet": "",
+        "timestamp": "2026-10-13T14:10:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Escargophone de Tongari",
+        "pageid": 605238,
+        "size": 5189,
+        "wordcount": 819,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:45:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saint Marcus Mars",
+        "pageid": 609891,
+        "size": 32991,
+        "wordcount": 5283,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:06:38Z"
+      }
+    ]
+  }
+}

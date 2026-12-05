@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329538,
+        "ns": 6,
+        "title": "File:Kagero Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39742,
+            "width": 197,
+            "height": 329,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Kagero_Manga_Infobox.png/revision/latest?cb=20210703083528",
+            "thumbwidth": 197,
+            "thumbheight": 329,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Kagero_Manga_Infobox.png/revision/latest?cb=20210703083528",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kagero_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329538",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-03T08:35:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kagero Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329539,
+        "ns": 6,
+        "title": "File:Kagero Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1798776,
+            "width": 1494,
+            "height": 1440,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f3/Kagero_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210703033729",
+            "thumbwidth": 768,
+            "thumbheight": 740,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f3/Kagero_Anime_Infobox.png/revision/latest?cb=20210703033729",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kagero_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329539",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-03T03:37:29Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kagero Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 329540,
+        "ns": 6,
+        "title": "File:Kagero Beasts Pirates Disguise.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 98954,
+            "width": 313,
+            "height": 339,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/a7/Kagero_Beasts_Pirates_Disguise.png/revision/latest?cb=20210703031957",
+            "thumbwidth": 313,
+            "thumbheight": 339,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/a7/Kagero_Beasts_Pirates_Disguise.png/revision/latest?cb=20210703031957",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kagero_Beasts_Pirates_Disguise.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=329540",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-03T03:19:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kagero Beasts Pirates Disguise",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

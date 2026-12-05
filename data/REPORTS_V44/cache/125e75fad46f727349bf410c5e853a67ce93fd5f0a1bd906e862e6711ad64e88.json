@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dalmatian",
+        "pageid": 52917,
+        "size": 6587,
+        "wordcount": 957,
+        "snippet": "",
+        "timestamp": "2026-09-01T20:59:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Watchdog Unit of the Law",
+        "pageid": 2106,
+        "size": 5263,
+        "wordcount": 802,
+        "snippet": "",
+        "timestamp": "2025-11-23T16:08:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sea Beast",
+        "pageid": 260904,
+        "size": 18981,
+        "wordcount": 2979,
+        "snippet": "",
+        "timestamp": "2026-03-06T11:20:25Z"
+      }
+    ]
+  }
+}

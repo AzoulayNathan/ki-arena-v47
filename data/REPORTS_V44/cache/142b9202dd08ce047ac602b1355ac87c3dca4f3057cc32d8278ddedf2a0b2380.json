@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Prince Gles",
+        "pageid": 605987,
+        "size": 9899,
+        "wordcount": 1521,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:56:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Prince",
+        "pageid": 247682,
+        "size": 2478,
+        "wordcount": 350,
+        "snippet": "",
+        "timestamp": "2026-04-13T08:18:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gunyo Gunyo no Mi",
+        "pageid": 609227,
+        "size": 5828,
+        "wordcount": 854,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:27:51Z"
+      }
+    ]
+  }
+}

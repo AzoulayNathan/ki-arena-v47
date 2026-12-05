@@ -1,0 +1,665 @@
+{
+  "continue": {
+    "imcontinue": "5215|ChiChi-Bansho-Fan.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Lance-ki du Ruban Rouge",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Lance-ki_du_Ruban_Rouge",
+        "editurl": "https://dragonball.fandom.com/wiki/Lance-ki_du_Ruban_Rouge?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Lance-ki_du_Ruban_Rouge"
+      },
+      {
+        "ns": 0,
+        "title": "Lames du ninja Murasaki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Lames_du_ninja_Murasaki",
+        "editurl": "https://dragonball.fandom.com/wiki/Lames_du_ninja_Murasaki?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Lames_du_ninja_Murasaki"
+      },
+      {
+        "ns": 0,
+        "title": "Marteau de Goku enfant",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Marteau_de_Goku_enfant",
+        "editurl": "https://dragonball.fandom.com/wiki/Marteau_de_Goku_enfant?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Marteau_de_Goku_enfant"
+      },
+      {
+        "ns": 0,
+        "title": "Chi-Chi Helmet",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Chi-Chi_Helmet",
+        "editurl": "https://dragonball.fandom.com/wiki/Chi-Chi_Helmet?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Chi-Chi_Helmet"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil de Mai du futur",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Fusil_de_Mai_du_futur",
+        "editurl": "https://dragonball.fandom.com/wiki/Fusil_de_Mai_du_futur?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Fusil_de_Mai_du_futur"
+      },
+      {
+        "ns": 0,
+        "title": "Canon du Ruban Rouge",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Canon_du_Ruban_Rouge",
+        "editurl": "https://dragonball.fandom.com/wiki/Canon_du_Ruban_Rouge?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Canon_du_Ruban_Rouge"
+      },
+      {
+        "ns": 0,
+        "title": "Épée de Tao Pai Pai",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_de_Tao_Pai_Pai",
+        "editurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_de_Tao_Pai_Pai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_de_Tao_Pai_Pai"
+      },
+      {
+        "ns": 0,
+        "title": "Yajirobe Katana",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Yajirobe_Katana",
+        "editurl": "https://dragonball.fandom.com/wiki/Yajirobe_Katana?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yajirobe_Katana"
+      },
+      {
+        "ns": 0,
+        "title": "Pistolet de Mai",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Pistolet_de_Mai",
+        "editurl": "https://dragonball.fandom.com/wiki/Pistolet_de_Mai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Pistolet_de_Mai"
+      },
+      {
+        "ns": 0,
+        "title": "Épée des démons",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_des_d%C3%A9mons",
+        "editurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_des_d%C3%A9mons?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_des_d%C3%A9mons"
+      },
+      {
+        "ns": 0,
+        "title": "Arbalète de Mai",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Arbal%C3%A8te_de_Mai",
+        "editurl": "https://dragonball.fandom.com/wiki/Arbal%C3%A8te_de_Mai?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Arbal%C3%A8te_de_Mai"
+      },
+      {
+        "ns": 0,
+        "title": "Fusil de Lunch",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Fusil_de_Lunch",
+        "editurl": "https://dragonball.fandom.com/wiki/Fusil_de_Lunch?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Fusil_de_Lunch"
+      },
+      {
+        "ns": 0,
+        "title": "Future Trunks Sword",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Future_Trunks_Sword",
+        "editurl": "https://dragonball.fandom.com/wiki/Future_Trunks_Sword?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Future_Trunks_Sword"
+      },
+      {
+        "ns": 0,
+        "title": "Canon de Pilaf",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Canon_de_Pilaf",
+        "editurl": "https://dragonball.fandom.com/wiki/Canon_de_Pilaf?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Canon_de_Pilaf"
+      },
+      {
+        "ns": 0,
+        "title": "Bâton de Karin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/B%C3%A2ton_de_Karin",
+        "editurl": "https://dragonball.fandom.com/wiki/B%C3%A2ton_de_Karin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/B%C3%A2ton_de_Karin"
+      },
+      {
+        "ns": 0,
+        "title": "Bâton de Kami",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/B%C3%A2ton_de_Kami",
+        "editurl": "https://dragonball.fandom.com/wiki/B%C3%A2ton_de_Kami?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/B%C3%A2ton_de_Kami"
+      },
+      {
+        "ns": 0,
+        "title": "Épée de Shu",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_de_Shu",
+        "editurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_de_Shu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/%C3%89p%C3%A9e_de_Shu"
+      },
+      {
+        "pageid": 3997,
+        "ns": 0,
+        "title": "Power Pole",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T04:28:28Z",
+        "lastrevid": 2280497,
+        "length": 26321,
+        "fullurl": "https://dragonball.fandom.com/wiki/Power_Pole",
+        "editurl": "https://dragonball.fandom.com/wiki/Power_Pole?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Power_Pole",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:066ARealBind07.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bell.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BossinTheRabbit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Broly Initial Teaser.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai 3 - Power Pole.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai 3 - Power Pole 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai 3 - Power Pole 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai 3 - Power Pole 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ButIReachedTheMoon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cha-La Head-Cha-La - Z Fighters 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Curse of the Blood Rubies - Goku loses his Power Pole.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBD Ep 2 06.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBF32.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBF33.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBF34.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBF35.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBF36.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBFCM 207.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBXV2 Earthling Future Warrior 2 Power Pole Pro (Awoken Skill).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIE MONSTER.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima - Jump Victory Carnival 2024 Visual.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daimao34.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Goku blocks Ginger and Nicky's swords with his Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Goku blocks Nicky's Katana Kogeki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dead Zone - Goku hits Nicky with the Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Flying High in the Clouds Arale Norimaki Goku Cosplay card.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Xenoverse GT Pack 1 Male Future Warrior Power Pole Combo Super Skill (DLC).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Xenoverse GT Pack 1 Male Future Warrior Power Pole Super Skill (DLC).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GGohanGivesPowerPGoku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GeeThanksGoku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginyu outfit2 b3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku's power pole in episode 5.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuChasingTambourine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuNyoiBo.Ep.153.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuReadyToBattleTheMurasakis.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuTellsOolongThatHesNotAsStrongAsHeClaimsToBe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuVsThiefYamcha(DB3).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku defeats Pterodactyl with his Power Pole.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku knees King Piccolo in the chin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku looking Epic.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku reaches Kami's Lookout.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku tail episode 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku wields his Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goku yelling at Oolong.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Last scene.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:LiveGrandpaGohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Makafushigi Adventure! - Goku on the extended Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MoonRabbits.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Popo uses a stick to train Goku 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MurasakiOnTheRopes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Murasaki in pain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Orange Hero - Power Pole.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ouch!!!.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PilafTactics12.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:PowerPoleAttack(Ep35).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Power Leap.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Power Pole's main purpose.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Power pole growing.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBHWM - Great Saiyaman 3's reaction to anomalous SSJ3 Raditz.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shadow GT Goku Power Pole.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Slump.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TE-073.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The World's Strongest - Gohan about to attack Dr. Wheelo with the Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The World's Strongest - Goku and Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The World's Strongest - Goku trips Dr. Wheelo with the Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:The World's Strongest - Piccolo and Goku holding Gohan and the Power Pole.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ultimate Battle 22 - Kid Goku uses Power Pole against Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Power Pole Pro Future Warrior.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xeno Goku appears in the Time Nest (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:YAMCHA owned count 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 4003,
+        "ns": 0,
+        "title": "Z Sword",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-22T19:08:40Z",
+        "lastrevid": 2259081,
+        "length": 15409,
+        "fullurl": "https://dragonball.fandom.com/wiki/Z_Sword",
+        "editurl": "https://dragonball.fandom.com/wiki/Z_Sword?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Z_Sword",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:232-52.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buu's Fury - Gohan holding the Z Sword on the Z Sword Plateau.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS FC6.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dbz234 - (by dbzf.ten.lt) 20120322-21523293.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Birth of a Hero Gohan (Teen) card (Apprentice Supreme Kai Adolescent Gohan with Z Sword UR).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Latent Power Gohan (Teen) card (Apprentice Supreme Kai Adolescent Gohan with Z Sword SSR-UR).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Future Trunks wielding the Z Sword (Digital Color).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanInKaiCostumeWithZSword.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanPlayingWithTheZSword.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanPullingOutTheZSword.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GohanTheZSwordNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan Breaks Z Sword.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan Z Sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gohan pulls the sword out.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Gohan walks toward the Z Sword Plateau.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:LongZSword(SDBZ).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TE-125.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Trunks v Dabura.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ultimate Gohan Z Sword SBAR.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 5215,
+        "ns": 0,
+        "title": "Bansho Fan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-28T01:22:45Z",
+        "lastrevid": 2274154,
+        "length": 7293,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bansho_Fan",
+        "editurl": "https://dragonball.fandom.com/wiki/Bansho_Fan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bansho_Fan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bansho Fan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bansho Fan guide.png"
+          }
+        ]
+      }
+    ]
+  }
+}

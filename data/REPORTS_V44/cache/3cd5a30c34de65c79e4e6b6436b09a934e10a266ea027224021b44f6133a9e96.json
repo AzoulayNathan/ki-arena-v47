@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Demon Child",
+        "pageid": 2079,
+        "size": 9381,
+        "wordcount": 1523,
+        "snippet": "",
+        "timestamp": "2026-01-21T14:50:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Conviction Arc",
+        "pageid": 8747,
+        "size": 8974,
+        "wordcount": 1400,
+        "snippet": "",
+        "timestamp": "2026-02-14T16:05:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Moonlight Boy",
+        "pageid": 9147,
+        "size": 10853,
+        "wordcount": 1702,
+        "snippet": "",
+        "timestamp": "2026-03-25T02:42:19Z"
+      }
+    ]
+  }
+}

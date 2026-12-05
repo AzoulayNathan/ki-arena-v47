@@ -1,0 +1,66 @@
+﻿=== modes CTA snippet ===
+function modes(){const list=E.MODES.filter(m=>modeFilter==='all'||m[3]===modeFilter),visible=expanded?list:list.slice(0,8),m=E.MODES.find(m=>m[0]===S.mode)||E.MODES[0];return `${brand()}${heading('Choix des modes','Chaque mode a ses r├¿gles. Trouve ton prochain d├®fi.')}<div class="tabs">${[['all','Tous'],['solo','Solo'],['arcade','Arcade'],['multi','Entre amis']].map(([v,n])=>button(n,'mode-filter',`data-filter="${v}" aria-pressed="${modeFilter===v}"`,modeFilter===v?'active':'')).join('')}</div><div class="mode-grid">${visible.map(modeTile).join('')}</div>${list.length>8?button(expanded?'R├®duire les modes':'Afficher tous les modes','expand','','quiet center'):''}<div class="mode-focus panel"><div class="mode-focus-art" style="background-image:url('${MODE_ART[m[0]]()}')"></div><div><h2>${icon(m[3]==='multi'?'profile':'modes')}${m[1]}</h2><p>${m[2]}</p><div class="pills"><span>${m[3]==='multi'?'2 ├á 4 joueurs locaux':'Solo'}</span><span>6 univers disponibles</span><span>Sauvegarde automatique</span></div></div><div class="actions dual-cta center">${button('Jouer','start-mode',`data-mode="${m[0]}"`,'primary play-xl')}${R()&&R().phase!=='end'&&m[0]==='solo'?button('Reprendre','page','dat
+
+=== modeTile ===
+function modeTile(m){return `<button class="mode-tile ${S.mode===m[0]?'selected':''}" data-action="mode-preview" data-mode="${m[0]}" style="--art:url('${MODE_ART[m[0]]()}')"><div class="mode-picture"></div><span>${icon(m[3]==='multi'?'profile':m[0]==='solo'?'map':m[0]==='tournament'?'trophy':'modes')}<b>${m[1]}</b></span></button>`}
+function modes(){const list=E.MODES.filter(m=>modeFilter==='all'||m[3]===modeFilter),visible=expanded?list:list.slice(0,8),m=E.MODES.find(m=>m[0]===S.mode)||E.MODES[
+
+=== fightUnit ===
+function fightUnit(f){const h=ALL.byId.get(f.cardId);return `<div class="fighter ${!f.alive?'fallen':''} ${f.team==='B'?'enemy':''}" data-unit="${f.uid}">${card(h,{unit:{attack:f.atk,maxHp:f.maxHp,hp:f.hp,speed:f.speed},compact:true,inspect:false})}<div class="battle-hp"><i style="width:${f.hp/f.maxHp*100}%"></i></div><div class="fighter-meta"><span class="hp-number">${f.hp}/${f.maxHp}</span><span class="shield-number">${f.shield?'Ô¼í '+f.shield:''}</span></div><div class="status-list">${(f.status
+
+=== combat tick KO/cue ===
+cue( 14
+fallen 2
+animate47 2
+type==='ko' 4
+family==='ko' 0
+.fallen 0
+
+=== CSS hits dual-cta/play-xl/mode-focus/fallen ===
+game40 dual-cta 0
+game40 play-xl 0
+game40 mode-focus 13
+game40 mode-cta 0
+game40 fallen 2
+game40 ko-stamp 0
+game40 fighter.fallen 2
+game40 pack-choice 12
+game40 pack-grid 4
+game40 big-pack 1
+game47 dual-cta 0
+game47 play-xl 0
+game47 mode-focus 0
+game47 mode-cta 0
+game47 fallen 2
+game47 ko-stamp 0
+game47 fighter.fallen 2
+game47 pack-choice 6
+game47 pack-grid 0
+game47 big-pack 1
+cards dual-cta 12
+cards play-xl 9
+cards mode-focus 14
+cards mode-cta 0
+cards fallen 0
+cards ko-stamp 0
+cards fighter.fallen 0
+cards pack-choice 15
+cards pack-grid 0
+cards big-pack 5
+
+=== pack md5 ===
+assets\worlds\berserk\pack-closed.webp 158060 41c8bafdcd
+assets\worlds\berserk\pack-open.webp 168752 f306d90116
+assets\worlds\db\pack-closed.webp 64476 af24665503
+assets\worlds\db\pack-open.webp 65014 85d561d98e
+assets\worlds\hxh\pack-closed.webp 69498 69bf4e57dc
+assets\worlds\hxh\pack-open.webp 40290 71e6692c8f
+assets\worlds\jojo\pack-closed.webp 188198 43fa9563bd
+assets\worlds\jojo\pack-open.webp 240494 2f0fe0885f
+assets\worlds\naruto\pack-closed.webp 58044 ac12374f56
+assets\worlds\naruto\pack-open.webp 66694 787c9b01cc
+assets\worlds\onepiece\pack-closed.webp 56568 3a6053673f
+assets\worlds\onepiece\pack-open.webp 92208 ec6ab31f5e
+
+=== cue mapping ===
+function cue(type){if(!S.settings.sound)return;try{if(sound47(audioContext(),type))return}catch{}const reduced=!S.settings.motion||matchMedia('(prefers-reduced-motion: reduce)').matches;const ambient=['menu','map','combat','boss','rest'].includes(type);if(ambient&&reduced)return;try{const a=audioContext(),t=a.currentTime;const table={menu:[220,277,330],map:[196,247,294],combat:[165,220],boss:[98,147,196],rest:[262,330,392],reward:[660,1040],heal:[520,390],ko:[100,35],hit:[180,90],click:[360,100]};const notes=table[type]||table.click;const bus=a.createGain();bus.gain.setValueAtTime(ambient?0.018:0.035,t);bus.gain.exponentialRampToValueAtTime(.001,t+(ambient?0.42:0.24));bus.connect(a.destination);notes.forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain(),at=t+i*(ambient?0.09:0);o.type=type==='hit'||type==='boss'?'triangle':type==='ko'?'sawtooth':'sine';o.frequency.setValueAtTime(f,at);if(notes[i+1]||type==='reward'||type==='ko'||type==='hit')o.frequency.exponentialRampToValueAtTime(Math.max(30,(notes[i+1]||f*.45)),at+(ambient?0.28:0.18));g.gain.setValueAtTime(.001,at);g.gain.l

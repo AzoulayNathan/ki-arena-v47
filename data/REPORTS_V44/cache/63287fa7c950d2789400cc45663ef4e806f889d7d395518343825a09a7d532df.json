@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hokage",
+        "pageid": 1529,
+        "size": 9634,
+        "wordcount": 1477,
+        "snippet": "",
+        "timestamp": "2026-11-24T04:51:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hokage Residence",
+        "pageid": 4534,
+        "size": 1753,
+        "wordcount": 267,
+        "snippet": "",
+        "timestamp": "2024-09-22T00:41:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Requirements for Hokage…!!",
+        "pageid": 81192,
+        "size": 1881,
+        "wordcount": 266,
+        "snippet": "",
+        "timestamp": "2024-05-18T18:07:00Z"
+      }
+    ]
+  }
+}

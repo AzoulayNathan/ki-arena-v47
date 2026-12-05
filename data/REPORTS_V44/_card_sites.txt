@@ -1,0 +1,28 @@
+0: !h?.category?'Combattant':(h.category||'Relique'))} function card(h,{finish='black',unit=null,compact=false,inspect=true,hidden=false,cls=''}={}){if(!h)return '
+1: on="offer" data-index="${i}" aria-pressed="${selected===i}">${card(c.byId.get(of.id),{finish:of.finish,inspect:false,hidden:of.hidden})}</button></section>`).jo
+2: span></div><div class="pre-team">${r.units.slice(0,5).map(u=>card(c.byId.get(u.cardId),{finish:u.finish,unit:u})).join('')}</div><div class="versus">VS</div><di
+3: rsus">VS</div><div class="pre-team enemy">${r.enemies.map(u=>card(c.byId.get(u.cardId),{unit:u})).join('')}</div><div class="side-title">Adversaires <span>${r.e
+4: allen':''} ${f.team==='B'?'enemy':''}" data-unit="${f.uid}">${card(h,{unit:{attack:f.atk,maxHp:f.maxHp,hp:f.hp,speed:f.speed},compact:true,inspect:false})}<div 
+5: .rewards.map(o=>`<section class="reward-option panel">${o.id?card(c.byId.get(o.id),{finish:o.finish||'black',hidden:o.hidden,inspect:!o.hidden}):`<div class="bo
+6: p-grid">${r.stock.map(o=>`<section class="panel shop-offer">${card(c.byId.get(o.id),{finish:o.finish})}${button(o.bought?'Acquis':icon('coin')+' '+o.cost,'buy',
+7: s.team.slice(0,8).map(u=>`<div class="${u.hp<=0?'dead':''}">${card(ALL.byId.get(u.cardId),{unit:u,finish:u.finish})}<small>${u.hp<=0?'Tombé au combat':'Survivan
+8: hit" data-action="collection-select" data-id="${esc(x.id)}">${card(x,{finish:filter.finish,inspect:false,compact:true})}</button><button class="favorite ${S.fav
+9: </div></section><aside class="panel collection-detail">${h?`${card(h,{finish:filter.finish})}${details(h,null,filter.finish)}${button('Voir en grand','inspect',
+10: ack">${icon('star')}<b>KI ARENA</b></div><div class="front">${card(ALL.byId.get(o.id),{finish:o.finish,inspect:false})}</div></div></button>`).join('')}</div></
+11:  ${f==='white'?'Blanche':f==='gold'?'Spéciale':'Noire'}</h3>${card(h,{finish:f})}</section>`})).join('')}</div>`} function profile(){return `${brand()}${heading
+12: ss="mini-offers">${m.offers.map(id=>`<section class="panel">${card(c.byId.get(id))}${button('Choisir · '+E.miniPrice(c.byId.get(id))+' KI','mini-pick',`data-id=
+13: >`).join('')}</div>`}<div class="mini-team">${m.team.map(id=>card(c.byId.get(id),{compact:true})).join('')}</div>`} else if(m.mode==='auto5'){body=m.phase==='pr
+14: ="duel-pick" data-id="${esc(id)}" ${m.answer?'disabled':''}>${card(c.byId.get(id),{inspect:false})}${m.answer?`<b>Puissance : ${E.power(c.byId.get(id))}</b>`:''
+15: lse if(m.mode==='rank'){body=`<div class="rank-layout"><div>${card(c.byId.get(m.queue[m.round]))}<span class="eyebrow center">CARTE ${m.round+1}/5</span></div><
+16: disabled':''}>${m.flipped.includes(i)||m.matched.includes(i)?card(c.byId.get(id),{inspect:false}):`<div class="memory-back">${icon('star')}<b>KI ARENA</b></div>
+17: ">${ids.map((id,i)=>`<div><b>${m.mode==='relay'?i+1:'✦'}</b>${card(c.byId.get(id),{inspect:false})}</div>`).join('')}</div><div class="actions center">${button(
+18: y-pick" data-index="${i}" ${m.phase!=='play'?'disabled':''}>${card(c.byId.get(id),{inspect:false})}</button>`).join('')}</div>`}else{body+=`<div class="sequence
+19: y-pick" data-index="${i}" ${m.phase!=='play'?'disabled':''}>${card(c.byId.get(id),{inspect:false})}</button>`).join('')}</div>`}if(m.phase==='feedback')body+=`<
+20: quipe est prête.</h2><div class="mini-team">${m.team.map(id=>card(c.byId.get(id))).join('')}</div><p>${m.mode==='tournament'?'Remporte trois combats pour gagner
+21: p.votes.map((id,i)=>`<div><h3>${esc(p.players[i].name)}</h3>${card(c.byId.get(id))}</div>`).join('')}</div>${button(p.round===4?'Voir la synthèse':'Duel suivant
+22: de==='cup'?'party-pick':'party-vote'}" data-id="${esc(id)}">${card(c.byId.get(id),{inspect:false})}</button>`).join('')}</div>`:`<div class="party-single">${car
+23: e})}</button>`).join('')}</div>`:`<div class="party-single">${card(c.byId.get(p.offer))}<div class="party-decisions">${p.mode==='auction'?`<span class="bid-valu
+24: .map(g=>`<div class="${pendingEquip===g.uid?'selected':''}">${card(c.byId.get(g.cardId),{finish:g.finish})}${button('Attribuer / utiliser','equip-select',`data-
+25: ls de la carte';content=h?`<div class="inspect-layout"><div>${card(h,{finish:modal.finish||'black',unit:u,inspect:false})}</div><div>${details(h,u,modal.finish)
+26: · ${x.depth} étapes</p><div class="end-team">${x.team.map(u=>card(ALL.byId.get(u.cardId),{unit:u,finish:u.finish})).join('')}</div></div>`:''}else{title='Réglag
+27: ays"></div><span class="eyebrow">${esc(reveal.label)}</span>${card(reveal.h,{finish:reveal.finish||'black',inspect:false})}<h2>${esc(reveal.h.name)}</h2><div cl

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bikal",
+        "pageid": 594182,
+        "size": 7206,
+        "wordcount": 1060,
+        "snippet": "",
+        "timestamp": "2026-10-29T06:09:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kakunsa",
+        "pageid": 593225,
+        "size": 16073,
+        "wordcount": 2485,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:38:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kamikaze Fireballs",
+        "pageid": 588118,
+        "size": 3603,
+        "wordcount": 518,
+        "snippet": "",
+        "timestamp": "2026-05-25T15:48:46Z"
+      }
+    ]
+  }
+}

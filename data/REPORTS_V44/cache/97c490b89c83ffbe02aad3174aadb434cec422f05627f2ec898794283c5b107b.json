@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hannyabal",
+        "pageid": 11016,
+        "size": 25354,
+        "wordcount": 3964,
+        "snippet": "",
+        "timestamp": "2026-09-29T21:50:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Polearm",
+        "pageid": 85187,
+        "size": 17413,
+        "wordcount": 2775,
+        "snippet": "",
+        "timestamp": "2026-07-26T15:41:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Murakumogiri",
+        "pageid": 316435,
+        "size": 8190,
+        "wordcount": 1153,
+        "snippet": "",
+        "timestamp": "2026-06-11T09:41:55Z"
+      }
+    ]
+  }
+}

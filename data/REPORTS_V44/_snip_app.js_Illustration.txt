@@ -1,0 +1,1 @@
+n `${brand()}${heading('Atelier des cartes','Sept raretés. Trois finitions. Une illustration plus ouverte lorsque la rareté augmente.')}<div class="atelier-grid">${E.RARITIES.flatMap(r=>['black','white','gold'].map(f=>{const h=E.catalog([S.

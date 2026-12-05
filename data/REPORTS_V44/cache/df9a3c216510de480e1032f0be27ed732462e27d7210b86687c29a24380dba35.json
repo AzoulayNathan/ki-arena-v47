@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gon Freecss",
+        "pageid": 230,
+        "size": 80524,
+        "wordcount": 13500,
+        "snippet": "",
+        "timestamp": "2026-01-08T00:30:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nen",
+        "pageid": 332,
+        "size": 41322,
+        "wordcount": 6896,
+        "snippet": "",
+        "timestamp": "2026-09-14T15:22:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Techniques de Nen",
+        "pageid": 1671,
+        "size": 44380,
+        "wordcount": 6533,
+        "snippet": "",
+        "timestamp": "2022-12-20T23:32:43Z"
+      }
+    ]
+  }
+}

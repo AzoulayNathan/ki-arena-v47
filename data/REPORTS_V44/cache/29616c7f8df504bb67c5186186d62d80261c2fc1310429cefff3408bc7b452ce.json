@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Polpo",
+        "pageid": 3704,
+        "size": 9519,
+        "wordcount": 1513,
+        "snippet": "",
+        "timestamp": "2026-10-31T06:56:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Black Sabbath",
+        "pageid": 1511,
+        "size": 9407,
+        "wordcount": 1531,
+        "snippet": "",
+        "timestamp": "2024-11-16T22:24:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giorno Giovanna",
+        "pageid": 2307,
+        "size": 56483,
+        "wordcount": 9309,
+        "snippet": "",
+        "timestamp": "2026-11-05T12:13:55Z"
+      }
+    ]
+  }
+}

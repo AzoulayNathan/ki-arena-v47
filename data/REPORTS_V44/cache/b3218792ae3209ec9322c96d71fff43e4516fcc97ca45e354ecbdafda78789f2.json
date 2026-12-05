@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Quitela",
+        "pageid": 578210,
+        "size": 14643,
+        "wordcount": 2238,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:48:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "God of Destruction's Cunning",
+        "pageid": 594259,
+        "size": 1623,
+        "wordcount": 219,
+        "snippet": "",
+        "timestamp": "2022-07-12T01:33:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kuru",
+        "pageid": 578253,
+        "size": 4827,
+        "wordcount": 702,
+        "snippet": "",
+        "timestamp": "2026-05-13T20:44:22Z"
+      }
+    ]
+  }
+}

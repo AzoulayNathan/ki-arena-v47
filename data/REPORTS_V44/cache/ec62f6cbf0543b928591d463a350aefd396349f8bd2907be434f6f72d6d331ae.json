@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zamasu",
+        "pageid": 551537,
+        "size": 35442,
+        "wordcount": 5737,
+        "snippet": "",
+        "timestamp": "2026-07-30T22:47:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fused Zamasu",
+        "pageid": 566712,
+        "size": 67058,
+        "wordcount": 10793,
+        "snippet": "",
+        "timestamp": "2026-12-02T06:17:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zamasu (disambiguation)",
+        "pageid": 565901,
+        "size": 2333,
+        "wordcount": 364,
+        "snippet": "",
+        "timestamp": "2026-11-02T03:45:10Z"
+      }
+    ]
+  }
+}

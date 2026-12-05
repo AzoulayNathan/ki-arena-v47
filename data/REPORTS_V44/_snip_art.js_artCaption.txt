@@ -1,0 +1,1 @@
+p'; export const artStatus43=g=>artRecord43(g)?.status||'MISSING'; export const artCaption43=g=>({LOCAL_SUBJECT_REVIEWED:'Extrait local : sujet visible, provenance et droits à confirmer.',EDITORIAL_ATLAS_COMPOSITION:'Illustration éditoriale

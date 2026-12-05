@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 604724,
+        "ns": 0,
+        "title": "Sugamichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472532,
+        "length": 3246,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sugamichi",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sugamichi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sugamichi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Sugamichi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sugamichi Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sugamichi et Warazane Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

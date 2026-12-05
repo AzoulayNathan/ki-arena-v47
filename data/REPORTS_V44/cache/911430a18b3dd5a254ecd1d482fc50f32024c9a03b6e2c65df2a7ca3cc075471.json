@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Durandal",
+        "pageid": 28558,
+        "size": 3772,
+        "wordcount": 548,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:27:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cavendish",
+        "pageid": 25062,
+        "size": 43355,
+        "wordcount": 6941,
+        "snippet": "",
+        "timestamp": "2026-11-10T23:56:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 654",
+        "pageid": 154300,
+        "size": 6709,
+        "wordcount": 1045,
+        "snippet": "",
+        "timestamp": "2026-06-26T14:09:40Z"
+      }
+    ]
+  }
+}

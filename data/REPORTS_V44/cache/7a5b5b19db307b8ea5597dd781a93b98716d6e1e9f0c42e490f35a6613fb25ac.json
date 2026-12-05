@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 15681,
+        "ns": 0,
+        "title": "Frog",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-01T18:21:47Z",
+        "lastrevid": 422164,
+        "length": 4689,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Frog",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Frog?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Frog",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frog Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP83 Frog Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

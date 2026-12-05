@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chapitre 265",
+        "pageid": 807,
+        "size": 6078,
+        "wordcount": 978,
+        "snippet": "",
+        "timestamp": "2026-02-17T12:31:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 261",
+        "pageid": 752,
+        "size": 9154,
+        "wordcount": 1516,
+        "snippet": "",
+        "timestamp": "2026-02-17T06:57:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Clan d'Ener",
+        "pageid": 2881,
+        "size": 4226,
+        "wordcount": 639,
+        "snippet": "",
+        "timestamp": "2025-05-02T07:50:53Z"
+      }
+    ]
+  }
+}

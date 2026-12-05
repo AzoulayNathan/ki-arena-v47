@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 17
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hermit Purple/fr",
+        "pageid": 128507,
+        "size": 12706,
+        "wordcount": 1773,
+        "snippet": "représente la carte <span class=\"searchmatch\">de</span> Tarot <span class=\"searchmatch\">de</span> l&#039;ermite, qui symbolise l&#039;introspection et la contemplation, ce qui est représenté dans les pouvoirs <span class=\"searchmatch\">de</span> divination <span class=\"searchmatch\">de</span> ce Stand. The",
+        "timestamp": "2026-11-20T01:03:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Atum/fr",
+        "pageid": 141986,
+        "size": 8390,
+        "wordcount": 974,
+        "snippet": "“ Mon Stand peut voir l&#039;état <span class=\"searchmatch\">de</span> l&#039;âme <span class=\"searchmatch\">de</span> mes adversaires comme un <span class=\"searchmatch\">appareil</span> <span class=\"searchmatch\">de</span> vision nocturne. L&#039;âme <span class=\"searchmatch\">de</span> ment jamais. ” —Telence, Chapter 236 Atum (アトゥム神",
+        "timestamp": "2026-11-19T20:24:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rohan Kishibe/fr",
+        "pageid": 125893,
+        "size": 37354,
+        "wordcount": 6043,
+        "snippet": "obsessionnel <span class=\"searchmatch\">de</span> Rohan à son égard, il accepte aussi souvent <span class=\"searchmatch\">de</span> l&#039;aider par gentillesse. Koichi toléra <span class=\"searchmatch\">de</span> moins en moins les pires aspects <span class=\"searchmatch\">de</span> l&#039;arrogance <span class=\"searchmatch\">de</span> Rohan",
+        "timestamp": "2026-11-20T01:34:33Z"
+      }
+    ]
+  }
+}

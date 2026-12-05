@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Irumi Zoldik",
+        "pageid": 347,
+        "size": 41669,
+        "wordcount": 6751,
+        "snippet": "",
+        "timestamp": "2025-10-21T03:18:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kirua Zoldik",
+        "pageid": 323,
+        "size": 73466,
+        "wordcount": 12156,
+        "snippet": "",
+        "timestamp": "2026-06-08T12:23:02Z"
+      }
+    ]
+  }
+}

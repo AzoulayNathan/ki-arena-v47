@@ -1,0 +1,743 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Aladdin",
+        "to": "Aladine"
+      },
+      {
+        "from": "Ronse",
+        "to": "Lonz"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Kumaé",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kuma%C3%A9",
+        "editurl": "https://onepiece.fandom.com/wiki/Kuma%C3%A9?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kuma%C3%A9"
+      },
+      {
+        "ns": 0,
+        "title": "Smack",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Smack",
+        "editurl": "https://onepiece.fandom.com/wiki/Smack?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Smack"
+      },
+      {
+        "pageid": 2044,
+        "ns": 0,
+        "title": "Jinbe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2130854,
+        "length": 8615,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jinbe",
+        "editurl": "https://onepiece.fandom.com/wiki/Jinbe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jinbe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinbe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinbe Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8313,
+        "ns": 0,
+        "title": "Mr. Shimizu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2134138,
+        "length": 3380,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mr._Shimizu",
+        "editurl": "https://onepiece.fandom.com/wiki/Mr._Shimizu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mr._Shimizu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mr. Shimizu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Shimizu Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Shimizu Episode of Arabasta Prologue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. Shimizu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8377,
+        "ns": 0,
+        "title": "Okome",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1765492,
+        "length": 1585,
+        "fullurl": "https://onepiece.fandom.com/wiki/Okome",
+        "editurl": "https://onepiece.fandom.com/wiki/Okome?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Okome",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Okome Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Okome Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 20883,
+        "ns": 0,
+        "title": "Lonz",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T20:16:45Z",
+        "lastrevid": 2139131,
+        "length": 4196,
+        "fullurl": "https://onepiece.fandom.com/wiki/Lonz",
+        "editurl": "https://onepiece.fandom.com/wiki/Lonz?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lonz",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lonz Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lonz Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lonz Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lonz Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lonz as a Young Marine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vista vs. Lonz.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whitebeard Defeats Lonz.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51748,
+        "ns": 0,
+        "title": "Kinga",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100316,
+        "length": 5055,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kinga",
+        "editurl": "https://onepiece.fandom.com/wiki/Kinga?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kinga",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Blond Kinga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga Second Design Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga Second Design Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga Second Design Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinga at Momonosuke's Birth.png"
+          }
+        ]
+      },
+      {
+        "pageid": 75437,
+        "ns": 0,
+        "title": "Aladine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T18:34:51Z",
+        "lastrevid": 2139432,
+        "length": 17896,
+        "fullurl": "https://onepiece.fandom.com/wiki/Aladine",
+        "editurl": "https://onepiece.fandom.com/wiki/Aladine?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Aladine",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Aladine Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aladine Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aladine Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aladine Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aladine and Jinbe at Otohime's Funeral.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aladine at Age 33.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinbe's Remnant Followers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Oven vs. Aladine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Praline Hugs Aladine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sun Pirates Tend to Pekoms.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tiger's Death.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141146,
+        "ns": 0,
+        "title": "Galaxy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2116832,
+        "length": 3302,
+        "fullurl": "https://onepiece.fandom.com/wiki/Galaxy",
+        "editurl": "https://onepiece.fandom.com/wiki/Galaxy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Galaxy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Galaxy Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Galaxy Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 197551,
+        "ns": 0,
+        "title": "Gaburu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2102872,
+        "length": 4843,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gaburu",
+        "editurl": "https://onepiece.fandom.com/wiki/Gaburu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gaburu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gaburu Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gaburu Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gaburu Grandma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gaburu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 229332,
+        "ns": 0,
+        "title": "Ginko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2129679,
+        "length": 4828,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ginko",
+        "editurl": "https://onepiece.fandom.com/wiki/Ginko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ginko",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ginko Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginko Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 276036,
+        "ns": 0,
+        "title": "Jack",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2119924,
+        "length": 40812,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jack",
+        "editurl": "https://onepiece.fandom.com/wiki/Jack?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jack",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Inuarashi vs. Jack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack's Face Unmasked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack's Shotels.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack's Temper.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack And His Crew Defeated By Zunesha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Attacks Mokomo Dukedom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Mammoth Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Punishes Sheepshead.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Recovering.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Temporarily Incapacitated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jack at Age 8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Log Jack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mokomo Dukedom Poisoned.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Oden Ittoryu Inu Spire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shutenmaru Attacks Jack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zou Zou no Mi, Model Mammoth Beast Form.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310854,
+        "ns": 0,
+        "title": "Charlotte Marble",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126053,
+        "length": 3961,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Marble",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Marble?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Marble",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Marble Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Marble Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Marble Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marble Lookalike in Film Red.png"
+          }
+        ]
+      },
+      {
+        "pageid": 314917,
+        "ns": 0,
+        "title": "Madilloman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2063148,
+        "length": 4390,
+        "fullurl": "https://onepiece.fandom.com/wiki/Madilloman",
+        "editurl": "https://onepiece.fandom.com/wiki/Madilloman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Madilloman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Madilloman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Madilloman Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316464,
+        "ns": 0,
+        "title": "Didit",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T11:56:04Z",
+        "lastrevid": 2139353,
+        "length": 3044,
+        "fullurl": "https://onepiece.fandom.com/wiki/Didit",
+        "editurl": "https://onepiece.fandom.com/wiki/Didit?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Didit",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Didit Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Didit Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Didit Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sabo's Parents Horrified in the Anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 324653,
+        "ns": 0,
+        "title": "Dachoman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2041883,
+        "length": 3154,
+        "fullurl": "https://onepiece.fandom.com/wiki/Dachoman",
+        "editurl": "https://onepiece.fandom.com/wiki/Dachoman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dachoman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Dachoman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dachoman Initial Anime Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dachoman Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dachoman Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 347460,
+        "ns": 0,
+        "title": "Hiro Gomon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126550,
+        "length": 2600,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hiro_Gomon",
+        "editurl": "https://onepiece.fandom.com/wiki/Hiro_Gomon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hiro_Gomon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hiro Gomon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiro Gomon Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 347874,
+        "ns": 0,
+        "title": "Ageha Woman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107457,
+        "length": 5600,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ageha_Woman",
+        "editurl": "https://onepiece.fandom.com/wiki/Ageha_Woman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ageha_Woman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Anime Defeat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ageha Woman Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 349033,
+        "ns": 0,
+        "title": "Tomozo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104868,
+        "length": 2144,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tomozo",
+        "editurl": "https://onepiece.fandom.com/wiki/Tomozo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tomozo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tomozo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomozo Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 349036,
+        "ns": 0,
+        "title": "Zururin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2114036,
+        "length": 2178,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zururin",
+        "editurl": "https://onepiece.fandom.com/wiki/Zururin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zururin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Zururin Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zururin Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Monaka",
+        "pageid": 534549,
+        "size": 16201,
+        "wordcount": 2598,
+        "snippet": "",
+        "timestamp": "2026-08-06T18:32:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "A Chaotic Victory Party! Showdown at Last?! Monaka vs. Goku!",
+        "pageid": 549857,
+        "size": 10349,
+        "wordcount": 1616,
+        "snippet": "",
+        "timestamp": "2026-10-15T02:30:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Seal of Planet Pot-au-feu Secrets of the Unleashed Superhuman Water!",
+        "pageid": 549863,
+        "size": 10015,
+        "wordcount": 1537,
+        "snippet": "",
+        "timestamp": "2026-10-01T00:13:45Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yasuda",
+        "pageid": 72491,
+        "size": 3171,
+        "wordcount": 474,
+        "snippet": "",
+        "timestamp": "2026-11-27T18:31:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yasuda/Image Gallery",
+        "pageid": 92514,
+        "size": 433,
+        "wordcount": 46,
+        "snippet": "",
+        "timestamp": "2024-06-20T19:50:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Borizoi",
+        "pageid": 74509,
+        "size": 3051,
+        "wordcount": 447,
+        "snippet": "",
+        "timestamp": "2026-11-27T18:28:04Z"
+      }
+    ]
+  }
+}

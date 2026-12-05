@@ -1,0 +1,2 @@
+if(kind==='relic'){const relic=take(r,c.relics.filter(x=>!r.relics.includes(x.id)&&x.tier<=Math.min(4,1+r.act+(r.node?.kind==='boss'?1:0))));r.coins+=45;return relic?[{type:'heal',amount:.35,token:uid()},{type:'relic',id:relic.id,token:uid()}]:[{type:'heal',amount:.45,token:uid()}]}
+const seen=new Set(r.units.map(u=>u.person));let pool=kind==='hero'?c.heroes.filter(h=>!seen.has(h.person)&&h.percentile<Math.min(.95,.39+r.act*.12+r.step*.015)&&h.pe

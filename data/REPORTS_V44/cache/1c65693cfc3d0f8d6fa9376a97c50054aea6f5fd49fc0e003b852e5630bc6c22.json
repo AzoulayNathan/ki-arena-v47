@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 370
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Diamond is Unbreakable (CD)",
+        "pageid": 1470,
+        "size": 4201,
+        "wordcount": 272,
+        "snippet": "Diamond is Unbreakable. <span class=\"searchmatch\">The</span> two CDs were bundled with <span class=\"searchmatch\">the</span> 6th and 13th volumes of <span class=\"searchmatch\">the</span> season. <span class=\"searchmatch\">The</span> first covers Josuke, <span class=\"searchmatch\">Okuyasu</span>, and Koichi&#039;s investigation",
+        "timestamp": "2026-04-18T04:58:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Okuyasu Nijimura",
+        "pageid": 3218,
+        "size": 29770,
+        "wordcount": 5273,
+        "snippet": "Higashikata... I, <span class=\"searchmatch\">Okuyasu</span> <span class=\"searchmatch\">Nijimura</span> will eliminate you with my Stand, <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Hand</span>! ” —<span class=\"searchmatch\">Okuyasu</span> <span class=\"searchmatch\">Nijimura</span>, Diamond is Unbreakable Chapter 9 (274): <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Nijimura</span> Brothers",
+        "timestamp": "2026-11-24T22:54:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bandai Gashapon",
+        "pageid": 245510,
+        "size": 76855,
+        "wordcount": 5646,
+        "snippet": "Josuke Higashikata, <span class=\"searchmatch\">Okuyasu</span> <span class=\"searchmatch\">Nijimura</span>, Koichi Hirose, Rohan Kishibe, Jotaro Kujo, Yoshikage Kira Gallery Josuke Higashikata <span class=\"searchmatch\">Okuyasu</span> <span class=\"searchmatch\">Nijimura</span> Koichi Hirose Rohan",
+        "timestamp": "2026-12-02T17:24:24Z"
+      }
+    ]
+  }
+}

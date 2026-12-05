@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Evil Containment Wave",
+        "pageid": 2965,
+        "size": 15893,
+        "wordcount": 2523,
+        "snippet": "",
+        "timestamp": "2026-04-27T06:32:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Evil Containment Wave Reflection",
+        "pageid": 393208,
+        "size": 2980,
+        "wordcount": 411,
+        "snippet": "",
+        "timestamp": "2026-10-28T01:44:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bin Shimada",
+        "pageid": 25805,
+        "size": 25922,
+        "wordcount": 3958,
+        "snippet": "",
+        "timestamp": "2026-11-22T03:41:26Z"
+      }
+    ]
+  }
+}

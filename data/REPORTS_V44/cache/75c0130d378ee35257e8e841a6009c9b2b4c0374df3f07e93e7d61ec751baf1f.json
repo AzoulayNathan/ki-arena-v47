@@ -1,0 +1,730 @@
+{
+  "continue": {
+    "imcontinue": "1698|Blackbeard_Pirate_Warriors_4.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Kerville",
+        "to": "Baskerville"
+      },
+      {
+        "from": "Komir",
+        "to": "Comil"
+      },
+      {
+        "from": "Zott",
+        "to": "Zotto"
+      },
+      {
+        "from": "Matryoseka",
+        "to": "Matryo Princesses"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Chien-manchot",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Chien-manchot",
+        "editurl": "https://onepiece.fandom.com/wiki/Chien-manchot?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chien-manchot"
+      },
+      {
+        "ns": 0,
+        "title": "Gardes Tsumegeri",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Gardes_Tsumegeri",
+        "editurl": "https://onepiece.fandom.com/wiki/Gardes_Tsumegeri?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gardes_Tsumegeri"
+      },
+      {
+        "pageid": 1520,
+        "ns": 0,
+        "title": "Roronoa Zoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137443,
+        "length": 17152,
+        "fullurl": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",
+        "editurl": "https://onepiece.fandom.com/wiki/Roronoa_Zoro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Roronoa_Zoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roronoa Zoro Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1528,
+        "ns": 0,
+        "title": "Rob Lucci",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138878,
+        "length": 61012,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rob_Lucci",
+        "editurl": "https://onepiece.fandom.com/wiki/Rob_Lucci?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rob_Lucci",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Anonymous Broker Replacing Rob Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Awakened Zoans Retaining Personality.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blueno Saves CP9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9's Independent Report.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9 Early.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CP9 Stands on the Tower of Justice.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early W7 designs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jabra and Lucci Rivalry.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Leopard Lucci Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Log CP9.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci's Armament Haki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci's CP9 Report Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci's Egghead Arc Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Age 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci And Hattori's Coats in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Battle Experience.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Fighting Luffy With Shigan Madara.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Hybrid Form Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Jumputi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Leopard Water Battle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci New Year Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci One Piece Green.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Post Timeskip Leopard Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Post Timeskip Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Pre Timeskip Leopard Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Silhouette Punk Hazard.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Super Grand Battle X.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Warriors 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci and Hattori Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci and Hattori Water Battle.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci and Hattori at Enies Lobby.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci casual outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci in Film Gold.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci in Stampede.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neko Neko no Mi, Model Leopard Human-Beast Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Neko Neko no Mi Model Leopard Awakened Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Burning Blood Film Gold Rob Lucci & Hattori (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Rob Lucci Unlimited Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece World Seeker Lucci Beast mode.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci's San Faldo Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci's Second San Faldo Mask.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci - Battles of the Great Era of Piracy- Dark Justice.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci - Silken Seam.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Awakened Beast Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Bull Costume Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci CP0 Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Darkness Justice Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Egghead Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Halloween Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Human-Beast Form One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci One Piece Odyssey.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci One Py Berry Match.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Pirate Warriors.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Shirtless Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Shirtless Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Slaughters Soldiers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Stampede Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci Unlimited World Red.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci as a Child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rob Lucci timeskip Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shigan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shipwright Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Spandam and Lucci at Dressrosa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stussy Dodges Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Teenage Lucci.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro Faces Lucci.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1676,
+        "ns": 0,
+        "title": "Comil",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121728,
+        "length": 5789,
+        "fullurl": "https://onepiece.fandom.com/wiki/Comil",
+        "editurl": "https://onepiece.fandom.com/wiki/Comil?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Comil",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli Small.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Comil's Face Closeup.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Comil Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Comil Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Comil Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Comil Young Marine Film Z.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Comil as a Young Marine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1698,
+        "ns": 0,
+        "title": "Marshall D. Teach",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T18:13:49Z",
+        "lastrevid": 2139710,
+        "length": 86423,
+        "fullurl": "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+        "editurl": "https://onepiece.fandom.com/wiki/Marshall_D._Teach?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard's Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard 3 to 4 Years Ago Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard Admiral Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard At Age 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard During TS Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard Emperor Power Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard Hungry Days.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blackbeard New Year Thousand Storm.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2093,
+        "ns": 0,
+        "title": "Baskerville",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126302,
+        "length": 13331,
+        "fullurl": "https://onepiece.fandom.com/wiki/Baskerville",
+        "editurl": "https://onepiece.fandom.com/wiki/Baskerville?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Baskerville"
+      },
+      {
+        "pageid": 2305,
+        "ns": 0,
+        "title": "Mikazuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2105439,
+        "length": 4472,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mikazuki",
+        "editurl": "https://onepiece.fandom.com/wiki/Mikazuki?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mikazuki"
+      },
+      {
+        "pageid": 51802,
+        "ns": 0,
+        "title": "Great Michael",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108364,
+        "length": 2728,
+        "fullurl": "https://onepiece.fandom.com/wiki/Great_Michael",
+        "editurl": "https://onepiece.fandom.com/wiki/Great_Michael?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Great_Michael"
+      },
+      {
+        "pageid": 71424,
+        "ns": 0,
+        "title": "Outlook III",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2083957,
+        "length": 5948,
+        "fullurl": "https://onepiece.fandom.com/wiki/Outlook_III",
+        "editurl": "https://onepiece.fandom.com/wiki/Outlook_III?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Outlook_III"
+      },
+      {
+        "pageid": 300403,
+        "ns": 0,
+        "title": "Queen Mama Chanter",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-23T05:43:36Z",
+        "lastrevid": 2124130,
+        "length": 6383,
+        "fullurl": "https://onepiece.fandom.com/wiki/Queen_Mama_Chanter",
+        "editurl": "https://onepiece.fandom.com/wiki/Queen_Mama_Chanter?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Queen_Mama_Chanter"
+      },
+      {
+        "pageid": 307643,
+        "ns": 0,
+        "title": "Matryo Princesses",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121787,
+        "length": 2663,
+        "fullurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses",
+        "editurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Matryo_Princesses"
+      },
+      {
+        "pageid": 315260,
+        "ns": 0,
+        "title": "Zotto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2096146,
+        "length": 2669,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zotto",
+        "editurl": "https://onepiece.fandom.com/wiki/Zotto?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zotto"
+      },
+      {
+        "pageid": 316075,
+        "ns": 0,
+        "title": "Zabo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100030,
+        "length": 4260,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zabo",
+        "editurl": "https://onepiece.fandom.com/wiki/Zabo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zabo"
+      },
+      {
+        "pageid": 316446,
+        "ns": 0,
+        "title": "Ahiru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137093,
+        "length": 4329,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ahiru",
+        "editurl": "https://onepiece.fandom.com/wiki/Ahiru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ahiru"
+      },
+      {
+        "pageid": 324831,
+        "ns": 0,
+        "title": "Crocodile",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2135312,
+        "length": 71029,
+        "fullurl": "https://onepiece.fandom.com/wiki/Crocodile",
+        "editurl": "https://onepiece.fandom.com/wiki/Crocodile?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Crocodile"
+      },
+      {
+        "pageid": 326032,
+        "ns": 0,
+        "title": "Zangirimaru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104837,
+        "length": 4180,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zangirimaru",
+        "editurl": "https://onepiece.fandom.com/wiki/Zangirimaru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zangirimaru"
+      },
+      {
+        "pageid": 329417,
+        "ns": 0,
+        "title": "Wakasa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104780,
+        "length": 2090,
+        "fullurl": "https://onepiece.fandom.com/wiki/Wakasa",
+        "editurl": "https://onepiece.fandom.com/wiki/Wakasa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Wakasa"
+      },
+      {
+        "pageid": 329485,
+        "ns": 0,
+        "title": "Cezar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2111988,
+        "length": 2036,
+        "fullurl": "https://onepiece.fandom.com/wiki/Cezar",
+        "editurl": "https://onepiece.fandom.com/wiki/Cezar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cezar"
+      },
+      {
+        "pageid": 330430,
+        "ns": 0,
+        "title": "Takao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104818,
+        "length": 2250,
+        "fullurl": "https://onepiece.fandom.com/wiki/Takao",
+        "editurl": "https://onepiece.fandom.com/wiki/Takao?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Takao"
+      }
+    ]
+  }
+}

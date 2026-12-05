@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pakunoda",
+        "pageid": 267,
+        "size": 37062,
+        "wordcount": 6050,
+        "snippet": "",
+        "timestamp": "2025-01-24T23:35:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "York Shin",
+        "pageid": 576,
+        "size": 45934,
+        "wordcount": 7624,
+        "snippet": "",
+        "timestamp": "2024-06-09T17:48:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Korutopi Tonofumeiru",
+        "pageid": 271,
+        "size": 22453,
+        "wordcount": 3656,
+        "snippet": "",
+        "timestamp": "2024-04-26T22:30:20Z"
+      }
+    ]
+  }
+}

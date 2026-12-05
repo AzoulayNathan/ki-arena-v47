@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 74508,
+        "ns": 0,
+        "title": "Kishita",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T18:29:31Z",
+        "lastrevid": 426290,
+        "length": 2109,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Kishita",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Kishita?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Kishita",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kishita.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kishita apologizing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

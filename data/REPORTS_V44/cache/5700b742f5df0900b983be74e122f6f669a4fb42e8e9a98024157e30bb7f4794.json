@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5937,
+        "ns": 0,
+        "title": "Tapikar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-05-30T06:25:18Z",
+        "lastrevid": 105379,
+        "length": 2015,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Tapikar",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Tapikar?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Tapikar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Tapikar-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapikar.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapikar ebauche.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapikar par Toyotarô.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-03-14-18h42m55s46.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-03-14-18h43m12s204.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Vlcap-2014-03-14-18h43m26s97.png"
+          }
+        ]
+      }
+    ]
+  }
+}

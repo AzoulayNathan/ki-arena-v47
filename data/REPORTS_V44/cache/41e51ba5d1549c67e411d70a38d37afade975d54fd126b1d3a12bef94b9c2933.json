@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4800,
+        "ns": 0,
+        "title": "Michiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-11T11:59:52Z",
+        "lastrevid": 424327,
+        "length": 2550,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Michiro",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Michiro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Michiro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michirou (2011).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michirou 1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Michirou Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

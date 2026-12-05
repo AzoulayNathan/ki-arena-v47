@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Likke",
+        "pageid": 38976,
+        "size": 2258,
+        "wordcount": 300,
+        "snippet": "",
+        "timestamp": "2026-08-23T12:43:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Trace (G.I card)",
+        "pageid": 19105,
+        "size": 3609,
+        "wordcount": 469,
+        "snippet": "",
+        "timestamp": "2026-07-27T10:32:20Z"
+      }
+    ]
+  }
+}

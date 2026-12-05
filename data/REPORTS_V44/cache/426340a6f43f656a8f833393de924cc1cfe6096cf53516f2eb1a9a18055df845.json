@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Revolutionary Army",
+        "pageid": 1666,
+        "size": 39601,
+        "wordcount": 6032,
+        "snippet": "",
+        "timestamp": "2026-05-22T10:46:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Solo Revolution",
+        "pageid": 344327,
+        "size": 3582,
+        "wordcount": 512,
+        "snippet": "",
+        "timestamp": "2026-02-02T00:36:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Log of Turbulent Revolution - The Revolutionary Army Maneuvers in Secret!",
+        "pageid": 347631,
+        "size": 2357,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2025-04-16T06:06:26Z"
+      }
+    ]
+  }
+}

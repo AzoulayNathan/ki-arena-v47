@@ -1,0 +1,28 @@
+{
+  "JOJO": {
+    "label": "JoJo",
+    "accent": "#f4d06b",
+    "menu": "assets/worlds/jojo/menu-desktop.webp",
+    "mobile": "assets/worlds/jojo/menu-mobile.webp",
+    "selection": "assets/worlds/jojo/world-select.webp",
+    "thumbnail": "assets/worlds/jojo/world-thumb.webp",
+    "emblem": "assets/worlds/jojo/emblem.svg",
+    "packClosed": "assets/worlds/jojo/pack-closed.webp",
+    "packOpen": "assets/worlds/jojo/pack-open.webp",
+    "menuPosition": "65% center",
+    "mobilePosition": "center 35%"
+  },
+  "BERSERK": {
+    "label": "Berserk",
+    "accent": "#ef6269",
+    "menu": "assets/worlds/berserk/menu-desktop.webp",
+    "mobile": "assets/worlds/berserk/menu-mobile.webp",
+    "selection": "assets/worlds/berserk/world-select.webp",
+    "thumbnail": "assets/worlds/berserk/world-thumb.webp",
+    "emblem": "assets/worlds/berserk/emblem.svg",
+    "packClosed": "assets/worlds/berserk/pack-closed.webp",
+    "packOpen": "assets/worlds/berserk/pack-open.webp",
+    "menuPosition": "65% center",
+    "mobilePosition": "center 35%"
+  }
+}

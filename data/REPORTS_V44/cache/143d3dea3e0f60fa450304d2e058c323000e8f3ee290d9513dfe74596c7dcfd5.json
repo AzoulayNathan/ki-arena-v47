@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Serizawa",
+        "pageid": 329422,
+        "size": 2084,
+        "wordcount": 301,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:10:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "List of Canon Characters/Names S-Z",
+        "pageid": 344365,
+        "size": 42951,
+        "wordcount": 4321,
+        "snippet": "",
+        "timestamp": "2026-11-12T22:12:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 915",
+        "pageid": 309480,
+        "size": 5255,
+        "wordcount": 850,
+        "snippet": "",
+        "timestamp": "2024-08-24T06:08:49Z"
+      }
+    ]
+  }
+}

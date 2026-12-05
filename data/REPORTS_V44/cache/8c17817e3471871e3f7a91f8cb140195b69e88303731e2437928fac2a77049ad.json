@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 14122,
+        "ns": 6,
+        "title": "Fichier:Dieu kaio du nord.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 372789,
+            "width": 576,
+            "height": 432,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/f2/Dieu_kaio_du_nord.png/revision/latest?cb=20150903200004&path-prefix=fr",
+            "thumbwidth": 576,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/f2/Dieu_kaio_du_nord.png/revision/latest?cb=20150903200004&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Dieu_kaio_du_nord.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=14122",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-03T20:00:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dieu kaio du nord",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 14123,
+        "ns": 6,
+        "title": "Fichier:Kaîô Shin du Nord tranche majin boo.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 370207,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/32/Ka%C3%AE%C3%B4_Shin_du_Nord_tranche_majin_boo.png/revision/latest?cb=20150903200932&path-prefix=fr",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/32/Ka%C3%AE%C3%B4_Shin_du_Nord_tranche_majin_boo.png/revision/latest?cb=20150903200932&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Ka%C3%AE%C3%B4_Shin_du_Nord_tranche_majin_boo.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=14123",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-03T20:09:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kaîô Shin du Nord tranche majin boo",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 14137,
+        "ns": 6,
+        "title": "Fichier:Vlcap-2015-09-03-22h09m11s431.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 314770,
+            "width": 704,
+            "height": 396,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/de/Vlcap-2015-09-03-22h09m11s431.png/revision/latest?cb=20150903204044&path-prefix=fr",
+            "thumbwidth": 704,
+            "thumbheight": 396,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/de/Vlcap-2015-09-03-22h09m11s431.png/revision/latest?cb=20150903204044&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Vlcap-2015-09-03-22h09m11s431.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=14137",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-03T20:40:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vlcap-2015-09-03-22h09m11s431",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 21041,
+        "ns": 6,
+        "title": "Fichier:Kaio-Shin du nord.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 138202,
+            "width": 324,
+            "height": 557,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/a6/Kaio-Shin_du_nord.png/revision/latest?cb=20170403200917&path-prefix=fr",
+            "thumbwidth": 324,
+            "thumbheight": 557,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/a6/Kaio-Shin_du_nord.png/revision/latest?cb=20170403200917&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Kaio-Shin_du_nord.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=21041",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-04-03T20:09:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kaio-Shin du nord",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Onigumo",
+        "pageid": 5984,
+        "size": 9563,
+        "wordcount": 1450,
+        "snippet": "",
+        "timestamp": "2026-09-01T20:59:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vergo",
+        "pageid": 161463,
+        "size": 39320,
+        "wordcount": 6293,
+        "snippet": "",
+        "timestamp": "2026-10-16T02:24:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maki Maki no Mi",
+        "pageid": 325977,
+        "size": 6593,
+        "wordcount": 996,
+        "snippet": "",
+        "timestamp": "2025-02-09T02:55:02Z"
+      }
+    ]
+  }
+}

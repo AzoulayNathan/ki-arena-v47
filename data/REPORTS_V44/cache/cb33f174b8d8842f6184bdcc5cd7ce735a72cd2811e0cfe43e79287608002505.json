@@ -1,0 +1,687 @@
+{
+  "continue": {
+    "imcontinue": "25|Le_Rassemblement_des_cinq_Kage_!.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Chōza Akimichi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dza_Akimichi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dza_Akimichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dza_Akimichi"
+      },
+      {
+        "ns": 0,
+        "title": "Tajima Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Tajima_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Tajima_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Tajima_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Fū",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/F%C5%AB",
+        "editurl": "https://naruto.fandom.com/fr/wiki/F%C5%AB?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/F%C5%AB"
+      },
+      {
+        "ns": 0,
+        "title": "Sasuke Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Sasuke_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Sasuke_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Sasuke_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Chōji Akimichi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dji_Akimichi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dji_Akimichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dji_Akimichi"
+      },
+      {
+        "ns": 0,
+        "title": "Kagami Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kagami_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kagami_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kagami_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Kidōmaru",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kid%C5%8Dmaru",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kid%C5%8Dmaru?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kid%C5%8Dmaru"
+      },
+      {
+        "ns": 0,
+        "title": "Fugaku Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Fugaku_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Fugaku_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Fugaku_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Kankurō",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kankur%C5%8D",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kankur%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kankur%C5%8D"
+      },
+      {
+        "pageid": 22,
+        "ns": 0,
+        "title": "Kakashi Hatake",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-12T23:11:14Z",
+        "lastrevid": 221696,
+        "length": 131408,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kakashi_Hatake",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kakashi_Hatake?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kakashi_Hatake",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Arcanes Lunaires.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Virgo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto et Kakashi discutant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Escouade de Huit Hommes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hatake Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Inton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi Démasqué.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi Hatake.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi Hokage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi Partie III.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi au téléphone.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi durant l'attaque du Démon Renard.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi enseignant à Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Gaï viennent en aide à Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Iruka.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Naruto vs Obito.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Obito ensemble.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Obito se transpercent mutuellement.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi et Yamato freinant Madara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi maîtrisant Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi meurt après avoir utilisé le Mangekyô Sharingan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi sauve Obito (Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi tue Rin avec le Chidori.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi vs Kakuzu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi vs Koji.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi vs Nue.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi vs Orochimaru.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi vs pain.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KakashivsZabuza.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kamui.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'escouade des Crocs Traqueurs.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le retour du Sharingan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le secret du Ninjutsu Spatio-Temporel.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le suicide de Sakumo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mangekyô Sharingan Kakashi.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Minato arrête Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mort de Haku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Obito disparaît.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Obito et Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Racine Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sharingan Triple.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sharingan de Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sommet des Cinq Kage (The Last).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stats-Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Susanô de Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yôton (Yang) Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zabuza VS Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Éclair Pourfendeur.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe Minato.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 25,
+        "ns": 0,
+        "title": "Gaara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-07T23:08:44Z",
+        "lastrevid": 218720,
+        "length": 111701,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Gaara",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Gaara?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Gaara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Arrivée des cinq Kage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Arsenal de Limaille de Fer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Capricorn.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Attaque Ultime - Lance de Shukaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bruine de Sable Successive.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Conseil des Kage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Deuxième tenue de Gaara dans la Partie I.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Défense absolue du Shukaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:En tant qu'ami.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fratrie du sable.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Partie I.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Partie II.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Partie III.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Piège Jôki Bôi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara arrête la météorite.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara ayant perdu le contrôle.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara contre Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara dans la Partie II.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara en larme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara essayant de tuer Lee.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara et Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara et Shukaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara partiellement transformé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara protégeant les spectateurs.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara ramené à la vie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara sauvant Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara supervisant les examens.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara vs Momoshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Invités au mariage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jôki Bôi1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Karura et Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katasuke faisant son rapport sur Kawaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kimimaro vs Gaara Rock Lee.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kumomaru.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La volonté de Karura en Gaara.png"
+          }
+        ]
+      },
+      {
+        "pageid": 536,
+        "ns": 0,
+        "title": "Baki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 211595,
+        "length": 7003,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Baki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Baki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Baki"
+      },
+      {
+        "pageid": 878,
+        "ns": 0,
+        "title": "Tayuya",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-07T23:08:44Z",
+        "lastrevid": 221517,
+        "length": 26134,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Tayuya",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Tayuya?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Tayuya"
+      },
+      {
+        "pageid": 1157,
+        "ns": 0,
+        "title": "Zabuza Momochi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 210846,
+        "length": 31943,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Zabuza_Momochi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Zabuza_Momochi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Zabuza_Momochi"
+      },
+      {
+        "pageid": 1766,
+        "ns": 0,
+        "title": "Kitsuchi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 212310,
+        "length": 9674,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kitsuchi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kitsuchi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kitsuchi"
+      },
+      {
+        "pageid": 1954,
+        "ns": 0,
+        "title": "Fuguki Suikazan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 213908,
+        "length": 4043,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Fuguki_Suikazan",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Fuguki_Suikazan?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Fuguki_Suikazan"
+      },
+      {
+        "pageid": 2211,
+        "ns": 0,
+        "title": "Chiriku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-03-09T23:37:43Z",
+        "lastrevid": 222647,
+        "length": 3830,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Chiriku",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Chiriku?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Chiriku"
+      },
+      {
+        "pageid": 2899,
+        "ns": 0,
+        "title": "Blue B",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-05-11T23:07:16Z",
+        "lastrevid": 223200,
+        "length": 3232,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Blue_B",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Blue_B?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Blue_B"
+      },
+      {
+        "pageid": 14977,
+        "ns": 0,
+        "title": "Butsuma Senju",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 210850,
+        "length": 4567,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Butsuma_Senju",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Butsuma_Senju?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Butsuma_Senju"
+      },
+      {
+        "pageid": 16899,
+        "ns": 0,
+        "title": "Aoda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-09-09T14:42:20Z",
+        "lastrevid": 215324,
+        "length": 6128,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Aoda",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Aoda?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Aoda"
+      }
+    ]
+  }
+}

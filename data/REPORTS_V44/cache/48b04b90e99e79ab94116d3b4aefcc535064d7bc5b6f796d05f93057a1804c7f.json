@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Noriaki Kakyoin",
+        "pageid": 2268,
+        "size": 40872,
+        "wordcount": 6621,
+        "snippet": "",
+        "timestamp": "2025-07-29T21:22:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Yellow Temperance (épisode)",
+        "pageid": 2466,
+        "size": 5381,
+        "wordcount": 896,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:41:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo",
+        "pageid": 2196,
+        "size": 72978,
+        "wordcount": 12385,
+        "snippet": "",
+        "timestamp": "2026-05-17T11:46:34Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 13530,
+        "ns": 0,
+        "title": "Sodom et Gomorrhe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472523,
+        "length": 5330,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sodom_et_Gomorrhe",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sodom_et_Gomorrhe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sodom_et_Gomorrhe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Franky Family Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gomorrhe Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodo Mortar.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodom Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodom et Gomorrah.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodom et Gomorrhe Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodom et Gomorrhe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodom et Gomorrhe Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sodome & gomorrhe.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

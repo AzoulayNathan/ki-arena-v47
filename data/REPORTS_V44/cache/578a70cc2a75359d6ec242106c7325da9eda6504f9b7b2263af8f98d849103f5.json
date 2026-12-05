@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Grand Chef",
+        "pageid": 12861,
+        "size": 3688,
+        "wordcount": 567,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:22:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Potentiel Libéré",
+        "pageid": 43967,
+        "size": 1723,
+        "wordcount": 248,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:46:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Prêtre",
+        "pageid": 19213,
+        "size": 10493,
+        "wordcount": 1699,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:08:48Z"
+      }
+    ]
+  }
+}

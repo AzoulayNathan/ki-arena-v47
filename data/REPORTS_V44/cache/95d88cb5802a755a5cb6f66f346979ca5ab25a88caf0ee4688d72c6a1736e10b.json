@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Technique de Sabre du Samouraï",
+        "pageid": 27358,
+        "size": 2976,
+        "wordcount": 444,
+        "snippet": "",
+        "timestamp": "2025-04-24T23:00:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Samouraï",
+        "pageid": 2222,
+        "size": 3087,
+        "wordcount": 499,
+        "snippet": "",
+        "timestamp": "2023-12-27T14:38:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épée",
+        "pageid": 7829,
+        "size": 3464,
+        "wordcount": 545,
+        "snippet": "",
+        "timestamp": "2024-04-29T14:55:06Z"
+      }
+    ]
+  }
+}

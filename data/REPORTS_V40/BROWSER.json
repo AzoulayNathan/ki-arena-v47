@@ -1,0 +1,570 @@
+{
+  "checks": [
+    {
+      "key": "01-accueil",
+      "screen": "home",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nTON PROCHAIN CHAPITRE COMMENCE ICI\nÉcris ta\nlégende.\n\nCompose ton équipe, traverse les "
+    },
+    {
+      "key": "page-worlds",
+      "screen": "worlds",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des mondes\n\nExplore les univers légendaires de KI ARENA.\n\n"
+    },
+    {
+      "key": "page-modes",
+      "screen": "modes",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des modes\n\nChaque mode a ses règles. Trouve ton prochain d"
+    },
+    {
+      "key": "page-collection",
+      "screen": "collection",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nCollection / Inventaire\n\n4788 cartes · 0 exemplaires distincts a"
+    },
+    {
+      "key": "page-packs",
+      "screen": "packs",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nLa salle des packs\n\nChaque carte révélée rejoint ta collection.\n"
+    },
+    {
+      "key": "page-profile",
+      "screen": "profile",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nTon Panthéon\n\nLes expéditions passent. Leurs histoires restent.\n"
+    },
+    {
+      "key": "packs-50-revelees",
+      "screen": "packs",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nLa salle des packs\n\nChaque carte révélée rejoint ta collection.\n"
+    },
+    {
+      "key": "inspection",
+      "screen": "collection",
+      "phase": "",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nCollection / Inventaire\n\n4788 cartes · 50 exemplaires distincts "
+    },
+    {
+      "key": "pick-grande-revelation",
+      "screen": "run",
+      "phase": "draft",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n1 / 5\nÉquipe & sac\nQuitter\nRECRUTEMENT · CHOIX 2/7\nChoisis ton allié.\n Équipe actuelle (1/5)\nMist"
+    },
+    {
+      "key": "parcours-carte",
+      "screen": "run",
+      "phase": "map",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nKI ARENA · DRAGON BALL\nLa route s’ouvre.\n\nChapitre 1 · 0/10 étapes · C"
+    },
+    {
+      "key": "combat-cartes-en-mouvement",
+      "passed": true
+    },
+    {
+      "key": "parcours-animation",
+      "screen": "run",
+      "phase": "combat",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nROUND 1\nLe choc des mondes.\nⅡ Pause\nVitesse ×1\nTerminer le combat →\nTO"
+    },
+    {
+      "key": "parcours-bilan",
+      "screen": "run",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nUNE HISTOIRE À CONSERVER\nExpédition terminée.\n1\nvictoires\n0\nboss vaincus\n0\nalliés perdu"
+    },
+    {
+      "key": "export-import-profil-collection",
+      "passed": true
+    },
+    {
+      "key": "import-invalide-aucune-mutation",
+      "passed": true
+    },
+    {
+      "key": "atelier-21-finitions",
+      "screen": "atelier",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nAtelier des cartes\n\nSept raretés. Trois finitions. Une illustrat"
+    },
+    {
+      "key": "mode-pairs",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nPaires du destin\n0/6 paires\n0 tentatives\nKI ARENA\nKI ARENA\nKI ARENA\nKI ARENA\nKI ARENA\nKI ARENA\nKI ARENA\nKI A"
+    },
+    {
+      "key": "result-pairs",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nPaires du destin\nDÉFI TERMINÉ\nToutes les paires réunies.\n\n6 tentatives pour six paires.\n\nRejouer\nChoisir un autre mod"
+    },
+    {
+      "key": "mode-intruder",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nUn visage de trop\nManche 1/5\n0 point(s)\nMémorise ces cinq visages.\n✦\nÉPIQUE\nPiccolo\nPotentiel libéré\n925\n406"
+    },
+    {
+      "key": "result-intruder",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nUn visage de trop\nDÉFI TERMINÉ\n5 points\n\nChaque tirage est une nouvelle occasion de progresser.\n\nRejouer\nChoisir un a"
+    },
+    {
+      "key": "mode-relay",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nRelais des signes\nRelais 1/3\n0 point(s)\n3 chances\nRetiens l’ordre de gauche à droite.\n1\nÉPIQUE\nMohito\nBase\n9"
+    },
+    {
+      "key": "result-relay",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nRelais des signes\nDÉFI TERMINÉ\n3 points\n\nChaque tirage est une nouvelle occasion de progresser.\n\nRejouer\nChoisir un a"
+    },
+    {
+      "key": "mode-rank",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nBlind Rank\nRARE\nKuru\nBase\n719\n235\n156\nCARTE 1/5\n#1\nPlacer cette carte ici\n#2\nPlacer cette carte ici\n#3\nPlace"
+    },
+    {
+      "key": "result-rank",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nBlind Rank\nDÉFI TERMINÉ\n1 point\n\nLe classement repose sur la somme ATQ + PV max + VIT.\n\n#1\nKuru\n1110\n#2\nSuke-san\n412\n"
+    },
+    {
+      "key": "mode-duel",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nPower Duel\nManche 1/10\n 3 vies\n0 bonnes réponses\nQui possède le plus de puissance totale ?\nCOMMUNE\nPotage\nBa"
+    },
+    {
+      "key": "result-duel",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nPower Duel\nDÉFI TERMINÉ\n0 point\n\nChaque tirage est une nouvelle occasion de progresser.\n\nRejouer\nChoisir un autre mod"
+    },
+    {
+      "key": "mode-draft",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nDraft Budget\n Budget 100 KI\n0/5 cartes choisies\nRARE\nGarlic Jr.\nBase\n685\n218\n149\nChoisir · 21 KI\nRARE\nDodori"
+    },
+    {
+      "key": "result-draft",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nDraft Budget\nDÉFI TERMINÉ\nVictoire !\n\nChaque tirage est une nouvelle occasion de progresser.\n\nRejouer\nChoisir un autr"
+    },
+    {
+      "key": "mode-auto5",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nDuel libre\nTon équipe · 0/5\nChoisir l’adversaire (facultatif)\nPilaf\nBase\nBulma\nBase\nSuno\nVillage Jingle\nUpa\n"
+    },
+    {
+      "key": "result-auto5",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nDuel libre\nDÉFI TERMINÉ\nUn nouveau duel t’attend.\n\nChaque tirage est une nouvelle occasion de progresser.\n\nRejouer\nCh"
+    },
+    {
+      "key": "mode-tournament",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nArena Cup\nQuart de finale\nDemi-finale\nFinale\nTon équipe est prête.\nRARE\nBiarra\nBase\n611\n174\n137\nRARE\nAralé N"
+    },
+    {
+      "key": "result-tournament",
+      "screen": "mini",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nArena Cup\nDÉFI TERMINÉ\nLa coupe s’achève ici.\n\nChaque tirage est une nouvelle occasion de progresser.\n\nRejouer\nChoisi"
+    },
+    {
+      "key": "mode-cup",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nCoupe multijoueur\n\nRencontre locale · passez l’écran au joueur dont le nom est éclairé.\n\nJOUEUR 1\nAzoulay\n\n0"
+    },
+    {
+      "key": "result-cup",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nCoupe multijoueur\nJoueur 2 remporte la rencontre !\n#1\nJoueur 2\n3 pts\n#2\nAzoulay\n0 pts\nNouvelle rencontre\nRetour aux m"
+    },
+    {
+      "key": "mode-keep",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nGarder ou tenter\n\nRencontre locale · passez l’écran au joueur dont le nom est éclairé.\n\nJOUEUR 1\nAzoulay\n\n0/"
+    },
+    {
+      "key": "result-keep",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nGarder ou tenter\nAzoulay remporte la rencontre !\n#1\nAzoulay\n3 pts\n#2\nJoueur 2\n0 pts\nNouvelle rencontre\nRetour aux mod"
+    },
+    {
+      "key": "mode-preferences",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nPréférences\n\nRencontre locale · passez l’écran au joueur dont le nom est éclairé.\n\nJOUEUR 1\nAzoulay\n\n0/5 car"
+    },
+    {
+      "key": "result-preferences",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nPréférences\nVos affinités se révèlent.\nDUEL 1\nAzoulay → Gogeta\nJoueur 2 → Gogeta\nDUEL 2\nAzoulay → Vegeta copie\nJoueur"
+    },
+    {
+      "key": "mode-auction",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\n‹ Retour\nKI ARENA · DRAGON BALL\nEnchères\n\nRencontre locale · passez l’écran au joueur dont le nom est éclairé.\n\nJOUEUR 1\nAzoulay\n\n0/5 cartes"
+    },
+    {
+      "key": "result-auction",
+      "screen": "party",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nKI ARENA · DRAGON BALL\nEnchères\nJoueur 2 remporte la rencontre !\n#1\nJoueur 2\n3 pts\n#2\nAzoulay\n0 pts\nNouvelle rencontre\nRetour aux modes\nKI A"
+    },
+    {
+      "key": "solo-draft",
+      "screen": "run",
+      "phase": "draft",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n0 / 5\nÉquipe & sac\nQuitter\nRECRUTEMENT · CHOIX 1/7\nChoisis ton allié.\n Équipe actuelle (0/5)\n\nTon"
+    },
+    {
+      "key": "solo-map",
+      "screen": "run",
+      "phase": "map",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nKI ARENA · DRAGON BALL\nLa route s’ouvre.\n\nChapitre 1 · 0/10 étapes · C"
+    },
+    {
+      "key": "solo-prepare",
+      "screen": "run",
+      "phase": "prepare",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nKI ARENA · DRAGON BALL\nPrêt pour l’affrontement ?\n\nCombat · équipe tes"
+    },
+    {
+      "key": "inventaire",
+      "screen": "run",
+      "phase": "prepare",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nKI ARENA · DRAGON BALL\nPrêt pour l’affrontement ?\n\nCombat · équipe tes"
+    },
+    {
+      "key": "solo-combat",
+      "screen": "run",
+      "phase": "combat",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nROUND 1\nLe choc des mondes.\nⅡ Pause\nVitesse ×1\nTerminer le combat →\nTO"
+    },
+    {
+      "key": "solo-reward",
+      "screen": "run",
+      "phase": "reward",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n130\n5 / 5\nÉquipe & sac\nQuitter\nKI ARENA · DRAGON BALL\nUn allié pour la suite.\n\nChaque gain est enregi"
+    },
+    {
+      "key": "solo-shop",
+      "screen": "run",
+      "phase": "shop",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nKI ARENA · DRAGON BALL\nLe marchand des horizons\n\nUn renfort peut chang"
+    },
+    {
+      "key": "solo-event",
+      "screen": "run",
+      "phase": "event",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nUNE RENCONTRE SUR LA ROUTE\nLa source de lune\n\nUne eau claire se fraie "
+    },
+    {
+      "key": "solo-rest",
+      "screen": "run",
+      "phase": "rest",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nUN INSTANT DE RÉPIT\nAu calme, sous les étoiles.\n\nPrépare tes survivant"
+    },
+    {
+      "key": "solo-chapter",
+      "screen": "run",
+      "phase": "chapter",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nQuitter\nLE GARDIEN EST VAINCU\nChapitre 1 terminé.\n\nTon équipe retrouve tous se"
+    },
+    {
+      "key": "solo-end",
+      "screen": "run",
+      "phase": "end",
+      "width": 1672,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nUNE HISTOIRE À CONSERVER\nExpédition terminée.\n0\nvictoires\n0\nboss vaincus\n0\nalliés perdu"
+    },
+    {
+      "key": "combat-world-DB",
+      "phase": "reward"
+    },
+    {
+      "key": "combat-world-HXH",
+      "phase": "reward"
+    },
+    {
+      "key": "combat-world-NARUTO",
+      "phase": "reward"
+    },
+    {
+      "key": "combat-world-ONEPIECE",
+      "phase": "reward"
+    },
+    {
+      "key": "combat-world-JOJO",
+      "phase": "reward"
+    },
+    {
+      "key": "combat-world-BERSERK",
+      "phase": "reward"
+    },
+    {
+      "key": "mobile-home",
+      "screen": "home",
+      "phase": "reward",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nTON PROCHAIN CHAPITRE COMMENCE ICI\nÉcris ta\nlégende.\n\nCompose ton équipe, traverse les "
+    },
+    {
+      "key": "mobile-worlds",
+      "screen": "worlds",
+      "phase": "reward",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des mondes\n\nExplore les univers légendaires de KI ARENA.\n\n"
+    },
+    {
+      "key": "mobile-modes",
+      "screen": "modes",
+      "phase": "reward",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des modes\n\nChaque mode a ses règles. Trouve ton prochain d"
+    },
+    {
+      "key": "mobile-collection",
+      "screen": "collection",
+      "phase": "reward",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nCollection / Inventaire\n\n4788 cartes · 56 exemplaires distincts "
+    },
+    {
+      "key": "mobile-packs",
+      "screen": "packs",
+      "phase": "reward",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nLa salle des packs\n\nChaque carte révélée rejoint ta collection.\n"
+    },
+    {
+      "key": "mobile-profile",
+      "screen": "profile",
+      "phase": "reward",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nTon Panthéon\n\nLes expéditions passent. Leurs histoires restent.\n"
+    },
+    {
+      "key": "mobile-draft",
+      "screen": "run",
+      "phase": "draft",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n0 / 5\nÉquipe & sac\nRECRUTEMENT · CHOIX 1/7\nChoisis ton allié.\n Équipe actuelle (0/5)\n\nTon premier"
+    },
+    {
+      "key": "mobile-combat",
+      "screen": "run",
+      "phase": "combat",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nROUND 1\nLe choc des mondes.\nⅡ Pause\nVitesse ×1\nTerminer le combat →\nTON ÉQUIPE"
+    },
+    {
+      "key": "mobile-shop",
+      "screen": "run",
+      "phase": "shop",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nKI ARENA · DRAGON BALL\nLe marchand des horizons\n\nUn renfort peut changer le co"
+    },
+    {
+      "key": "mobile-settings",
+      "screen": "run",
+      "phase": "shop",
+      "width": 390,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nModes\nCHAPITRE 1\nLes vallées éveillées\n100\n5 / 5\nÉquipe & sac\nKI ARENA · DRAGON BALL\nLe marchand des horizons\n\nUn renfort peut changer le co"
+    },
+    {
+      "key": "largeur-768-worlds",
+      "screen": "worlds",
+      "phase": "shop",
+      "width": 768,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des mondes\n\nExplore les univers légendaires de KI ARENA.\n\n"
+    },
+    {
+      "key": "largeur-768-modes",
+      "screen": "modes",
+      "phase": "shop",
+      "width": 768,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des modes\n\nChaque mode a ses règles. Trouve ton prochain d"
+    },
+    {
+      "key": "largeur-768-collection",
+      "screen": "collection",
+      "phase": "shop",
+      "width": 768,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nCollection / Inventaire\n\n4788 cartes · 56 exemplaires distincts "
+    },
+    {
+      "key": "largeur-768-packs",
+      "screen": "packs",
+      "phase": "shop",
+      "width": 768,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nLa salle des packs\n\nChaque carte révélée rejoint ta collection.\n"
+    },
+    {
+      "key": "largeur-320-worlds",
+      "screen": "worlds",
+      "phase": "shop",
+      "width": 320,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des mondes\n\nExplore les univers légendaires de KI ARENA.\n\n"
+    },
+    {
+      "key": "largeur-320-modes",
+      "screen": "modes",
+      "phase": "shop",
+      "width": 320,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nChoix des modes\n\nChaque mode a ses règles. Trouve ton prochain d"
+    },
+    {
+      "key": "largeur-320-collection",
+      "screen": "collection",
+      "phase": "shop",
+      "width": 320,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nCollection / Inventaire\n\n4788 cartes · 56 exemplaires distincts "
+    },
+    {
+      "key": "largeur-320-packs",
+      "screen": "packs",
+      "phase": "shop",
+      "width": 320,
+      "overflow": false,
+      "text": "Azoulay\nNiv. 1\nAccueil\nMondes\nModes\nCollection\nPacks\nProfil\nLES MONDES SE RENCONTRENT. LES LÉGENDES S’ÉVEILLENT.\nKI ARENA · DRAGON BALL\nLa salle des packs\n\nChaque carte révélée rejoint ta collection.\n"
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

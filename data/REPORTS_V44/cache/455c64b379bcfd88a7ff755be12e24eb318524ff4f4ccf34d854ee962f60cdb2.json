@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Baka Ki El Dogra",
+        "pageid": 9601,
+        "size": 3473,
+        "wordcount": 500,
+        "snippet": "",
+        "timestamp": "2026-08-23T16:02:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Baka Ki El Dogra/Image Gallery",
+        "pageid": 93123,
+        "size": 398,
+        "wordcount": 47,
+        "snippet": "",
+        "timestamp": "2023-05-10T00:40:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "List of Hunter × Hunter Characters/A-Z",
+        "pageid": 116204,
+        "size": 121588,
+        "wordcount": 13470,
+        "snippet": "",
+        "timestamp": "2026-11-27T19:57:49Z"
+      }
+    ]
+  }
+}

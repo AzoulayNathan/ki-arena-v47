@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 12098,
+        "ns": 0,
+        "title": "Polo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1471795,
+        "length": 2736,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Polo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Polo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Polo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Polo Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polo Jeune.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polo Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polo Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Polo Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Future Zamasu",
+        "pageid": 562001,
+        "size": 60274,
+        "wordcount": 9946,
+        "snippet": "",
+        "timestamp": "2026-12-04T00:11:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fused Zamasu",
+        "pageid": 566712,
+        "size": 67058,
+        "wordcount": 10793,
+        "snippet": "",
+        "timestamp": "2026-12-02T06:17:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Infinite Zamasu",
+        "pageid": 584243,
+        "size": 21795,
+        "wordcount": 3441,
+        "snippet": "",
+        "timestamp": "2026-11-26T17:45:30Z"
+      }
+    ]
+  }
+}

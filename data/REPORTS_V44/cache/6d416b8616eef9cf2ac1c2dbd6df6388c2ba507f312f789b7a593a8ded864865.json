@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fils de Chakra (Fûma)",
+        "pageid": 17137,
+        "size": 1236,
+        "wordcount": 194,
+        "snippet": "",
+        "timestamp": "2020-08-03T13:42:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chakra",
+        "pageid": 2346,
+        "size": 17047,
+        "wordcount": 2722,
+        "snippet": "",
+        "timestamp": "2025-09-05T14:55:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Flux de Chakra",
+        "pageid": 7224,
+        "size": 3077,
+        "wordcount": 486,
+        "snippet": "",
+        "timestamp": "2025-03-23T15:52:11Z"
+      }
+    ]
+  }
+}

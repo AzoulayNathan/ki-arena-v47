@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jun'ichi Fujise",
+        "pageid": 671245,
+        "size": 2459,
+        "wordcount": 329,
+        "snippet": "",
+        "timestamp": "2024-02-10T01:26:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tetsuro Tsukada",
+        "pageid": 671900,
+        "size": 2466,
+        "wordcount": 354,
+        "snippet": "",
+        "timestamp": "2024-04-06T04:21:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Xanthe Huynh",
+        "pageid": 681344,
+        "size": 9064,
+        "wordcount": 1360,
+        "snippet": "",
+        "timestamp": "2026-06-25T01:11:21Z"
+      }
+    ]
+  }
+}

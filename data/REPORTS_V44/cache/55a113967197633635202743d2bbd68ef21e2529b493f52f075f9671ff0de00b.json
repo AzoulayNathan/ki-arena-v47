@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Time Machine de Bulma",
+        "pageid": 2966,
+        "size": 1274,
+        "wordcount": 215,
+        "snippet": "",
+        "timestamp": "2025-01-17T09:55:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Machines Mutantes",
+        "pageid": 25660,
+        "size": 4246,
+        "wordcount": 698,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:36:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Machines à Lavages de Cerveaux des Time Breakers",
+        "pageid": 39124,
+        "size": 4255,
+        "wordcount": 674,
+        "snippet": "",
+        "timestamp": "2021-04-10T19:32:56Z"
+      }
+    ]
+  }
+}

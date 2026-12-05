@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 27260,
+        "ns": 0,
+        "title": "Gyoro, Nin, and Bao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2071724,
+        "length": 4681,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao",
+        "editurl": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bao Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoro, Nin, and Bao Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoro, Nin, and Bao Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gyoro Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nin Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

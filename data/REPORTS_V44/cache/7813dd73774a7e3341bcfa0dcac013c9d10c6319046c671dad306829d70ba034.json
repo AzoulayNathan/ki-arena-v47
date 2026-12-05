@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Usopp Tactics/Ginga Pachinko",
+        "pageid": 104003,
+        "size": 11601,
+        "wordcount": 1702,
+        "snippet": "",
+        "timestamp": "2026-11-27T08:19:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Usopp Tactics",
+        "pageid": 2946,
+        "size": 30700,
+        "wordcount": 4818,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:13:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Usopp Tactics/Kabuto",
+        "pageid": 104002,
+        "size": 11815,
+        "wordcount": 1773,
+        "snippet": "",
+        "timestamp": "2025-09-05T16:38:12Z"
+      }
+    ]
+  }
+}

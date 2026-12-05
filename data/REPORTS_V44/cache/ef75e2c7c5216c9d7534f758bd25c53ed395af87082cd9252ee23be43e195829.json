@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lavender",
+        "pageid": 577725,
+        "size": 17812,
+        "wordcount": 2763,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:40:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Poison Blow",
+        "pageid": 601715,
+        "size": 2616,
+        "wordcount": 380,
+        "snippet": "",
+        "timestamp": "2023-01-21T21:14:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Awaken Your Dormant Fighting Spirit! Gohan's Fight!",
+        "pageid": 578282,
+        "size": 11393,
+        "wordcount": 1662,
+        "snippet": "",
+        "timestamp": "2026-10-26T20:33:29Z"
+      }
+    ]
+  }
+}

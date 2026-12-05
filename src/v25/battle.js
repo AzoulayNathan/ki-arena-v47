@@ -1,0 +1,1 @@
+import {runArenaBattle as legacy}from'../arena/battle.js';import {runArenaBattle as modern}from'../v22/battle.js';export function runArenaBattle(a,b,opts={}){return [...a,...b].some(h=>h?.catalogVersion===25)?modern(a,b,opts):legacy(a,b,opts);}

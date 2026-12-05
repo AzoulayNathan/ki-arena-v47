@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Grand Prêtre",
+        "pageid": 19213,
+        "size": 10493,
+        "wordcount": 1699,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:08:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Match d'exhibition Zen",
+        "pageid": 23966,
+        "size": 10473,
+        "wordcount": 1678,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:09:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Acier Kachi Katchin",
+        "pageid": 22836,
+        "size": 1922,
+        "wordcount": 311,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:04:08Z"
+      }
+    ]
+  }
+}

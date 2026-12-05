@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Blue Sea",
+        "pageid": 4591,
+        "size": 6281,
+        "wordcount": 1009,
+        "snippet": "",
+        "timestamp": "2026-03-28T20:52:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece: Ocean's Dream!",
+        "pageid": 9451,
+        "size": 7493,
+        "wordcount": 850,
+        "snippet": "",
+        "timestamp": "2026-06-09T18:25:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ocean's Dream Arc",
+        "pageid": 1571,
+        "size": 7035,
+        "wordcount": 1199,
+        "snippet": "",
+        "timestamp": "2026-10-24T13:22:57Z"
+      }
+    ]
+  }
+}

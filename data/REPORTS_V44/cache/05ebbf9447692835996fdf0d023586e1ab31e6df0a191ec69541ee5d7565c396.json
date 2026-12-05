@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Episode 364 (Manga)",
+        "pageid": 24653,
+        "size": 4721,
+        "wordcount": 687,
+        "snippet": "",
+        "timestamp": "2026-02-14T14:44:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Moonlight Boy",
+        "pageid": 9147,
+        "size": 10853,
+        "wordcount": 1702,
+        "snippet": "",
+        "timestamp": "2026-03-25T02:42:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 238 (Manga)",
+        "pageid": 5996,
+        "size": 4158,
+        "wordcount": 701,
+        "snippet": "",
+        "timestamp": "2026-02-14T14:10:28Z"
+      }
+    ]
+  }
+}

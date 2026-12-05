@@ -1,0 +1,721 @@
+{
+  "continue": {
+    "imcontinue": "2698|Shikaku_alongside_his_son.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Ukon",
+        "to": "Sakon and Ukon"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Zetsu noir",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Zetsu_noir",
+        "editurl": "https://naruto.fandom.com/wiki/Zetsu_noir?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Zetsu_noir"
+      },
+      {
+        "pageid": 1594,
+        "ns": 0,
+        "title": "Asuma Sarutobi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T12:50:06Z",
+        "lastrevid": 1469558,
+        "length": 30361,
+        "fullurl": "https://naruto.fandom.com/wiki/Asuma_Sarutobi",
+        "editurl": "https://naruto.fandom.com/wiki/Asuma_Sarutobi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Asuma_Sarutobi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Asuma's Grave.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma-12Guardian NarutoMobile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma And Chiriku.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma Sarutobi before being sealed away.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma With His Chakra Blades.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma and Hiruzen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma beheads Hidan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma rescues Shikamaru.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma vs Kazuma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma vs Kisame.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fūton Fūjin no Jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Haisekishō 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ino healing Asuma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konoha Jounin Reincarnated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nijū Shōtai Asuma.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Obito's year group.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shikamaru playing shougi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Welcoming Approach Thousand-Armed Murder.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1989,
+        "ns": 0,
+        "title": "Jirōbō",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-17T18:50:30Z",
+        "lastrevid": 1463874,
+        "length": 21105,
+        "fullurl": "https://naruto.fandom.com/wiki/Jir%C5%8Db%C5%8D",
+        "editurl": "https://naruto.fandom.com/wiki/Jir%C5%8Db%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Jir%C5%8Db%C5%8D",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Arhat fist.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chodan Bakugeki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earth Mausoleum dumpling.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earth Prison Dome.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jirobo newshot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jirōbō's Attire.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jirōbō Vs Chōji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jirōbō vs Chōji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kabuto using Jirōbō's powers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Earth.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Otogakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sound Four & Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sound Four Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Youth symbol.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2338,
+        "ns": 0,
+        "title": "Yamato",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-13T20:51:11Z",
+        "lastrevid": 1461517,
+        "length": 55172,
+        "fullurl": "https://naruto.fandom.com/wiki/Yamato",
+        "editurl": "https://naruto.fandom.com/wiki/Yamato?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Yamato",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:ANBU Yamato OL.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:A Shinobi of the Leaf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Shinobi Forces Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Leo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eight Man Squad.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fear3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Great Forest Technique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakuan Entering Society With Bliss-Bringing Hands.png.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinoe Training.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kinoe fights with Danzō.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mokuton no Tenzo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Earth.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Water.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Wood.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Yang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Root Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sai captured by Team 7.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sasuke Stabs Yamato.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Serial Piller House.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smothering Binding Technique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tailed Beast Control.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Kakashi encounters Tobi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Two.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Yamato.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenzō and Kakashi as Anbu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsunade and Yamato.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wood Release stocks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wood element.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato Freed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato Mobile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato Part III.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato Test Subject.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato fused with Hashirama's living clone.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato hand.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato newshot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato phasing through rock.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamato restrains Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Young ANBU Yamato OL.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Youth symbol.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2698,
+        "ns": 0,
+        "title": "Shikaku Nara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:47:22Z",
+        "lastrevid": 1467906,
+        "length": 23920,
+        "fullurl": "https://naruto.fandom.com/wiki/Shikaku_Nara",
+        "editurl": "https://naruto.fandom.com/wiki/Shikaku_Nara?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Shikaku_Nara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Allied Shinobi Forces Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black spider lily.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Council.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Five Kage Decide.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ino Shika Cho vs Iwagakure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mabui prepares Tensō Jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nara Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Yin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shikaku's Intelligence.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shikaku Defending.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shikaku Nara.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shikaku Nara battle attire.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2825,
+        "ns": 0,
+        "title": "Hiashi Hyūga",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:57:12Z",
+        "lastrevid": 1467919,
+        "length": 33259,
+        "fullurl": "https://naruto.fandom.com/wiki/Hiashi_Hy%C5%ABga",
+        "editurl": "https://naruto.fandom.com/wiki/Hiashi_Hy%C5%ABga?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Hiashi_Hy%C5%ABga"
+      },
+      {
+        "pageid": 3682,
+        "ns": 0,
+        "title": "Sakon and Ukon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:54:23Z",
+        "lastrevid": 1467914,
+        "length": 25618,
+        "fullurl": "https://naruto.fandom.com/wiki/Sakon_and_Ukon",
+        "editurl": "https://naruto.fandom.com/wiki/Sakon_and_Ukon?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Sakon_and_Ukon"
+      },
+      {
+        "pageid": 3867,
+        "ns": 0,
+        "title": "Gamakichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-23T19:23:01Z",
+        "lastrevid": 1458652,
+        "length": 13076,
+        "fullurl": "https://naruto.fandom.com/wiki/Gamakichi",
+        "editurl": "https://naruto.fandom.com/wiki/Gamakichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Gamakichi"
+      },
+      {
+        "pageid": 4363,
+        "ns": 0,
+        "title": "Inoichi Yamanaka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:48:08Z",
+        "lastrevid": 1467907,
+        "length": 18116,
+        "fullurl": "https://naruto.fandom.com/wiki/Inoichi_Yamanaka",
+        "editurl": "https://naruto.fandom.com/wiki/Inoichi_Yamanaka?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Inoichi_Yamanaka"
+      },
+      {
+        "pageid": 4372,
+        "ns": 0,
+        "title": "Chōza Akimichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:48:43Z",
+        "lastrevid": 1467908,
+        "length": 16314,
+        "fullurl": "https://naruto.fandom.com/wiki/Ch%C5%8Dza_Akimichi",
+        "editurl": "https://naruto.fandom.com/wiki/Ch%C5%8Dza_Akimichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Ch%C5%8Dza_Akimichi"
+      },
+      {
+        "pageid": 5960,
+        "ns": 0,
+        "title": "Chiriku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-04T00:53:24Z",
+        "lastrevid": 1468284,
+        "length": 5672,
+        "fullurl": "https://naruto.fandom.com/wiki/Chiriku",
+        "editurl": "https://naruto.fandom.com/wiki/Chiriku?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Chiriku"
+      },
+      {
+        "pageid": 10431,
+        "ns": 0,
+        "title": "Ishikawa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:17Z",
+        "lastrevid": 1454982,
+        "length": 5918,
+        "fullurl": "https://naruto.fandom.com/wiki/Ishikawa",
+        "editurl": "https://naruto.fandom.com/wiki/Ishikawa?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Ishikawa"
+      },
+      {
+        "pageid": 10790,
+        "ns": 0,
+        "title": "Fū",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-04T18:55:22Z",
+        "lastrevid": 1469042,
+        "length": 19114,
+        "fullurl": "https://naruto.fandom.com/wiki/F%C5%AB",
+        "editurl": "https://naruto.fandom.com/wiki/F%C5%AB?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/F%C5%AB"
+      },
+      {
+        "pageid": 44735,
+        "ns": 0,
+        "title": "Blue B",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-09T15:09:18Z",
+        "lastrevid": 1459429,
+        "length": 10328,
+        "fullurl": "https://naruto.fandom.com/wiki/Blue_B",
+        "editurl": "https://naruto.fandom.com/wiki/Blue_B?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Blue_B"
+      },
+      {
+        "pageid": 59282,
+        "ns": 0,
+        "title": "Kitsuchi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-21T20:34:05Z",
+        "lastrevid": 1468014,
+        "length": 10065,
+        "fullurl": "https://naruto.fandom.com/wiki/Kitsuchi",
+        "editurl": "https://naruto.fandom.com/wiki/Kitsuchi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kitsuchi"
+      },
+      {
+        "pageid": 64759,
+        "ns": 0,
+        "title": "Jinpachi Munashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:35:01Z",
+        "lastrevid": 1467891,
+        "length": 7884,
+        "fullurl": "https://naruto.fandom.com/wiki/Jinpachi_Munashi",
+        "editurl": "https://naruto.fandom.com/wiki/Jinpachi_Munashi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Jinpachi_Munashi"
+      },
+      {
+        "pageid": 64765,
+        "ns": 0,
+        "title": "Jinin Akebino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:58:20Z",
+        "lastrevid": 1467921,
+        "length": 6588,
+        "fullurl": "https://naruto.fandom.com/wiki/Jinin_Akebino",
+        "editurl": "https://naruto.fandom.com/wiki/Jinin_Akebino?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Jinin_Akebino"
+      },
+      {
+        "pageid": 76404,
+        "ns": 0,
+        "title": "Dodai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-04T00:21:23Z",
+        "lastrevid": 1469006,
+        "length": 9934,
+        "fullurl": "https://naruto.fandom.com/wiki/Dodai",
+        "editurl": "https://naruto.fandom.com/wiki/Dodai?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Dodai"
+      },
+      {
+        "pageid": 110112,
+        "ns": 0,
+        "title": "Tajima Uchiha",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:24:00Z",
+        "lastrevid": 1447592,
+        "length": 4132,
+        "fullurl": "https://naruto.fandom.com/wiki/Tajima_Uchiha",
+        "editurl": "https://naruto.fandom.com/wiki/Tajima_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Tajima_Uchiha"
+      },
+      {
+        "pageid": 114583,
+        "ns": 0,
+        "title": "Aoda",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-10T04:32:44Z",
+        "lastrevid": 1467644,
+        "length": 5656,
+        "fullurl": "https://naruto.fandom.com/wiki/Aoda",
+        "editurl": "https://naruto.fandom.com/wiki/Aoda?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Aoda"
+      }
+    ]
+  }
+}

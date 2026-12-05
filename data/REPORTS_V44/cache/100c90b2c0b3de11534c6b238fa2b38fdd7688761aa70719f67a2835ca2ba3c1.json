@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chakra Blade",
+        "pageid": 53154,
+        "size": 4711,
+        "wordcount": 727,
+        "snippet": "",
+        "timestamp": "2026-07-09T06:31:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chakra Sword: Great Intersecting Wound",
+        "pageid": 9968,
+        "size": 844,
+        "wordcount": 126,
+        "snippet": "",
+        "timestamp": "2020-12-10T17:58:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chakra Flow",
+        "pageid": 36251,
+        "size": 8911,
+        "wordcount": 1350,
+        "snippet": "",
+        "timestamp": "2026-02-07T07:29:06Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4934,
+        "ns": 0,
+        "title": "Redwood",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-10T20:21:46Z",
+        "lastrevid": 424134,
+        "length": 4138,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Redwood",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Redwood?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Redwood",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Epis 75 (1999) - Redwood -13.55-.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Redwood GI Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Redwood Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "One Piece in France",
+        "pageid": 26356,
+        "size": 39050,
+        "wordcount": 5295,
+        "snippet": "",
+        "timestamp": "2026-08-14T23:17:24Z"
+      },
+      {
+        "ns": 0,
+        "title": "Piiman",
+        "pageid": 4914,
+        "size": 6848,
+        "wordcount": 1011,
+        "snippet": "",
+        "timestamp": "2026-04-20T04:29:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tamanegi",
+        "pageid": 3100,
+        "size": 6966,
+        "wordcount": 1028,
+        "snippet": "",
+        "timestamp": "2026-04-20T04:29:40Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kumogakure",
+        "pageid": 2704,
+        "size": 9862,
+        "wordcount": 1502,
+        "snippet": "",
+        "timestamp": "2026-02-28T03:43:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Infinite Armour",
+        "pageid": 22246,
+        "size": 2941,
+        "wordcount": 470,
+        "snippet": "",
+        "timestamp": "2026-06-06T00:03:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kumo Barrier Team",
+        "pageid": 72135,
+        "size": 969,
+        "wordcount": 127,
+        "snippet": "",
+        "timestamp": "2026-11-01T16:06:27Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Roi de la Terre",
+        "pageid": 43843,
+        "size": 3686,
+        "wordcount": 599,
+        "snippet": "",
+        "timestamp": "2026-08-15T21:50:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gang de Pilaf",
+        "pageid": 25909,
+        "size": 9737,
+        "wordcount": 1560,
+        "snippet": "",
+        "timestamp": "2026-07-18T05:09:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Son Goku (futur)",
+        "pageid": 18400,
+        "size": 8805,
+        "wordcount": 1389,
+        "snippet": "",
+        "timestamp": "2026-09-12T12:38:09Z"
+      }
+    ]
+  }
+}

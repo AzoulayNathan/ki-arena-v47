@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Maï",
+        "pageid": 12496,
+        "size": 10355,
+        "wordcount": 1725,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:17:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball épisode 008",
+        "pageid": 6887,
+        "size": 3697,
+        "wordcount": 612,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:32:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "An 745",
+        "pageid": 19658,
+        "size": 1606,
+        "wordcount": 242,
+        "snippet": "",
+        "timestamp": "2019-01-16T18:00:48Z"
+      }
+    ]
+  }
+}

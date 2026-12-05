@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Koitsukai",
+        "pageid": 594221,
+        "size": 8117,
+        "wordcount": 1196,
+        "snippet": "",
+        "timestamp": "2026-11-28T23:55:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Koicéareta",
+        "pageid": 603701,
+        "size": 4570,
+        "wordcount": 655,
+        "snippet": "",
+        "timestamp": "2024-02-29T00:26:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pancéa",
+        "pageid": 594220,
+        "size": 8367,
+        "wordcount": 1304,
+        "snippet": "",
+        "timestamp": "2026-11-28T23:55:07Z"
+      }
+    ]
+  }
+}

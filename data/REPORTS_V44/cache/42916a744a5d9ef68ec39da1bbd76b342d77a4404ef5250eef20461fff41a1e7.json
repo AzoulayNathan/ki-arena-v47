@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Music",
+        "pageid": 12468,
+        "size": 2280,
+        "wordcount": 377,
+        "snippet": "",
+        "timestamp": "2025-01-26T11:41:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oto Oto no Mi",
+        "pageid": 13015,
+        "size": 8785,
+        "wordcount": 1359,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:33:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tot Musica (Chanson)",
+        "pageid": 605850,
+        "size": 9882,
+        "wordcount": 1120,
+        "snippet": "",
+        "timestamp": "2025-08-22T12:39:06Z"
+      }
+    ]
+  }
+}

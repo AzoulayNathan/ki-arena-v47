@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nami/Aptitudes et Compétences",
+        "pageid": 19076,
+        "size": 8939,
+        "wordcount": 1406,
+        "snippet": "",
+        "timestamp": "2025-01-28T10:51:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nami",
+        "pageid": 226,
+        "size": 18050,
+        "wordcount": 3057,
+        "snippet": "",
+        "timestamp": "2026-11-05T20:57:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nami/Divers",
+        "pageid": 19078,
+        "size": 18239,
+        "wordcount": 2892,
+        "snippet": "",
+        "timestamp": "2026-11-08T22:14:32Z"
+      }
+    ]
+  }
+}

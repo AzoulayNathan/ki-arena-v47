@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 69475,
+        "ns": 6,
+        "title": "File:Unknown.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 31183,
+            "width": 1268,
+            "height": 1270,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/d/dd/Unknown.png/revision/latest/scale-to-width-down/768?cb=20180325163626",
+            "thumbwidth": 768,
+            "thumbheight": 769,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/d/dd/Unknown.png/revision/latest?cb=20180325163626",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Unknown.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=69475",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-25T16:36:26Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unknown",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 71514,
+        "ns": 6,
+        "title": "File:Hignori SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8587,
+            "width": 143,
+            "height": 143,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/7/72/Hignori_SC_Portrait.png/revision/latest?cb=20181116125409",
+            "thumbwidth": 143,
+            "thumbheight": 143,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/7/72/Hignori_SC_Portrait.png/revision/latest?cb=20181116125409",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Hignori_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=71514",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-16T12:54:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hignori SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 84351,
+        "ns": 6,
+        "title": "File:Unseen Ability.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19080,
+            "width": 250,
+            "height": 250,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Unseen_Ability.png/revision/latest?cb=20191021091005",
+            "thumbwidth": 250,
+            "thumbheight": 250,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/a/a8/Unseen_Ability.png/revision/latest?cb=20191021091005",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Unseen_Ability.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=84351",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-21T09:10:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unseen Ability",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dieu Marin",
+        "pageid": 2761,
+        "size": 418,
+        "wordcount": 72,
+        "snippet": "",
+        "timestamp": "2025-11-03T16:15:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Démon",
+        "pageid": 2741,
+        "size": 610,
+        "wordcount": 88,
+        "snippet": "",
+        "timestamp": "2025-09-08T08:49:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mère d'Isma",
+        "pageid": 2811,
+        "size": 223,
+        "wordcount": 42,
+        "snippet": "",
+        "timestamp": "2026-01-14T08:24:49Z"
+      }
+    ]
+  }
+}

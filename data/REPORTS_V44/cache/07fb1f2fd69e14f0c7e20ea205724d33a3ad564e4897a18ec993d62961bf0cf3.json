@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rakshas",
+        "pageid": 2196,
+        "size": 14735,
+        "wordcount": 2302,
+        "snippet": "",
+        "timestamp": "2026-03-17T10:00:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bakiraka",
+        "pageid": 2033,
+        "size": 25272,
+        "wordcount": 4166,
+        "snippet": "",
+        "timestamp": "2026-08-06T18:13:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 378 (Manga)",
+        "pageid": 25101,
+        "size": 3662,
+        "wordcount": 516,
+        "snippet": "",
+        "timestamp": "2026-04-14T19:19:36Z"
+      }
+    ]
+  }
+}

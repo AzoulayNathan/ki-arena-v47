@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Page One",
+        "pageid": 501994,
+        "size": 19473,
+        "wordcount": 3182,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:55:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Black Maria",
+        "pageid": 567070,
+        "size": 28003,
+        "wordcount": 4528,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:55:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 978",
+        "pageid": 566937,
+        "size": 7189,
+        "wordcount": 1092,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:11:20Z"
+      }
+    ]
+  }
+}

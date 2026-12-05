@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pomsky",
+        "pageid": 345292,
+        "size": 6721,
+        "wordcount": 998,
+        "snippet": "",
+        "timestamp": "2026-10-09T01:17:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rako Rako no Mi",
+        "pageid": 348827,
+        "size": 2526,
+        "wordcount": 365,
+        "snippet": "",
+        "timestamp": "2026-01-07T17:41:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zoan",
+        "pageid": 3033,
+        "size": 55577,
+        "wordcount": 8495,
+        "snippet": "",
+        "timestamp": "2026-11-30T17:01:58Z"
+      }
+    ]
+  }
+}

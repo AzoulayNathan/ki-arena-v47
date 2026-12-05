@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 98239,
+        "ns": 0,
+        "title": "Madwig",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424373,
+        "length": 2397,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Madwig",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Madwig?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Madwig",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 400 - Madwig.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

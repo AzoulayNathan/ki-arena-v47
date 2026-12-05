@@ -1,0 +1,26 @@
+{finish='black',unit=null,compact=false,inspect=true,hidden=false,cls=''}={}){if(!h)return '';if(hidden)return `<div cla
+tatsResolved:!!unit});const wrapInspect=inspect?` data-action="inspect" data-id="${esc(h.id)}" data-finish="${skin}" rol
+onst wrapInspect=inspect?` data-action="inspect" data-id="${esc(h.id)}" data-finish="${skin}" role="button" tabindex="0"
+button class="roster-item" data-action="inspect-unit" data-uid="${u.uid}"><span class="roster-portrait r-${c.byId.get(u.
+ard(c.byId.get(of.id),{finish:of.finish,inspect:false,hidden:of.hidden})}</button></section>`).join('')}</div><aside cla
+xHp,hp:f.hp,speed:f.speed},compact:true,inspect:false})}<div class="battle-hp"><i style="width:${f.hp/f.maxHp*100}%"></i
+inish:o.finish||'black',hidden:o.hidden,inspect:!o.hidden}):`<div class="boon-art">${icon(o.type==='heal'?'heart':'coin'
+(x.id)}">${card(x,{finish:filter.finish,inspect:false,compact:true})}</button><button class="favorite ${S.favorites.incl
+ilter.finish)}${button('Voir en grand','inspect',`data-id="${esc(h.id)}" data-finish="${filter.finish}"`,'outline full')
+ard(ALL.byId.get(o.id),{finish:o.finish,inspect:false})}</div></div></button>`).join('')}</div></section>`:''}`} | functio
+slice(0,8).map(u=>`<button data-action="inspect" data-id="${esc(u.cardId)}" aria-label="Voir ${esc(u.name)}">${face(ALL.
+r?'disabled':''}>${card(c.byId.get(id),{inspect:false})}${m.answer?`<b>Puissance : ${E.power(c.byId.get(id))}</b>`:''}</
+atched.includes(i)?card(c.byId.get(id),{inspect:false}):`<div class="memory-back">${icon('star')}<b>KI ARENA</b></div>`}
+lay'?i+1:'✦'}</b>${card(c.byId.get(id),{inspect:false})}</div>`).join('')}</div><div class="actions center">${button('J’
+'?'disabled':''}>${card(c.byId.get(id),{inspect:false})}</button>`).join('')}</div>`}else{body+=`<div class="sequence-tr
+>${x.team.map(id=>`<button data-action="inspect" data-id="${esc(id)}" aria-label="Voir ${esc(c.byId.get(id).name)}">${fa
+-id="${esc(id)}">${card(c.byId.get(id),{inspect:false})}</button>`).join('')}</div>`:`<div class="party-single">${card(c
+data-action="${pendingEquip?'equip-to':'inspect-unit'}" data-uid="${u.uid}">${face(c.byId.get(u.cardId))}<span><b>${esc(
+et content='',title='';if(modal.type==='inspect'){const h=ALL.byId.get(modal.id),u=modal.unit;title='Détails de la carte
+ils de la carte';content=h?`<div class="inspect-layout"><div>${card(h,{finish:modal.finish||'black',unit:u,inspect:false
+(h,{finish:modal.finish||'black',unit:u,inspect:false})}</div><div>${details(h,u,modal.finish)}${h.category?`<p class="s
+reveal.h,{finish:reveal.finish||'black',inspect:false})}<h2>${esc(reveal.h.name)}</h2><div class="reveal-duration"><i></
+,finish='black',unit=null){modal={type:'inspect',id,finish,unit};render()} | function finishRun(){const r=R();if(!r||r.pha
+et.index);render();return}if(a==='offer-inspect'){const o=R().offers[Number(el.dataset.index)];if(o.hidden){toast('Le my
+ÉVÉLÉ':'CARTE RECRUTÉE')}return}if(a==='inspect'){showInspect(el.dataset.id,el.dataset.finish);return}if(a==='inspect-un
+et.id,el.dataset.finish);return}if(a==='inspect-unit'){const u=R()?.units.find(u=>u.uid===el.dataset.uid);if(u)showInspe

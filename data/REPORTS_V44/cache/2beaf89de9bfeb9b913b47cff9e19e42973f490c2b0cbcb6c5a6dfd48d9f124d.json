@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347046,
+        "ns": 6,
+        "title": "File:Neoki Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 86333,
+            "width": 346,
+            "height": 429,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/32/Neoki_Manga_Infobox.png/revision/latest?cb=20240705135720",
+            "thumbwidth": 346,
+            "thumbheight": 429,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/32/Neoki_Manga_Infobox.png/revision/latest?cb=20240705135720",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Neoki_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347046",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05T13:57:20Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Neoki Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347047,
+        "ns": 6,
+        "title": "File:Neoki Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 711831,
+            "width": 588,
+            "height": 952,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Neoki_Anime_Infobox.png/revision/latest?cb=20240705135732",
+            "thumbwidth": 588,
+            "thumbheight": 952,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/73/Neoki_Anime_Infobox.png/revision/latest?cb=20240705135732",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Neoki_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347047",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05T13:57:32Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Neoki Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347051,
+        "ns": 6,
+        "title": "File:Kawamatsu Defeats Waiters.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1808077,
+            "width": 1055,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Kawamatsu_Defeats_Waiters.png/revision/latest/scale-to-width-down/768?cb=20240705150924",
+            "thumbwidth": 768,
+            "thumbheight": 874,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ab/Kawamatsu_Defeats_Waiters.png/revision/latest?cb=20240705150924",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kawamatsu_Defeats_Waiters.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347051",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05T15:09:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kawamatsu Defeats Waiters",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

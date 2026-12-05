@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 27983,
+        "ns": 6,
+        "title": "Fichier:Macro (Spacey) Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37105,
+            "width": 162,
+            "height": 254,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/13/Macro_%28Spacey%29_Manga_Infobox.png/revision/latest?cb=20130501144343&path-prefix=fr",
+            "thumbwidth": 162,
+            "thumbheight": 254,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/13/Macro_%28Spacey%29_Manga_Infobox.png/revision/latest?cb=20130501144343&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Macro_(Spacey)_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=27983",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-05-01T14:43:43Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Macro (Spacey) Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 97744,
+        "ns": 6,
+        "title": "Fichier:Macro (Automate) Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19840,
+            "width": 120,
+            "height": 120,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/92/Macro_%28Automate%29_Portrait.png/revision/latest?cb=20140126154022&path-prefix=fr",
+            "thumbwidth": 120,
+            "thumbheight": 120,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/92/Macro_%28Automate%29_Portrait.png/revision/latest?cb=20140126154022&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Macro_(Automate)_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=97744",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-01-26T15:40:22Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Macro (Automate) Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 22
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/fr",
+        "pageid": 113247,
+        "size": 69664,
+        "wordcount": 12276,
+        "snippet": "Egypte était <span class=\"searchmatch\">de</span> sauver sa mère <span class=\"searchmatch\">de</span> l&#039;influence <span class=\"searchmatch\">de</span> DIO et il est enragé lorsque le Vampire profane le corps <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Joseph</span>, s&#039;excusant devant l&#039;esprit <span class=\"searchmatch\">de</span> celui-ci",
+        "timestamp": "2026-11-22T02:00:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Suzi Q/fr",
+        "pageid": 157085,
+        "size": 22783,
+        "wordcount": 2704,
+        "snippet": "salle <span class=\"searchmatch\">de</span> bain <span class=\"searchmatch\">de</span> Lisa Lisa ​​et attaque ses amis. Grâce à une attaque combinée <span class=\"searchmatch\">de</span> Caesar et <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Joseph</span>, elle est sauvée ne souffre que <span class=\"searchmatch\">de</span> légère blessures",
+        "timestamp": "2026-11-20T01:22:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oingo/fr",
+        "pageid": 162990,
+        "size": 16928,
+        "wordcount": 2273,
+        "snippet": "“ Nous avons les Stands <span class=\"searchmatch\">de</span> &quot;Thoth&quot;, le dieu <span class=\"searchmatch\">de</span> l&#039;écriture, et <span class=\"searchmatch\">de</span> &quot;Khnum&quot;, le dieu <span class=\"searchmatch\">de</span> la création ! Nous sommes les frères Oingo et Boingo ! ” —Oingo, Stardust",
+        "timestamp": "2026-11-20T01:28:32Z"
+      }
+    ]
+  }
+}

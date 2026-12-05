@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Super Saiyan Blue Kaioken",
+        "pageid": 25480,
+        "size": 9180,
+        "wordcount": 1411,
+        "snippet": "",
+        "timestamp": "2026-10-19T15:56:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Saiyan 4",
+        "pageid": 677,
+        "size": 9594,
+        "wordcount": 1449,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:44:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Saiyan Full Power",
+        "pageid": 9871,
+        "size": 3113,
+        "wordcount": 436,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:11:34Z"
+      }
+    ]
+  }
+}

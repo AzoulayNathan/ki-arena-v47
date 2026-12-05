@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Casca",
+        "pageid": 2266,
+        "size": 3138,
+        "wordcount": 524,
+        "snippet": "",
+        "timestamp": "2026-01-21T16:28:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épée d'Isidro",
+        "pageid": 2707,
+        "size": 168,
+        "wordcount": 28,
+        "snippet": "",
+        "timestamp": "2025-09-08T06:32:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Guts",
+        "pageid": 2251,
+        "size": 34780,
+        "wordcount": 6129,
+        "snippet": "",
+        "timestamp": "2026-02-19T15:36:24Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Longhorn Beetle",
+        "pageid": 33330,
+        "size": 4730,
+        "wordcount": 668,
+        "snippet": "",
+        "timestamp": "2026-07-15T12:28:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Longhorn Beetle/Image Gallery",
+        "pageid": 33331,
+        "size": 1767,
+        "wordcount": 194,
+        "snippet": "",
+        "timestamp": "2025-12-18T03:40:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Carabid Beetle",
+        "pageid": 5765,
+        "size": 5108,
+        "wordcount": 705,
+        "snippet": "",
+        "timestamp": "2026-07-15T12:37:58Z"
+      }
+    ]
+  }
+}

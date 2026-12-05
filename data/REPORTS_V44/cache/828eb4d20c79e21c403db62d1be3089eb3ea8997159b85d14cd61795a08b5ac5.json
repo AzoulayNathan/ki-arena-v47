@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 599983,
+        "ns": 0,
+        "title": "Nitôryû d'Oden",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473312,
+        "length": 4882,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Nit%C3%B4ry%C3%BB_d%27Oden",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Nit%C3%B4ry%C3%BB_d%27Oden?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Nit%C3%B4ry%C3%BB_d%27Oden",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Cascade du Paradis.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nitôryû d'Oden Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nitôryû d'Oden Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nitôryû d'Oden position Fourreaux.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Taekwondo pictogram.svg.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Togen Totsuka.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Togen Totsuka Fourreaux.png"
+          }
+        ]
+      }
+    ]
+  }
+}

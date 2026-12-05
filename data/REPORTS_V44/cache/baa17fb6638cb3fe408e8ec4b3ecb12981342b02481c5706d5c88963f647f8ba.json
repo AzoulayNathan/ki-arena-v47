@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 316446,
+        "ns": 0,
+        "title": "Ahiru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137093,
+        "length": 4329,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ahiru",
+        "editurl": "https://onepiece.fandom.com/wiki/Ahiru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ahiru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ahiru Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ahiru Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ahiru Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ahiru Initial Anime Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ahiru Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ahiru Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

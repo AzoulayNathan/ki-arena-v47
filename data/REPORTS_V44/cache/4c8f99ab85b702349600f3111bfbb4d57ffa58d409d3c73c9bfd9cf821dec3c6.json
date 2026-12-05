@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Saint Nerona Imu",
+        "pageid": 467275,
+        "size": 59961,
+        "wordcount": 9935,
+        "snippet": "",
+        "timestamp": "2026-11-29T15:21:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nerona Imu",
+        "pageid": 620808,
+        "size": 33,
+        "wordcount": 4,
+        "snippet": "",
+        "timestamp": "2026-05-13T08:59:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Akuma no Mi",
+        "pageid": 613586,
+        "size": 23604,
+        "wordcount": 3857,
+        "snippet": "",
+        "timestamp": "2026-11-08T15:38:02Z"
+      }
+    ]
+  }
+}

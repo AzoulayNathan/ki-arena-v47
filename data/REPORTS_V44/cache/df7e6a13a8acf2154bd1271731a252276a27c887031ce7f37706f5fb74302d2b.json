@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 15514,
+        "ns": 0,
+        "title": "Yajirobé (futur)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 112977,
+        "length": 1985,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Yajirob%C3%A9_(futur)",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Yajirob%C3%A9_(futur)?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Yajirob%C3%A9_(futur)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe futur.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobe futur dbs.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yajirobé lors du décès de goku.png"
+          }
+        ]
+      }
+    ]
+  }
+}

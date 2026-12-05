@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 506653,
+        "ns": 0,
+        "title": "Charlotte Mont-blanc",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475904,
+        "length": 5283,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mont-blanc",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mont-blanc?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Mont-blanc",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mont-blanc Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mont-blanc Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mont-blanc Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Mont-blanc Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2991,
+        "ns": 0,
+        "title": "Man in the Mirror",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1355745,
+        "length": 14059,
+        "fullurl": "https://jojowiki.com/Man_in_the_Mirror",
+        "editurl": "https://jojowiki.com/index.php?title=Man_in_the_Mirror&action=edit",
+        "canonicalurl": "https://jojowiki.com/Man_in_the_Mirror",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:10thAnniTapeGW.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Abbacchio hand grabbing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni MobileTumbler5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaManInTheMirror.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:F Abbacchio entering MW.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fugo barraged by mitm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fugo entering MW.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fugo punched by mitm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GW-1NiformationLineup4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GW-2NiformationLineup4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GWGamePrizes2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GWWaferLineup4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GioGio 4-3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giogio15.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gourmandise-JoJoGW-CharaStomSticker10.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gourmandise-JoJoGW-ICCardCase-HitmanTeam2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gourmandise-JoJoGW-MultiFlipCover3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Graniph - LaSquadraEsecuzioni TShirt5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO GW AcrylicMagnetLaSquadraEsecuzioni3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO GW StandMiniAcrylicKeyholderVol2-10.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO GW TeaCup1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:IchibanKujiHitmanTeamClearPoster.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:IchibanKujiHitmanTeamRubberCharm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illu panic.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illu with stand.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illuso&Giorno.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illuso2PPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illuso2PPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illuso2StandPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IllusoAttacksFugo.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:IllusoDragAbbacchioEp13.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IllusoPunchEp12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IllusoStand.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IllusoStandPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IllusoStandPPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illuso PH Virus first infection.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Illuso explaning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-702.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JOJOCARAVAN GW Original Bromide 13.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JOJO WORLD2 RibbonScarfIlluso.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:KujiGW2Towel.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MITM F Abbacchio hand.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MITM Summoning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MITM attempt attack three.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MITM blocking PH fist.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MITM pummels Fugo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MITM rock deflecting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MS Illuso Evolution.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MS Illuso Evolution Chibi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ManInTheMirror profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man In The Mirror.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the Mirror (2).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the Mirror Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the Mirror Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the Mirror Render.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the Mirror Stats.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the mirror key art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man in the mirror powa.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:ManintheMirror.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Maninthemirror.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MitMPunch.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mitm attacks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mitm attacks again.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mitm throwing rocks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ModernCrusaders.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MoodyBluesvsIlluso.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MoodyPunch.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MoodyStomp.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PH Capsule shoot out.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPPStickerIlluso2EX.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP Illuso2 Win.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP ManInTheMirror2 Attack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP ManInTheMirror2 PreAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP ManInTheMirror Attack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP ManInTheMirror PreAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PS2 Man in the Mirror Render.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Plex-GW-CrystalLightBadge9.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:RPS Illuso.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:S66-033J.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:S66-033R.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SFC06 Man in the Mirror.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shimamura GW March 2024 Socks 4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheJoJoWorldAlphabetCoasterIlluso.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheJoJoWorld AcrylicStickerGW-B MitM.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheJoJoWorld CoffeeCupGW2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheJoJoWorld MotifKeychainGW.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tower Records PT5 event Cards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tower Records PT5 event Scotch tape.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tower Records PT5 event Stamps.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:UJ April 2019 Stickers.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:VASymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VASymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WSJ 1997 13B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yupon ManInTheMirror.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

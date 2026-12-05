@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 570694,
+        "ns": 0,
+        "title": "Haru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T05:13:18Z",
+        "lastrevid": 2110668,
+        "length": 2774,
+        "fullurl": "https://dragonball.fandom.com/wiki/Haru",
+        "editurl": "https://dragonball.fandom.com/wiki/Haru?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Haru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga - EP63 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga Ep59 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga Ep59 9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga Ep60 16.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga Ep60 17.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:\"Future\" Trunks Saga Ep60 22.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Haru.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Maki Haru.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

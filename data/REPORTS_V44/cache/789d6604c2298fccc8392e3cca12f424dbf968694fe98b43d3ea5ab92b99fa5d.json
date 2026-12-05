@@ -1,0 +1,37 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 24532,
+        "ns": 6,
+        "title": "File:Manga E361 Molda teaches Schierke broom flight.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 886641,
+            "width": 1042,
+            "height": 686,
+            "thumburl": "https://static.wikia.nocookie.net/berserk/images/2/2f/Manga_E361_Molda_teaches_Schierke_broom_flight.png/revision/latest/scale-to-width-down/768?cb=20210214214918",
+            "thumbwidth": 768,
+            "thumbheight": 506,
+            "url": "https://static.wikia.nocookie.net/berserk/images/2/2f/Manga_E361_Molda_teaches_Schierke_broom_flight.png/revision/latest?cb=20210214214918",
+            "descriptionurl": "https://berserk.fandom.com/wiki/File:Manga_E361_Molda_teaches_Schierke_broom_flight.png",
+            "descriptionshorturl": "https://berserk.fandom.com/index.php?curid=24532",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-02-14T21:49:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Manga E361 Molda teaches Schierke broom flight",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

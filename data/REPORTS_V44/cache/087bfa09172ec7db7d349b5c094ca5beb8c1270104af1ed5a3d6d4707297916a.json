@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 29001,
+        "ns": 0,
+        "title": "Kangourou-Zèbre",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472451,
+        "length": 2250,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kangourou-Z%C3%A8bre",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kangourou-Z%C3%A8bre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kangourou-Z%C3%A8bre",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kangourou-Zèbre.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thriller Bark Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zebra Roo.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,696 @@
+{
+  "continue": {
+    "imcontinue": "1671|DBS_logo.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Oob",
+        "to": "Uub"
+      },
+      {
+        "from": "Sanka Coo",
+        "to": "Kakunsa"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Sû Roas",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/S%C3%BB_Roas",
+        "editurl": "https://dragonball.fandom.com/wiki/S%C3%BB_Roas?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/S%C3%BB_Roas"
+      },
+      {
+        "ns": 0,
+        "title": "Kaioshin de l'Ouest",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Kaioshin_de_l%27Ouest",
+        "editurl": "https://dragonball.fandom.com/wiki/Kaioshin_de_l%27Ouest?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kaioshin_de_l%27Ouest"
+      },
+      {
+        "ns": 0,
+        "title": "Kaioshin du Nord",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Kaioshin_du_Nord",
+        "editurl": "https://dragonball.fandom.com/wiki/Kaioshin_du_Nord?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kaioshin_du_Nord"
+      },
+      {
+        "ns": 0,
+        "title": "Krilin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Krilin",
+        "editurl": "https://dragonball.fandom.com/wiki/Krilin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Krilin"
+      },
+      {
+        "ns": 0,
+        "title": "Freezer",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Freezer",
+        "editurl": "https://dragonball.fandom.com/wiki/Freezer?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Freezer"
+      },
+      {
+        "pageid": 1638,
+        "ns": 0,
+        "title": "Yamcha",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2264528,
+        "length": 19207,
+        "fullurl": "https://dragonball.fandom.com/wiki/Yamcha",
+        "editurl": "https://dragonball.fandom.com/wiki/Yamcha?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yamcha",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Curse of the Blood Rubies - Bulma grateful to a shy Yamcha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Daima logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kung Fu Yamcha by Dragon Garow LEE October 4th, 2021.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TimeBreakerLogo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vol23EndYamcha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:YamchaPuarEarlyDragonBallNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamcha DB Episode 138.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yamcha manga.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1670,
+        "ns": 0,
+        "title": "Guldo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:08Z",
+        "lastrevid": 2271900,
+        "length": 32778,
+        "fullurl": "https://dragonball.fandom.com/wiki/Guldo",
+        "editurl": "https://dragonball.fandom.com/wiki/Guldo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Guldo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTK2-8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai Tenkaichi 3 - Guldo's Japanese profile.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cell and Frieza Force in jail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChiaotzuHeadbutt1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChiaotzuHeadbutt2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChiaotzuRidesGuldo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ Kakarot - Guldo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep63cap11.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep63cap13.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep63cap3.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep63cap4.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ep63cap7.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GULDO.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GinyuForceOnNKaiPlanet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GinyuForceSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ginyu Force in Thier Prime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gulce.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo(BoZ).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo10.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo9.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoAttacks(BoZ).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoBreath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoChasesChaozu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoDBK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoDBZ.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoDiesVegetaNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoEyeLaser.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoIronBandTechnique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoJIT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoPast.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoRB1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoRecoversADragonBall.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoTheGinyuForce.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoVsGohanAndKrillinNV01.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GuldoVsGohanAndKrillinNV02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo - Ginyu Force Member (Dragon Ball Z Trading Card Game).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo - Time Freeze Master (Dragon Ball Z Trading Card Game).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo Telekinesis.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo Ultimate Butoden.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo approaches Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo dbz-663.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo pounds Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guldo vs Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Psychic Blast 1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raging Blast - Guldo before battle.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:RecoomeGuldoBabidiOthersGT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH - EP41 16.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBH UGM 01 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheGinyuForceNoCaptainGinyu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TimeFreeze.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaAndGuldoNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetaKillsGuldoEp63.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:VegetakillsGuldo Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vlcsnap-2017-01-22-09h14m11s462.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WA-116.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV2 - Guldo Character Scan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:XV - Guldo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xenoverse 2 - Guldo insecure brat 1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xenoverse 2 - Guldo insecure brat 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Xenoverse 2 - Guldo insecure brat 3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1671,
+        "ns": 0,
+        "title": "Jeice",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T04:33:02Z",
+        "lastrevid": 2280503,
+        "length": 34817,
+        "fullurl": "https://dragonball.fandom.com/wiki/Jeice",
+        "editurl": "https://dragonball.fandom.com/wiki/Jeice?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Jeice",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:AfraidSoldiers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AngryJeice.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BleedingNoseJeice.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bubai.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai Tenkaichi 3 - Jeice's Japanese profile.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter&Jeice1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter&Jeice2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter&JeiceAtk(BoZ).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Burter & Jeice.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CaptainGinyuJeiceEp68..png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cell and Frieza Force in jail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ContCrashCannon1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ContCrashCannon2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ContCrashCannon3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CoolerAndroid19OthersGT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Crasher Cannon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Crusher Ball.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1813,
+        "ns": 0,
+        "title": "Piccolo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T06:01:51Z",
+        "lastrevid": 2265772,
+        "length": 19956,
+        "fullurl": "https://dragonball.fandom.com/wiki/Piccolo",
+        "editurl": "https://dragonball.fandom.com/wiki/Piccolo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Piccolo"
+      },
+      {
+        "pageid": 2451,
+        "ns": 0,
+        "title": "Uub",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T18:50:13Z",
+        "lastrevid": 2280558,
+        "length": 46382,
+        "fullurl": "https://dragonball.fandom.com/wiki/Uub",
+        "editurl": "https://dragonball.fandom.com/wiki/Uub?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Uub"
+      },
+      {
+        "pageid": 3914,
+        "ns": 0,
+        "title": "Olibu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-23T01:28:03Z",
+        "lastrevid": 2246534,
+        "length": 10355,
+        "fullurl": "https://dragonball.fandom.com/wiki/Olibu",
+        "editurl": "https://dragonball.fandom.com/wiki/Olibu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Olibu"
+      },
+      {
+        "pageid": 4554,
+        "ns": 0,
+        "title": "Kami",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2275903,
+        "length": 59357,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kami",
+        "editurl": "https://dragonball.fandom.com/wiki/Kami?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kami"
+      },
+      {
+        "pageid": 574162,
+        "ns": 0,
+        "title": "Watagash",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-13T17:50:40Z",
+        "lastrevid": 2271558,
+        "length": 9687,
+        "fullurl": "https://dragonball.fandom.com/wiki/Watagash",
+        "editurl": "https://dragonball.fandom.com/wiki/Watagash?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Watagash"
+      },
+      {
+        "pageid": 590271,
+        "ns": 0,
+        "title": "Jimizu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2226362,
+        "length": 8193,
+        "fullurl": "https://dragonball.fandom.com/wiki/Jimizu",
+        "editurl": "https://dragonball.fandom.com/wiki/Jimizu?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Jimizu"
+      },
+      {
+        "pageid": 593198,
+        "ns": 0,
+        "title": "Roasie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:44:21Z",
+        "lastrevid": 2278972,
+        "length": 13734,
+        "fullurl": "https://dragonball.fandom.com/wiki/Roasie",
+        "editurl": "https://dragonball.fandom.com/wiki/Roasie?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roasie"
+      },
+      {
+        "pageid": 593225,
+        "ns": 0,
+        "title": "Kakunsa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:38:49Z",
+        "lastrevid": 2278964,
+        "length": 16073,
+        "fullurl": "https://dragonball.fandom.com/wiki/Kakunsa",
+        "editurl": "https://dragonball.fandom.com/wiki/Kakunsa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kakunsa"
+      },
+      {
+        "pageid": 594189,
+        "ns": 0,
+        "title": "Obni",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2239523,
+        "length": 9122,
+        "fullurl": "https://dragonball.fandom.com/wiki/Obni",
+        "editurl": "https://dragonball.fandom.com/wiki/Obni?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Obni"
+      },
+      {
+        "pageid": 594194,
+        "ns": 0,
+        "title": "Monna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2239536,
+        "length": 10745,
+        "fullurl": "https://dragonball.fandom.com/wiki/Monna",
+        "editurl": "https://dragonball.fandom.com/wiki/Monna?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Monna"
+      },
+      {
+        "pageid": 594206,
+        "ns": 0,
+        "title": "Maji-Kayo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-28T23:55:07Z",
+        "lastrevid": 2280645,
+        "length": 10034,
+        "fullurl": "https://dragonball.fandom.com/wiki/Maji-Kayo",
+        "editurl": "https://dragonball.fandom.com/wiki/Maji-Kayo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Maji-Kayo"
+      }
+    ]
+  }
+}

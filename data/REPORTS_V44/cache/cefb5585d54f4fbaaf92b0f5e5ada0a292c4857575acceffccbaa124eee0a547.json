@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 34175,
+        "ns": 6,
+        "title": "Fichier:Sceau de Suppression de Chakra.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1563884,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/0/04/Sceau_de_Suppression_de_Chakra.png/revision/latest/scale-to-width-down/768?cb=20200622100833&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/naruto/images/0/04/Sceau_de_Suppression_de_Chakra.png/revision/latest?cb=20200622100833&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Sceau_de_Suppression_de_Chakra.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=34175",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-22T10:08:33Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sceau de Suppression de Chakra",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

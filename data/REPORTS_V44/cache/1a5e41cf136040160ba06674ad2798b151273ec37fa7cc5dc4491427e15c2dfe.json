@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "G-5",
+        "pageid": 7704,
+        "size": 8588,
+        "wordcount": 1406,
+        "snippet": "",
+        "timestamp": "2026-11-09T22:54:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marine",
+        "pageid": 299,
+        "size": 72333,
+        "wordcount": 11254,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:07:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bomba (Marine)",
+        "pageid": 602583,
+        "size": 20426,
+        "wordcount": 3368,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:10:44Z"
+      }
+    ]
+  }
+}

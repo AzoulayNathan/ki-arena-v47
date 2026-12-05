@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Knights of God",
+        "pageid": 341157,
+        "size": 25987,
+        "wordcount": 4073,
+        "snippet": "",
+        "timestamp": "2026-11-16T21:28:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Duval",
+        "pageid": 8156,
+        "size": 19417,
+        "wordcount": 3128,
+        "snippet": "",
+        "timestamp": "2026-08-08T16:54:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Straw Hat Pirates",
+        "pageid": 1439,
+        "size": 81459,
+        "wordcount": 12629,
+        "snippet": "",
+        "timestamp": "2026-11-17T15:45:21Z"
+      }
+    ]
+  }
+}

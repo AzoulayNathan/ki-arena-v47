@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 540980,
+        "ns": 6,
+        "title": "File:Frost.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 479692,
+            "width": 540,
+            "height": 546,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/6/60/Frost.png/revision/latest?cb=20190510212937",
+            "thumbwidth": 540,
+            "thumbheight": 546,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/6/60/Frost.png/revision/latest?cb=20190510212937",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Frost.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=540980",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-05-10T21:29:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Frost",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 541360,
+        "ns": 6,
+        "title": "File:Frost full.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 235328,
+            "width": 402,
+            "height": 648,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/53/Frost_full.png/revision/latest?cb=20160224193158",
+            "thumbwidth": 402,
+            "thumbheight": 648,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/53/Frost_full.png/revision/latest?cb=20160224193158",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Frost_full.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=541360",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-02-24T19:31:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Frost full",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 543282,
+        "ns": 6,
+        "title": "File:Frost manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 601906,
+            "width": 814,
+            "height": 1633,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/da/Frost_manga.png/revision/latest/scale-to-width-down/768?cb=20210819103553",
+            "thumbwidth": 768,
+            "thumbheight": 1541,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/da/Frost_manga.png/revision/latest?cb=20210819103553",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Frost_manga.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=543282",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-08-19T10:35:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Frost manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 548501,
+        "ns": 6,
+        "title": "File:Frost 2nd form.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 330189,
+            "width": 392,
+            "height": 529,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e2/Frost_2nd_form.png/revision/latest?cb=20200411155154",
+            "thumbwidth": 392,
+            "thumbheight": 529,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e2/Frost_2nd_form.png/revision/latest?cb=20200411155154",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Frost_2nd_form.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=548501",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-11T15:51:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Frost 2nd form",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 589641,
+        "ns": 6,
+        "title": "File:Frost-DBS91.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3803,
+            "width": 320,
+            "height": 180,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/0/0c/Frost-DBS91.jpg/revision/latest?cb=20170627114037",
+            "thumbwidth": 320,
+            "thumbheight": 180,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/0/0c/Frost-DBS91.jpg/revision/latest?cb=20170627114037",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Frost-DBS91.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=589641",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-27T11:40:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Frost-DBS91",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

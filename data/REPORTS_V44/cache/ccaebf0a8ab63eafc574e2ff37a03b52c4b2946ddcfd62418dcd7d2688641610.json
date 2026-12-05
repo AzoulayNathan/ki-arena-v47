@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Future Trunks' Sword",
+        "pageid": 14248,
+        "size": 27941,
+        "wordcount": 4649,
+        "snippet": "",
+        "timestamp": "2026-10-14T06:00:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sword of Hope",
+        "pageid": 573514,
+        "size": 5758,
+        "wordcount": 911,
+        "snippet": "",
+        "timestamp": "2025-10-12T02:48:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Brave Sword",
+        "pageid": 14253,
+        "size": 8311,
+        "wordcount": 1341,
+        "snippet": "",
+        "timestamp": "2026-10-29T10:07:33Z"
+      }
+    ]
+  }
+}

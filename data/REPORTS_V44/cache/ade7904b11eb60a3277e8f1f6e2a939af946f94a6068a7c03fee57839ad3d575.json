@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Farnese",
+        "pageid": 2011,
+        "size": 31607,
+        "wordcount": 5044,
+        "snippet": "",
+        "timestamp": "2026-09-24T23:14:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mule",
+        "pageid": 2175,
+        "size": 4854,
+        "wordcount": 757,
+        "snippet": "",
+        "timestamp": "2025-10-09T21:50:27Z"
+      }
+    ]
+  }
+}

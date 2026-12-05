@@ -1,0 +1,360 @@
+{
+  "profiles": {
+    "punch": [
+      "Impact martial",
+      "#ffb96a",
+      580
+    ],
+    "heavy": [
+      "Coup écrasant",
+      "#ff8645",
+      850
+    ],
+    "slash": [
+      "Entaille de lame",
+      "#e9efff",
+      720
+    ],
+    "projectile": [
+      "Projectile balistique",
+      "#ffd993",
+      680
+    ],
+    "beam": [
+      "Rayon concentré",
+      "#56cfff",
+      1050
+    ],
+    "multi": [
+      "Rafale / impacts réels",
+      "#ffb376",
+      640
+    ],
+    "blast": [
+      "Explosion énergétique",
+      "#ff793f",
+      950
+    ],
+    "critical": [
+      "Coup critique",
+      "#ffe478",
+      850
+    ],
+    "counter": [
+      "Contre-attaque",
+      "#ffce8b",
+      700
+    ],
+    "heal": [
+      "Soin vital",
+      "#67f6a0",
+      850
+    ],
+    "shield": [
+      "Bouclier cristallin",
+      "#65d7ff",
+      780
+    ],
+    "buff": [
+      "Renforcement",
+      "#f9d66d",
+      800
+    ],
+    "control": [
+      "Entrave",
+      "#b095ff",
+      820
+    ],
+    "dot": [
+      "Dégâts persistants",
+      "#eb8a92",
+      630
+    ],
+    "aura": [
+      "Éveil",
+      "#e5b3ff",
+      1200
+    ],
+    "revive": [
+      "Résurrection",
+      "#b3ffaf",
+      1150
+    ],
+    "ko": [
+      "K.O. / dissipation",
+      "#ff6d75",
+      1000
+    ],
+    "low": [
+      "Alerte PV faibles",
+      "#ff535e",
+      600
+    ],
+    "weapon": [
+      "Activation équipement",
+      "#ffd684",
+      720
+    ],
+    "combat": [
+      "Entrée en combat",
+      "#ffd1a0",
+      1150
+    ],
+    "boss": [
+      "Éveil du boss",
+      "#ff305b",
+      1400
+    ],
+    "fire": [
+      "Brûlure / flammes",
+      "#ff7332",
+      850
+    ],
+    "poison": [
+      "Venin",
+      "#a5ef4c",
+      900
+    ],
+    "bleed": [
+      "Hémorragie",
+      "#ed3858",
+      710
+    ],
+    "freeze": [
+      "Gel / ralentissement",
+      "#a6e8ff",
+      850
+    ],
+    "chain": [
+      "Chaînes / ligature",
+      "#c5b5e9",
+      900
+    ],
+    "gravity": [
+      "Gravité",
+      "#aa82ff",
+      1000
+    ],
+    "silence": [
+      "Sceau du silence",
+      "#dca1ff",
+      850
+    ],
+    "mark": [
+      "Marque / ciblage",
+      "#ffda7c",
+      750
+    ],
+    "fracture": [
+      "Fracture du bouclier",
+      "#77ddff",
+      780
+    ],
+    "drain": [
+      "Absorption",
+      "#d65dcb",
+      1000
+    ],
+    "cleanse": [
+      "Purification",
+      "#f0ffda",
+      900
+    ],
+    "haste": [
+      "Accélération",
+      "#64fff1",
+      760
+    ],
+    "dodge": [
+      "Esquive",
+      "#b9efff",
+      650
+    ],
+    "lightning": [
+      "Foudre",
+      "#e9eaff",
+      900
+    ],
+    "vortex": [
+      "Vortex",
+      "#bc83ff",
+      1000
+    ],
+    "summon": [
+      "Invocation / clones",
+      "#dbadff",
+      1050
+    ],
+    "time": [
+      "Distorsion temporelle",
+      "#b1c8ff",
+      1100
+    ],
+    "execute": [
+      "Exécution",
+      "#ff526e",
+      1050
+    ],
+    "transfer": [
+      "Transfert de protection",
+      "#68e8ef",
+      900
+    ],
+    "team": [
+      "Aura collective",
+      "#ffe39c",
+      950
+    ],
+    "stealth": [
+      "Voile / mirage",
+      "#8ba6cd",
+      880
+    ],
+    "icebreak": [
+      "Éclats de glace",
+      "#b9f1ff",
+      720
+    ],
+    "eclipse": [
+      "Éclipse",
+      "#bd65d9",
+      1200
+    ],
+    "ricochet": [
+      "Ricochet",
+      "#ffc08c",
+      700
+    ],
+    "water": [
+      "Vague / eau",
+      "#4bd9ee",
+      1000
+    ],
+    "wind": [
+      "Rafale de vent",
+      "#cae9e5",
+      850
+    ],
+    "earth": [
+      "Rupture du sol",
+      "#d9a171",
+      980
+    ],
+    "metal": [
+      "Choc métallique",
+      "#d6e0e9",
+      750
+    ],
+    "spirit": [
+      "Âme / énergie spirituelle",
+      "#d6a5ff",
+      1000
+    ],
+    "thread": [
+      "Fils tranchants",
+      "#f8c3d6",
+      850
+    ],
+    "kick": [
+      "Coup de pied circulaire",
+      "#ffc99c",
+      650
+    ],
+    "uppercut": [
+      "Uppercut / projection",
+      "#ffd481",
+      780
+    ],
+    "rush": [
+      "Charge fulgurante",
+      "#a9eaff",
+      690
+    ],
+    "sweep": [
+      "Balayage bas",
+      "#f6a98a",
+      690
+    ]
+  },
+  "operation_mapping": {
+    "ward": "shield",
+    "cover": "shield",
+    "bastion": "shield",
+    "guardian": "shield",
+    "counter_domain": "shield",
+    "astral_guard": "shield",
+    "mend": "heal",
+    "aid": "heal",
+    "rescue": "heal",
+    "chorus": "team",
+    "inspire": "team",
+    "rallying": "team",
+    "resonance": "team",
+    "team_buff": "team",
+    "team_shield": "team",
+    "purify": "cleanse",
+    "cleanse": "cleanse",
+    "disperse": "cleanse",
+    "rupture": "fracture",
+    "shatter": "fracture",
+    "magnetize": "fracture",
+    "burn": "fire",
+    "expose": "mark",
+    "mark": "mark",
+    "omen": "mark",
+    "weaken": "chain",
+    "chain_jail": "chain",
+    "slow": "freeze",
+    "rally": "buff",
+    "fury": "buff",
+    "blood_oath": "buff",
+    "overclock": "buff",
+    "haste": "haste",
+    "provoke": "vortex",
+    "retaliate": "counter",
+    "rebuke": "counter",
+    "leech": "drain",
+    "drain": "drain",
+    "siphon": "drain",
+    "devour": "drain",
+    "lifesteal": "drain",
+    "soul_swap": "drain",
+    "pierce": "slash",
+    "soul_cut": "slash",
+    "silence": "silence",
+    "echo": "multi",
+    "barrage": "multi",
+    "reverberation": "multi",
+    "transfer": "transfer",
+    "poison": "poison",
+    "venom_bloom": "poison",
+    "contagion": "poison",
+    "bleed": "bleed",
+    "t27_bleed": "bleed",
+    "veil": "stealth",
+    "mirror_step": "stealth",
+    "stasis": "time",
+    "fate_rewrite": "time",
+    "time_accel": "time",
+    "torment": "eclipse",
+    "eclipse": "eclipse",
+    "t27_torment": "eclipse",
+    "sever": "execute",
+    "execute": "execute",
+    "finisher": "execute",
+    "sacrifice": "execute",
+    "ricochet": "ricochet",
+    "lifebloom": "revive",
+    "gravity": "gravity",
+    "nova": "blast",
+    "storm": "lightning",
+    "thread_bind": "thread"
+  },
+  "catalog": {
+    "cards": 4788,
+    "effect_records": 10148,
+    "distinct_ops": 64
+  },
+  "replay_events_tested": 3214,
+  "replay_families": 43
+}

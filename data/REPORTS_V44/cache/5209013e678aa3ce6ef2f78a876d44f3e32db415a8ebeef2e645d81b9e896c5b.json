@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Black Leg Style/Ifrit Jambe",
+        "pageid": 331633,
+        "size": 11105,
+        "wordcount": 1642,
+        "snippet": "",
+        "timestamp": "2026-11-23T11:57:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Durandal",
+        "pageid": 206852,
+        "size": 5836,
+        "wordcount": 785,
+        "snippet": "",
+        "timestamp": "2026-05-07T03:44:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Black Leg Style",
+        "pageid": 20238,
+        "size": 42449,
+        "wordcount": 6508,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:12:19Z"
+      }
+    ]
+  }
+}

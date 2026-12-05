@@ -1,0 +1,25 @@
+{
+  "name": "KI ARENA V40 · Six univers",
+  "short_name": "KI ARENA",
+  "description": "Dragon Ball, Hunter × Hunter, Naruto, One Piece, JoJo et Berserk : collection, expédition et combats automatiques locaux.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080f20",
+  "theme_color": "#080f20",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

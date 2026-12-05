@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gohan",
+        "pageid": 1650,
+        "size": 28649,
+        "wordcount": 4697,
+        "snippet": "",
+        "timestamp": "2026-10-28T18:44:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gohan/Gallery",
+        "pageid": 540625,
+        "size": 53498,
+        "wordcount": 8403,
+        "snippet": "",
+        "timestamp": "2026-11-27T06:16:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Great Saiyaman Suit",
+        "pageid": 587705,
+        "size": 32246,
+        "wordcount": 4991,
+        "snippet": "",
+        "timestamp": "2026-11-16T14:52:25Z"
+      }
+    ]
+  }
+}

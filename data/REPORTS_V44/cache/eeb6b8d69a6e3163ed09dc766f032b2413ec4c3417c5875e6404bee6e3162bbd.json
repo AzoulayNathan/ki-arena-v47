@@ -1,0 +1,693 @@
+{
+  "continue": {
+    "imcontinue": "22048|Équipe_7_inspectant_des_ruines.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Ūhei",
+        "to": "Ûhei"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Raidō Namiashi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Raid%C5%8D_Namiashi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Raid%C5%8D_Namiashi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Raid%C5%8D_Namiashi"
+      },
+      {
+        "ns": 0,
+        "title": "Kakkō",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kakk%C5%8D",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kakk%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kakk%C5%8D"
+      },
+      {
+        "ns": 0,
+        "title": "Sarada Uchiha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Sarada_Uchiha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Sarada_Uchiha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Sarada_Uchiha"
+      },
+      {
+        "ns": 0,
+        "title": "Chōchō Akimichi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dch%C5%8D_Akimichi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dch%C5%8D_Akimichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ch%C5%8Dch%C5%8D_Akimichi"
+      },
+      {
+        "ns": 0,
+        "title": "Poudre de substitution",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Poudre_de_substitution",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Poudre_de_substitution?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Poudre_de_substitution"
+      },
+      {
+        "ns": 0,
+        "title": "Eau thermale de Konoha",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Eau_thermale_de_Konoha",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Eau_thermale_de_Konoha?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Eau_thermale_de_Konoha"
+      },
+      {
+        "ns": 0,
+        "title": "Baume du clan Akimichi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Baume_du_clan_Akimichi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Baume_du_clan_Akimichi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Baume_du_clan_Akimichi"
+      },
+      {
+        "ns": 0,
+        "title": "Bandelette de guérison",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Bandelette_de_gu%C3%A9rison",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Bandelette_de_gu%C3%A9rison?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Bandelette_de_gu%C3%A9rison"
+      },
+      {
+        "ns": 0,
+        "title": "Recharge de parchemin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Recharge_de_parchemin",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Recharge_de_parchemin?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Recharge_de_parchemin"
+      },
+      {
+        "ns": 0,
+        "title": "Solution anti-poison",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Solution_anti-poison",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Solution_anti-poison?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Solution_anti-poison"
+      },
+      {
+        "ns": 0,
+        "title": "Remède de l'Alliance",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Rem%C3%A8de_de_l%27Alliance",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Rem%C3%A8de_de_l%27Alliance?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Rem%C3%A8de_de_l%27Alliance"
+      },
+      {
+        "pageid": 434,
+        "ns": 0,
+        "title": "Ûhei",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-10-08T11:17:50Z",
+        "lastrevid": 218368,
+        "length": 3709,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/%C3%9Bhei",
+        "editurl": "https://naruto.fandom.com/fr/wiki/%C3%9Bhei?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/%C3%9Bhei",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ûhei.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1033,
+        "ns": 0,
+        "title": "Biwako Sarutobi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 210148,
+        "length": 3848,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Biwako_Sarutobi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Biwako_Sarutobi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Biwako_Sarutobi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Biwako Sarutobi Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sarutobi Symbole.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 2313,
+        "ns": 0,
+        "title": "Atsui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 203523,
+        "length": 4875,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Atsui",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Atsui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Atsui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Leo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Atsui (Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Atsui aspiré dans le Benihisago.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katon Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kumo Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 6414,
+        "ns": 0,
+        "title": "Shiore",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 196013,
+        "length": 1837,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Shiore",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Shiore?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Shiore",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kusa Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shiore.png"
+          }
+        ]
+      },
+      {
+        "pageid": 22048,
+        "ns": 0,
+        "title": "Boruto Uzumaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-09T22:56:50Z",
+        "lastrevid": 225063,
+        "length": 197133,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Boruto_Uzumaki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Boruto_Uzumaki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Boruto_Uzumaki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Admiration de Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Aries.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto & Kawaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto & Momoshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto & Neji.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Mourant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Naruto Exhibition.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Transformé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Uzumaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Deepa.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Hassaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Kakô.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Shizuma.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Shojoji.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Sôma.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto Vs Urashiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto active son œil.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto affronte Isari.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto attaquant Funamushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto attaque Kakashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto brise la corne de Momoshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto en finit avec Ao.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto et Ikada.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto et Kagura discutent.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto prenant un medicament.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto rallie les troupes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto rencontre Jûgo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto s'entraînant avec Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto sauve Kiri.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto teleportant Isshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto vs. Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto vs Hanabi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto vs Jûgo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto vs Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto vs Nue.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto vs Shojoji.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boruto étant bébé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Byakugan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clones Vs Shikadai.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Deepa Vs Genin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Encerclés par des marionnettes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Famille de Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fusion Boruto-Momoshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Grotte Ryûchi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hyûga Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ikada sauve Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jôgan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakashi entraînant Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kawaki entraînant Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kâma de Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Équipe 7 dans la Forêt de la Mort.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'œil de Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La Dernière Leçon... !!.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Combat final contre Urashiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Kâma se répendant sur Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Village caché de Konoha.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les Uzumaki en vacances.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mitsuki et Boruto sous couverture.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Momoshiki possédant Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Naruto et Boruto poing contre poing.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Orbe Tourbillonnant - « Unisson ».png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Orbe Tourbillonnant Invisible.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ST Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shikadai Vs Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shojoji Vs Boruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uzumaki Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ébauche.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe 7 & Mugino.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe 7 & Ryôgi.png"
+          }
+        ]
+      },
+      {
+        "pageid": 22062,
+        "ns": 0,
+        "title": "Himawari Uzumaki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-07T23:08:44Z",
+        "lastrevid": 220394,
+        "length": 49636,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Himawari_Uzumaki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Himawari_Uzumaki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Himawari_Uzumaki"
+      },
+      {
+        "pageid": 22096,
+        "ns": 0,
+        "title": "Shikadai Nara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-17T22:23:28Z",
+        "lastrevid": 222003,
+        "length": 13796,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Shikadai_Nara",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Shikadai_Nara?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Shikadai_Nara"
+      },
+      {
+        "pageid": 22157,
+        "ns": 0,
+        "title": "Inojin Yamanaka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 203453,
+        "length": 3847,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Inojin_Yamanaka",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Inojin_Yamanaka?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Inojin_Yamanaka"
+      },
+      {
+        "pageid": 25443,
+        "ns": 0,
+        "title": "Metal Lee",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 212278,
+        "length": 3691,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Metal_Lee",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Metal_Lee?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Metal_Lee"
+      }
+    ]
+  }
+}

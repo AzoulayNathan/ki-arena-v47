@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 77296,
+        "ns": 6,
+        "title": "File:Bharate SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 31651,
+            "width": 235,
+            "height": 235,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/f/f8/Bharate_SC_Portrait.png/revision/latest?cb=20260720154028",
+            "thumbwidth": 235,
+            "thumbheight": 235,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/f/f8/Bharate_SC_Portrait.png/revision/latest?cb=20260720154028",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Bharate_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=77296",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-07-20T15:40:28Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bharate SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114319,
+        "ns": 6,
+        "title": "File:Chap 402 - Luzurus and Fugetsu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 901695,
+            "width": 1227,
+            "height": 739,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1d/Chap_402_-_Luzurus_and_Fugetsu.png/revision/latest/scale-to-width-down/768?cb=20241030050248",
+            "thumbwidth": 768,
+            "thumbheight": 463,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1d/Chap_402_-_Luzurus_and_Fugetsu.png/revision/latest?cb=20241030050248",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_402_-_Luzurus_and_Fugetsu.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114319",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-30T05:02:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 402 - Luzurus and Fugetsu",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 98243,
+        "ns": 0,
+        "title": "Hyuga",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424691,
+        "length": 2092,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Hyuga",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Hyuga?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Hyuga",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:375 - Tyson's guards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyuga SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "continue": {
+    "imcontinue": "3369|HASEPRO_PB&BT_AuroraAcrylicKeychainVol2-8.jpeg",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Éponge de Josuke",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/%C3%89ponge_de_Josuke",
+        "editurl": "https://jojowiki.com/index.php?title=%C3%89ponge_de_Josuke&action=edit",
+        "canonicalurl": "https://jojowiki.com/%C3%89ponge_de_Josuke"
+      },
+      {
+        "ns": 0,
+        "title": "Encas de Morioh",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Encas_de_Morioh",
+        "editurl": "https://jojowiki.com/index.php?title=Encas_de_Morioh&action=edit",
+        "canonicalurl": "https://jojowiki.com/Encas_de_Morioh"
+      },
+      {
+        "ns": 0,
+        "title": "Soin de Joseph",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Soin_de_Joseph",
+        "editurl": "https://jojowiki.com/index.php?title=Soin_de_Joseph&action=edit",
+        "canonicalurl": "https://jojowiki.com/Soin_de_Joseph"
+      },
+      {
+        "ns": 0,
+        "title": "Café de D'Arby",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Caf%C3%A9_de_D%27Arby",
+        "editurl": "https://jojowiki.com/index.php?title=Caf%C3%A9_de_D%27Arby&action=edit",
+        "canonicalurl": "https://jojowiki.com/Caf%C3%A9_de_D%27Arby"
+      },
+      {
+        "ns": 0,
+        "title": "Baume de Trish",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Baume_de_Trish",
+        "editurl": "https://jojowiki.com/index.php?title=Baume_de_Trish&action=edit",
+        "canonicalurl": "https://jojowiki.com/Baume_de_Trish"
+      },
+      {
+        "ns": 0,
+        "title": "Souffle Hamon",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Souffle_Hamon",
+        "editurl": "https://jojowiki.com/index.php?title=Souffle_Hamon&action=edit",
+        "canonicalurl": "https://jojowiki.com/Souffle_Hamon"
+      },
+      {
+        "ns": 0,
+        "title": "Plat de Tonio",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Plat_de_Tonio",
+        "editurl": "https://jojowiki.com/index.php?title=Plat_de_Tonio&action=edit",
+        "canonicalurl": "https://jojowiki.com/Plat_de_Tonio"
+      },
+      {
+        "ns": 0,
+        "title": "Thé de Rohan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Th%C3%A9_de_Rohan",
+        "editurl": "https://jojowiki.com/index.php?title=Th%C3%A9_de_Rohan&action=edit",
+        "canonicalurl": "https://jojowiki.com/Th%C3%A9_de_Rohan"
+      },
+      {
+        "ns": 0,
+        "title": "Gomme d'Iggy",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Gomme_d%27Iggy",
+        "editurl": "https://jojowiki.com/index.php?title=Gomme_d%27Iggy&action=edit",
+        "canonicalurl": "https://jojowiki.com/Gomme_d%27Iggy"
+      },
+      {
+        "ns": 0,
+        "title": "Casque de Weather Report",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Casque_de_Weather_Report",
+        "editurl": "https://jojowiki.com/index.php?title=Casque_de_Weather_Report&action=edit",
+        "canonicalurl": "https://jojowiki.com/Casque_de_Weather_Report"
+      },
+      {
+        "ns": 0,
+        "title": "Bouteille d'huile Hamon",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Bouteille_d%27huile_Hamon",
+        "editurl": "https://jojowiki.com/index.php?title=Bouteille_d%27huile_Hamon&action=edit",
+        "canonicalurl": "https://jojowiki.com/Bouteille_d%27huile_Hamon"
+      },
+      {
+        "ns": 0,
+        "title": "Coquille de Coco Jumbo",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Coquille_de_Coco_Jumbo",
+        "editurl": "https://jojowiki.com/index.php?title=Coquille_de_Coco_Jumbo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Coquille_de_Coco_Jumbo"
+      },
+      {
+        "ns": 0,
+        "title": "Téléphone de Passione",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/T%C3%A9l%C3%A9phone_de_Passione",
+        "editurl": "https://jojowiki.com/index.php?title=T%C3%A9l%C3%A9phone_de_Passione&action=edit",
+        "canonicalurl": "https://jojowiki.com/T%C3%A9l%C3%A9phone_de_Passione"
+      },
+      {
+        "ns": 0,
+        "title": "Cigarettes de Jotaro",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Cigarettes_de_Jotaro",
+        "editurl": "https://jojowiki.com/index.php?title=Cigarettes_de_Jotaro&action=edit",
+        "canonicalurl": "https://jojowiki.com/Cigarettes_de_Jotaro"
+      },
+      {
+        "ns": 0,
+        "title": "Téléphone de Doppio",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/T%C3%A9l%C3%A9phone_de_Doppio",
+        "editurl": "https://jojowiki.com/index.php?title=T%C3%A9l%C3%A9phone_de_Doppio&action=edit",
+        "canonicalurl": "https://jojowiki.com/T%C3%A9l%C3%A9phone_de_Doppio"
+      },
+      {
+        "ns": 0,
+        "title": "Écouteur de Jotaro",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/%C3%89couteur_de_Jotaro",
+        "editurl": "https://jojowiki.com/index.php?title=%C3%89couteur_de_Jotaro&action=edit",
+        "canonicalurl": "https://jojowiki.com/%C3%89couteur_de_Jotaro"
+      },
+      {
+        "ns": 0,
+        "title": "Boussole de Morioh",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Boussole_de_Morioh",
+        "editurl": "https://jojowiki.com/index.php?title=Boussole_de_Morioh&action=edit",
+        "canonicalurl": "https://jojowiki.com/Boussole_de_Morioh"
+      },
+      {
+        "ns": 0,
+        "title": "Bague de Lisa Lisa",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Bague_de_Lisa_Lisa",
+        "editurl": "https://jojowiki.com/index.php?title=Bague_de_Lisa_Lisa&action=edit",
+        "canonicalurl": "https://jojowiki.com/Bague_de_Lisa_Lisa"
+      },
+      {
+        "ns": 0,
+        "title": "Appareil de Joseph",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Appareil_de_Joseph",
+        "editurl": "https://jojowiki.com/index.php?title=Appareil_de_Joseph&action=edit",
+        "canonicalurl": "https://jojowiki.com/Appareil_de_Joseph"
+      },
+      {
+        "pageid": 3369,
+        "ns": 0,
+        "title": "Red Stone of Aja",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1367723,
+        "length": 27937,
+        "fullurl": "https://jojowiki.com/Red_Stone_of_Aja",
+        "editurl": "https://jojowiki.com/index.php?title=Red_Stone_of_Aja&action=edit",
+        "canonicalurl": "https://jojowiki.com/Red_Stone_of_Aja",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:10thAnniTapeBT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ASBR Lisa HHAstart.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleAjaEarrings.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleAjaPendant.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleAjaPierce.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleStoneMaskAjaPendant.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleStoneMaskAjaRing.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnimateFairBT Scrunchie.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnimateFairBT SmartphoneCase2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnimateJJBAFairPBBT GlassMarkersBT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni Cushion2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni MiniTowel2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni MobileTumbler2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni PassCase2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime 10th Anniversary Exhibition1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime LisaLisaSuperAja.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime ex goods5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-6Piece Zipper Charm Set.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-Boxer.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-CharmScrunchie.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-DrawstringBag2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-DrawstringPouch2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-GlassesCase2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-KeyCase1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-Set of 2 Zipper Charms.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail-BTMay2026-Set of 6 Earrings.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail BT May 2024 Cap 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail BT May 2024 Shoulder Bag 1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail BT May 2024 Shoulder Bag 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Avail BT May 2024 Tote Bag 3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:B-SIDE LABEL×BTAcrylicCharm5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:B-SIDE LABEL×BTBadge5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:B-SIDE LABEL×BTStickers10.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BS-Aja.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTModel-Aja.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BTSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BattleTendencyCHAlpha.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BattleTendencyCHSecret.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Battle Tendency Stickers.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BizarreFigureKeyholder StoneMaskAja.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:C-010 blue.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CHARANAIL JJBA2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CHARANAIL JJBA4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caesar Zeppeli SAS7.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caesar Zeppeli WF SAS5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 109 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 76 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 76 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 97.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 98 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaJosephCaesar.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaKarsB.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ChimiBromide.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Collectray PBBT1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CraneGame PPPPlateKeyHolderMansionVer2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CraneGame StoneMaskAjaPlush 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CubePart2-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Joseph SpecialAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR LisaLisa SpecialAttack.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DarkIcon2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene 3DSituationClock.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene BigPubMirror.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene BishamonFaceTowel4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene MelamineCup.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene MetalBagCharm3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene MiniTinCase5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene PillarMenStickers.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene RingNotebook7.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene ScheduleBook7.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene ShotGlassBT3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene StainlessSteelTumblerBT4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene StickyNotes3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene TattooStockings2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene TransparentStickers2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene WallClockBT3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Doublefocus×JoJoBT-PillarMenT-shirt4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eco bag.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Greece.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Malaysia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Sweden.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:FlatGashapon JoJoNailStickerPB&BT.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GODIVA×JoJo Package1-4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GS Collectible Accessory - Red Stone of Aja.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GU×JOJOBT-Long-SleeveGraphicT-Shirt1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0121JJ05Black.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0121JJ05Indigo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glico StampSet3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO-PB&BT-HairClipsCollection8.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO-PB&BT-KirattoDeviceSticker8.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO-PB&BT-MemoryCutSticker10.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO JOJO CafeSleeveKeyHolder2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO JOJO CharaSocks2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO JOJO MaskCase2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO JOJO MultiPouch2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO JOJO SecretKeyCase2.jpeg"
+          }
+        ]
+      }
+    ]
+  }
+}

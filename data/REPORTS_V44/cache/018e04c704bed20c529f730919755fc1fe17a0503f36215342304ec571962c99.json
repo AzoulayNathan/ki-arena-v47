@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 105095,
+        "ns": 6,
+        "title": "Fichier:Boss de la Forêt Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 156497,
+            "width": 250,
+            "height": 354,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/0d/Boss_de_la_For%C3%AAt_Manga_Infobox.png/revision/latest?cb=20140228103947&path-prefix=fr",
+            "thumbwidth": 250,
+            "thumbheight": 354,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/0d/Boss_de_la_For%C3%AAt_Manga_Infobox.png/revision/latest?cb=20140228103947&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Boss_de_la_For%C3%AAt_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=105095",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-02-28T10:39:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Boss de la Forêt Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 212395,
+        "ns": 6,
+        "title": "Fichier:Boss de la Forêt Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11580,
+            "width": 171,
+            "height": 171,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Boss_de_la_For%C3%AAt_Portrait.png/revision/latest?cb=20150124174717&path-prefix=fr",
+            "thumbwidth": 171,
+            "thumbheight": 171,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Boss_de_la_For%C3%AAt_Portrait.png/revision/latest?cb=20150124174717&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Boss_de_la_For%C3%AAt_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=212395",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-01-24T17:47:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Boss de la Forêt Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

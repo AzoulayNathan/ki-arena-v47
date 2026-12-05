@@ -1,0 +1,39 @@
+{
+  "edition": "V37 REPAIR — portée limitée, non certifiée finale",
+  "origin": "V36 Midnight Gold — code et catalogue préservés",
+  "changes": [
+    "Affichage des cartes : dimensions fixes 2:3, nom et forme visibles à toutes raretés, statistiques lisibles",
+    "Rendu carte : chemin de secours réellement parcouru quand un portrait échoue, initiales lisibles à défaut",
+    "Raretés : étiquettes des sept niveaux, Épique rouge-noir et Divine ivoire",
+    "Draft : trois offres, 3 colonnes sur desktop et défilement horizontal sur mobile",
+    "Collection : cartes agrandies, filtres préservés, vue de toutes les cartes si aucune carte possédée",
+    "Équipements et packs : corrections de cadrage et de lisibilité",
+    "Cohérence des effets : catalogue à sept raretés conservé et rendu sans retour aux effets à cinq raretés",
+    "Anomalies de portraits évidentes : trois remappages dont Luffy Gear 5 avec illustration forme correspondante"
+  ],
+  "verified": {
+    "node_tests_passed": 68,
+    "node_tests_failed": 0,
+    "card_component_browser_render": true,
+    "draft_component_browser_render_desktop": true,
+    "draft_component_browser_render_mobile": true,
+    "draft_offers_shown": 3,
+    "desktop_horizontal_overflow": false,
+    "mobile_document_horizontal_overflow": false,
+    "full_app_browser_navigation_tested": false,
+    "all_menus_pixel_identical_to_mockups": false,
+    "all_portraits_canonically_validated": false,
+    "assets_technical_missing_or_corrupt_from_v36_audit": 0
+  },
+  "remaining_issues": [
+    "La plupart des illustrations héritées ne sont pas validées individuellement (2917 REVIEW dans le dernier audit).",
+    "162 portraits Berserk sont des illustrations de secours non canoniques.",
+    "20 groupes de portraits entre identités différentes à contrôler.",
+    "Piccolo Jr substitue provisoirement le Roi Piccolo car l’image originale est une voiture ; forme exacte non certifiée.",
+    "Naruto en base remplace provisoirement un logo pour la forme chakra de Kurama ; forme exacte non certifiée.",
+    "Les feuilles CSS historiques continuent de coexister malgré le correctif ciblé.",
+    "Navigation interactive complète, menus et animations des packs non certifiés dans Chromium.",
+    "La fidélité à cinq maquettes V36 n’a pas été vérifiée au pixel près."
+  ],
+  "do_not_claim": "Ne pas appeler cette livraison « jeu terminé 10/10 ». C’est une réparation ciblée."
+}

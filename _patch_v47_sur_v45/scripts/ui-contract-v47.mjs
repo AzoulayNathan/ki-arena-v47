@@ -1,0 +1,14 @@
+import * as E from '../src/v40/engine.js';import * as P from '../src/v40/party.js';import fs from 'node:fs';import assert from 'node:assert/strict';
+const root={innerHTML:'',addEventListener(){},querySelectorAll(){return []}};
+const store=new Map();const localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)};
+globalThis.localStorage=localStorage;globalThis.document={baseURI:'http://localhost:4444/',querySelector:s=>s==='#app'?root:null,querySelectorAll:()=>[],body:{dataset:{},classList:{toggle(){},add(){},remove(){}},append(){}},addEventListener(){},createElement:()=>({setAttribute(){},style:{},remove(){}})};
+globalThis.window=globalThis;globalThis.matchMedia=()=>({matches:false});globalThis.scrollTo=()=>{};globalThis.location=new URL('http://localhost:4444/');
+const make=()=>E.createRun(['DB'],{seed:'ui47'});const r=make();while(r.phase==='draft')E.chooseDraft(r,r.offers[0].token);
+const map=structuredClone(r),prepare=structuredClone(r);E.enterNode(prepare,E.reachable(prepare)[0].id);const combat=structuredClone(prepare);E.startBattle(combat);
+const cases=[['home',null,'home-hero'],['worlds',null,'world-grid'],['modes',null,'mode-tile'],['setup',null,'setup-layout'],['collection',null,'cin47'],['packs',null,'pack-grid'],['profile',null,'profile'],['run',make(),'draft-offers'],['run',map,'map47-track'],['run',prepare,'cin47'],['run',combat,'battlefield']];
+for(const ev of E.EVENTS){let run=structuredClone(map);run.phase='event';run.event=ev;cases.push(['run',run,'event-scene']);}
+for(const [mode] of E.MODES){if(mode==='solo'||['auction','cup','keep','preferences'].includes(mode))continue;cases.push(['mini',null,mode==='rank'?'rank-layout':'mini',E.createMini(mode,['DB'],'ui47')]);}
+for(const mode of ['auction','cup','keep','preferences'])cases.push(['party',null,'party',null,P.createParty(mode,['DB'],['A','B'])]);
+const result=[];
+for(let i=0;i<cases.length;i++){const [page,run,expected,mini,party]=cases[i];store.clear();store.set('kiarena:v40:state',JSON.stringify({schema:40,page,world:'DB',worlds:['DB'],run,mini:mini||null,party:party||null,settings:{sound:false,music:false,motion:false,creator:true,speed:1}}));root.innerHTML='';try{await import('../src/v40/app.js?case='+i);assert.ok(root.innerHTML.includes(expected),'missing '+expected);result.push({page,phase:run?.phase||mini?.mode||party?.mode||'',ok:true});if(['map','draft','combat'].includes(run?.phase)||page==='packs')fs.writeFileSync('data/REPORTS_V47/'+(run?.phase||page)+'-markup.html',root.innerHTML);}catch(e){result.push({page,phase:run?.phase||mini?.mode||party?.mode||'',ok:false,error:String(e)});}}
+fs.writeFileSync('data/REPORTS_V47/ui-contract.json',JSON.stringify(result,null,2));console.log(result);process.exit(result.some(x=>!x.ok)?1:0);

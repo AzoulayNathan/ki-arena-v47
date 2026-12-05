@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bushidora Ambitious",
+        "pageid": 2064,
+        "size": 8084,
+        "wordcount": 1263,
+        "snippet": "",
+        "timestamp": "2025-01-11T20:29:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cheadle Yorkshire",
+        "pageid": 2037,
+        "size": 18956,
+        "wordcount": 3034,
+        "snippet": "",
+        "timestamp": "2024-08-09T21:27:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Association Hunter",
+        "pageid": 289,
+        "size": 21897,
+        "wordcount": 3181,
+        "snippet": "",
+        "timestamp": "2024-08-25T09:19:01Z"
+      }
+    ]
+  }
+}

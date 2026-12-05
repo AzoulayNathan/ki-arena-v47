@@ -1,0 +1,137 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 6,
+        "title": "Fichier:Son Goku vs Son Gohan (grand père).png",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "pageid": 1079,
+        "ns": 6,
+        "title": "Fichier:Db uranai baba.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 38013,
+            "width": 166,
+            "height": 125,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/9a/Db_uranai_baba.png/revision/latest?cb=20121230122542&path-prefix=fr",
+            "thumbwidth": 166,
+            "thumbheight": 125,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/9a/Db_uranai_baba.png/revision/latest?cb=20121230122542&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Db_uranai_baba.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=1079",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-12-30T12:25:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Db uranai baba",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1647,
+        "ns": 6,
+        "title": "Fichier:Ackman Technique.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 318083,
+            "width": 613,
+            "height": 455,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/26/Ackman_Technique.png/revision/latest?cb=20130329222854&path-prefix=fr",
+            "thumbwidth": 613,
+            "thumbheight": 455,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/26/Ackman_Technique.png/revision/latest?cb=20130329222854&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Ackman_Technique.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=1647",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-03-29T22:28:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ackman Technique",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1937,
+        "ns": 6,
+        "title": "Fichier:Abandon suke.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9445,
+            "width": 150,
+            "height": 113,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/8/81/Abandon_suke.jpg/revision/latest?cb=20130416181442&path-prefix=fr",
+            "thumbwidth": 150,
+            "thumbheight": 113,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/8/81/Abandon_suke.jpg/revision/latest?cb=20130416181442&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Abandon_suke.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=1937",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-04-16T18:14:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Abandon suke",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 15290,
+        "ns": 6,
+        "title": "Fichier:Pilaf abandonne.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 365856,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/99/Pilaf_abandonne.png/revision/latest?cb=20160122184138&path-prefix=fr",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/99/Pilaf_abandonne.png/revision/latest?cb=20160122184138&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Pilaf_abandonne.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=15290",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-01-22T18:41:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pilaf abandonne",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

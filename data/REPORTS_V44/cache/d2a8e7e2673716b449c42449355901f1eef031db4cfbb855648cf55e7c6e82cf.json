@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 20607,
+        "ns": 0,
+        "title": "Batts Samouraï",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470616,
+        "length": 2143,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Batts_Samoura%C3%AF",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Batts_Samoura%C3%AF?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Batts_Samoura%C3%AF",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Batts Samouraï Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Batts Samouraï Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Batts Samouraï Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

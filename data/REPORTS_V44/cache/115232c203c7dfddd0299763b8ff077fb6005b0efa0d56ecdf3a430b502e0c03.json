@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 257
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vladimir Kocaqi",
+        "pageid": 4715,
+        "size": 9480,
+        "wordcount": 1393,
+        "snippet": "casa <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback Chapter 3: &#039;a vucchella (Mentioned)Mentioned only <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback Chapter 4: tu ca nun chiagne (Death) <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback",
+        "timestamp": "2026-11-25T01:08:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pannacotta Fugo",
+        "pageid": 3244,
+        "size": 41948,
+        "wordcount": 6598,
+        "snippet": "article: <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Distortion The information below derives from <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback, which was not written by Araki. In the light novel <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback",
+        "timestamp": "2026-12-02T09:27:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Massimo Volpe",
+        "pageid": 3031,
+        "size": 15593,
+        "wordcount": 2351,
+        "snippet": "order of appearance <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback Chapter 1: vitti &#039;na crozza <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback Chapter 2: me voglio fà &#039;na casa <span class=\"searchmatch\">Purple</span> <span class=\"searchmatch\">Haze</span> Feedback Chapter 3:",
+        "timestamp": "2026-11-25T01:02:58Z"
+      }
+    ]
+  }
+}

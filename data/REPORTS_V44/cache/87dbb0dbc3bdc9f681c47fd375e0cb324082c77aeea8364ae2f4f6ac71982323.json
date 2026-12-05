@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Robert E. O. Speedwagon",
+        "pageid": 1874,
+        "size": 15191,
+        "wordcount": 2422,
+        "snippet": "",
+        "timestamp": "2025-10-27T11:29:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ami de Speedwagon",
+        "pageid": 8335,
+        "size": 1291,
+        "wordcount": 196,
+        "snippet": "",
+        "timestamp": "2022-06-24T20:00:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fondation Speedwagon",
+        "pageid": 2696,
+        "size": 5671,
+        "wordcount": 915,
+        "snippet": "",
+        "timestamp": "2024-04-26T20:13:32Z"
+      }
+    ]
+  }
+}

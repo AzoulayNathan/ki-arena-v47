@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Île Graine",
+        "pageid": 605757,
+        "size": 1901,
+        "wordcount": 277,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:05:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Liberta",
+        "pageid": 609429,
+        "size": 3792,
+        "wordcount": 575,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:24:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Doa Doa no Mi",
+        "pageid": 2163,
+        "size": 6918,
+        "wordcount": 1102,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:30:21Z"
+      }
+    ]
+  }
+}

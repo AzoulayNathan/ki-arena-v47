@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sora (Sirène)",
+        "pageid": 77821,
+        "size": 2149,
+        "wordcount": 295,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:57:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vinsmoke Sora",
+        "pageid": 350259,
+        "size": 8555,
+        "wordcount": 1371,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:33:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sirènes",
+        "pageid": 6454,
+        "size": 2889,
+        "wordcount": 435,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:57:42Z"
+      }
+    ]
+  }
+}

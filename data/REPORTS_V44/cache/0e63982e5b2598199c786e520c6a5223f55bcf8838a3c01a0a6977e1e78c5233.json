@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Prescription de Renforcement - Injection de Chakra",
+        "pageid": 38719,
+        "size": 2961,
+        "wordcount": 465,
+        "snippet": "",
+        "timestamp": "2024-04-12T08:35:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Modification de la Forme",
+        "pageid": 25589,
+        "size": 2535,
+        "wordcount": 396,
+        "snippet": "",
+        "timestamp": "2023-12-26T18:39:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chakra",
+        "pageid": 2346,
+        "size": 17047,
+        "wordcount": 2722,
+        "snippet": "",
+        "timestamp": "2025-09-05T14:55:10Z"
+      }
+    ]
+  }
+}

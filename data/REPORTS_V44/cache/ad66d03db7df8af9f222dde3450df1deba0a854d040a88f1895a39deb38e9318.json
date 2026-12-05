@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Slan",
+        "pageid": 2069,
+        "size": 9349,
+        "wordcount": 1408,
+        "snippet": "",
+        "timestamp": "2026-08-08T18:52:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "God Hand",
+        "pageid": 1894,
+        "size": 12695,
+        "wordcount": 1977,
+        "snippet": "",
+        "timestamp": "2026-07-05T11:20:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Slan",
+        "pageid": 14674,
+        "size": 3425,
+        "wordcount": 528,
+        "snippet": "",
+        "timestamp": "2025-12-07T07:55:53Z"
+      }
+    ]
+  }
+}

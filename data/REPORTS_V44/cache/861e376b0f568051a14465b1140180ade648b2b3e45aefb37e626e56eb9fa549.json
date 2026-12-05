@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5086,
+        "ns": 0,
+        "title": "Katzo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-16T12:24:22Z",
+        "lastrevid": 424617,
+        "length": 3242,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Katzo",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Katzo?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Katzo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP1 Katzo Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:KatzoManga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Katzo 1999.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Russia Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South Korea Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

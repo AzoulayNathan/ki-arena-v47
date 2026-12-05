@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gon Freecss",
+        "pageid": 87205,
+        "size": 199518,
+        "wordcount": 32986,
+        "snippet": "",
+        "timestamp": "2026-11-28T00:06:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gon Freecss/Image Gallery",
+        "pageid": 7899,
+        "size": 79218,
+        "wordcount": 13127,
+        "snippet": "",
+        "timestamp": "2026-11-12T14:31:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gon Freecss/Image Gallery/Other Media",
+        "pageid": 104865,
+        "size": 134341,
+        "wordcount": 20487,
+        "snippet": "",
+        "timestamp": "2026-11-01T21:37:36Z"
+      }
+    ]
+  }
+}

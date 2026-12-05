@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 174
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cream",
+        "pageid": 1278,
+        "size": 19524,
+        "wordcount": 1837,
+        "snippet": "master, <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> <span class=\"searchmatch\">Cream</span> devouring itself <span class=\"searchmatch\">Cream</span> in its ball form <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> hiding within <span class=\"searchmatch\">Cream&#039;s</span> body <span class=\"searchmatch\">Cream</span> kills Avdol <span class=\"searchmatch\">Cream</span> taunts Polnareff and Iggy",
+        "timestamp": "2026-11-21T22:00:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Silver Chariot",
+        "pageid": 3939,
+        "size": 49885,
+        "wordcount": 4931,
+        "snippet": "Polnareff unleashes Chariot Chariot breaks <span class=\"searchmatch\">Vanilla&#039;s</span> neck Attacking <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> Attacking <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> #2 <span class=\"searchmatch\">Cream</span> defeated Attacking DIO Polnareff&#039;s surprise",
+        "timestamp": "2026-11-22T15:43:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vanilla Ice",
+        "pageid": 4699,
+        "size": 35618,
+        "wordcount": 4611,
+        "snippet": "Battle CardVarious Adventure Battle Card; <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> of the Shadows <span class=\"searchmatch\">Cream</span> <span class=\"searchmatch\">Vanilla</span> <span class=\"searchmatch\">Ice</span> Real Paint Sheet Ripples of Adventure Playing",
+        "timestamp": "2026-11-21T21:54:00Z"
+      }
+    ]
+  }
+}

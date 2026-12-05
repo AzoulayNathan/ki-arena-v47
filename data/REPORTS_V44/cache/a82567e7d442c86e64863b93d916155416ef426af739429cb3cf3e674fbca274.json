@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 237
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "C-MOON",
+        "pageid": 403,
+        "size": 20883,
+        "wordcount": 2588,
+        "snippet": "Battle R <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span> as it appears in All-Star Battle <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span> appears after <span class=\"searchmatch\">Pucci</span> recites the 14 phrases to The Green Baby <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span> in <span class=\"searchmatch\">Pucci&#039;s</span> GHA <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span> Normal",
+        "timestamp": "2026-11-19T10:17:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Enrico Pucci",
+        "pageid": 1625,
+        "size": 40125,
+        "wordcount": 6810,
+        "snippet": "Chapter 142: <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span>, Part 2 Stone Ocean Chapter 143: <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span>, Part 3 Stone Ocean Chapter 144: <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span>, Part 4 Stone Ocean Chapter 145: <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span>, Part 5 Stone",
+        "timestamp": "2026-12-01T01:42:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "The Green Baby",
+        "pageid": 4299,
+        "size": 14701,
+        "wordcount": 1897,
+        "snippet": "the New <span class=\"searchmatch\">Moon</span>, Part 2 (Mentioned)Mentioned only Stone Ocean Chapter 141: <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span>, Part 1 (Mentioned)Mentioned only Stone Ocean Chapter 145: <span class=\"searchmatch\">C</span>-<span class=\"searchmatch\">MOON</span>, Part 5",
+        "timestamp": "2026-11-19T10:33:39Z"
+      }
+    ]
+  }
+}

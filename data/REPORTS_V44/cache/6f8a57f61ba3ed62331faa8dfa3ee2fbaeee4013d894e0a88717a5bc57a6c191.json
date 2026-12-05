@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616260,
+        "ns": 0,
+        "title": "L'Oiseau",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473090,
+        "length": 4612,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/L%27Oiseau",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/L%27Oiseau?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/L%27Oiseau",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:L'Oiseau Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Oiseau Corps Complet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Oiseau Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Oiseau Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Oiseau Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Oiseau SSPC.png"
+          }
+        ]
+      }
+    ]
+  }
+}

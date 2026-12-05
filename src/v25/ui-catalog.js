@@ -1,0 +1,5 @@
+import {registry25,WORLDS25}from'./catalog.js';import {registry as legacy,ARENA_VERSION,NORMALIZATION,effectDescription as oldDescription,selectedWorlds,percentileProfile,itemEligibility}from'../v20/catalog.js';
+export {ARENA_VERSION,NORMALIZATION,selectedWorlds,percentileProfile,itemEligibility};export const WORLDS=WORLDS25;
+export const worldName=w=>({DB:'Dragon Ball',HXH:'Hunter × Hunter',NARUTO:'Naruto',ONEPIECE:'One Piece',JOJO:'JoJo · Parties 1–6',BERSERK:'Berserk'}[w]||w);
+export function registry(worlds,mode='raw',version=25){if(version===0){const ws=worlds.filter(w=>!['JOJO','BERSERK'].includes(w));return ws.length?legacy(ws,mode):{worlds:[],N:0,heroes:[],gear:[],weapons:[],items:[],byId:new Map(),byItem:new Map()};}const c=registry25(worlds,mode),ws=worlds.filter(w=>!['JOJO','BERSERK'].includes(w));return ws.length?{...c,byId:new Map([...legacy(ws,mode).byId,...c.byId]),byItem:new Map([...legacy(ws,mode).byItem,...c.byItem])}:c;}
+export function effectDescription(g){return g.catalogVersion===25?(g.category==='consommable'?'Préparation à usage unique · ':'')+(g.effects||[]).map(e=>e.name+' : '+e.description).join(' · '):oldDescription(g);}

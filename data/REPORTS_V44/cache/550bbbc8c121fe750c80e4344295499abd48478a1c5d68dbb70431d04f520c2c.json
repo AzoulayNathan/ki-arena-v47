@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lisa Lisa",
+        "pageid": 2555,
+        "size": 17669,
+        "wordcount": 2815,
+        "snippet": "",
+        "timestamp": "2026-10-27T16:05:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Les deux bagues",
+        "pageid": 2074,
+        "size": 2605,
+        "wordcount": 434,
+        "snippet": "",
+        "timestamp": "2022-10-17T14:39:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wired Beck",
+        "pageid": 2136,
+        "size": 3717,
+        "wordcount": 551,
+        "snippet": "",
+        "timestamp": "2024-03-05T19:22:58Z"
+      }
+    ]
+  }
+}

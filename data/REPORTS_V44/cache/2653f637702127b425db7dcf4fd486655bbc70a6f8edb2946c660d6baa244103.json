@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 114682,
+        "ns": 0,
+        "title": "Deruboro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424846,
+        "length": 8834,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Deruboro",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Deruboro?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Deruboro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Deruboro SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

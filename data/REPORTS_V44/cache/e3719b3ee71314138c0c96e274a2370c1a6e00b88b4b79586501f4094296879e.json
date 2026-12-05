@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "General Blue",
+        "pageid": 1570,
+        "size": 77888,
+        "wordcount": 12915,
+        "snippet": "",
+        "timestamp": "2026-11-05T22:56:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "General Blue Saga",
+        "pageid": 2853,
+        "size": 24852,
+        "wordcount": 4045,
+        "snippet": "",
+        "timestamp": "2025-02-23T01:52:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "General Blue's Camp",
+        "pageid": 22254,
+        "size": 3199,
+        "wordcount": 495,
+        "snippet": "",
+        "timestamp": "2025-09-10T19:35:19Z"
+      }
+    ]
+  }
+}

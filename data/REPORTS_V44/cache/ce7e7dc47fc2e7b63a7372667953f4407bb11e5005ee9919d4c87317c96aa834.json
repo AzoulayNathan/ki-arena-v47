@@ -1,0 +1,674 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Captain Tennille",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Captain_Tennille",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Captain_Tennille?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Captain_Tennille"
+      },
+      {
+        "pageid": 1940,
+        "ns": 0,
+        "title": "Dire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26515,
+        "length": 4984,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Dire",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Dire?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Dire",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dire anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dire gelée.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dire manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dire testant Jojo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zepelli et Dire.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1941,
+        "ns": 0,
+        "title": "Tonpetty",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28157,
+        "length": 6267,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Tonpetty",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Tonpetty?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Tonpetty",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Les maîtres de l'Onde.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:TonpettyFilm.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tonpetty (Anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tonpetty manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2166,
+        "ns": 0,
+        "title": "Loggins",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26913,
+        "length": 3772,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Loggins",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Loggins?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Loggins",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Loggins anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Loggins mort.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Opening.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2167,
+        "ns": 0,
+        "title": "Messina",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26914,
+        "length": 4919,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Messina",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Messina?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Messina",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Messina Manga.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Messina anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Opening.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Poils arraché.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2192,
+        "ns": 0,
+        "title": "Mario Zeppeli",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27684,
+        "length": 4540,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Mario_Zeppeli",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Mario_Zeppeli?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Mario_Zeppeli",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Mario anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mario manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mario mort.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2343,
+        "ns": 0,
+        "title": "Forever",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28005,
+        "length": 7200,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Forever",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Forever?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Forever",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Forever Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Forever Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Forever OVA.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2621,
+        "ns": 0,
+        "title": "ZZ",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27267,
+        "length": 8409,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/ZZ",
+        "editurl": "https://jjba.fandom.com/fr/wiki/ZZ?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/ZZ",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Le bras de ZZ.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ZZ Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ZZ vaincu enchaîné à un rocher.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2727,
+        "ns": 0,
+        "title": "Koichi Hirose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28199,
+        "length": 45270,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Koichi_Hirose",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Koichi_Hirose?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Koichi_Hirose",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:KoichiFilm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KoichiHirose.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:KoichiOVA.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichi (manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichi découvre Yukako.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichi en Italie.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichi est un fan des œuvres de Rohan Kishibe.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichi énervé.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichipartie5A.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Koichipartie5M.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2847,
+        "ns": 0,
+        "title": "Tonio Trussardi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 26961,
+        "length": 11062,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Tonio_Trussardi",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Tonio_Trussardi?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Tonio_Trussardi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Concept Art Tonio.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tonio.Anime.Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Trussardi Restaurant de Tonio.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3726,
+        "ns": 0,
+        "title": "Mario Zucchero",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27908,
+        "length": 10816,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Mario_Zucchero",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Mario_Zucchero?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Mario_Zucchero",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:MarioZuccheroHeadshots.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mario Zucchero menaçant de tuer Abbachio.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sale & Zucchero Final.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ZuccheroAnime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3781,
+        "ns": 0,
+        "title": "Formaggio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28377,
+        "length": 12696,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Formaggio",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Formaggio?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Formaggio",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Burned Formaggio.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:FormaggioDisgust.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio Anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio Attaque.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio Poche.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio apparition.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio en feu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio key art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio mort.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio poche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Formaggio voiture.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maxresdefault.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 3884,
+        "ns": 0,
+        "title": "Miraschon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27941,
+        "length": 4671,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Miraschon",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Miraschon?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Miraschon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Miraschon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mirashon (anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mirashondefeat.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SO Chapter 35 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SO Chapter 35 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SO Chapter 36.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 3898,
+        "ns": 0,
+        "title": "Gwess",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27376,
+        "length": 8440,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Gwess",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Gwess?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Gwess",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Guesslose.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Guessmoodswings.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gwess Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gwess Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gwess first.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gwess regarde Jolyne.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gwess s'amuse.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jojoguesscoloredpage.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Submissiveguess.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 3902,
+        "ns": 0,
+        "title": "Thunder McQueen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27942,
+        "length": 6412,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Thunder_McQueen",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Thunder_McQueen?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Thunder_McQueen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:So color v03 049.png - Photos.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:So color v03 055.png - Photos.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:So color v03 060.png - Photos.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ThunderMcQueenAnime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3932,
+        "ns": 0,
+        "title": "Chaka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27271,
+        "length": 9180,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Chaka",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Chaka?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Chaka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chaka1.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3955,
+        "ns": 0,
+        "title": "Coco Jumbo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28384,
+        "length": 7904,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Coco_Jumbo",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Coco_Jumbo?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Coco_Jumbo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Coco Jumbo key.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3967,
+        "ns": 0,
+        "title": "Tiziano",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 28392,
+        "length": 6571,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Tiziano",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Tiziano?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Tiziano",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Tiziano Anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tiziano prof.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3986,
+        "ns": 0,
+        "title": "Masazo Kinoto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27429,
+        "length": 6004,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Masazo_Kinoto",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Masazo_Kinoto?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Masazo_Kinoto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Masazo Kinoto.Anime.Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4003,
+        "ns": 0,
+        "title": "Ken Oyanagi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-29T16:37:36Z",
+        "lastrevid": 27596,
+        "length": 6284,
+        "fullurl": "https://jjba.fandom.com/fr/wiki/Ken_Oyanagi",
+        "editurl": "https://jjba.fandom.com/fr/wiki/Ken_Oyanagi?action=edit",
+        "canonicalurl": "https://jjba.fandom.com/fr/wiki/Ken_Oyanagi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Boy ii man.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ken.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ken Oyanagi.Anime.Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ken Oyanagi Absorbe Heavens Doors.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ken et son stand.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format": "KI_ARENA_TEST_TEAM",
+  "version": 1,
+  "note": "Équipe de combat de test (5 unités) — sans données personnelles",
+  "worlds": [
+    "DB",
+    "BERSERK",
+    "JOJO"
+  ],
+  "units": [
+    {
+      "uid": "u1",
+      "cardId": "DB:db-goku-adulte-saiyans",
+      "name": "Goku",
+      "form": "Adulte · Saiyans",
+      "slot": 0
+    },
+    {
+      "uid": "u2",
+      "cardId": "DB:db-vegeta-super-saiyan",
+      "name": "Vegeta",
+      "form": "Super Saiyan",
+      "slot": 1
+    },
+    {
+      "uid": "u3",
+      "cardId": "BERSERK:berserk-guts-guerrier-noir-dragon-slayer",
+      "name": "Guts",
+      "form": "Guerrier noir · Dragon Slayer",
+      "slot": 2
+    },
+    {
+      "uid": "u4",
+      "cardId": "BERSERK:berserk-casca-bande-du-faucon",
+      "name": "Casca",
+      "form": "Bande du Faucon",
+      "slot": 3
+    },
+    {
+      "uid": "u5",
+      "cardId": "JOJO:jojo-jotaro-kujo-star-platinum-partie-4",
+      "name": "Jotaro Kujo",
+      "form": "Star Platinum · Partie 4",
+      "slot": 4
+    }
+  ],
+  "equipment": [
+    {
+      "uid": "e1",
+      "cardId": "DB:db-arme-epee-z",
+      "name": "Épée Z",
+      "category": "arme"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chapitre 343",
+        "pageid": 890,
+        "size": 7128,
+        "wordcount": 1130,
+        "snippet": "",
+        "timestamp": "2026-02-26T10:18:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Helsing",
+        "pageid": 107452,
+        "size": 5909,
+        "wordcount": 931,
+        "snippet": "",
+        "timestamp": "2026-11-07T18:29:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Perospero",
+        "pageid": 340775,
+        "size": 37344,
+        "wordcount": 6040,
+        "snippet": "",
+        "timestamp": "2026-11-04T23:09:44Z"
+      }
+    ]
+  }
+}

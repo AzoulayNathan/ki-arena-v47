@@ -1,0 +1,45 @@
+{
+  "build": "33.0.0",
+  "base": "V32 opérationnelle (ZIP fourni dans la conversation)",
+  "focus": "navbar, choix des univers, vraie correspondance catalogue/image, menus, fonds Solo et packs",
+  "historical_plus_v33_tests_passed": 38,
+  "curated_world_hero_cards": 6,
+  "curated_world_hero_missing_files": [],
+  "v33_webp_undecodable": [],
+  "v33_webp_total": 68,
+  "packs": {
+    "DB": {
+      "closed": "assets/v33/packs/closed/DB_closed.webp",
+      "open": "assets/v33/packs/open/DB_open.webp",
+      "distinct": true
+    },
+    "HXH": {
+      "closed": "assets/v33/packs/closed/HXH_closed.webp",
+      "open": "assets/v33/packs/open/HXH_open.webp",
+      "distinct": true
+    },
+    "NARUTO": {
+      "closed": "assets/v33/packs/closed/NARUTO_closed.webp",
+      "open": "assets/v33/packs/open/NARUTO_open.webp",
+      "distinct": true
+    },
+    "ONEPIECE": {
+      "closed": "assets/v33/packs/closed/ONEPIECE_closed.webp",
+      "open": "assets/v33/packs/open/ONEPIECE_open.webp",
+      "distinct": true
+    },
+    "JOJO": {
+      "closed": "assets/v33/packs/closed/JOJO_closed.webp",
+      "open": "assets/v33/packs/open/JOJO_open.webp",
+      "distinct": true
+    },
+    "BERSERK": {
+      "closed": "assets/v33/packs/closed/BERSERK_closed.webp",
+      "open": "assets/v33/packs/open/BERSERK_open.webp",
+      "distinct": true
+    }
+  },
+  "full_canonical_art_audit_completed": false,
+  "browser_visual_QA_completed": false,
+  "notes": "Tests automatiques et fichiers validés; impossible de valider visuellement tous les écrans via Chromium (navigation bloquée par l’environnement). Les portraits hérités de V32 restent non certifiés au cas par cas."
+}

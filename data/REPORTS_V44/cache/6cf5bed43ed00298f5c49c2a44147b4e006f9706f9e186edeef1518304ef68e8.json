@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 433
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hirohiko Araki",
+        "pageid": 2120,
+        "size": 136329,
+        "wordcount": 14922,
+        "snippet": "(Doruchi Dai Hādo Za Kyatto) <span class=\"searchmatch\">Manga</span> Allman 1996 #11-12 October 2 – 16, 1996 <span class=\"searchmatch\">Manga</span> Thus Spoke Kishibe <span class=\"searchmatch\">Rohan</span> 岸辺露伴は動かない (Kishibe <span class=\"searchmatch\">Rohan</span> wa Ugokanai) Various June",
+        "timestamp": "2026-10-30T06:57:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rohan Kishibe (The JOJOLands)",
+        "pageid": 225598,
+        "size": 27496,
+        "wordcount": 4398,
+        "snippet": "Ima wa mada sō <span class=\"searchmatch\">de</span> wa nai ga, koko <span class=\"searchmatch\">de</span> sono daiya o hiroi nao shitara, kimi wa kiken na koto ni naru.Ima wa mada sō <span class=\"searchmatch\">de</span> wa nai ga, koko <span class=\"searchmatch\">de</span> sono daiya o hiroi",
+        "timestamp": "2026-11-18T16:04:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Josuke Higashikata",
+        "pageid": 2671,
+        "size": 56130,
+        "wordcount": 10185,
+        "snippet": "and dragging his body slowed Josuke down. <span class=\"searchmatch\">Rohan</span> Kishibe: Josuke and <span class=\"searchmatch\">Rohan</span> initially met as enemies due to <span class=\"searchmatch\">Rohan</span> nearly killing Koichi and Okuyasu. Josuke",
+        "timestamp": "2026-11-22T03:40:29Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,689 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2112,
+        "ns": 6,
+        "title": "Fichier:Stroheim.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 73414,
+            "width": 889,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/2/24/Stroheim.jpg/revision/latest/scale-to-width-down/768?cb=20140419185104&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 622,
+            "url": "https://static.wikia.nocookie.net/jjba/images/2/24/Stroheim.jpg/revision/latest?cb=20140419185104&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Stroheim.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2112",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-04-19T18:51:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Stroheim",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2119,
+        "ns": 6,
+        "title": "Fichier:StroheimCyborg.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1084066,
+            "width": 996,
+            "height": 500,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/1/18/StroheimCyborg.png/revision/latest/scale-to-width-down/768?cb=20140419185946&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 386,
+            "url": "https://static.wikia.nocookie.net/jjba/images/1/18/StroheimCyborg.png/revision/latest?cb=20140419185946&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:StroheimCyborg.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2119",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-04-19T18:59:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "StroheimCyborg",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2219,
+        "ns": 6,
+        "title": "Fichier:Jean-pierre polnareff anime 2014.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 68107,
+            "width": 468,
+            "height": 586,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/0/0b/Jean-pierre_polnareff_anime_2014.jpg/revision/latest?cb=20140503085730&path-prefix=fr",
+            "thumbwidth": 468,
+            "thumbheight": 586,
+            "url": "https://static.wikia.nocookie.net/jjba/images/0/0b/Jean-pierre_polnareff_anime_2014.jpg/revision/latest?cb=20140503085730&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jean-pierre_polnareff_anime_2014.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2219",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-03T08:57:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jean-pierre polnareff anime 2014",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2220,
+        "ns": 6,
+        "title": "Fichier:Jean-pierre polnareff bravo.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 180297,
+            "width": 1059,
+            "height": 596,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/6f/Jean-pierre_polnareff_bravo.jpg/revision/latest/scale-to-width-down/768?cb=20140503085911&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/6f/Jean-pierre_polnareff_bravo.jpg/revision/latest?cb=20140503085911&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jean-pierre_polnareff_bravo.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2220",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-03T08:59:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jean-pierre polnareff bravo",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2221,
+        "ns": 6,
+        "title": "Fichier:Jean-pierre polnareff manga.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 96586,
+            "width": 234,
+            "height": 486,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/8/89/Jean-pierre_polnareff_manga.jpg/revision/latest?cb=20141203215527&path-prefix=fr",
+            "thumbwidth": 234,
+            "thumbheight": 486,
+            "url": "https://static.wikia.nocookie.net/jjba/images/8/89/Jean-pierre_polnareff_manga.jpg/revision/latest?cb=20141203215527&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jean-pierre_polnareff_manga.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2221",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-03T21:55:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jean-pierre polnareff manga",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2565,
+        "ns": 6,
+        "title": "Fichier:Jotaro Kujo manga part 4.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 470379,
+            "width": 384,
+            "height": 594,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/63/Jotaro_Kujo_manga_part_4.png/revision/latest?cb=20140607080642&path-prefix=fr",
+            "thumbwidth": 384,
+            "thumbheight": 594,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/63/Jotaro_Kujo_manga_part_4.png/revision/latest?cb=20140607080642&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jotaro_Kujo_manga_part_4.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2565",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-07T08:06:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jotaro Kujo manga part 4",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2566,
+        "ns": 6,
+        "title": "Fichier:Jotaro Kujo manga part 5.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 251401,
+            "width": 309,
+            "height": 397,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/d/d7/Jotaro_Kujo_manga_part_5.png/revision/latest?cb=20140607080654&path-prefix=fr",
+            "thumbwidth": 309,
+            "thumbheight": 397,
+            "url": "https://static.wikia.nocookie.net/jjba/images/d/d7/Jotaro_Kujo_manga_part_5.png/revision/latest?cb=20140607080654&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jotaro_Kujo_manga_part_5.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2566",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-07T08:06:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jotaro Kujo manga part 5",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2567,
+        "ns": 6,
+        "title": "Fichier:Jotaro Kujo manga part 6.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 418103,
+            "width": 353,
+            "height": 548,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/1/14/Jotaro_Kujo_manga_part_6.png/revision/latest?cb=20140607080705&path-prefix=fr",
+            "thumbwidth": 353,
+            "thumbheight": 548,
+            "url": "https://static.wikia.nocookie.net/jjba/images/1/14/Jotaro_Kujo_manga_part_6.png/revision/latest?cb=20140607080705&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jotaro_Kujo_manga_part_6.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2567",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-07T08:07:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jotaro Kujo manga part 6",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2596,
+        "ns": 6,
+        "title": "Fichier:Jotaro Kujo.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6028,
+            "width": 300,
+            "height": 168,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/c/c2/Jotaro_Kujo.jpg/revision/latest?cb=20140615130015&path-prefix=fr",
+            "thumbwidth": 300,
+            "thumbheight": 168,
+            "url": "https://static.wikia.nocookie.net/jjba/images/c/c2/Jotaro_Kujo.jpg/revision/latest?cb=20140615130015&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jotaro_Kujo.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2596",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-15T13:00:15Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jotaro Kujo",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2823,
+        "ns": 6,
+        "title": "Fichier:Jean-pierre polnareff OAV.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 514413,
+            "width": 710,
+            "height": 770,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/1/1d/Jean-pierre_polnareff_OAV.png/revision/latest?cb=20141110201707&path-prefix=fr",
+            "thumbwidth": 710,
+            "thumbheight": 770,
+            "url": "https://static.wikia.nocookie.net/jjba/images/1/1d/Jean-pierre_polnareff_OAV.png/revision/latest?cb=20141110201707&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jean-pierre_polnareff_OAV.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2823",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-11-10T20:17:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jean-pierre polnareff OAV",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 2824,
+        "ns": 6,
+        "title": "Fichier:Jean-pierre polnareff Partie 5.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1040836,
+            "width": 519,
+            "height": 786,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/62/Jean-pierre_polnareff_Partie_5.png/revision/latest?cb=20141110201741&path-prefix=fr",
+            "thumbwidth": 519,
+            "thumbheight": 786,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/62/Jean-pierre_polnareff_Partie_5.png/revision/latest?cb=20141110201741&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jean-pierre_polnareff_Partie_5.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=2824",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-11-10T20:17:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jean-pierre polnareff Partie 5",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 3336,
+        "ns": 6,
+        "title": "Fichier:Caeser Zeppeli Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 194750,
+            "width": 250,
+            "height": 329,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/9/9a/Caeser_Zeppeli_Anime_Infobox.png/revision/latest?cb=20160805162810&path-prefix=fr",
+            "thumbwidth": 250,
+            "thumbheight": 329,
+            "url": "https://static.wikia.nocookie.net/jjba/images/9/9a/Caeser_Zeppeli_Anime_Infobox.png/revision/latest?cb=20160805162810&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Caeser_Zeppeli_Anime_Infobox.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=3336",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-08-05T16:28:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caeser Zeppeli Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 3340,
+        "ns": 6,
+        "title": "Fichier:Caesar Zeppeli Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 395282,
+            "width": 291,
+            "height": 485,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/66/Caesar_Zeppeli_Manga_Infobox.png/revision/latest?cb=20160805162925&path-prefix=fr",
+            "thumbwidth": 291,
+            "thumbheight": 485,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/66/Caesar_Zeppeli_Manga_Infobox.png/revision/latest?cb=20160805162925&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Caesar_Zeppeli_Manga_Infobox.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=3340",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-08-05T16:29:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Caesar Zeppeli Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 4619,
+        "ns": 6,
+        "title": "Fichier:RudolVonStroheim1.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 94600,
+            "width": 240,
+            "height": 240,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/1/1e/RudolVonStroheim1.png/revision/latest?cb=20180423222347&path-prefix=fr",
+            "thumbwidth": 240,
+            "thumbheight": 240,
+            "url": "https://static.wikia.nocookie.net/jjba/images/1/1e/RudolVonStroheim1.png/revision/latest?cb=20180423222347&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:RudolVonStroheim1.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=4619",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-23T22:23:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "RudolVonStroheim1",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 4620,
+        "ns": 6,
+        "title": "Fichier:RudolVonStroheim2.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 17185,
+            "width": 240,
+            "height": 240,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/d/df/RudolVonStroheim2.jpg/revision/latest?cb=20180423222357&path-prefix=fr",
+            "thumbwidth": 240,
+            "thumbheight": 240,
+            "url": "https://static.wikia.nocookie.net/jjba/images/d/df/RudolVonStroheim2.jpg/revision/latest?cb=20180423222357&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:RudolVonStroheim2.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=4620",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-23T22:23:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "RudolVonStroheim2",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 4621,
+        "ns": 6,
+        "title": "Fichier:RudolVonStroheim3.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 85773,
+            "width": 240,
+            "height": 240,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/6c/RudolVonStroheim3.png/revision/latest?cb=20180423222404&path-prefix=fr",
+            "thumbwidth": 240,
+            "thumbheight": 240,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/6c/RudolVonStroheim3.png/revision/latest?cb=20180423222404&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:RudolVonStroheim3.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=4621",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-23T22:24:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "RudolVonStroheim3",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 6795,
+        "ns": 6,
+        "title": "Fichier:Dio Brando Infobox Manga.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 42722,
+            "width": 270,
+            "height": 394,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/b/ba/Dio_Brando_Infobox_Manga.jpg/revision/latest?cb=20200603050045&path-prefix=fr",
+            "thumbwidth": 270,
+            "thumbheight": 394,
+            "url": "https://static.wikia.nocookie.net/jjba/images/b/ba/Dio_Brando_Infobox_Manga.jpg/revision/latest?cb=20200603050045&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Dio_Brando_Infobox_Manga.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=6795",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-03T05:00:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dio Brando Infobox Manga",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 6796,
+        "ns": 6,
+        "title": "Fichier:Dio Brando (anime).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 291954,
+            "width": 346,
+            "height": 473,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/e/e1/Dio_Brando_%28anime%29.png/revision/latest?cb=20200603050045&path-prefix=fr",
+            "thumbwidth": 346,
+            "thumbheight": 473,
+            "url": "https://static.wikia.nocookie.net/jjba/images/e/e1/Dio_Brando_%28anime%29.png/revision/latest?cb=20200603050045&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Dio_Brando_(anime).png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=6796",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-03T05:00:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dio Brando (anime)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 6798,
+        "ns": 6,
+        "title": "Fichier:Dio Brando (manga).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 302971,
+            "width": 270,
+            "height": 427,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/62/Dio_Brando_%28manga%29.png/revision/latest?cb=20200603050045&path-prefix=fr",
+            "thumbwidth": 270,
+            "thumbheight": 427,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/62/Dio_Brando_%28manga%29.png/revision/latest?cb=20200603050045&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Dio_Brando_(manga).png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=6798",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-03T05:00:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dio Brando (manga)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 6800,
+        "ns": 6,
+        "title": "Fichier:Dio-brando-19367 (1).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 32542,
+            "width": 350,
+            "height": 490,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/9/98/Dio-brando-19367_%281%29.jpg/revision/latest?cb=20200603050045&path-prefix=fr",
+            "thumbwidth": 350,
+            "thumbheight": 490,
+            "url": "https://static.wikia.nocookie.net/jjba/images/9/98/Dio-brando-19367_%281%29.jpg/revision/latest?cb=20200603050045&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Dio-brando-19367_(1).jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=6800",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-03T05:00:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dio-brando-19367 (1)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 7473,
+        "ns": 6,
+        "title": "Fichier:Jotaro Kujo Part 4.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 192121,
+            "width": 270,
+            "height": 376,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/7/78/Jotaro_Kujo_Part_4.png/revision/latest?cb=20210222204656&path-prefix=fr",
+            "thumbwidth": 270,
+            "thumbheight": 376,
+            "url": "https://static.wikia.nocookie.net/jjba/images/7/78/Jotaro_Kujo_Part_4.png/revision/latest?cb=20210222204656&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Jotaro_Kujo_Part_4.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=7473",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-02-22T20:46:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jotaro Kujo Part 4",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 8724,
+        "ns": 6,
+        "title": "Fichier:Dio réapparait sous forme de vampire.webp",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 32908,
+            "width": 1000,
+            "height": 563,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/5/5a/Dio_r%C3%A9apparait_sous_forme_de_vampire.webp/revision/latest/scale-to-width-down/768?cb=20250325212718&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/jjba/images/5/5a/Dio_r%C3%A9apparait_sous_forme_de_vampire.webp/revision/latest?cb=20250325212718&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Dio_r%C3%A9apparait_sous_forme_de_vampire.webp",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=8724",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-03-25T21:27:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dio réapparait sous forme de vampire",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

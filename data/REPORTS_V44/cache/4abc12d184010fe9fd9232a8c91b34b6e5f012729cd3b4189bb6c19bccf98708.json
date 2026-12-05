@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 6746,
+        "ns": 6,
+        "title": "File:BluePlanet.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 129389,
+            "width": 640,
+            "height": 478,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e1/BluePlanet.png/revision/latest?cb=20120119012104",
+            "thumbwidth": 640,
+            "thumbheight": 478,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/e/e1/BluePlanet.png/revision/latest?cb=20120119012104",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:BluePlanet.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=6746",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-01-19T01:21:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BluePlanet",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 14544,
+        "ns": 6,
+        "title": "File:Blue Planet 2011.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1564748,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/4/40/Blue_Planet_2011.png/revision/latest/scale-to-width-down/768?cb=20230528201252",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/4/40/Blue_Planet_2011.png/revision/latest?cb=20230528201252",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Blue_Planet_2011.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=14544",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-05-28T20:12:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blue Planet 2011",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 19267,
+        "ns": 6,
+        "title": "File:Blue Planet (G.I card).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 361483,
+            "width": 485,
+            "height": 646,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/6b/Blue_Planet_%28G.I_card%29.png/revision/latest?cb=20130815135721",
+            "thumbwidth": 485,
+            "thumbheight": 646,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/6b/Blue_Planet_%28G.I_card%29.png/revision/latest?cb=20130815135721",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Blue_Planet_(G.I_card).png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=19267",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-08-15T13:57:21Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blue Planet (G.I card)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 45571,
+        "ns": 6,
+        "title": "File:Blue Planet Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64974,
+            "width": 214,
+            "height": 309,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/0/0f/Blue_Planet_Manga.png/revision/latest?cb=20150718123427",
+            "thumbwidth": 214,
+            "thumbheight": 309,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/0/0f/Blue_Planet_Manga.png/revision/latest?cb=20150718123427",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Blue_Planet_Manga.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=45571",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-07-18T12:34:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blue Planet Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

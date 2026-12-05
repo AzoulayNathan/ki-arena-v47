@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Medaka Mermaid Quintuplets",
+        "pageid": 55337,
+        "size": 5453,
+        "wordcount": 786,
+        "snippet": "",
+        "timestamp": "2026-09-22T07:15:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Merfolk",
+        "pageid": 1654,
+        "size": 19788,
+        "wordcount": 3005,
+        "snippet": "",
+        "timestamp": "2026-09-05T01:51:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Coral Hill",
+        "pageid": 58055,
+        "size": 2460,
+        "wordcount": 363,
+        "snippet": "",
+        "timestamp": "2026-04-27T21:40:27Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Guren",
+        "pageid": 10075,
+        "size": 18434,
+        "wordcount": 3095,
+        "snippet": "",
+        "timestamp": "2026-09-03T14:35:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shisui Uchiha",
+        "pageid": 2871,
+        "size": 23078,
+        "wordcount": 3726,
+        "snippet": "",
+        "timestamp": "2026-10-28T01:18:31Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Marshall D. Teach",
+        "pageid": 598,
+        "size": 42794,
+        "wordcount": 6914,
+        "snippet": "",
+        "timestamp": "2026-10-09T22:08:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Barbe Noire",
+        "pageid": 610494,
+        "size": 32104,
+        "wordcount": 5261,
+        "snippet": "",
+        "timestamp": "2026-11-06T23:44:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage de Barbe Blanche",
+        "pageid": 353,
+        "size": 25357,
+        "wordcount": 4088,
+        "snippet": "",
+        "timestamp": "2026-11-07T00:06:19Z"
+      }
+    ]
+  }
+}

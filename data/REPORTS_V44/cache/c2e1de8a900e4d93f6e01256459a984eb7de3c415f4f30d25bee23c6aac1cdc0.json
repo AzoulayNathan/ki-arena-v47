@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armure du Berserk",
+        "pageid": 2310,
+        "size": 2594,
+        "wordcount": 433,
+        "snippet": "",
+        "timestamp": "2025-12-30T21:32:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ordre des Chaînes d'Acier Sacrées",
+        "pageid": 2381,
+        "size": 323,
+        "wordcount": 42,
+        "snippet": "",
+        "timestamp": "2026-01-27T15:35:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Farnèse",
+        "pageid": 2366,
+        "size": 423,
+        "wordcount": 61,
+        "snippet": "",
+        "timestamp": "2025-09-08T10:54:52Z"
+      }
+    ]
+  }
+}

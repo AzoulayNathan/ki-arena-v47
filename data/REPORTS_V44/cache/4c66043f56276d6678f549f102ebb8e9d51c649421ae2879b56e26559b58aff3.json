@@ -1,0 +1,39 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 3,
+      "suggestion": "esidisi san brulant",
+      "suggestionsnippet": "esidisi <em>san</em> brulant"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Loggins/fr",
+        "pageid": 158781,
+        "size": 7382,
+        "wordcount": 788,
+        "snippet": "Tendency Chapter 34 (78): Flame Mode <span class=\"searchmatch\">Esidisi</span>, Part 1 (Corps) Battle Tendency Chapter 35 (79): Flame Mode <span class=\"searchmatch\">Esidisi</span>, Part 2 (Mention) Battle Tendency Chapter",
+        "timestamp": "2026-11-20T01:19:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Esidisi/fr",
+        "pageid": 137988,
+        "size": 40597,
+        "wordcount": 5659,
+        "snippet": "of <span class=\"searchmatch\">Esidisi</span> <span class=\"searchmatch\">Esidisi</span> after swallowing a stick of dynamite Cover, Chapter 80; <span class=\"searchmatch\">Esidisi</span> attacking with his blood vessels <span class=\"searchmatch\">Esidisi</span> killing Loggins <span class=\"searchmatch\">Esidisi</span> crying",
+        "timestamp": "2026-11-19T21:15:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/History/fr",
+        "pageid": 195904,
+        "size": 78914,
+        "wordcount": 11938,
+        "snippet": "pouvoir spécial: son <span class=\"searchmatch\">sang</span> qu&#039;il peut chauffer jusqu&#039;à 600 °C. Joseph attaque hâtivement et se fait asperger le visage avec du <span class=\"searchmatch\">sang</span> bouillant mais heureusement",
+        "timestamp": "2026-10-09T23:10:37Z"
+      }
+    ]
+  }
+}

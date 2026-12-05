@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 29007,
+        "ns": 0,
+        "title": "Tapis-Ours",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472536,
+        "length": 2429,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Tapis-Ours",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Tapis-Ours?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Tapis-Ours",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapis-Ours Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapis-Ours Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapis-Ours Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tapis-Ours Vaincu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thriller Bark Jolly Roger.png"
+          }
+        ]
+      }
+    ]
+  }
+}

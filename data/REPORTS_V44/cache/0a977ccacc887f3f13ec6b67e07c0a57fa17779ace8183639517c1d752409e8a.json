@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Grand Elder Guru",
+        "pageid": 553483,
+        "size": 21204,
+        "wordcount": 3471,
+        "snippet": "",
+        "timestamp": "2026-10-28T00:49:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Minister",
+        "pageid": 560670,
+        "size": 28418,
+        "wordcount": 4560,
+        "snippet": "",
+        "timestamp": "2026-09-18T23:37:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Guru's Gift",
+        "pageid": 6734,
+        "size": 22004,
+        "wordcount": 3687,
+        "snippet": "",
+        "timestamp": "2026-09-10T00:16:42Z"
+      }
+    ]
+  }
+}

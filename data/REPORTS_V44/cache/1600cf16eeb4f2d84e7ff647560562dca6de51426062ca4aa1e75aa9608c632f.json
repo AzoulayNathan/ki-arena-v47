@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Salle de l'Esprit et du Temps",
+        "pageid": 43713,
+        "size": 2286,
+        "wordcount": 379,
+        "snippet": "",
+        "timestamp": "2026-04-28T13:01:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Palais de Dieu",
+        "pageid": 10755,
+        "size": 6290,
+        "wordcount": 1061,
+        "snippet": "",
+        "timestamp": "2026-05-31T12:23:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Anneau du Temps",
+        "pageid": 19092,
+        "size": 3118,
+        "wordcount": 507,
+        "snippet": "",
+        "timestamp": "2025-10-31T12:16:33Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 53
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kenzou",
+        "pageid": 2786,
+        "size": 20451,
+        "wordcount": 2851,
+        "snippet": "above F.F.&#039;<span class=\"searchmatch\">s</span> left ear. <span class=\"searchmatch\">Kenzou</span> rushes towards F.F., who attempts a kick but <span class=\"searchmatch\">Kenzou</span> then grabs the leg. When F.F. attempts a knifehand strike, <span class=\"searchmatch\">Kenzou</span> makes a",
+        "timestamp": "2026-12-01T13:56:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Foo Fighters",
+        "pageid": 1810,
+        "size": 47179,
+        "wordcount": 8552,
+        "snippet": "pain, the old man strikes F.F.&#039;<span class=\"searchmatch\">s</span> liver and pushes her towards <span class=\"searchmatch\">Dragon&#039;s</span> <span class=\"searchmatch\">Dream</span>. F.F.&#039;<span class=\"searchmatch\">s</span> arm enters the <span class=\"searchmatch\">dragon</span> and punches a corpse, which causes another series",
+        "timestamp": "2026-11-25T17:55:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon's Dream",
+        "pageid": 1582,
+        "size": 13392,
+        "wordcount": 1703,
+        "snippet": "Stats <span class=\"searchmatch\">Dragon&#039;s</span> <span class=\"searchmatch\">Dream</span> being summoned by <span class=\"searchmatch\">Kenzou</span> <span class=\"searchmatch\">Kenzou</span> uses his Stand to avoid damage <span class=\"searchmatch\">Dragon&#039;s</span> <span class=\"searchmatch\">Dream</span> appears behind F.F., but not to attack her <span class=\"searchmatch\">Kenzou</span> triggers",
+        "timestamp": "2026-11-19T10:18:30Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Usopp/Personnalité et Relations",
+        "pageid": 19096,
+        "size": 13425,
+        "wordcount": 2147,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:00:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mounblutain",
+        "pageid": 19954,
+        "size": 5911,
+        "wordcount": 852,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:38:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sogeking no Uta",
+        "pageid": 19061,
+        "size": 1993,
+        "wordcount": 341,
+        "snippet": "",
+        "timestamp": "2021-08-05T13:46:43Z"
+      }
+    ]
+  }
+}

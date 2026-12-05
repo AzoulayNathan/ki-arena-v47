@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pop Green",
+        "pageid": 15344,
+        "size": 4106,
+        "wordcount": 625,
+        "snippet": "",
+        "timestamp": "2026-11-13T23:19:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Archipel de Boing",
+        "pageid": 15451,
+        "size": 6991,
+        "wordcount": 1128,
+        "snippet": "",
+        "timestamp": "2023-12-11T09:58:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arsenal d'Usopp/Kabuto Noir",
+        "pageid": 202203,
+        "size": 13838,
+        "wordcount": 2079,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:07:02Z"
+      }
+    ]
+  }
+}

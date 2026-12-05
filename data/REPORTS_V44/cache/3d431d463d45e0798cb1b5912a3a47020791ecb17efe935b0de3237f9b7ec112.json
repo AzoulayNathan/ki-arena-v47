@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cabba",
+        "pageid": 537516,
+        "size": 43332,
+        "wordcount": 7040,
+        "snippet": "",
+        "timestamp": "2026-10-30T05:35:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cabba/Gallery",
+        "pageid": 548309,
+        "size": 4350,
+        "wordcount": 642,
+        "snippet": "",
+        "timestamp": "2026-03-31T07:39:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Impulse Rush",
+        "pageid": 572929,
+        "size": 3988,
+        "wordcount": 585,
+        "snippet": "",
+        "timestamp": "2026-03-31T07:32:42Z"
+      }
+    ]
+  }
+}

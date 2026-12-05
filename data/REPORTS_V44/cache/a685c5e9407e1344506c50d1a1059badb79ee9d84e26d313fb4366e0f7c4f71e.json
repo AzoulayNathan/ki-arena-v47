@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nefertari D. Lili",
+        "pageid": 341249,
+        "size": 10394,
+        "wordcount": 1635,
+        "snippet": "",
+        "timestamp": "2026-11-30T15:53:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nefertari Family",
+        "pageid": 311538,
+        "size": 10300,
+        "wordcount": 1521,
+        "snippet": "",
+        "timestamp": "2025-03-01T16:31:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nefertari Titi",
+        "pageid": 311541,
+        "size": 2932,
+        "wordcount": 417,
+        "snippet": "",
+        "timestamp": "2026-09-14T09:56:56Z"
+      }
+    ]
+  }
+}

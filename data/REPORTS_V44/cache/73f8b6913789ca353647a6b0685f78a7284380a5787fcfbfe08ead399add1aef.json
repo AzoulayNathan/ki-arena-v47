@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Technique de Guérison Réanimation Régénération",
+        "pageid": 29676,
+        "size": 2316,
+        "wordcount": 368,
+        "snippet": "",
+        "timestamp": "2021-05-17T16:45:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Technique de Guérison",
+        "pageid": 29674,
+        "size": 794,
+        "wordcount": 124,
+        "snippet": "",
+        "timestamp": "2017-09-03T13:35:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Katsuyu - Immense Réseau de Guérison",
+        "pageid": 29710,
+        "size": 2705,
+        "wordcount": 386,
+        "snippet": "",
+        "timestamp": "2021-04-17T22:05:20Z"
+      }
+    ]
+  }
+}

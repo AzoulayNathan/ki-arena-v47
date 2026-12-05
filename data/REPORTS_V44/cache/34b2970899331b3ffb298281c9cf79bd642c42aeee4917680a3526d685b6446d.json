@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 93123,
+        "ns": 0,
+        "title": "Baka Ki El Dogra/Image Gallery",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-05T18:58:15Z",
+        "lastrevid": 357010,
+        "length": 398,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Baka_Ki_El_Dogra/Image_Gallery",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Baka_Ki_El_Dogra/Image_Gallery?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Baka_Ki_El_Dogra/Image_Gallery",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Baka Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HxH2011 EP36 Baka Ki El Dogra and Cocco.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mysterious man appears on Heavens arena.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prince Baka cameo.png"
+          }
+        ]
+      }
+    ]
+  }
+}

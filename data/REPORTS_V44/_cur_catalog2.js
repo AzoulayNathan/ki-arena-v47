@@ -1,0 +1,10 @@
+export function catalog(worlds=WORLDS){const ws=WORLDS.filter(w=>worlds.includes(w)),key=ws.join('+');if(!ws.length)throw Error('Choisis au moins un univers.');if(cache.has(key))return cache.get(key);const c=registry25(ws);const heroes=c.heroes.map(h=>({...h,legacyRarity:h.rarity,rarity:h.rarity7,portrait:PORTRAITS40[h.id]?.path||h.portrait,artStatus:PORTRAITS40[h.id]?.status||h.portraitStatus,effects:h.rarity7==='common'?minor(h):h.effects.map(e=>({...e})),effectCount:h.effectSlots7}));const items=c.items.map(g=>({...g,legacyRarity:g.rarity,rarity:g.rarity7,effects:g.effects.map(e=>({...e}))}));const relics=RELICS25.filter(x=>ws.includes(x.universe));const result={worlds:ws,heroes,items,relics,N:heroes.length,byId:new Map([...heroes,...items,...relics].map(x=>[x.id,x]))};cache.set(key,result);return result;}
+export const all=()=>catalog();
+export const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+export function random(r){r.draws=(r.draws||0)+1;return seededRandom(r.seed+':'+r.draws)();}
+export const take=(r,a)=>a[Math.min(a.length-1,Math.floor(random(r)*a.length))];
+export function shuffle(r,a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(random(r)*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b;}
+export const power=h=>(h.attack||0)+(h.maxHp||0)+(h.speed||0);
+export function unique(r,pool,n){const seen=new Set();return shuffle(r,pool).filter(x=>!seen.has(x.person||x.id)&&seen.add(x.person||x.id)).slice(0,n);}
+export function createRun(worlds,{seed,mode='adventure'}={}){const c=catalog(worlds);const r={schema:40,id:uid(),seed:seed||uid(),seeded:!!seed,draws:0,worlds:c.worlds,phase:'draft',act:0,step:0,lane:null,coins:100,units:[],items:[],dead:[],relics:[],activeRelics:[],history:[],trail:[],draftStep:0,revision:0,mode,difficulty:mode==='challenge'?1.28:mode==='discovery'?.84:1.06,startedAt:Date.now(),catalogVersion:25};r.map=makeMap(r);r.offers=draftOffers(r);return r;}
+export function unit(h,fi

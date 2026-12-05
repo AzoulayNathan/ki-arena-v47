@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 355466,
+        "ns": 0,
+        "title": "Zaza",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138210,
+        "length": 4299,
+        "fullurl": "https://onepiece.fandom.com/wiki/Zaza",
+        "editurl": "https://onepiece.fandom.com/wiki/Zaza?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zaza",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Luffy Inflates Zaza.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zaza Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

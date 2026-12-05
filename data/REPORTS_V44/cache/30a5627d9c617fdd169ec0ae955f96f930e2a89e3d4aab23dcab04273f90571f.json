@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gogeta",
+        "pageid": 1927,
+        "size": 95854,
+        "wordcount": 15343,
+        "snippet": "",
+        "timestamp": "2026-11-13T19:39:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gogeta/Gallery",
+        "pageid": 628296,
+        "size": 9485,
+        "wordcount": 1372,
+        "snippet": "",
+        "timestamp": "2026-06-21T01:28:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Super Saiyan Blue",
+        "pageid": 520929,
+        "size": 48591,
+        "wordcount": 7970,
+        "snippet": "",
+        "timestamp": "2026-11-02T01:15:04Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ferme du paradis",
+        "pageid": 619123,
+        "size": 3598,
+        "wordcount": 566,
+        "snippet": "",
+        "timestamp": "2025-11-13T11:09:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Guide des épisodes/Saga Pays de Wano",
+        "pageid": 601212,
+        "size": 675196,
+        "wordcount": 111399,
+        "snippet": "",
+        "timestamp": "2026-11-27T21:28:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Pays des Wa",
+        "pageid": 471433,
+        "size": 148224,
+        "wordcount": 25313,
+        "snippet": "",
+        "timestamp": "2026-11-04T13:03:56Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 86,
+      "suggestion": "vento de jotaro",
+      "suggestionsnippet": "<em>vento</em> de jotaro"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Holy Kujo/pt-br",
+        "pageid": 183610,
+        "size": 18168,
+        "wordcount": 2036,
+        "snippet": "Ela é a filha <span class=\"searchmatch\">de</span> Joseph Joestar e Suzi Q, assim como a esposa <span class=\"searchmatch\">de</span> Sadao Kujo, e mãe <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Jotaro</span> Kujo. Por causa da conexão entre o corpo <span class=\"searchmatch\">de</span> Jonathan Joestar",
+        "timestamp": "2026-11-20T01:05:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo/pt-br",
+        "pageid": 169667,
+        "size": 78791,
+        "wordcount": 13077,
+        "snippet": "metálicos <span class=\"searchmatch\">de</span> &quot;J&quot;. Ele tem aberturas diagonais nos lados e apenas os botões <span class=\"searchmatch\">de</span> cima estão abotoados. <span class=\"searchmatch\">De</span> baixo do sobretudo <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Jotaro</span> é uma camisa <span class=\"searchmatch\">de</span> gola alta",
+        "timestamp": "2026-11-22T02:03:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Joseph Joestar/pt-br",
+        "pageid": 169663,
+        "size": 78345,
+        "wordcount": 12895,
+        "snippet": "tampa <span class=\"searchmatch\">de</span> uma garrafa <span class=\"searchmatch\">de</span> refrigerante em um policial corrupto e duas rolhas <span class=\"searchmatch\">de</span> tequila contra um par <span class=\"searchmatch\">de</span> soldados nazistas, na forma <span class=\"searchmatch\">de</span> projéteis <span class=\"searchmatch\">de</span> alta",
+        "timestamp": "2026-11-20T01:11:26Z"
+      }
+    ]
+  }
+}

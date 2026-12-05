@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jolyne Cujoh",
+        "pageid": 2313,
+        "size": 25478,
+        "wordcount": 4216,
+        "snippet": "",
+        "timestamp": "2026-11-05T12:04:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jolyne Kujo, matricule FE40536 (épisode)",
+        "pageid": 8441,
+        "size": 4932,
+        "wordcount": 784,
+        "snippet": "",
+        "timestamp": "2022-11-28T09:53:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Stone Free",
+        "pageid": 3138,
+        "size": 6394,
+        "wordcount": 1031,
+        "snippet": "",
+        "timestamp": "2026-10-28T09:21:33Z"
+      }
+    ]
+  }
+}

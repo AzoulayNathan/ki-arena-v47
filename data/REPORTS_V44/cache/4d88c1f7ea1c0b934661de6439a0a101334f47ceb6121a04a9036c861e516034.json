@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348987,
+        "ns": 6,
+        "title": "File:Taka Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 987745,
+            "width": 812,
+            "height": 1054,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/19/Taka_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20241102071536",
+            "thumbwidth": 768,
+            "thumbheight": 997,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/19/Taka_Anime_Infobox.png/revision/latest?cb=20241102071536",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Taka_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348987",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-02T07:15:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Taka Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348988,
+        "ns": 6,
+        "title": "File:Taka Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 50782,
+            "width": 207,
+            "height": 196,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Taka_Manga_Infobox.png/revision/latest?cb=20241102071724",
+            "thumbwidth": 207,
+            "thumbheight": 196,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Taka_Manga_Infobox.png/revision/latest?cb=20241102071724",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Taka_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348988",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-02T07:17:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Taka Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

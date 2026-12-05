@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5668,
+        "ns": 0,
+        "title": "Sensei de Kabuto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:14:00Z",
+        "lastrevid": 225494,
+        "length": 4682,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Sensei_de_Kabuto",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Sensei_de_Kabuto?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Sensei_de_Kabuto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kabuto Sensei.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nijû Shôtai du Sensei de Kabuto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sensei de Kabuto Jeune.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Équipe Anko vs Équipe Hayate.png"
+          }
+        ]
+      }
+    ]
+  }
+}

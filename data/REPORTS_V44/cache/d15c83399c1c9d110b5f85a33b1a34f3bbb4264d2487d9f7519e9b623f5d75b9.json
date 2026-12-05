@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329485,
+        "ns": 0,
+        "title": "Cezar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2111988,
+        "length": 2036,
+        "fullurl": "https://onepiece.fandom.com/wiki/Cezar",
+        "editurl": "https://onepiece.fandom.com/wiki/Cezar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cezar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Cezar Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cezar Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

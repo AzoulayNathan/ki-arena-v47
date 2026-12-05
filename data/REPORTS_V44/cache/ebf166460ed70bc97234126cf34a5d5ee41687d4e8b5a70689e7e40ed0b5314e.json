@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Martine",
+        "pageid": 21301,
+        "size": 2932,
+        "wordcount": 430,
+        "snippet": "",
+        "timestamp": "2025-10-26T10:03:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Anneau du Temps",
+        "pageid": 19092,
+        "size": 3118,
+        "wordcount": 507,
+        "snippet": "",
+        "timestamp": "2025-10-31T12:16:33Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5946,
+        "ns": 0,
+        "title": "Snake",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-01T18:21:47Z",
+        "lastrevid": 422171,
+        "length": 5313,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Snake",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Snake?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Snake",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:98 - Snake defeated 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EP98 Snake Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snake Chimera.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

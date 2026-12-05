@@ -1,0 +1,62 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 6,
+        "title": "Fichier:C-19 vs goku round 2.jpg",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:C-19 prend le dessus.jpg",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:C-19 vs Vegeta.jpg",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "ns": 6,
+        "title": "Fichier:Oups C-19.jpg",
+        "missing": true,
+        "imagerepository": ""
+      },
+      {
+        "pageid": 2564,
+        "ns": 6,
+        "title": "Fichier:N°19 GT.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 275798,
+            "width": 606,
+            "height": 457,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/a/ad/N%C2%B019_GT.png/revision/latest?cb=20130512104856&path-prefix=fr",
+            "thumbwidth": 606,
+            "thumbheight": 457,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/a/ad/N%C2%B019_GT.png/revision/latest?cb=20130512104856&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:N%C2%B019_GT.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=2564",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-05-12T10:48:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "N°19 GT",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

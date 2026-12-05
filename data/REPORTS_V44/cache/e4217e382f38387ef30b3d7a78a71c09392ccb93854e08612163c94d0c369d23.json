@@ -1,0 +1,480 @@
+{
+  "continue": {
+    "imcontinue": "289216|Carrot_vs._Zappa.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Kaido",
+        "to": "Kaidou"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 1224,
+        "ns": 0,
+        "title": "Kaidou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478674,
+        "length": 120164,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kaidou",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kaidou?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kaidou",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Arme de Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Article de Qualité.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom vs. Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Black Maria avec Kaido lors du Festival du Feu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Boro Breath.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Choc du combat Big Mom vs Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clash de Haki entre Luffy et Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept de Kaido 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept de Kaido 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept de Kaido 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Concept de Kaido 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido Alcool.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido Avis de Recherche Concept.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido Avis de Recherche one-piece-com.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido Databook Green.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido God Valley.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido Umeboshi SBS105.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido bat Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido compare Luffy aux plus grands pirates.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido dans le Flashback de Momonosuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido devant 4 Supernovae.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido décapite Orochi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido et Big Mom discute ensemble en haut du crâne.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido et Big Mom face aux 5 Supernovaes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido frappe Kinemon.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido frappe Luffy retenu par un membre du CP-AIGIS0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido incendie le chateau d'Oden.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaido portant un tee-shirt.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Haki Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Jumputi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Onigashima Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Premier Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Premier Avis de Recherche France.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Première Apparition.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Punk Hazard.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Second Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Zoan Pirate Warriors 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou afectée par le Gear 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou avec Linlin.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou avec une corne brisée.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou comparé à un humain normal.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou vaincu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou Équipage de Rocks.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 10 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 13 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 15 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 17 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 21 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 26 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 31 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 36 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaidou à 39 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kid, Luffy et Law face à Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La rage de Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le porte-parole du CP0 ruine le combat entre Luffy et Kaidou.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les Fourreaux Rouges attaquent Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Luffy porte un grand coup sur Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Momonosuke et Kaido se font face.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Monster Strike Kaidou.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Oden blesse Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silhouette Kaidou Épisode 570.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Taiko Kaidou.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uo Uo no Mi, modèle Seiryu Forme Animale Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yamato contre Kaido.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zoro tranche Kaido avec Ashura.png"
+          }
+        ]
+      },
+      {
+        "pageid": 289216,
+        "ns": 0,
+        "title": "Carrot",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477155,
+        "length": 61662,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Carrot",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Carrot?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Carrot",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte rejoint l'équipe de récupération de Sanji.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Colorée dans le Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Deuxième Tenue Arc Wano.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Défait Brûlée.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Départ Zou.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Firetank.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Firetank Hope.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Jeune.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Marine Rookie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot OP Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot One Piece Pirate Warriors 4.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Première Tenue Arc Wano.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Robe Orange.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Seconde Tenue à Totland.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Tenue Arc Egghead.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Tenue Post Whole Cake.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Troisième Tenue Arc Wano.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot Visage en forme Sulong.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot en forme Sulong.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carrot flotte au dessus de Zoro.png"
+          }
+        ]
+      },
+      {
+        "pageid": 601807,
+        "ns": 0,
+        "title": "Iwatobi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471209,
+        "length": 2734,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Iwatobi",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Iwatobi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Iwatobi"
+      },
+      {
+        "pageid": 620136,
+        "ns": 0,
+        "title": "Love",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471402,
+        "length": 3561,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Love",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Love?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Love"
+      }
+    ]
+  }
+}

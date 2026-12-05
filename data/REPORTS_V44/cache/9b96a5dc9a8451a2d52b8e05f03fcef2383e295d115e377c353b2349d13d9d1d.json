@@ -1,0 +1,37 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 3
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "The JOJOLands/fr",
+        "pageid": 209739,
+        "size": 54355,
+        "wordcount": 6381,
+        "snippet": "propose alors <span class=\"searchmatch\">de</span> faire un essai dans une boutique <span class=\"searchmatch\">de</span> montres <span class=\"searchmatch\">de</span> luxe, Diamotch, afin <span class=\"searchmatch\">de</span> bien comprendre le fonctionnement des pouvoirs <span class=\"searchmatch\">de</span> la Roche Volcanique",
+        "timestamp": "2026-11-18T11:53:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vinegar Doppio/fr",
+        "pageid": 157106,
+        "size": 35336,
+        "wordcount": 4939,
+        "snippet": "habitants <span class=\"searchmatch\">de</span> Rome à échanger <span class=\"searchmatch\">de</span> corps et Doppio se retrouve alors dans le corps <span class=\"searchmatch\">de</span> Buccellati. Doppio voit aussi l&#039;âme <span class=\"searchmatch\">de</span> Diavolo aller dans le corps <span class=\"searchmatch\">de</span> Guido",
+        "timestamp": "2026-11-20T01:30:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Devil's Palm/fr",
+        "pageid": 154582,
+        "size": 22763,
+        "wordcount": 2475,
+        "snippet": "morceaux <span class=\"searchmatch\">de</span> son corps finiraient sur une carte <span class=\"searchmatch\">de</span> l&#039;Amérique dans le sol <span class=\"searchmatch\">de</span> son sépulcre, carte que Joseph d&#039;Arimathie a reproduit. Le nom <span class=\"searchmatch\">de</span> &quot;Paume du",
+        "timestamp": "2026-10-12T20:00:50Z"
+      }
+    ]
+  }
+}

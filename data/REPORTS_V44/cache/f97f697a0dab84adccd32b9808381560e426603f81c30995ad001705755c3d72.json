@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Royaume d'Alabasta",
+        "pageid": 1131,
+        "size": 21763,
+        "wordcount": 3310,
+        "snippet": "",
+        "timestamp": "2026-12-01T20:19:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Alabasta",
+        "pageid": 11126,
+        "size": 21772,
+        "wordcount": 3648,
+        "snippet": "",
+        "timestamp": "2026-01-14T09:38:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode d'Alabasta : Les Pirates et la Princesse du Désert",
+        "pageid": 30417,
+        "size": 19350,
+        "wordcount": 3146,
+        "snippet": "",
+        "timestamp": "2025-05-09T11:22:07Z"
+      }
+    ]
+  }
+}

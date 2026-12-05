@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Swinko-swinko Hui Guo Rou",
+        "pageid": 33549,
+        "size": 7527,
+        "wordcount": 1164,
+        "snippet": "",
+        "timestamp": "2026-08-10T09:51:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Swinko-swinko Hui Guo Rou/Image Gallery",
+        "pageid": 95090,
+        "size": 479,
+        "wordcount": 56,
+        "snippet": "",
+        "timestamp": "2023-10-02T00:46:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nasubi Hui Guo Rou",
+        "pageid": 7566,
+        "size": 21870,
+        "wordcount": 3469,
+        "snippet": "",
+        "timestamp": "2026-10-25T15:21:51Z"
+      }
+    ]
+  }
+}

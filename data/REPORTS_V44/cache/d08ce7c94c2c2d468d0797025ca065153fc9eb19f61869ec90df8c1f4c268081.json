@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 330464,
+        "ns": 6,
+        "title": "File:Home Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 319448,
+            "width": 569,
+            "height": 443,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/05/Home_Manga_Infobox.png/revision/latest?cb=20210906171230",
+            "thumbwidth": 569,
+            "thumbheight": 443,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/05/Home_Manga_Infobox.png/revision/latest?cb=20210906171230",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Home_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330464",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-06T17:12:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Home Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 330465,
+        "ns": 6,
+        "title": "File:Home Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1676353,
+            "width": 1361,
+            "height": 902,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/01/Home_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210906171311",
+            "thumbwidth": 768,
+            "thumbheight": 509,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/01/Home_Anime_Infobox.png/revision/latest?cb=20210906171311",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Home_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330465",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-06T17:13:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Home Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

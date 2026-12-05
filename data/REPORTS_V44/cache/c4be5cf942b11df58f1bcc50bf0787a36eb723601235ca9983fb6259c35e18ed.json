@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Beerus",
+        "pageid": 5077,
+        "size": 24866,
+        "wordcount": 4179,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:43:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saga du dieu de la destruction, Beerus",
+        "pageid": 11264,
+        "size": 10029,
+        "wordcount": 1766,
+        "snippet": "",
+        "timestamp": "2026-11-30T11:15:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beerus (futur)",
+        "pageid": 20434,
+        "size": 1896,
+        "wordcount": 276,
+        "snippet": "",
+        "timestamp": "2026-09-19T17:18:01Z"
+      }
+    ]
+  }
+}

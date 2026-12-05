@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ginny",
+        "pageid": 343572,
+        "size": 14011,
+        "wordcount": 2173,
+        "snippet": "",
+        "timestamp": "2026-10-09T00:58:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sapphire Scales",
+        "pageid": 344200,
+        "size": 4643,
+        "wordcount": 683,
+        "snippet": "",
+        "timestamp": "2026-09-10T14:16:26Z"
+      }
+    ]
+  }
+}

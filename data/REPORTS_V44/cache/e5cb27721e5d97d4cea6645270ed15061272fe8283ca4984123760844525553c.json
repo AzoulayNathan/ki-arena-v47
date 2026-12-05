@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mosquito",
+        "pageid": 20108,
+        "size": 4180,
+        "wordcount": 605,
+        "snippet": "",
+        "timestamp": "2026-07-15T12:19:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mosquito/Image Gallery",
+        "pageid": 20649,
+        "size": 2169,
+        "wordcount": 262,
+        "snippet": "",
+        "timestamp": "2023-10-29T23:32:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mosquitone",
+        "pageid": 82999,
+        "size": 1859,
+        "wordcount": 251,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:04:16Z"
+      }
+    ]
+  }
+}

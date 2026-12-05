@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16537,
+        "ns": 6,
+        "title": "File:Cymbal1.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9148,
+            "width": 249,
+            "height": 187,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/de/Cymbal1.jpg/revision/latest?cb=20090629234107",
+            "thumbwidth": 249,
+            "thumbheight": 187,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/de/Cymbal1.jpg/revision/latest?cb=20090629234107",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Cymbal1.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=16537",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-06-29T23:41:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cymbal1",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 136013,
+        "ns": 6,
+        "title": "File:CymbalCard.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14613,
+            "width": 190,
+            "height": 266,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/e/e9/CymbalCard.jpg/revision/latest?cb=20110814025942",
+            "thumbwidth": 190,
+            "thumbheight": 266,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/e/e9/CymbalCard.jpg/revision/latest?cb=20110814025942",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:CymbalCard.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=136013",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-08-14T02:59:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "CymbalCard",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 150668,
+        "ns": 6,
+        "title": "File:Cymbal.Ep.104.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 804791,
+            "width": 958,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/2/27/Cymbal.Ep.104.png/revision/latest/scale-to-width-down/768?cb=20250131232256",
+            "thumbwidth": 768,
+            "thumbheight": 577,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/2/27/Cymbal.Ep.104.png/revision/latest?cb=20250131232256",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Cymbal.Ep.104.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=150668",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-01-31T23:22:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cymbal.Ep.104",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 671944,
+        "ns": 6,
+        "title": "File:Cymbal manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 366164,
+            "width": 423,
+            "height": 530,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/9/93/Cymbal_manga.png/revision/latest?cb=20250131234033",
+            "thumbwidth": 423,
+            "thumbheight": 530,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/9/93/Cymbal_manga.png/revision/latest?cb=20250131234033",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Cymbal_manga.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=671944",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-01-31T23:40:33Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cymbal manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 677122,
+        "ns": 6,
+        "title": "File:Cymbal Is Born.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1652632,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/d/d3/Cymbal_Is_Born.png/revision/latest/scale-to-width-down/768?cb=20250131234142",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/d/d3/Cymbal_Is_Born.png/revision/latest?cb=20250131234142",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Cymbal_Is_Born.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=677122",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-01-31T23:41:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cymbal Is Born",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Serpent Blanc Ermite",
+        "pageid": 8088,
+        "size": 3557,
+        "wordcount": 546,
+        "snippet": "",
+        "timestamp": "2023-06-17T16:21:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "L'ermite est de retour",
+        "pageid": 17858,
+        "size": 4670,
+        "wordcount": 734,
+        "snippet": "",
+        "timestamp": "2025-11-06T23:09:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Naruto, l'ermite",
+        "pageid": 13823,
+        "size": 1736,
+        "wordcount": 250,
+        "snippet": "",
+        "timestamp": "2024-04-21T12:20:11Z"
+      }
+    ]
+  }
+}

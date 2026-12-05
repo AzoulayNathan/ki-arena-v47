@@ -1,0 +1,699 @@
+{
+  "continue": {
+    "imcontinue": "2111|Time_Breaker_Cui.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Kiwi",
+        "to": "Cui"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Kaio du Nord",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Kaio_du_Nord",
+        "editurl": "https://dragonball.fandom.com/wiki/Kaio_du_Nord?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Kaio_du_Nord"
+      },
+      {
+        "ns": 0,
+        "title": "Sergent Metallic",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Sergent_Metallic",
+        "editurl": "https://dragonball.fandom.com/wiki/Sergent_Metallic?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Sergent_Metallic"
+      },
+      {
+        "ns": 0,
+        "title": "Roi Chappa",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Roi_Chappa",
+        "editurl": "https://dragonball.fandom.com/wiki/Roi_Chappa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roi_Chappa"
+      },
+      {
+        "ns": 0,
+        "title": "Roi Enma",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Roi_Enma",
+        "editurl": "https://dragonball.fandom.com/wiki/Roi_Enma?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roi_Enma"
+      },
+      {
+        "ns": 0,
+        "title": "Princesse Serpent",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Princesse_Serpent",
+        "editurl": "https://dragonball.fandom.com/wiki/Princesse_Serpent?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Princesse_Serpent"
+      },
+      {
+        "ns": 0,
+        "title": "Maki",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Maki",
+        "editurl": "https://dragonball.fandom.com/wiki/Maki?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Maki"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Doyen Guru",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/wiki/Grand_Doyen_Guru",
+        "editurl": "https://dragonball.fandom.com/wiki/Grand_Doyen_Guru?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Grand_Doyen_Guru"
+      },
+      {
+        "pageid": 1702,
+        "ns": 0,
+        "title": "Raditz",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2271907,
+        "length": 96519,
+        "fullurl": "https://dragonball.fandom.com/wiki/Raditz",
+        "editurl": "https://dragonball.fandom.com/wiki/Raditz?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Raditz",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Broly - Raditz's negligent attitude towards his brother.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Broly - Raditz defeated by Goku and Piccolo's Full Nelson Special Beam Cannon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CoolerAndroid19OthersGT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBC195 02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBH - Great Ape Raditz.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBSD - Teen Raditz & Vegeta comes to train on Earth.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions - Rappa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Fusions - Turtz.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Legends - Dark Ki (First Stage) Raditz.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DB Legends - Dark Ki Raditz.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Boss Low-Class Saiyan Runt Raditz (Kid) card (Story Event - Three Saiyans Driven by Fate).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dokkan Battle Warrior Race's Backbone Raditz (Great Ape) card (Great Ape Mode Raditz SSR-UR).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon-Ball-Super-episode-76-12.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Heroes 10th Anniversary Website - Super Saiyan 3 Raditz.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FighterZ - Nappa's alternate outfit color.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuPiccoloVsRaditzTail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GokuRaditzPiccoloSpecialBeamCannon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaco's GP Icon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Raditz after landing on Earth.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Natz.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RaditzChapter196Cover.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RaditzImpactDBO.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:RaditzPlanetFriezaFlashback.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RaditzVsGokuP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz arrives at Kame House.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz fascinated by beetles (manga).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz hits Krillin with his tail 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz intending to battle Piccolo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz knees Goku in the stomach.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Raditz stepping on Goku.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RaditzkidnapsGohan.Ep.2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDBHWM - Great Saiyaman 3's reaction to anomalous SSJ3 Raditz.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SSJ3 Raditz (SDBH).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Time breaker raditz3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Vegeta, Nappa & Raditz in DBSD.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 2111,
+        "ns": 0,
+        "title": "Cui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2275448,
+        "length": 23798,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cui",
+        "editurl": "https://dragonball.fandom.com/wiki/Cui?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ah! Lord Frieza!.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ah! Lord Frieza! 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ah! Lord Frieza! 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ah! Lord Frieza! 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bomb Strike.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bomb Strike 4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai Tenkaichi 2 - Cui.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Budokai Tenkaichi 3 - Cui's Japanese profile.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Char 22086.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui's scouter breaks when Vegeta powers up.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui05-150x150.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui14.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui2.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui20.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui4.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:CuiAttackingPlanetRitoK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CuiDBZEp43-02.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CuiDebutNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:CuiNamekNV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui (DB-103).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui believes he killed Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui believes he killed Vegeta 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui confronts Kid Vegeta and Young Nappa (Dragon Ball Z - Kakarot - Bardock DLC).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui fearfully trying to escape from Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui locating Vegeta.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui punched into the air by Vegeta.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui surprised Vegeta is still alive.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui talking to Vegeta about Frieza going to Namek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui tells Vegeta that Frieza is on Namek.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui tells Vegeta where Frieza is.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cui warns an angry Vegeta not to betray Frieza.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cuimanga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBGT Logo.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBZ Kakarot Frieza Force elites.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dirty Fireworks.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fenyo N - Saiyan Saga Vegeta flips off Dodoria, Cui and Appule.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 10.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 11.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flash Beam 9.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Frieza Force logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fusionreborn14.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:GM6Road-1b.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kakarot - Cui.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RecoomeGuldoBabidiOthersGT.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes Logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Super Dragon Ball Heroes World Mission - Character Distant - Cui.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenkaichi Tag Team - Cui artwork.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TimeBreakerLogo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2404,
+        "ns": 0,
+        "title": "Buyon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2274698,
+        "length": 7730,
+        "fullurl": "https://dragonball.fandom.com/wiki/Buyon",
+        "editurl": "https://dragonball.fandom.com/wiki/Buyon?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Buyon"
+      },
+      {
+        "pageid": 2801,
+        "ns": 0,
+        "title": "Babidi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T08:44:43Z",
+        "lastrevid": 2274072,
+        "length": 45677,
+        "fullurl": "https://dragonball.fandom.com/wiki/Babidi",
+        "editurl": "https://dragonball.fandom.com/wiki/Babidi?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Babidi"
+      },
+      {
+        "pageid": 2810,
+        "ns": 0,
+        "title": "Bora",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2274472,
+        "length": 10889,
+        "fullurl": "https://dragonball.fandom.com/wiki/Bora",
+        "editurl": "https://dragonball.fandom.com/wiki/Bora?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Bora"
+      },
+      {
+        "pageid": 2819,
+        "ns": 0,
+        "title": "Drum",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:09Z",
+        "lastrevid": 2277258,
+        "length": 8576,
+        "fullurl": "https://dragonball.fandom.com/wiki/Drum",
+        "editurl": "https://dragonball.fandom.com/wiki/Drum?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Drum"
+      },
+      {
+        "pageid": 3561,
+        "ns": 0,
+        "title": "Mez",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-20T02:30:54Z",
+        "lastrevid": 2279319,
+        "length": 5486,
+        "fullurl": "https://dragonball.fandom.com/wiki/Mez",
+        "editurl": "https://dragonball.fandom.com/wiki/Mez?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Mez"
+      },
+      {
+        "pageid": 4794,
+        "ns": 0,
+        "title": "Jewel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:12Z",
+        "lastrevid": 2259741,
+        "length": 4638,
+        "fullurl": "https://dragonball.fandom.com/wiki/Jewel",
+        "editurl": "https://dragonball.fandom.com/wiki/Jewel?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Jewel"
+      },
+      {
+        "pageid": 570694,
+        "ns": 0,
+        "title": "Haru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T05:13:18Z",
+        "lastrevid": 2110668,
+        "length": 2774,
+        "fullurl": "https://dragonball.fandom.com/wiki/Haru",
+        "editurl": "https://dragonball.fandom.com/wiki/Haru?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Haru"
+      },
+      {
+        "pageid": 584047,
+        "ns": 0,
+        "title": "Yurin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-31T15:28:08Z",
+        "lastrevid": 2274963,
+        "length": 10210,
+        "fullurl": "https://dragonball.fandom.com/wiki/Yurin",
+        "editurl": "https://dragonball.fandom.com/wiki/Yurin?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Yurin"
+      },
+      {
+        "pageid": 592788,
+        "ns": 0,
+        "title": "Murisam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2207695,
+        "length": 5173,
+        "fullurl": "https://dragonball.fandom.com/wiki/Murisam",
+        "editurl": "https://dragonball.fandom.com/wiki/Murisam?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Murisam"
+      },
+      {
+        "pageid": 594181,
+        "ns": 0,
+        "title": "Dyrasem",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-09T08:53:12Z",
+        "lastrevid": 2277313,
+        "length": 5141,
+        "fullurl": "https://dragonball.fandom.com/wiki/Dyrasem",
+        "editurl": "https://dragonball.fandom.com/wiki/Dyrasem?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Dyrasem"
+      },
+      {
+        "pageid": 594196,
+        "ns": 0,
+        "title": "Xiangca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T19:23:00Z",
+        "lastrevid": 2239525,
+        "length": 6027,
+        "fullurl": "https://dragonball.fandom.com/wiki/Xiangca",
+        "editurl": "https://dragonball.fandom.com/wiki/Xiangca?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Xiangca"
+      }
+    ]
+  }
+}

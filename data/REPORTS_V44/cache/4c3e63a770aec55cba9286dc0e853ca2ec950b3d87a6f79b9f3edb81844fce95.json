@@ -1,0 +1,718 @@
+{
+  "continue": {
+    "imcontinue": "360|Flag_of_Ukraine.svg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Enya Geil",
+        "to": "Enya the Hag"
+      }
+    ],
+    "pages": [
+      {
+        "pageid": 360,
+        "ns": 0,
+        "title": "Bruford",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362947,
+        "length": 30337,
+        "fullurl": "https://jojowiki.com/Bruford",
+        "editurl": "https://jojowiki.com/index.php?title=Bruford&action=edit",
+        "canonicalurl": "https://jojowiki.com/Bruford",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:10thAnniTapePB.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime 10th Anniversary Exhibition16.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:B-SIDE LABEL×PBStickers8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black Knight Braford Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BluefordWCF.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruf & Tark before.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruf close.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruf hair.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruf hair2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruf happy2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruf mad.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordAppearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordConcept.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordCredits.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordDeath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordEyes.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordHair.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordLuck.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordPPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordPS2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordSnake.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordStandPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordTestPilot.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BrufordTradingBandai.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Bronze Super Figure Revolution.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Charging.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Infobox Movie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Infobox Musical.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Luck Sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Neo Super Figure Revolution.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Super Figure Revolution.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford Swings Sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford URYYAAAHHHH.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford URYYYYAHHHH Kick.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford adds Pluck.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford alive.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford anime ref (1).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford anime ref (2).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford anime ref (3).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford defeat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bruford film.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:CHARANAIL JJBA3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 29.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 30.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaBruford.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CubePart1-2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR1Bruford5star.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2017TarkusBrufordEvent.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2017VarietyofFightersEvent2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2017brufordGacha.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2018dSelectionGacha2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2018dSelectionGacha6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2018platinumGacha3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR2018tarkusBrufordGacha.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR 1 Bruford.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Bruford Attack.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Bruford DanseMacabreHair.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Bruford Intro.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Bruford SpecialAttack1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Bruford SpecialAttack2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DR Bruford Win.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DanceMacabreHair.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene BallpointPen4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene StickersGray.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene StickersGreen.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene StickersYellow.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DiMoltoBene TransparentStickers2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dio and his Zombie Army.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diovsjojo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ensky-JoJo-LongSticker3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ExecuteKnights.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:F-toysPBBT-SquareCoasterGum3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Brazil.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Croatia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Denmark.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of France.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Germany.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Greece.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Hungary.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Israel.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Italy.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Malaysia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Mexico.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Norway.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Poland.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Portugal.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Romania.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Russia.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of South Korea.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Spain.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Sweden.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Thailand.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Turkey.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 1425,
+        "ns": 0,
+        "title": "Daniel J. D'Arby",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1365234,
+        "length": 37877,
+        "fullurl": "https://jojowiki.com/Daniel_J._D%27Arby",
+        "editurl": "https://jojowiki.com/index.php?title=Daniel_J._D%27Arby&action=edit",
+        "canonicalurl": "https://jojowiki.com/Daniel_J._D%27Arby"
+      },
+      {
+        "pageid": 1630,
+        "ns": 0,
+        "title": "Enya the Hag",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1363347,
+        "length": 39371,
+        "fullurl": "https://jojowiki.com/Enya_the_Hag",
+        "editurl": "https://jojowiki.com/index.php?title=Enya_the_Hag&action=edit",
+        "canonicalurl": "https://jojowiki.com/Enya_the_Hag"
+      },
+      {
+        "pageid": 2146,
+        "ns": 0,
+        "title": "Hol Horse",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363343,
+        "length": 28847,
+        "fullurl": "https://jojowiki.com/Hol_Horse",
+        "editurl": "https://jojowiki.com/index.php?title=Hol_Horse&action=edit",
+        "canonicalurl": "https://jojowiki.com/Hol_Horse"
+      },
+      {
+        "pageid": 2198,
+        "ns": 0,
+        "title": "Illuso",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1364764,
+        "length": 37161,
+        "fullurl": "https://jojowiki.com/Illuso",
+        "editurl": "https://jojowiki.com/index.php?title=Illuso&action=edit",
+        "canonicalurl": "https://jojowiki.com/Illuso"
+      },
+      {
+        "pageid": 2553,
+        "ns": 0,
+        "title": "Johngalli A.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1358992,
+        "length": 16798,
+        "fullurl": "https://jojowiki.com/Johngalli_A.",
+        "editurl": "https://jojowiki.com/index.php?title=Johngalli_A.&action=edit",
+        "canonicalurl": "https://jojowiki.com/Johngalli_A."
+      },
+      {
+        "pageid": 2822,
+        "ns": 0,
+        "title": "Koichi Hirose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1365140,
+        "length": 35253,
+        "fullurl": "https://jojowiki.com/Koichi_Hirose",
+        "editurl": "https://jojowiki.com/index.php?title=Koichi_Hirose&action=edit",
+        "canonicalurl": "https://jojowiki.com/Koichi_Hirose"
+      },
+      {
+        "pageid": 2852,
+        "ns": 0,
+        "title": "Lang Rangler",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1359008,
+        "length": 17844,
+        "fullurl": "https://jojowiki.com/Lang_Rangler",
+        "editurl": "https://jojowiki.com/index.php?title=Lang_Rangler&action=edit",
+        "canonicalurl": "https://jojowiki.com/Lang_Rangler"
+      },
+      {
+        "pageid": 3009,
+        "ns": 0,
+        "title": "Mannish Boy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363350,
+        "length": 14063,
+        "fullurl": "https://jojowiki.com/Mannish_Boy",
+        "editurl": "https://jojowiki.com/index.php?title=Mannish_Boy&action=edit",
+        "canonicalurl": "https://jojowiki.com/Mannish_Boy"
+      },
+      {
+        "pageid": 3051,
+        "ns": 0,
+        "title": "Midler",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363352,
+        "length": 13976,
+        "fullurl": "https://jojowiki.com/Midler",
+        "editurl": "https://jojowiki.com/index.php?title=Midler&action=edit",
+        "canonicalurl": "https://jojowiki.com/Midler"
+      },
+      {
+        "pageid": 3056,
+        "ns": 0,
+        "title": "Mikitaka Hazekura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363994,
+        "length": 34355,
+        "fullurl": "https://jojowiki.com/Mikitaka_Hazekura",
+        "editurl": "https://jojowiki.com/index.php?title=Mikitaka_Hazekura&action=edit",
+        "canonicalurl": "https://jojowiki.com/Mikitaka_Hazekura"
+      },
+      {
+        "pageid": 3286,
+        "ns": 0,
+        "title": "Pesci",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363949,
+        "length": 42883,
+        "fullurl": "https://jojowiki.com/Pesci",
+        "editurl": "https://jojowiki.com/index.php?title=Pesci&action=edit",
+        "canonicalurl": "https://jojowiki.com/Pesci"
+      },
+      {
+        "pageid": 3820,
+        "ns": 0,
+        "title": "Sale",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363627,
+        "length": 18669,
+        "fullurl": "https://jojowiki.com/Sale",
+        "editurl": "https://jojowiki.com/index.php?title=Sale&action=edit",
+        "canonicalurl": "https://jojowiki.com/Sale"
+      },
+      {
+        "pageid": 3859,
+        "ns": 0,
+        "title": "Scolippi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1365176,
+        "length": 18761,
+        "fullurl": "https://jojowiki.com/Scolippi",
+        "editurl": "https://jojowiki.com/index.php?title=Scolippi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Scolippi"
+      },
+      {
+        "pageid": 4004,
+        "ns": 0,
+        "title": "Squalo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363635,
+        "length": 22648,
+        "fullurl": "https://jojowiki.com/Squalo",
+        "editurl": "https://jojowiki.com/index.php?title=Squalo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Squalo"
+      },
+      {
+        "pageid": 4044,
+        "ns": 0,
+        "title": "Steely Dan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363348,
+        "length": 14875,
+        "fullurl": "https://jojowiki.com/Steely_Dan",
+        "editurl": "https://jojowiki.com/index.php?title=Steely_Dan&action=edit",
+        "canonicalurl": "https://jojowiki.com/Steely_Dan"
+      },
+      {
+        "pageid": 4075,
+        "ns": 0,
+        "title": "Stray Cat",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363578,
+        "length": 9563,
+        "fullurl": "https://jojowiki.com/Stray_Cat",
+        "editurl": "https://jojowiki.com/index.php?title=Stray_Cat&action=edit",
+        "canonicalurl": "https://jojowiki.com/Stray_Cat"
+      },
+      {
+        "pageid": 4625,
+        "ns": 0,
+        "title": "Toyohiro Kanedaichi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363961,
+        "length": 19316,
+        "fullurl": "https://jojowiki.com/Toyohiro_Kanedaichi",
+        "editurl": "https://jojowiki.com/index.php?title=Toyohiro_Kanedaichi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Toyohiro_Kanedaichi"
+      },
+      {
+        "pageid": 4705,
+        "ns": 0,
+        "title": "Vinegar Doppio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363618,
+        "length": 39878,
+        "fullurl": "https://jojowiki.com/Vinegar_Doppio",
+        "editurl": "https://jojowiki.com/index.php?title=Vinegar_Doppio&action=edit",
+        "canonicalurl": "https://jojowiki.com/Vinegar_Doppio"
+      },
+      {
+        "pageid": 4950,
+        "ns": 0,
+        "title": "Yukako Yamagishi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1367485,
+        "length": 56095,
+        "fullurl": "https://jojowiki.com/Yukako_Yamagishi",
+        "editurl": "https://jojowiki.com/index.php?title=Yukako_Yamagishi&action=edit",
+        "canonicalurl": "https://jojowiki.com/Yukako_Yamagishi"
+      }
+    ]
+  }
+}

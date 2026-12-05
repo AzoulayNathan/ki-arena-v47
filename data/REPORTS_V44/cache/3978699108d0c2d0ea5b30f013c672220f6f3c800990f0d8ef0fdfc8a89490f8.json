@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 204559,
+        "ns": 6,
+        "title": "Fichier:Image Non Disponible.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6428,
+            "width": 224,
+            "height": 224,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/32/Image_Non_Disponible.png/revision/latest?cb=20240614224817&path-prefix=fr",
+            "thumbwidth": 224,
+            "thumbheight": 224,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/32/Image_Non_Disponible.png/revision/latest?cb=20240614224817&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Image_Non_Disponible.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=204559",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-14T22:48:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Image Non Disponible",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 609531,
+        "ns": 6,
+        "title": "Fichier:Navire Homme à la cicatrice de feu.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 123772,
+            "width": 459,
+            "height": 315,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/dc/Navire_Homme_%C3%A0_la_cicatrice_de_feu.png/revision/latest?cb=20240821165550&path-prefix=fr",
+            "thumbwidth": 459,
+            "thumbheight": 315,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/dc/Navire_Homme_%C3%A0_la_cicatrice_de_feu.png/revision/latest?cb=20240821165550&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Navire_Homme_%C3%A0_la_cicatrice_de_feu.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=609531",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-08-21T16:55:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Navire Homme à la cicatrice de feu",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

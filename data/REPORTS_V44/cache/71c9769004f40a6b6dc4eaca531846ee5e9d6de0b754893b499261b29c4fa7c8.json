@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 618240,
+        "ns": 0,
+        "title": "Barbell",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471452,
+        "length": 6927,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Barbell",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Barbell?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Barbell",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Apparition de Barbell dans l'anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbell Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbell Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbell Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbell il y a 38 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbell il y a 44 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          }
+        ]
+      }
+    ]
+  }
+}

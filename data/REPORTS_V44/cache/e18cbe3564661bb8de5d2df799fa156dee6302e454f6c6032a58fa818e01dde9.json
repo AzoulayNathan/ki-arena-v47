@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Riluberto",
+        "pageid": 610,
+        "size": 1708,
+        "wordcount": 260,
+        "snippet": "",
+        "timestamp": "2020-02-09T13:06:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Techniques de Nen",
+        "pageid": 1671,
+        "size": 44380,
+        "wordcount": 6533,
+        "snippet": "",
+        "timestamp": "2022-12-20T23:32:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Feitan Portor",
+        "pageid": 270,
+        "size": 76792,
+        "wordcount": 12746,
+        "snippet": "",
+        "timestamp": "2026-11-11T23:10:54Z"
+      }
+    ]
+  }
+}

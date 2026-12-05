@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 328107,
+        "ns": 0,
+        "title": "Caimanlady",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104909,
+        "length": 3239,
+        "fullurl": "https://onepiece.fandom.com/wiki/Caimanlady",
+        "editurl": "https://onepiece.fandom.com/wiki/Caimanlady?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Caimanlady",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Caimanlady Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caimanlady Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caimanlady Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

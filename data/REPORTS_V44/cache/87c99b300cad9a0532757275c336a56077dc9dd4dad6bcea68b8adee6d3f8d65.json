@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 6918,
+        "ns": 6,
+        "title": "Fichier:Canary and Amane - 141.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1447669,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/6/69/Canary_and_Amane_-_141.png/revision/latest/scale-to-width-down/768?cb=20140810110438&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/6/69/Canary_and_Amane_-_141.png/revision/latest?cb=20140810110438&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Canary_and_Amane_-_141.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=6918",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-08-10T11:04:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canary and Amane - 141",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 7215,
+        "ns": 6,
+        "title": "Fichier:Amane and Canary riding Tsubone.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1145151,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/15/Amane_and_Canary_riding_Tsubone.png/revision/latest/scale-to-width-down/768?cb=20140823151223&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/15/Amane_and_Canary_riding_Tsubone.png/revision/latest?cb=20140823151223&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Amane_and_Canary_riding_Tsubone.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=7215",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-08-23T15:12:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Amane and Canary riding Tsubone",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Technique de la Cape d'Invisibilité",
+        "pageid": 19502,
+        "size": 1617,
+        "wordcount": 223,
+        "snippet": "",
+        "timestamp": "2021-05-09T22:24:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Le Roman de Sasuke - Le Secret du sous-sol",
+        "pageid": 38318,
+        "size": 4406,
+        "wordcount": 734,
+        "snippet": "",
+        "timestamp": "2026-11-27T22:37:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mission de Récupération de Sasuke",
+        "pageid": 18509,
+        "size": 24280,
+        "wordcount": 3514,
+        "snippet": "",
+        "timestamp": "2025-04-15T00:34:41Z"
+      }
+    ]
+  }
+}

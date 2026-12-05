@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kidômaru",
+        "pageid": 884,
+        "size": 26586,
+        "wordcount": 4246,
+        "snippet": "",
+        "timestamp": "2025-09-27T12:56:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc de Guerre de l'Araignée - Scission Terrible",
+        "pageid": 33562,
+        "size": 2814,
+        "wordcount": 461,
+        "snippet": "",
+        "timestamp": "2025-01-02T15:36:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sanbi (Arc)",
+        "pageid": 19040,
+        "size": 7448,
+        "wordcount": 1125,
+        "snippet": "",
+        "timestamp": "2025-06-13T10:21:33Z"
+      }
+    ]
+  }
+}

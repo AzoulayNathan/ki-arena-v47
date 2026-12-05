@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gipper",
+        "pageid": 96714,
+        "size": 7844,
+        "wordcount": 1243,
+        "snippet": "",
+        "timestamp": "2026-08-22T14:12:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gipper/Image Gallery",
+        "pageid": 96836,
+        "size": 559,
+        "wordcount": 67,
+        "snippet": "",
+        "timestamp": "2026-07-15T02:51:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Otocin",
+        "pageid": 96716,
+        "size": 9148,
+        "wordcount": 1422,
+        "snippet": "",
+        "timestamp": "2026-09-02T13:34:03Z"
+      }
+    ]
+  }
+}

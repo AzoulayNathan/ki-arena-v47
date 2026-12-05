@@ -1,0 +1,3 @@
+worldSlug=w=>({DB:'db',ONEPIECE:'onepiece',NARUTO:'naruto',HXH:'hxh',JOJO:'jojo',BERSERK:'berserk'})[w];
+const heroIds={DB:'DB:db-goku-ultra-instinct-maitrise',HXH:'HXH:hxh-killua-zoldyck-godspeed-kanmuru',NARUTO:'NARUTO:naruto-naruto-uzumaki-mode-ermite',ONEPIECE:'ONEPIECE:onepiece-monkey-d-luffy-gear-5-nika',JOJO:'JOJO:jojo-jotaro-kujo-star-platinum-the-world',BERSERK:'BERSERK:berserk-guts-armure-du-berserker-rage'};
+function hero(w){const h=ALL.byId.get(heroIds[w])||[...ALL.heroes].reverse().find(h=>h.universe===w);const art={DB:'assets/v36/hero-goku-approved.png',HXH:'assets/v28/portraits/

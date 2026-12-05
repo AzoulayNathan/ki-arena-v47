@@ -1,0 +1,34 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bikini",
+        "pageid": 12068,
+        "size": 5080,
+        "wordcount": 792,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:52:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Super chapitre 3",
+        "pageid": 23377,
+        "size": 1561,
+        "wordcount": 207,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:12:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tokuno Shin Ômori",
+        "pageid": 33890,
+        "size": 7864,
+        "wordcount": 1359,
+        "snippet": "",
+        "timestamp": "2026-05-23T19:12:19Z"
+      }
+    ]
+  }
+}

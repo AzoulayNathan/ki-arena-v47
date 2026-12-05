@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kuru",
+        "pageid": 578253,
+        "size": 4827,
+        "wordcount": 702,
+        "snippet": "",
+        "timestamp": "2026-05-13T20:44:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 4",
+        "pageid": 578246,
+        "size": 6368,
+        "wordcount": 983,
+        "snippet": "",
+        "timestamp": "2025-12-12T19:52:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Universe 4",
+        "pageid": 578262,
+        "size": 2311,
+        "wordcount": 303,
+        "snippet": "",
+        "timestamp": "2024-11-16T02:29:18Z"
+      }
+    ]
+  }
+}

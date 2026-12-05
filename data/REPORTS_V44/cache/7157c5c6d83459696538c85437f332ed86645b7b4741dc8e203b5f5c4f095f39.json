@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616254,
+        "ns": 0,
+        "title": "Le Globuleux",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473094,
+        "length": 4669,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Le_Globuleux",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Le_Globuleux?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Le_Globuleux",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Artwork du Globuleux Grand Line Dream Adventure Log.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Globuleux Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Globuleux Arashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Globuleux Corps Complet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Globuleux Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Globuleux Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Globuleux tentent de manger les Mugiwara.png"
+          }
+        ]
+      }
+    ]
+  }
+}

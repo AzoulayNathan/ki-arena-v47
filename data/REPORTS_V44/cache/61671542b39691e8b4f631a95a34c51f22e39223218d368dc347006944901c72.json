@@ -1,0 +1,726 @@
+{
+  "continue": {
+    "imcontinue": "361|Son_Gohan_(Bojack)_(Artwork).png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Gohan",
+        "to": "Son Gohan"
+      },
+      {
+        "from": "Jirasen",
+        "to": "Dyrasen"
+      },
+      {
+        "from": "Muri",
+        "to": "Mûri"
+      },
+      {
+        "from": "Zarbuto",
+        "to": "Zabuto"
+      },
+      {
+        "from": "Dium",
+        "to": "Sium"
+      },
+      {
+        "from": "Yamu",
+        "to": "Yam"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Goz",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Goz",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Goz?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Goz"
+      },
+      {
+        "ns": 0,
+        "title": "Spice",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Spice",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Spice?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Spice"
+      },
+      {
+        "ns": 0,
+        "title": "Barry Kahn",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Barry_Kahn",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Barry_Kahn?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Barry_Kahn"
+      },
+      {
+        "ns": 0,
+        "title": "Grand-père Gohan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Grand-p%C3%A8re_Gohan",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Grand-p%C3%A8re_Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Grand-p%C3%A8re_Gohan"
+      },
+      {
+        "pageid": 361,
+        "ns": 0,
+        "title": "Son Gohan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 117454,
+        "length": 89706,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Son_Gohan",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Son_Gohan?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Son_Gohan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:100027.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:20110623121224!GohanAtHighSchool.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:20837315 194200421117829 2330383820982845440 n.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:3145232446 1 12 QYERj6tV.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:7-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Adult gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DorkCouple.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball GT Chara Design.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dragon Ball Z logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GTS.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GTS4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan's Weird Dream (World's Strongest).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan01.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan4.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanAndOolong.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanAndVidelInWrathOfTheDragon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanAtTheEndOfDBZ.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanGreatApeSaiyansSagaK01.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanHoldingVidel.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanInKaiCostumeWithZSword.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanPiX.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanSSJ.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanTalkingToGoku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanTurningMystic.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanUltime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan Beast.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan Fiche.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan Ultime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan and Krillin Unlocked Potential Blast.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan as a Super Saiyan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan en Super Saiyajin 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan en colère contre Garlic Jr.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan en position de combat.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan et Piccolo-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan et Piccolo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan film 01 .png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan nboi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan nouvelle génération.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs Beerus.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs Cell.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs Dabra.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs Spopo Yam.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs Vegeta sur terre.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs goku.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs goku 2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs goku 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs goku 4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan vs goku 5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan z Sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gohan étudie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GohanvsSui.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Goku&GohanBath.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GokuGohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kid gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kid gohan finished by kingvegito-d382oo9.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les formes de Gohan.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie4-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie5-0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie5-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie5-4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie5-5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie7-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie7-4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 10 -1-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 10 -1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 10 -3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 10 -4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 3-8.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 4-3.JPG"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 4-5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 4-7-0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 6-1.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 6-3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 6-4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-1.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-10.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-6-2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-6-3.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-6-4.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Movie 9-6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nikky surpris par Gohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Presse-papiers-10-0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Presse-papiers-10.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Presse-papiers-3-0.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Presse-papiers-5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:RaditzkidnapsGohan.Ep.2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SSAdultGohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SSJGoku,SSJGotenAndUltimateGohan.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sangohan enfant et adsolescent.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sangohan vs boo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Son Gohan.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Son Gohan (Armure de Combat) (Saga de Cell) (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Son Gohan (Base) (Super Hero).png"
+          }
+        ]
+      },
+      {
+        "pageid": 463,
+        "ns": 0,
+        "title": "Nappa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T15:23:56Z",
+        "lastrevid": 119049,
+        "length": 10381,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Nappa",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Nappa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Nappa"
+      },
+      {
+        "pageid": 2006,
+        "ns": 0,
+        "title": "Nam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T18:54:42Z",
+        "lastrevid": 114338,
+        "length": 6482,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Nam",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Nam?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Nam"
+      },
+      {
+        "pageid": 2540,
+        "ns": 0,
+        "title": "Spopovitch",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T14:22:21Z",
+        "lastrevid": 119061,
+        "length": 4589,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Spopovitch",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Spopovitch?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Spopovitch"
+      },
+      {
+        "pageid": 2550,
+        "ns": 0,
+        "title": "Yam",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-23T12:59:44Z",
+        "lastrevid": 116507,
+        "length": 3745,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Yam",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Yam?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Yam"
+      },
+      {
+        "pageid": 5780,
+        "ns": 0,
+        "title": "Cymbal",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T14:21:14Z",
+        "lastrevid": 119051,
+        "length": 3760,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Cymbal",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Cymbal?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Cymbal"
+      },
+      {
+        "pageid": 9864,
+        "ns": 0,
+        "title": "Tights",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T12:23:57Z",
+        "lastrevid": 119034,
+        "length": 3500,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Tights",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Tights?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Tights"
+      },
+      {
+        "pageid": 15131,
+        "ns": 0,
+        "title": "Mûri",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T15:26:39Z",
+        "lastrevid": 118906,
+        "length": 7027,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/M%C3%BBri",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/M%C3%BBri?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/M%C3%BBri"
+      },
+      {
+        "pageid": 15219,
+        "ns": 0,
+        "title": "Shen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-15T07:13:43Z",
+        "lastrevid": 117589,
+        "length": 5201,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Shen",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Shen?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Shen"
+      },
+      {
+        "pageid": 23287,
+        "ns": 0,
+        "title": "Sium",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 116922,
+        "length": 3534,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Sium",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Sium?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Sium"
+      },
+      {
+        "pageid": 24667,
+        "ns": 0,
+        "title": "Dercori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113912,
+        "length": 3500,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Dercori",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Dercori?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Dercori"
+      },
+      {
+        "pageid": 24733,
+        "ns": 0,
+        "title": "Zabuto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113128,
+        "length": 5458,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Zabuto",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Zabuto?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Zabuto"
+      },
+      {
+        "pageid": 24889,
+        "ns": 0,
+        "title": "Dyrasen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 112438,
+        "length": 4161,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Dyrasen",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Dyrasen?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Dyrasen"
+      },
+      {
+        "pageid": 25674,
+        "ns": 0,
+        "title": "Shosa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:50Z",
+        "lastrevid": 113919,
+        "length": 2799,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Shosa",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Shosa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Shosa"
+      },
+      {
+        "pageid": 25861,
+        "ns": 0,
+        "title": "Bikal",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:49Z",
+        "lastrevid": 113130,
+        "length": 4041,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Bikal",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Bikal?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Bikal"
+      },
+      {
+        "pageid": 26568,
+        "ns": 0,
+        "title": "Rubalt",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:07:43Z",
+        "lastrevid": 115562,
+        "length": 4384,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Rubalt",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Rubalt?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Rubalt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kibito",
+        "pageid": 2829,
+        "size": 18902,
+        "wordcount": 2928,
+        "snippet": "",
+        "timestamp": "2026-08-15T01:06:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kibito Kai",
+        "pageid": 2830,
+        "size": 23273,
+        "wordcount": 3724,
+        "snippet": "",
+        "timestamp": "2026-10-28T19:26:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Kibito",
+        "pageid": 358255,
+        "size": 13334,
+        "wordcount": 2208,
+        "snippet": "",
+        "timestamp": "2026-11-28T18:32:55Z"
+      }
+    ]
+  }
+}

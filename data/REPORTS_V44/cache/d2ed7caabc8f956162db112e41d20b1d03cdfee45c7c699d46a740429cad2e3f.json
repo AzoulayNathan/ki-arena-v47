@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 457706,
+        "ns": 0,
+        "title": "Barbe Rose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477772,
+        "length": 4449,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Barbe_Rose",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Barbe_Rose?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Barbe_Rose",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Barbe Rose Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbe Rose Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbe Rose Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbe Rose Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Barbe Rose combat des Marines.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lequipage de Barbe Noire.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Navire Barbe Rose.png"
+          }
+        ]
+      }
+    ]
+  }
+}

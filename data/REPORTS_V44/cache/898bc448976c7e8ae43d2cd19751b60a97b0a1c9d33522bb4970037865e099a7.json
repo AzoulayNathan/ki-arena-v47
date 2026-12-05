@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 75931,
+        "ns": 0,
+        "title": "Zem",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:07:24Z",
+        "lastrevid": 426907,
+        "length": 2361,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Zem",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Zem?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Zem",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

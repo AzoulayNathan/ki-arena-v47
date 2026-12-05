@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pisac",
+        "pageid": 5082,
+        "size": 4153,
+        "wordcount": 588,
+        "snippet": "",
+        "timestamp": "2026-08-10T20:49:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pisac/Image Gallery",
+        "pageid": 65473,
+        "size": 730,
+        "wordcount": 77,
+        "snippet": "",
+        "timestamp": "2023-10-30T15:55:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Contarch",
+        "pageid": 75841,
+        "size": 6418,
+        "wordcount": 945,
+        "snippet": "",
+        "timestamp": "2026-08-23T14:57:50Z"
+      }
+    ]
+  }
+}

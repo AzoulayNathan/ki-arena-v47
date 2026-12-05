@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fugetsu Omusubi",
+        "pageid": 331538,
+        "size": 6012,
+        "wordcount": 908,
+        "snippet": "",
+        "timestamp": "2026-06-15T20:30:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fugetsu Family",
+        "pageid": 320201,
+        "size": 2118,
+        "wordcount": 275,
+        "snippet": "",
+        "timestamp": "2024-08-14T02:43:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Omusubi (Non-Canon)",
+        "pageid": 327862,
+        "size": 3324,
+        "wordcount": 514,
+        "snippet": "",
+        "timestamp": "2024-04-04T01:22:32Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dressrosa",
+        "pageid": 11824,
+        "size": 36826,
+        "wordcount": 6115,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:13:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cauchemar de Dressrosa",
+        "pageid": 186980,
+        "size": 6736,
+        "wordcount": 1088,
+        "snippet": "",
+        "timestamp": "2024-05-15T00:26:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oikawa Cafeteria",
+        "pageid": 437431,
+        "size": 4163,
+        "wordcount": 593,
+        "snippet": "",
+        "timestamp": "2026-10-23T02:55:59Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Krieg",
+        "pageid": 405,
+        "size": 22916,
+        "wordcount": 3662,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:16:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Armada de Don Krieg",
+        "pageid": 406,
+        "size": 6739,
+        "wordcount": 1035,
+        "snippet": "",
+        "timestamp": "2026-11-06T13:40:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 47",
+        "pageid": 468,
+        "size": 4085,
+        "wordcount": 604,
+        "snippet": "",
+        "timestamp": "2026-02-08T10:03:52Z"
+      }
+    ]
+  }
+}

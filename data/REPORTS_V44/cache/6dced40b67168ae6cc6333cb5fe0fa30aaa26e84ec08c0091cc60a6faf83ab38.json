@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 96658,
+        "ns": 0,
+        "title": "Montblanc Toto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424289,
+        "length": 3899,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Montblanc_Toto",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Montblanc_Toto?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Montblanc_Toto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Heil-Ly disposal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Montblanc Toto SC Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

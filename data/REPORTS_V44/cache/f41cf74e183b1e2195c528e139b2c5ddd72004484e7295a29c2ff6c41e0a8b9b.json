@@ -1,0 +1,28 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3550,
+        "ns": 0,
+        "title": "Mr. 12",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100486,
+        "length": 1801,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mr._12",
+        "editurl": "https://onepiece.fandom.com/wiki/Mr._12?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mr._12",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      }
+    ]
+  }
+}

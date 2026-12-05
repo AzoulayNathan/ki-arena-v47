@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 330453,
+        "ns": 6,
+        "title": "File:Akudai Kanzaburo Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 80604,
+            "width": 440,
+            "height": 402,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Akudai_Kanzaburo_Manga_Infobox.png/revision/latest?cb=20210905202902",
+            "thumbwidth": 440,
+            "thumbheight": 402,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Akudai_Kanzaburo_Manga_Infobox.png/revision/latest?cb=20210905202902",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Akudai_Kanzaburo_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330453",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-05T20:29:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Akudai Kanzaburo Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 330454,
+        "ns": 6,
+        "title": "File:Akudai Kanzaburo Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 974612,
+            "width": 992,
+            "height": 1034,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/56/Akudai_Kanzaburo_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210905202949",
+            "thumbwidth": 768,
+            "thumbheight": 801,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/56/Akudai_Kanzaburo_Anime_Infobox.png/revision/latest?cb=20210905202949",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Akudai_Kanzaburo_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330454",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-09-05T20:29:49Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Akudai Kanzaburo Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

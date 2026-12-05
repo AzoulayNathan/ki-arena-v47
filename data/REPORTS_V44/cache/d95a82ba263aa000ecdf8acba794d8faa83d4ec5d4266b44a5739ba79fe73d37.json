@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gregory",
+        "pageid": 2797,
+        "size": 12453,
+        "wordcount": 1936,
+        "snippet": "",
+        "timestamp": "2026-10-13T15:56:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gregory Snegoff",
+        "pageid": 415046,
+        "size": 1651,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2024-03-10T03:57:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gregory Lush",
+        "pageid": 597044,
+        "size": 6800,
+        "wordcount": 961,
+        "snippet": "",
+        "timestamp": "2025-07-26T22:25:02Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "ki-arena-arene-local",
+  "version": "47.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/local-server-v19.mjs",
+    "test": "node --test tests/v40.test.mjs tests/v43.test.mjs tests/v45-gear.test.mjs tests/v47.test.mjs tests/royal48.test.mjs",
+    "test:v40": "node --test tests/v40.test.mjs",
+    "simulate:v40": "node scripts/simulate-v40.mjs",
+    "simulate:long": "node scripts/simulate-v40.mjs --long",
+    "export:catalog": "node scripts/export-v40.mjs",
+    "check:assets": "node scripts/check-assets-v40.mjs",
+    "art:plan": "python scripts/sources-art-v44.py --plan",
+    "art:discover": "python scripts/sources-art-v44.py --discover --search-fallback",
+    "art:review": "python scripts/sources-art-v44.py --review",
+    "ui:report": "node scripts/ui-report-v43.mjs",
+    "validate:v43": "node --test tests/v40.test.mjs tests/v43.test.mjs && node scripts/ui-report-v43.mjs",
+    "start:v44": "node scripts/local-server-v19.mjs",
+    "art:status": "python scripts/sources-art-v44.py --status",
+    "art:original": "python scripts/design-original-art-v44.py",
+    "art:portraits": "python scripts/audit-portraits-v44.py",
+    "qa:v44": "node scripts/qa-playwright-v44.mjs",
+    "test:ui": "node scripts/ui-report-v43.mjs",
+    "test:royal": "node --test tests/royal48.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "playwright": "^1.65.2"
+  }
+}

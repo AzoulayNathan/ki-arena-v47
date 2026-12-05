@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Super Buu",
+        "pageid": 3714,
+        "size": 68553,
+        "wordcount": 11221,
+        "snippet": "",
+        "timestamp": "2026-10-16T01:27:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Absorption",
+        "pageid": 4223,
+        "size": 27128,
+        "wordcount": 4380,
+        "snippet": "",
+        "timestamp": "2026-11-28T22:26:16Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Super Buu",
+        "pageid": 325291,
+        "size": 7247,
+        "wordcount": 1112,
+        "snippet": "",
+        "timestamp": "2025-08-13T04:38:06Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Commander Red",
+        "pageid": 3309,
+        "size": 29666,
+        "wordcount": 4908,
+        "snippet": "",
+        "timestamp": "2026-11-01T10:30:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Colonel Silver",
+        "pageid": 3317,
+        "size": 13446,
+        "wordcount": 2076,
+        "snippet": "",
+        "timestamp": "2026-11-01T09:23:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "General Blue",
+        "pageid": 1570,
+        "size": 77888,
+        "wordcount": 12915,
+        "snippet": "",
+        "timestamp": "2026-11-05T22:56:01Z"
+      }
+    ]
+  }
+}

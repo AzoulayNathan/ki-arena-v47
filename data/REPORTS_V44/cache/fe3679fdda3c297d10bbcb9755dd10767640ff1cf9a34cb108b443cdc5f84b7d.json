@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 12516,
+        "ns": 6,
+        "title": "File:Pandapanda.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 151461,
+            "width": 254,
+            "height": 322,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Pandapanda.png/revision/latest?cb=20090323105651",
+            "thumbwidth": 254,
+            "thumbheight": 322,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Pandapanda.png/revision/latest?cb=20090323105651",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Pandapanda.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=12516",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-03-23T10:56:51Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pandapanda",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 37696,
+        "ns": 6,
+        "title": "File:Domo-kun and Nnke-kun Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 20637,
+            "width": 224,
+            "height": 238,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/24/Domo-kun_and_Nnke-kun_Manga_Infobox.png/revision/latest?cb=20100704175157",
+            "thumbwidth": 224,
+            "thumbheight": 238,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/24/Domo-kun_and_Nnke-kun_Manga_Infobox.png/revision/latest?cb=20100704175157",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Domo-kun_and_Nnke-kun_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=37696",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-07-04T17:51:57Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Domo-kun and Nnke-kun Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 219278,
+        "ns": 6,
+        "title": "File:Domo-kun.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 90797,
+            "width": 115,
+            "height": 311,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Domo-kun.png/revision/latest?cb=20130725061524",
+            "thumbwidth": 115,
+            "thumbheight": 311,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Domo-kun.png/revision/latest?cb=20130725061524",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Domo-kun.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=219278",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-07-25T06:15:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Domo-kun",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

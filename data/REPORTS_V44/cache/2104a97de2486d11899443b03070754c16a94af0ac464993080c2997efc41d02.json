@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 352146,
+        "ns": 6,
+        "title": "File:Marlon Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 425012,
+            "width": 400,
+            "height": 456,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9a/Marlon_Manga_Infobox.png/revision/latest?cb=20251221234914",
+            "thumbwidth": 400,
+            "thumbheight": 456,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9a/Marlon_Manga_Infobox.png/revision/latest?cb=20251221234914",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Marlon_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352146",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-12-21T23:49:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marlon Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352147,
+        "ns": 6,
+        "title": "File:Marlon Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 64908,
+            "width": 155,
+            "height": 155,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/16/Marlon_Portrait.png/revision/latest?cb=20260222102959",
+            "thumbwidth": 155,
+            "thumbheight": 155,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/16/Marlon_Portrait.png/revision/latest?cb=20260222102959",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Marlon_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352147",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-02-22T10:29:59Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marlon Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352417,
+        "ns": 6,
+        "title": "File:Marlon Full Appearance.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 133073,
+            "width": 210,
+            "height": 355,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9e/Marlon_Full_Appearance.png/revision/latest?cb=20250817153309",
+            "thumbwidth": 210,
+            "thumbheight": 355,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9e/Marlon_Full_Appearance.png/revision/latest?cb=20250817153309",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Marlon_Full_Appearance.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352417",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-08-17T15:33:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marlon Full Appearance",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352621,
+        "ns": 6,
+        "title": "File:Marlon's Head.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 186755,
+            "width": 241,
+            "height": 335,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Marlon%27s_Head.png/revision/latest?cb=20250907150458",
+            "thumbwidth": 241,
+            "thumbheight": 335,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/49/Marlon%27s_Head.png/revision/latest?cb=20250907150458",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Marlon%27s_Head.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352621",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-07T15:04:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marlon's Head",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 352622,
+        "ns": 6,
+        "title": "File:Marlon Found Dead.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 828264,
+            "width": 1039,
+            "height": 523,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/df/Marlon_Found_Dead.png/revision/latest/scale-to-width-down/768?cb=20250907150505",
+            "thumbwidth": 768,
+            "thumbheight": 387,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/df/Marlon_Found_Dead.png/revision/latest?cb=20250907150505",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Marlon_Found_Dead.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=352622",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-07T15:05:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marlon Found Dead",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

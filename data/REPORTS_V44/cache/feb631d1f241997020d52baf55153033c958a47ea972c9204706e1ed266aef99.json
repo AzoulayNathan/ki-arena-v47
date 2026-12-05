@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wicca",
+        "pageid": 212517,
+        "size": 9938,
+        "wordcount": 1547,
+        "snippet": "",
+        "timestamp": "2026-05-13T12:16:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Funimation/Voice Actors",
+        "pageid": 42864,
+        "size": 76701,
+        "wordcount": 11685,
+        "snippet": "",
+        "timestamp": "2026-12-04T20:19:36Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bubble Gun",
+        "pageid": 620515,
+        "size": 2860,
+        "wordcount": 418,
+        "snippet": "",
+        "timestamp": "2026-04-12T14:18:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pacifista Mark III",
+        "pageid": 608713,
+        "size": 5343,
+        "wordcount": 760,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:42:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dinosaure géant",
+        "pageid": 612441,
+        "size": 1085,
+        "wordcount": 159,
+        "snippet": "",
+        "timestamp": "2026-06-17T20:01:43Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 2,
+      "suggestion": "bags de lisa lisa",
+      "suggestionsnippet": "<em>bags</em> de lisa lisa"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Suzi Q/fr",
+        "pageid": 157085,
+        "size": 22783,
+        "wordcount": 2704,
+        "snippet": "dans la salle <span class=\"searchmatch\">de</span> bain <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Lisa</span> <span class=\"searchmatch\">Lisa</span> ​​et attaque ses amis. Grâce à une attaque combinée <span class=\"searchmatch\">de</span> Caesar et <span class=\"searchmatch\">de</span> Joseph, elle est sauvée ne souffre que <span class=\"searchmatch\">de</span> légère blessures",
+        "timestamp": "2026-11-20T01:22:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Phantom Blood/fr",
+        "pageid": 136169,
+        "size": 37966,
+        "wordcount": 4159,
+        "snippet": "rien <span class=\"searchmatch\">de</span> plus qu&#039;un instrument <span class=\"searchmatch\">de</span> torture et <span class=\"searchmatch\">de</span> mort, le jeune Joestar a commencé à poursuivre des recherches dans les domaines <span class=\"searchmatch\">de</span> l&#039;archéologie et <span class=\"searchmatch\">de</span> l&#039;ethnologie",
+        "timestamp": "2026-07-13T22:19:10Z"
+      }
+    ]
+  }
+}

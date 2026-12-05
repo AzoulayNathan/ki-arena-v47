@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Clan Hyûga",
+        "pageid": 248,
+        "size": 4477,
+        "wordcount": 729,
+        "snippet": "",
+        "timestamp": "2024-11-17T17:30:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Juinjutsu de la Branche Principale du Clan Hyûga",
+        "pageid": 10477,
+        "size": 2339,
+        "wordcount": 386,
+        "snippet": "",
+        "timestamp": "2026-03-27T20:34:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kô Hyûga",
+        "pageid": 1340,
+        "size": 2827,
+        "wordcount": 466,
+        "snippet": "",
+        "timestamp": "2022-05-12T19:20:05Z"
+      }
+    ]
+  }
+}

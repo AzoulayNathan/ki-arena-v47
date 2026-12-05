@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hashirama Senju",
+        "pageid": 352,
+        "size": 35851,
+        "wordcount": 5690,
+        "snippet": "",
+        "timestamp": "2025-05-14T22:40:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Madara Uchiwa",
+        "pageid": 77,
+        "size": 48502,
+        "wordcount": 8134,
+        "snippet": "",
+        "timestamp": "2025-12-17T23:02:42Z"
+      }
+    ]
+  }
+}

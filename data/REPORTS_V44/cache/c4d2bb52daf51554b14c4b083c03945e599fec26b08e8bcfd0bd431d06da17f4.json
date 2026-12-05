@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tailed Beast Ball",
+        "pageid": 13835,
+        "size": 9256,
+        "wordcount": 1444,
+        "snippet": "",
+        "timestamp": "2026-07-15T07:26:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Butterfly Bullet Bombing",
+        "pageid": 3322,
+        "size": 1586,
+        "wordcount": 234,
+        "snippet": "",
+        "timestamp": "2024-12-29T00:09:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bee Bomb Technique",
+        "pageid": 11851,
+        "size": 693,
+        "wordcount": 99,
+        "snippet": "",
+        "timestamp": "2025-11-18T23:19:20Z"
+      }
+    ]
+  }
+}

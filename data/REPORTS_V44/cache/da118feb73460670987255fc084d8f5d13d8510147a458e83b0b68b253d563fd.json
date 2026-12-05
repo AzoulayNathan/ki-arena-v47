@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chapter 2 (One Piece Party)",
+        "pageid": 348325,
+        "size": 8324,
+        "wordcount": 1299,
+        "snippet": "",
+        "timestamp": "2026-02-09T04:30:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soran",
+        "pageid": 22977,
+        "size": 3540,
+        "wordcount": 563,
+        "snippet": "",
+        "timestamp": "2025-07-09T20:51:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mikita",
+        "pageid": 2547,
+        "size": 16305,
+        "wordcount": 2417,
+        "snippet": "",
+        "timestamp": "2026-10-15T14:31:55Z"
+      }
+    ]
+  }
+}

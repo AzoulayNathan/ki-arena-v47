@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Maenole",
+        "pageid": 4656,
+        "size": 4092,
+        "wordcount": 575,
+        "snippet": "",
+        "timestamp": "2026-08-11T12:26:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maenole/Image Gallery",
+        "pageid": 48849,
+        "size": 929,
+        "wordcount": 114,
+        "snippet": "",
+        "timestamp": "2024-02-22T19:37:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Inzagi",
+        "pageid": 2695,
+        "size": 3897,
+        "wordcount": 558,
+        "snippet": "",
+        "timestamp": "2026-08-20T10:44:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cheetu",
+        "pageid": 2314,
+        "size": 20480,
+        "wordcount": 3245,
+        "snippet": "",
+        "timestamp": "2026-08-28T15:54:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cheetu/Image Gallery",
+        "pageid": 15329,
+        "size": 7297,
+        "wordcount": 1012,
+        "snippet": "",
+        "timestamp": "2026-05-16T22:05:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 221",
+        "pageid": 16616,
+        "size": 6201,
+        "wordcount": 1036,
+        "snippet": "",
+        "timestamp": "2023-07-16T01:37:46Z"
+      }
+    ]
+  }
+}

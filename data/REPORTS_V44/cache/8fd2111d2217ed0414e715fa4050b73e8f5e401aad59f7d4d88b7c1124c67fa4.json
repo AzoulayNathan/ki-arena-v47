@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Navires",
+        "pageid": 414,
+        "size": 5244,
+        "wordcount": 713,
+        "snippet": "",
+        "timestamp": "2025-05-24T19:47:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zenny (Navire)",
+        "pageid": 19474,
+        "size": 1929,
+        "wordcount": 283,
+        "snippet": "",
+        "timestamp": "2026-11-07T23:27:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Peace of Spadil",
+        "pageid": 12916,
+        "size": 2787,
+        "wordcount": 429,
+        "snippet": "",
+        "timestamp": "2026-06-09T13:46:25Z"
+      }
+    ]
+  }
+}

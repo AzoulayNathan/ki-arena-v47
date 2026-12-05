@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5112,
+        "ns": 0,
+        "title": "Taloon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:57:51Z",
+        "lastrevid": 423977,
+        "length": 2512,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Taloon",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Taloon?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Taloon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jenny Symbol 2011.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Koneruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

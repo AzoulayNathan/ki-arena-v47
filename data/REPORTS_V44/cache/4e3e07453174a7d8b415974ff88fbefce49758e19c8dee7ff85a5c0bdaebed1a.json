@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Inu Inu no Mi, Model: Hound",
+        "pageid": 348830,
+        "size": 1802,
+        "wordcount": 250,
+        "snippet": "",
+        "timestamp": "2026-03-28T17:31:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hound",
+        "pageid": 345285,
+        "size": 5790,
+        "wordcount": 854,
+        "snippet": "",
+        "timestamp": "2026-06-15T01:17:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Inu Inu no Mi, Model: Okuchi no Makami",
+        "pageid": 329950,
+        "size": 15974,
+        "wordcount": 2407,
+        "snippet": "",
+        "timestamp": "2026-04-21T02:35:24Z"
+      }
+    ]
+  }
+}

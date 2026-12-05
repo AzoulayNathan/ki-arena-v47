@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Moritonio",
+        "pageid": 57151,
+        "size": 11787,
+        "wordcount": 1740,
+        "snippet": "",
+        "timestamp": "2026-11-27T19:53:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Moritonio Troupe",
+        "pageid": 84169,
+        "size": 923,
+        "wordcount": 102,
+        "snippet": "",
+        "timestamp": "2026-11-27T20:54:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Moritonio/Image Gallery",
+        "pageid": 57153,
+        "size": 583,
+        "wordcount": 72,
+        "snippet": "",
+        "timestamp": "2023-04-15T21:30:39Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 452854,
+        "ns": 0,
+        "title": "Charlotte Tablette",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478734,
+        "length": 7629,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Tablette",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Tablette?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Tablette",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Tablette Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Tablette Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Tablette Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Tablette Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Tablette Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sabre de Tablet.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tribu des Minks",
+        "pageid": 96838,
+        "size": 6617,
+        "wordcount": 989,
+        "snippet": "",
+        "timestamp": "2026-11-03T20:40:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zou",
+        "pageid": 19722,
+        "size": 16175,
+        "wordcount": 2692,
+        "snippet": "",
+        "timestamp": "2026-11-04T20:32:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Fragrance",
+        "pageid": 622692,
+        "size": 10910,
+        "wordcount": 1723,
+        "snippet": "",
+        "timestamp": "2026-10-14T20:57:07Z"
+      }
+    ]
+  }
+}

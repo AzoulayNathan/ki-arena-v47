@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 72339,
+        "ns": 6,
+        "title": "File:Daemon SC Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3480,
+            "width": 137,
+            "height": 137,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1b/Daemon_SC_Portrait.png/revision/latest?cb=20180316152437",
+            "thumbwidth": 137,
+            "thumbheight": 137,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/1/1b/Daemon_SC_Portrait.png/revision/latest?cb=20180316152437",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Daemon_SC_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=72339",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-03-16T15:24:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Daemon SC Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 95987,
+        "ns": 6,
+        "title": "File:Chap 393 - Several Heil-Ly members.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 400383,
+            "width": 586,
+            "height": 655,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/2/21/Chap_393_-_Several_Heil-Ly_members.png/revision/latest?cb=20221106193833",
+            "thumbwidth": 586,
+            "thumbheight": 655,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/2/21/Chap_393_-_Several_Heil-Ly_members.png/revision/latest?cb=20221106193833",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_393_-_Several_Heil-Ly_members.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=95987",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-06T19:38:33Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 393 - Several Heil-Ly members",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

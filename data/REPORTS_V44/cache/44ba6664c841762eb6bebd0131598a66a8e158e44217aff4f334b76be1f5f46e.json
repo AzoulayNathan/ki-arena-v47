@@ -1,0 +1,703 @@
+{
+  "continue": {
+    "imcontinue": "206|J-551.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Anne",
+        "to": "Merlai Anne"
+      },
+      {
+        "from": "Pericolo",
+        "to": "Nunzio Pericolo"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Soin de Foo Fighters",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Soin_de_Foo_Fighters",
+        "editurl": "https://jojowiki.com/index.php?title=Soin_de_Foo_Fighters&action=edit",
+        "canonicalurl": "https://jojowiki.com/Soin_de_Foo_Fighters"
+      },
+      {
+        "ns": 0,
+        "title": "Ration Green Dolphin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Ration_Green_Dolphin",
+        "editurl": "https://jojowiki.com/index.php?title=Ration_Green_Dolphin&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ration_Green_Dolphin"
+      },
+      {
+        "ns": 0,
+        "title": "Ration des Crusaders",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Ration_des_Crusaders",
+        "editurl": "https://jojowiki.com/index.php?title=Ration_des_Crusaders&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ration_des_Crusaders"
+      },
+      {
+        "ns": 0,
+        "title": "Trousse de Passione",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Trousse_de_Passione",
+        "editurl": "https://jojowiki.com/index.php?title=Trousse_de_Passione&action=edit",
+        "canonicalurl": "https://jojowiki.com/Trousse_de_Passione"
+      },
+      {
+        "ns": 0,
+        "title": "Réparation Stroheim",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/R%C3%A9paration_Stroheim",
+        "editurl": "https://jojowiki.com/index.php?title=R%C3%A9paration_Stroheim&action=edit",
+        "canonicalurl": "https://jojowiki.com/R%C3%A9paration_Stroheim"
+      },
+      {
+        "ns": 0,
+        "title": "Bandage de Jonathan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Bandage_de_Jonathan",
+        "editurl": "https://jojowiki.com/index.php?title=Bandage_de_Jonathan&action=edit",
+        "canonicalurl": "https://jojowiki.com/Bandage_de_Jonathan"
+      },
+      {
+        "ns": 0,
+        "title": "Boisson de Weather",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://jojowiki.com/Boisson_de_Weather",
+        "editurl": "https://jojowiki.com/index.php?title=Boisson_de_Weather&action=edit",
+        "canonicalurl": "https://jojowiki.com/Boisson_de_Weather"
+      },
+      {
+        "pageid": 173,
+        "ns": 0,
+        "title": "Merlai Anne",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1363324,
+        "length": 16101,
+        "fullurl": "https://jojowiki.com/Merlai_Anne",
+        "editurl": "https://jojowiki.com/index.php?title=Merlai_Anne&action=edit",
+        "canonicalurl": "https://jojowiki.com/Merlai_Anne",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ann caught by a sailor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnneKnife.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AnneReveal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne anime ref (1).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne anime ref (2).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne falling for Jotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne goodbye.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne hitchhiking.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne on Jotaro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne shocked.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anne threatens the crusaders.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Annefirstap.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:C-018 blue.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CH-001 black.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CandyToyMiniFigure2-4.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CandyToyMiniFigure2-4alt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 128 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 128 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 131 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 132.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 133 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 137 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 137 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 138 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 151.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 152 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 153 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 154.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charaportrait SC.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DarkBlueMoon Ep06.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dark Blue Moon Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Hong Kong.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-177.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-188.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-210.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JOJOCARAVAN SC Original Bromide 12.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JotaroAnnePPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JotaroAnnePPPFull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JotaroAnneStandPPP.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Merlai Anne Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Merlai Anne Infobox Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:MerlionSCEp8.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 3 Anne 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora NPC 3 Anne 1 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OraDora Support 3 SR Anne.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPPJoanneLoginBonus.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPPStickerJotaroAnneEX.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP JotaroAnne Attack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP JotaroAnne Greet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP JotaroAnne Laugh.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP JotaroAnne PreAttack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP JotaroAnne Spittake.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PPP JotaroAnne Win.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXAnneThreat.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXDarkBlueMoonRevealed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:PSXStrengthDefeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Print Charamide SDC Dark Blue Moon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Print Charamide SDC Road to Egypt Map.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Quote.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:R-GirlASBoy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:RPS Dark Blue Moon.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SCSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDC-1NiformationLineup2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDCSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SDCSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:South east asia journey 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:THE JOJO WORLD Minigame 2 Jotaro Hat Prize.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TV Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:TheJoJoWorld ScenePhotoStickersVol5.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 206,
+        "ns": 0,
+        "title": "Arnold",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1355713,
+        "length": 11132,
+        "fullurl": "https://jojowiki.com/Arnold",
+        "editurl": "https://jojowiki.com/index.php?title=Arnold&action=edit",
+        "canonicalurl": "https://jojowiki.com/Arnold",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Arnold Anime Full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold Infobox Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold Infobox Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold Manga Full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold bites Kira.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold bites Kita manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arnold keyArt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 332 Cover A.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 332 Cover B.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CharaReimi.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chase-Reimi and Arnold.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DIUSymbolLarge.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:DU-1NiformationLineup2.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diamond is Unbreakable × tkTAKEO KIKUCHI Goodbye Morioh 1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diamond is Unbreakable × tkTAKEO KIKUCHI Goodbye Morioh 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Diamond is Unbreakable × tkTAKEO KIKUCHI Goodbye Morioh 3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:F-toysDUSquareCoasterGum4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0223JJ07-12.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GlambDU-GirlAlley.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Graniph - HeavensDoor Hoodie5.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Graniph - HeavensDoor ShoulderBag8.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Great Days-Final Shot.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Great Days-Pointing at the Spirits of Morioh.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:I Want You-Town Pan 3.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:IchibanKuji DUStandRush StickerCollection5.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 1431,
+        "ns": 0,
+        "title": "Dario Brando",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362951,
+        "length": 16109,
+        "fullurl": "https://jojowiki.com/Dario_Brando",
+        "editurl": "https://jojowiki.com/index.php?title=Dario_Brando&action=edit",
+        "canonicalurl": "https://jojowiki.com/Dario_Brando"
+      },
+      {
+        "pageid": 1741,
+        "ns": 0,
+        "title": "Erina Pendleton",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:40Z",
+        "lastrevid": 1366874,
+        "length": 76210,
+        "fullurl": "https://jojowiki.com/Erina_Pendleton",
+        "editurl": "https://jojowiki.com/index.php?title=Erina_Pendleton&action=edit",
+        "canonicalurl": "https://jojowiki.com/Erina_Pendleton"
+      },
+      {
+        "pageid": 1896,
+        "ns": 0,
+        "title": "George Joestar I",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362940,
+        "length": 25688,
+        "fullurl": "https://jojowiki.com/George_Joestar_I",
+        "editurl": "https://jojowiki.com/index.php?title=George_Joestar_I&action=edit",
+        "canonicalurl": "https://jojowiki.com/George_Joestar_I"
+      },
+      {
+        "pageid": 2947,
+        "ns": 0,
+        "title": "Loccobarocco",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1359181,
+        "length": 9443,
+        "fullurl": "https://jojowiki.com/Loccobarocco",
+        "editurl": "https://jojowiki.com/index.php?title=Loccobarocco&action=edit",
+        "canonicalurl": "https://jojowiki.com/Loccobarocco"
+      },
+      {
+        "pageid": 3021,
+        "ns": 0,
+        "title": "Mark",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1362961,
+        "length": 8341,
+        "fullurl": "https://jojowiki.com/Mark",
+        "editurl": "https://jojowiki.com/index.php?title=Mark&action=edit",
+        "canonicalurl": "https://jojowiki.com/Mark"
+      },
+      {
+        "pageid": 3284,
+        "ns": 0,
+        "title": "Nunzio Pericolo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363623,
+        "length": 10974,
+        "fullurl": "https://jojowiki.com/Nunzio_Pericolo",
+        "editurl": "https://jojowiki.com/index.php?title=Nunzio_Pericolo&action=edit",
+        "canonicalurl": "https://jojowiki.com/Nunzio_Pericolo"
+      },
+      {
+        "pageid": 3285,
+        "ns": 0,
+        "title": "Perla Pucci",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1359241,
+        "length": 8459,
+        "fullurl": "https://jojowiki.com/Perla_Pucci",
+        "editurl": "https://jojowiki.com/index.php?title=Perla_Pucci&action=edit",
+        "canonicalurl": "https://jojowiki.com/Perla_Pucci"
+      },
+      {
+        "pageid": 3307,
+        "ns": 0,
+        "title": "Poco",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1362941,
+        "length": 13139,
+        "fullurl": "https://jojowiki.com/Poco",
+        "editurl": "https://jojowiki.com/index.php?title=Poco&action=edit",
+        "canonicalurl": "https://jojowiki.com/Poco"
+      },
+      {
+        "pageid": 3462,
+        "ns": 0,
+        "title": "Ryohei Higashikata",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1363553,
+        "length": 19269,
+        "fullurl": "https://jojowiki.com/Ryohei_Higashikata",
+        "editurl": "https://jojowiki.com/index.php?title=Ryohei_Higashikata&action=edit",
+        "canonicalurl": "https://jojowiki.com/Ryohei_Higashikata"
+      },
+      {
+        "pageid": 3966,
+        "ns": 0,
+        "title": "Smokey Brown",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367704,
+        "length": 13554,
+        "fullurl": "https://jojowiki.com/Smokey_Brown",
+        "editurl": "https://jojowiki.com/index.php?title=Smokey_Brown&action=edit",
+        "canonicalurl": "https://jojowiki.com/Smokey_Brown"
+      },
+      {
+        "pageid": 4107,
+        "ns": 0,
+        "title": "Suzi Q",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:41Z",
+        "lastrevid": 1367703,
+        "length": 36963,
+        "fullurl": "https://jojowiki.com/Suzi_Q",
+        "editurl": "https://jojowiki.com/index.php?title=Suzi_Q&action=edit",
+        "canonicalurl": "https://jojowiki.com/Suzi_Q"
+      }
+    ]
+  }
+}

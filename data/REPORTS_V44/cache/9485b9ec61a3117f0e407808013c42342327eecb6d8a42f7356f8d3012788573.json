@@ -1,0 +1,618 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Hotori",
+        "to": "Hotori and Kotori"
+      },
+      {
+        "from": "Kumacy",
+        "to": "Kumashi"
+      },
+      {
+        "from": "Jibu'emon",
+        "to": "Jibuemon"
+      },
+      {
+        "from": "Josh",
+        "to": "Joshu"
+      },
+      {
+        "from": "Richy",
+        "to": "Richie"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Charlotte Muscadette",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadette",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadette?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadette"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Ananas",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Ananas",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Ananas?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Ananas"
+      },
+      {
+        "ns": 0,
+        "title": "César Clown",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/C%C3%A9sar_Clown",
+        "editurl": "https://onepiece.fandom.com/wiki/C%C3%A9sar_Clown?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/C%C3%A9sar_Clown"
+      },
+      {
+        "ns": 0,
+        "title": "Batts Samouraï",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Batts_Samoura%C3%AF",
+        "editurl": "https://onepiece.fandom.com/wiki/Batts_Samoura%C3%AF?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Batts_Samoura%C3%AF"
+      },
+      {
+        "ns": 0,
+        "title": "Aspireine",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Aspireine",
+        "editurl": "https://onepiece.fandom.com/wiki/Aspireine?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Aspireine"
+      },
+      {
+        "ns": 0,
+        "title": "Hou Hou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Hou_Hou",
+        "editurl": "https://onepiece.fandom.com/wiki/Hou_Hou?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hou_Hou"
+      },
+      {
+        "ns": 0,
+        "title": "Don Quichotte Homing",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Don_Quichotte_Homing",
+        "editurl": "https://onepiece.fandom.com/wiki/Don_Quichotte_Homing?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Don_Quichotte_Homing"
+      },
+      {
+        "pageid": 2183,
+        "ns": 0,
+        "title": "Richie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137719,
+        "length": 12372,
+        "fullurl": "https://onepiece.fandom.com/wiki/Richie",
+        "editurl": "https://onepiece.fandom.com/wiki/Richie?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Richie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Buggy Pirates see Luffy on the Groseade.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buggy Reunites With His Crew.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buggy Showing Off as His Crew Feasts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EarlyBuggycrew2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mohji and Richie Grand World.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie's Attire in Zou Arc.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Becomes Captain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Boss Luffy Historical Special.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Dream Pointer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie Manga Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie One Piece GBA.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Richie With Handlebar Hair.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2688,
+        "ns": 0,
+        "title": "Hotori and Kotori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2113278,
+        "length": 7986,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori",
+        "editurl": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hotori and Kotori Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami and Gan Fall vs. Hotori and Kotori.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Skypiea Going Baseball.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3543,
+        "ns": 0,
+        "title": "Miss Thursday",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:15:23Z",
+        "lastrevid": 2121845,
+        "length": 5437,
+        "fullurl": "https://onepiece.fandom.com/wiki/Miss_Thursday",
+        "editurl": "https://onepiece.fandom.com/wiki/Miss_Thursday?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Miss_Thursday",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Miss Thursday Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Miss Thursday Jolly Roger Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Miss Thursday Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Miss Thursday Presentation Card Live Action.png"
+          }
+        ]
+      },
+      {
+        "pageid": 6082,
+        "ns": 0,
+        "title": "Kumashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2137085,
+        "length": 13047,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kumashi",
+        "editurl": "https://onepiece.fandom.com/wiki/Kumashi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kumashi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kumashi Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi Boss Luffy Historical Special.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi Kung-Fu Dugong Unison March.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kumashi Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Perona Finds Kumashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Perona with Kumashi in the Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Perona without Kumashi in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sogeking Purifies Kumashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Straw Hats Inside Kumashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zoro as Kumashi.png"
+          }
+        ]
+      },
+      {
+        "pageid": 14766,
+        "ns": 0,
+        "title": "Donovan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107813,
+        "length": 2213,
+        "fullurl": "https://onepiece.fandom.com/wiki/Donovan",
+        "editurl": "https://onepiece.fandom.com/wiki/Donovan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Donovan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Donovan Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Donovan Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 242705,
+        "ns": 0,
+        "title": "Grabar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2120608,
+        "length": 2150,
+        "fullurl": "https://onepiece.fandom.com/wiki/Grabar",
+        "editurl": "https://onepiece.fandom.com/wiki/Grabar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Grabar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Grabar Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Grabar Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nui Nui Needle.png"
+          }
+        ]
+      },
+      {
+        "pageid": 242955,
+        "ns": 0,
+        "title": "Aremo Ganmi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2125950,
+        "length": 4367,
+        "fullurl": "https://onepiece.fandom.com/wiki/Aremo_Ganmi",
+        "editurl": "https://onepiece.fandom.com/wiki/Aremo_Ganmi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Aremo_Ganmi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi Face.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi First Anime Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi Version 642.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi Version 644.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Aremo Ganmi Version Episode of Sabo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ganmi Digitally Colored Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301636,
+        "ns": 0,
+        "title": "Saber",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1929653,
+        "length": 5064,
+        "fullurl": "https://onepiece.fandom.com/wiki/Saber",
+        "editurl": "https://onepiece.fandom.com/wiki/Saber?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saber",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Saber Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saber Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310657,
+        "ns": 0,
+        "title": "Jibuemon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2018077,
+        "length": 3735,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jibuemon",
+        "editurl": "https://onepiece.fandom.com/wiki/Jibuemon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jibuemon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jibuemon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jibuemon Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jibuemon Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 321287,
+        "ns": 0,
+        "title": "Moon Isaac Jr.",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131048,
+        "length": 4256,
+        "fullurl": "https://onepiece.fandom.com/wiki/Moon_Isaac_Jr.",
+        "editurl": "https://onepiece.fandom.com/wiki/Moon_Isaac_Jr.?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Moon_Isaac_Jr.",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Moon Isaac Jr. Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moon Isaac Jr. Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Moon Isaac Jr. Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 331539,
+        "ns": 0,
+        "title": "Uzuki Tempura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2121747,
+        "length": 5605,
+        "fullurl": "https://onepiece.fandom.com/wiki/Uzuki_Tempura",
+        "editurl": "https://onepiece.fandom.com/wiki/Uzuki_Tempura?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Uzuki_Tempura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Samurai Cut Boulder.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uzuki Tempura Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uzuki Tempura Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uzuki Tempura Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 340072,
+        "ns": 0,
+        "title": "Ayesé Mar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2136646,
+        "length": 1344,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ayes%C3%A9_Mar",
+        "editurl": "https://onepiece.fandom.com/wiki/Ayes%C3%A9_Mar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ayes%C3%A9_Mar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          }
+        ]
+      },
+      {
+        "pageid": 341789,
+        "ns": 0,
+        "title": "Joshu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2106414,
+        "length": 2704,
+        "fullurl": "https://onepiece.fandom.com/wiki/Joshu",
+        "editurl": "https://onepiece.fandom.com/wiki/Joshu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Joshu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Joshu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joshu Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joshu Future Island.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joshu Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

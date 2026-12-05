@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Michael",
+        "pageid": 4855,
+        "size": 1870,
+        "wordcount": 231,
+        "snippet": "",
+        "timestamp": "2026-08-11T12:00:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 148",
+        "pageid": 16299,
+        "size": 7804,
+        "wordcount": 1295,
+        "snippet": "",
+        "timestamp": "2026-07-15T14:56:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Beeskafmarro",
+        "pageid": 84232,
+        "size": 1454,
+        "wordcount": 180,
+        "snippet": "",
+        "timestamp": "2026-07-07T13:35:39Z"
+      }
+    ]
+  }
+}

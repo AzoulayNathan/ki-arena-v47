@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 7912,
+        "ns": 0,
+        "title": "Hoo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T03:32:19Z",
+        "lastrevid": 1471165,
+        "length": 2900,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hoo",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hoo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hoo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hoo Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

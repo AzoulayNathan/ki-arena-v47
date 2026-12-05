@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yasopp",
+        "pageid": 1649,
+        "size": 22021,
+        "wordcount": 3528,
+        "snippet": "",
+        "timestamp": "2026-12-04T04:20:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Firearm",
+        "pageid": 4184,
+        "size": 31392,
+        "wordcount": 4581,
+        "snippet": "",
+        "timestamp": "2026-10-04T06:09:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 50",
+        "pageid": 17616,
+        "size": 4065,
+        "wordcount": 577,
+        "snippet": "",
+        "timestamp": "2026-02-14T16:22:36Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5135,
+        "ns": 0,
+        "title": "Wong",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:08:50Z",
+        "lastrevid": 423910,
+        "length": 2448,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Wong",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Wong?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Wong",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:2011 EP77 Wong at his desk.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Won 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong Manga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

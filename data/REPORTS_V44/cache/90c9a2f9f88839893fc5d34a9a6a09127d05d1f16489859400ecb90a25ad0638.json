@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Homme-garou",
+        "pageid": 12878,
+        "size": 4329,
+        "wordcount": 671,
+        "snippet": "",
+        "timestamp": "2026-08-23T06:42:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kamé Sennin",
+        "pageid": 2260,
+        "size": 36068,
+        "wordcount": 5997,
+        "snippet": "",
+        "timestamp": "2026-10-24T07:10:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jackie Chun",
+        "pageid": 5476,
+        "size": 6402,
+        "wordcount": 1016,
+        "snippet": "",
+        "timestamp": "2026-04-28T11:59:36Z"
+      }
+    ]
+  }
+}

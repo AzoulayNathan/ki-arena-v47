@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kalluto Zoldyck",
+        "pageid": 2034,
+        "size": 29907,
+        "wordcount": 4506,
+        "snippet": "",
+        "timestamp": "2026-11-29T19:44:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kalluto Zoldyck/Image Gallery",
+        "pageid": 8701,
+        "size": 24091,
+        "wordcount": 3201,
+        "snippet": "",
+        "timestamp": "2026-11-06T14:16:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 226",
+        "pageid": 16630,
+        "size": 3820,
+        "wordcount": 563,
+        "snippet": "",
+        "timestamp": "2025-12-18T16:20:26Z"
+      }
+    ]
+  }
+}

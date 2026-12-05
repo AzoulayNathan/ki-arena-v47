@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 68280,
+        "ns": 6,
+        "title": "Fichier:Big Mom Jolly Roger.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 333615,
+            "width": 884,
+            "height": 597,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Big_Mom_Jolly_Roger.png/revision/latest/scale-to-width-down/768?cb=20230614143455&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 519,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/73/Big_Mom_Jolly_Roger.png/revision/latest?cb=20230614143455&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Big_Mom_Jolly_Roger.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=68280",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-06-14T14:34:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Big Mom Jolly Roger",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 488699,
+        "ns": 6,
+        "title": "Fichier:Charlotte Mapple Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 176981,
+            "width": 394,
+            "height": 556,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Charlotte_Mapple_Manga_Infobox.png/revision/latest?cb=20200425190006&path-prefix=fr",
+            "thumbwidth": 394,
+            "thumbheight": 556,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Charlotte_Mapple_Manga_Infobox.png/revision/latest?cb=20200425190006&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Charlotte_Mapple_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=488699",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-25T19:00:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte Mapple Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 489053,
+        "ns": 6,
+        "title": "Fichier:Charlotte Mapple Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 10260,
+            "width": 75,
+            "height": 75,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Charlotte_Mapple_Portrait.png/revision/latest?cb=20200425220936&path-prefix=fr",
+            "thumbwidth": 75,
+            "thumbheight": 75,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Charlotte_Mapple_Portrait.png/revision/latest?cb=20200425220936&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Charlotte_Mapple_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=489053",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-25T22:09:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Charlotte Mapple Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

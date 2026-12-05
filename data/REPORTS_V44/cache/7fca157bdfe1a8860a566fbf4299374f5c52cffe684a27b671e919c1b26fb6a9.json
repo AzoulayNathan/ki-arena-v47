@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fritz Von Stroheim",
+        "pageid": 8765,
+        "size": 4763,
+        "wordcount": 752,
+        "snippet": "",
+        "timestamp": "2026-10-31T06:50:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rudol von Stroheim",
+        "pageid": 2121,
+        "size": 16453,
+        "wordcount": 2492,
+        "snippet": "",
+        "timestamp": "2024-05-24T18:02:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "La détermination de Stroheim",
+        "pageid": 8277,
+        "size": 2950,
+        "wordcount": 464,
+        "snippet": "",
+        "timestamp": "2022-10-17T14:41:03Z"
+      }
+    ]
+  }
+}

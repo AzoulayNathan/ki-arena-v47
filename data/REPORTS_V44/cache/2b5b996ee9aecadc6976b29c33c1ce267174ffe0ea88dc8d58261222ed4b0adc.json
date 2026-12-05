@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 31762,
+        "ns": 6,
+        "title": "Fichier:Chapitre 42.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 82300,
+            "width": 270,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/f/fe/Chapitre_42.jpg/revision/latest?cb=20181117125700&path-prefix=fr",
+            "thumbwidth": 270,
+            "thumbheight": 1200,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/f/fe/Chapitre_42.jpg/revision/latest?cb=20181117125700&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Chapitre_42.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=31762",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-17T12:57:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chapitre 42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 36785,
+        "ns": 6,
+        "title": "Fichier:Saga moro.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 468043,
+            "width": 1009,
+            "height": 1417,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/5/51/Saga_moro.jpg/revision/latest/scale-to-width-down/768?cb=20201215220436&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 1079,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/5/51/Saga_moro.jpg/revision/latest?cb=20201215220436&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Saga_moro.jpg",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=36785",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-12-15T22:04:36Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Saga moro",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

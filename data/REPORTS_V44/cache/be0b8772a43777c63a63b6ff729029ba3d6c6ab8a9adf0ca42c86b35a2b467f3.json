@@ -1,0 +1,655 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Mont Blanc Norland",
+        "to": "Mont Blanc Noland"
+      },
+      {
+        "from": "Kapoty",
+        "to": "Capote"
+      },
+      {
+        "from": "Eris",
+        "to": "Davy D. Eris"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Le Globuleux",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Le_Globuleux",
+        "editurl": "https://onepiece.fandom.com/wiki/Le_Globuleux?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Le_Globuleux"
+      },
+      {
+        "ns": 0,
+        "title": "Jean Noueille",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Jean_Noueille",
+        "editurl": "https://onepiece.fandom.com/wiki/Jean_Noueille?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jean_Noueille"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Nyûsan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBsan",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBsan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Ny%C3%BBsan"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Muscadia",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadia",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadia?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Muscadia"
+      },
+      {
+        "ns": 0,
+        "title": "Yorle",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Yorle",
+        "editurl": "https://onepiece.fandom.com/wiki/Yorle?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yorle"
+      },
+      {
+        "ns": 0,
+        "title": "Le Chignon",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Le_Chignon",
+        "editurl": "https://onepiece.fandom.com/wiki/Le_Chignon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Le_Chignon"
+      },
+      {
+        "pageid": 2943,
+        "ns": 0,
+        "title": "Mont Blanc Noland",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2134877,
+        "length": 32676,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mont_Blanc_Noland",
+        "editurl": "https://onepiece.fandom.com/wiki/Mont_Blanc_Noland?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mont_Blanc_Noland",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kalgara Fights Noland.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kalgara saves Noland.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Liar Noland Book 7.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Liar Noland Truth 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mont Blanc Noland Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mont Blanc Noland Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Montblanc Noland Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noland Before Execution.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noland Chest Scar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noland Leo Hero.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noland Statue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Noland and Kalgara Laughing.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4164,
+        "ns": 0,
+        "title": "Capote",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2123544,
+        "length": 5568,
+        "fullurl": "https://onepiece.fandom.com/wiki/Capote",
+        "editurl": "https://onepiece.fandom.com/wiki/Capote?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Capote",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Capote Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Capote Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Capote Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Capote Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Foxy Pirates defeated by Bastille.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kaimen Wari.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Porche, Capote, and Monda in Cutie Wagon.png"
+          }
+        ]
+      },
+      {
+        "pageid": 19036,
+        "ns": 0,
+        "title": "Gill Bastar",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2138856,
+        "length": 12759,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gill_Bastar",
+        "editurl": "https://onepiece.fandom.com/wiki/Gill_Bastar?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gill_Bastar",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar's 2nd Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar's Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar's Wanted Poster.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar 38 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Four Arms.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Movie Cameo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Shooting Skill.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Zombie Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Bastar Zombie Manga Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gill Kills Wild Joe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:God Valley Horo Horo Ghost.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rocks Pirates Searching For Shakky.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zeni.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 58394,
+        "ns": 0,
+        "title": "Marin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2060903,
+        "length": 2783,
+        "fullurl": "https://onepiece.fandom.com/wiki/Marin",
+        "editurl": "https://onepiece.fandom.com/wiki/Marin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Marin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Marin Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marin Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marin Without Disguise in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Marin Without Makeup in the Anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141314,
+        "ns": 0,
+        "title": "Junan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2114032,
+        "length": 2289,
+        "fullurl": "https://onepiece.fandom.com/wiki/Junan",
+        "editurl": "https://onepiece.fandom.com/wiki/Junan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Junan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Junan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Junan Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 155647,
+        "ns": 0,
+        "title": "Togare",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2114037,
+        "length": 2048,
+        "fullurl": "https://onepiece.fandom.com/wiki/Togare",
+        "editurl": "https://onepiece.fandom.com/wiki/Togare?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Togare",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Togare Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Togare Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Young togare.png"
+          }
+        ]
+      },
+      {
+        "pageid": 169475,
+        "ns": 0,
+        "title": "Run",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100981,
+        "length": 2941,
+        "fullurl": "https://onepiece.fandom.com/wiki/Run",
+        "editurl": "https://onepiece.fandom.com/wiki/Run?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Run",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Luffy Defeats Run.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Run Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Run Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Run Unconscious.png"
+          }
+        ]
+      },
+      {
+        "pageid": 199912,
+        "ns": 0,
+        "title": "Dagama",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2087929,
+        "length": 11833,
+        "fullurl": "https://onepiece.fandom.com/wiki/Dagama",
+        "editurl": "https://onepiece.fandom.com/wiki/Dagama?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dagama",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:B Block Alliance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Gilly Defeats Dagama.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dagama's Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dagama Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dagama Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dagama toy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dellinger Pierces Dagama.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy and the Corrida Colosseum Gladiators Going After Doflamingo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Revived Gladiators Defeat Donquixote Pirates.png"
+          }
+        ]
+      },
+      {
+        "pageid": 241419,
+        "ns": 0,
+        "title": "Ibusu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2120923,
+        "length": 2049,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ibusu",
+        "editurl": "https://onepiece.fandom.com/wiki/Ibusu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ibusu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ibusu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ibusu Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 305063,
+        "ns": 0,
+        "title": "Charlotte Cinnamon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126066,
+        "length": 6805,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Cinnamon",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Cinnamon?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Cinnamon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Cinnamon Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Cinnamon Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Family Surrounds the Vinsmokes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cinnamon Full Appearance.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329730,
+        "ns": 0,
+        "title": "Monjiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104808,
+        "length": 6083,
+        "fullurl": "https://onepiece.fandom.com/wiki/Monjiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Monjiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Monjiro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Anonymous Samurai Replacing Monjiro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monjiro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monjiro Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monjiro Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monjiro Third Replacement.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monjiro Wearing a Cloak.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Omasa fighting with two nameless samurai.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330588,
+        "ns": 0,
+        "title": "Tsurue Monnosuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104826,
+        "length": 1986,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tsurue_Monnosuke",
+        "editurl": "https://onepiece.fandom.com/wiki/Tsurue_Monnosuke?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tsurue_Monnosuke",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Tsurue Monnosuke Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsurue Monnosuke Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 352789,
+        "ns": 0,
+        "title": "Davy D. Eris",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:45:54Z",
+        "lastrevid": 2139674,
+        "length": 7724,
+        "fullurl": "https://onepiece.fandom.com/wiki/Davy_D._Eris",
+        "editurl": "https://onepiece.fandom.com/wiki/Davy_D._Eris?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Davy_D._Eris",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Blackbeard's Mother Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Davy D. Eris Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Davy D. Eris Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Demon Rocks Chases Eris.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eris Full Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rocks And Eris Fleeing Demons.png"
+          }
+        ]
+      },
+      {
+        "pageid": 356643,
+        "ns": 0,
+        "title": "Killkhan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2131993,
+        "length": 3630,
+        "fullurl": "https://onepiece.fandom.com/wiki/Killkhan",
+        "editurl": "https://onepiece.fandom.com/wiki/Killkhan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Killkhan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Vs Marines.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killkhan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killkhan Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

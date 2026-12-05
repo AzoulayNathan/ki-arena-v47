@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616268,
+        "ns": 0,
+        "title": "L'Écaillé",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473091,
+        "length": 4556,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/L%27%C3%89caill%C3%A9",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/L%27%C3%89caill%C3%A9?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/L%27%C3%89caill%C3%A9",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:L'Écaillé Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Écaillé Corps Complet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Écaillé Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Écaillé Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

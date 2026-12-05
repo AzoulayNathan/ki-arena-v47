@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Komugi",
+        "pageid": 2250,
+        "size": 21639,
+        "wordcount": 3483,
+        "snippet": "",
+        "timestamp": "2026-11-30T22:25:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 108 (2011)",
+        "pageid": 23222,
+        "size": 6216,
+        "wordcount": 930,
+        "snippet": "",
+        "timestamp": "2025-09-01T23:48:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Komugi/Image Gallery",
+        "pageid": 20690,
+        "size": 13830,
+        "wordcount": 1925,
+        "snippet": "",
+        "timestamp": "2026-11-01T23:11:45Z"
+      }
+    ]
+  }
+}

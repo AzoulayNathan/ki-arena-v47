@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Passione",
+        "pageid": 5508,
+        "size": 14671,
+        "wordcount": 2229,
+        "snippet": "",
+        "timestamp": "2024-12-18T23:26:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pericolo",
+        "pageid": 5319,
+        "size": 3813,
+        "wordcount": 567,
+        "snippet": "",
+        "timestamp": "2025-02-07T23:45:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sheila E",
+        "pageid": 7418,
+        "size": 5797,
+        "wordcount": 908,
+        "snippet": "",
+        "timestamp": "2024-07-14T20:33:33Z"
+      }
+    ]
+  }
+}

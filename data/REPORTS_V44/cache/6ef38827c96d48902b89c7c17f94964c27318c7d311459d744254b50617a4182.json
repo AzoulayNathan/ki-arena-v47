@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo",
+        "pageid": 2196,
+        "size": 72978,
+        "wordcount": 12385,
+        "snippet": "",
+        "timestamp": "2026-05-17T11:46:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Strength ③",
+        "pageid": 2793,
+        "size": 2072,
+        "wordcount": 323,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:37:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Star Platinum",
+        "pageid": 718,
+        "size": 10819,
+        "wordcount": 1751,
+        "snippet": "",
+        "timestamp": "2023-07-31T09:39:42Z"
+      }
+    ]
+  }
+}

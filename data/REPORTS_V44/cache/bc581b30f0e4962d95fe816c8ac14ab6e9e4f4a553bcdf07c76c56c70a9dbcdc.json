@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 858,
+        "ns": 0,
+        "title": "Rinsen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T23:26:01Z",
+        "lastrevid": 53178,
+        "length": 7372,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Rinsen",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Rinsen?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Rinsen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Other rinsen.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rinsen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rinsen99.png"
+          }
+        ]
+      }
+    ]
+  }
+}

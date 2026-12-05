@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4697,
+        "ns": 0,
+        "title": "InoShikaCho",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-20T15:11:51Z",
+        "lastrevid": 2231175,
+        "length": 4103,
+        "fullurl": "https://dragonball.fandom.com/wiki/InoShikaCho",
+        "editurl": "https://dragonball.fandom.com/wiki/InoShikaCho?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/InoShikaCho",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:4 Star Dragon Ball Edit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:InoShikaCho.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:InoShikaChoHelpingPloughTheFields.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:InoShikaChoHelpsGokuTrain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roshi-and-shen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:YoungInoShikaCho2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:YoungInoShikaCho3.png"
+          }
+        ]
+      }
+    ]
+  }
+}

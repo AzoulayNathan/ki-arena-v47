@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5013,
+        "ns": 0,
+        "title": "Wong Ho",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:08:10Z",
+        "lastrevid": 423909,
+        "length": 2310,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Wong_Ho",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Wong_Ho?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Wong_Ho",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong Ho 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong Ho GI Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong Ho Manga.png"
+          }
+        ]
+      }
+    ]
+  }
+}

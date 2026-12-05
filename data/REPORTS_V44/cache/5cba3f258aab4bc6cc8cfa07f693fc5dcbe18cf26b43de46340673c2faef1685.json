@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 96040,
+        "ns": 0,
+        "title": "Connelly",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424916,
+        "length": 2253,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Connelly",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Connelly?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Connelly",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 393 - Connelly.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

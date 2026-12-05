@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Karuto Zoldik",
+        "pageid": 344,
+        "size": 25245,
+        "wordcount": 4094,
+        "snippet": "",
+        "timestamp": "2024-11-28T21:28:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saccho Kobayakawa",
+        "pageid": 2043,
+        "size": 13792,
+        "wordcount": 2236,
+        "snippet": "",
+        "timestamp": "2025-03-11T21:27:29Z"
+      }
+    ]
+  }
+}

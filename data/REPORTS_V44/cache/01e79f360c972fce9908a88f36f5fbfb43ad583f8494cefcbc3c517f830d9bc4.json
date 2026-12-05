@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 52957,
+        "ns": 0,
+        "title": "Hack (Humain)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471091,
+        "length": 2874,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hack_(Humain)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hack_(Humain)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hack_(Humain)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Hack (Humain) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hack (Humain) Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hack (Humain) Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

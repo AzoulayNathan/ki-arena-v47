@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 81
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Devo the Cursed",
+        "pageid": 1460,
+        "size": 15811,
+        "wordcount": 2031,
+        "snippet": "SheetCrusade Adventure Battle Card; <span class=\"searchmatch\">Devo</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Cursed</span> <span class=\"searchmatch\">Devo</span> <span class=\"searchmatch\">Devo</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Cursed</span> Real Paint Sheet Crusade; <span class=\"searchmatch\">Devo</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Cursed</span> <span class=\"searchmatch\">Ebony</span> <span class=\"searchmatch\">Devil</span> Ichiban Kuji Print Ichiban Kuji",
+        "timestamp": "2026-11-21T21:55:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ebony Devil",
+        "pageid": 1590,
+        "size": 13531,
+        "wordcount": 1355,
+        "snippet": "Covers <span class=\"searchmatch\">Devo</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Cursed</span> summons <span class=\"searchmatch\">Ebony</span> <span class=\"searchmatch\">Devil</span> to defend against Polnareff and Silver Chariot <span class=\"searchmatch\">The</span> doll <span class=\"searchmatch\">Ebony</span> <span class=\"searchmatch\">Devil</span> possessed <span class=\"searchmatch\">Ebony</span> <span class=\"searchmatch\">Devil</span> (Doll form) <span class=\"searchmatch\">Ebony</span> Devil",
+        "timestamp": "2026-11-21T21:59:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "JoJo's Venture",
+        "pageid": 188688,
+        "size": 39998,
+        "wordcount": 2765,
+        "snippet": "Polnareff Silver Chariot Iggy <span class=\"searchmatch\">The</span> Fool <span class=\"searchmatch\">Devo</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Cursed</span> <span class=\"searchmatch\">Ebony</span> <span class=\"searchmatch\">Devil</span> Midler High Priestess Chaka Anubis Weapon Alessi Sethan Weapon DIO <span class=\"searchmatch\">The</span> World Young Joseph No",
+        "timestamp": "2026-09-06T05:08:38Z"
+      }
+    ]
+  }
+}

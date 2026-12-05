@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 191497,
+        "ns": 6,
+        "title": "File:SAD Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1292637,
+            "width": 1276,
+            "height": 1364,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c2/SAD_Infobox.png/revision/latest/scale-to-width-down/768?cb=20130915135855",
+            "thumbwidth": 768,
+            "thumbheight": 821,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c2/SAD_Infobox.png/revision/latest?cb=20130915135855",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:SAD_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=191497",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-09-15T13:58:55Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SAD Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 225848,
+        "ns": 6,
+        "title": "File:SAD Production Room Cut by Amputate.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1460802,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/SAD_Production_Room_Cut_by_Amputate.png/revision/latest/scale-to-width-down/768?cb=20141206164909",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c6/SAD_Production_Room_Cut_by_Amputate.png/revision/latest?cb=20141206164909",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:SAD_Production_Room_Cut_by_Amputate.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=225848",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-06T16:49:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SAD Production Room Cut by Amputate",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 226015,
+        "ns": 6,
+        "title": "File:Full SAD Mechanism.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 523071,
+            "width": 737,
+            "height": 890,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/b9/Full_SAD_Mechanism.png/revision/latest?cb=20130915132958",
+            "thumbwidth": 737,
+            "thumbheight": 890,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/b9/Full_SAD_Mechanism.png/revision/latest?cb=20130915132958",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Full_SAD_Mechanism.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=226015",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-09-15T13:29:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Full SAD Mechanism",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

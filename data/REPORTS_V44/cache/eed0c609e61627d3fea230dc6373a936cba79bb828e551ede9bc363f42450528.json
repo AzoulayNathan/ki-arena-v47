@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Madara Uchiha",
+        "pageid": 84450,
+        "size": 64778,
+        "wordcount": 10077,
+        "snippet": "",
+        "timestamp": "2026-12-01T14:12:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Madara Uchiha (episode)",
+        "pageid": 116018,
+        "size": 4563,
+        "wordcount": 686,
+        "snippet": "",
+        "timestamp": "2026-06-09T22:09:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Madara Uchiha (chapter)",
+        "pageid": 84369,
+        "size": 1591,
+        "wordcount": 234,
+        "snippet": "",
+        "timestamp": "2024-05-18T18:34:55Z"
+      }
+    ]
+  }
+}

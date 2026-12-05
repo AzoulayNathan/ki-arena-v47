@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 488643,
+        "ns": 0,
+        "title": "Charlotte Corn Starch",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477312,
+        "length": 4633,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Corn_Starch",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Corn_Starch?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Charlotte_Corn_Starch",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Corn Starch Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Corn Starch Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Corn Starch Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Charlotte Corn Starch Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

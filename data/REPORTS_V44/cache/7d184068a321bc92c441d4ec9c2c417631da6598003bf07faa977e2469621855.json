@@ -1,0 +1,72 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1119,
+        "ns": 0,
+        "title": "Carotte",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478787,
+        "length": 7481,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Carotte",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Carotte?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Carotte",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Anime Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Après Ellipse Manga Couleur.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte Pre Ellipse Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte dans un épisode spécial.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Carotte à 4 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kaya et les enfants lisent le journal.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:UE.png"
+          }
+        ]
+      }
+    ]
+  }
+}

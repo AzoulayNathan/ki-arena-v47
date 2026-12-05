@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 66710,
+        "ns": 0,
+        "title": "Butch",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425474,
+        "length": 8793,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Butch",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Butch?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Butch",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Benjamin orders his soldiers to act as royal guards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bucchi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 402 - Kaiser tricking Benjamin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 413 - Benjamin Infected.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:China Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

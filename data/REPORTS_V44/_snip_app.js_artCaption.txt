@@ -1,0 +1,1 @@
+})}</div><div>${details(h,u,modal.finish)}${h.category?`<p class="subtle">${esc(artCaption43(h))}</p>`:''}</div></div>`:'<p>Carte introuvable.</p>'}else if(modal.type==='inventory'){title='Équipe & équipement';content=inventoryMarkup()}else

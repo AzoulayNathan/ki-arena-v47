@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 8334,
+        "ns": 6,
+        "title": "Fichier:Ami de Speedwagon.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 317059,
+            "width": 350,
+            "height": 331,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/1/16/Ami_de_Speedwagon.png/revision/latest?cb=20220326182919&path-prefix=fr",
+            "thumbwidth": 350,
+            "thumbheight": 331,
+            "url": "https://static.wikia.nocookie.net/jjba/images/1/16/Ami_de_Speedwagon.png/revision/latest?cb=20220326182919&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Ami_de_Speedwagon.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=8334",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-03-26T18:29:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ami de Speedwagon",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

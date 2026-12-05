@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616265,
+        "ns": 0,
+        "title": "La Mâchoire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473092,
+        "length": 4076,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/La_M%C3%A2choire",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/La_M%C3%A2choire?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/La_M%C3%A2choire",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:La Mâchoire Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La Mâchoire Corps Complet.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La Mâchoire Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La Mâchoire Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

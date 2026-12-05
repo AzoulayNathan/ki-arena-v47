@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Armada de Chapeau de Paille",
+        "pageid": 280979,
+        "size": 7503,
+        "wordcount": 1110,
+        "snippet": "",
+        "timestamp": "2026-11-06T09:24:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage du Fire Tank",
+        "pageid": 2349,
+        "size": 22025,
+        "wordcount": 3688,
+        "snippet": "",
+        "timestamp": "2026-11-06T15:02:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Flotte Yonta Maria",
+        "pageid": 89210,
+        "size": 3978,
+        "wordcount": 589,
+        "snippet": "",
+        "timestamp": "2026-11-06T09:47:26Z"
+      }
+    ]
+  }
+}

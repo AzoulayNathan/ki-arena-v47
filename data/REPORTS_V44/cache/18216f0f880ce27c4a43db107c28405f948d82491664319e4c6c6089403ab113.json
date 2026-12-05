@@ -1,0 +1,718 @@
+{
+  "continue": {
+    "imcontinue": "915|Technique_de_téléportation.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Motoi",
+        "to": "Motoï"
+      },
+      {
+        "from": "Might Duy",
+        "to": "Daï Maito"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Shin (Racine)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Shin_(Racine)",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Shin_(Racine)?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Shin_(Racine)"
+      },
+      {
+        "ns": 0,
+        "title": "Yoroi Akadō",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Yoroi_Akad%C5%8D",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Yoroi_Akad%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Yoroi_Akad%C5%8D"
+      },
+      {
+        "ns": 0,
+        "title": "Nono Yakushi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Nono_Yakushi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Nono_Yakushi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Nono_Yakushi"
+      },
+      {
+        "ns": 0,
+        "title": "Ebizō",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ebiz%C5%8D",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ebiz%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ebiz%C5%8D"
+      },
+      {
+        "pageid": 25,
+        "ns": 0,
+        "title": "Gaara",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-07T23:08:44Z",
+        "lastrevid": 218720,
+        "length": 111701,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Gaara",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Gaara?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Gaara",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Arrivée des cinq Kage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Arsenal de Limaille de Fer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Capricorn.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Attaque Ultime - Lance de Shukaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bruine de Sable Successive.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Conseil des Kage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Deuxième tenue de Gaara dans la Partie I.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Doton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Défense absolue du Shukaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:En tant qu'ami.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fratrie du sable.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Fûton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Partie I.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Partie II.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Partie III.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara Piège Jôki Bôi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara arrête la météorite.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara ayant perdu le contrôle.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara contre Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara dans la Partie II.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara en larme.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara essayant de tuer Lee.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara et Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara et Shukaku.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara partiellement transformé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara protégeant les spectateurs.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara ramené à la vie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara sauvant Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara supervisant les examens.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara vs Momoshiki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Invités au mariage.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Jôki Bôi1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Karura et Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Katasuke faisant son rapport sur Kawaki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kimimaro vs Gaara Rock Lee.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kumomaru.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:La volonté de Karura en Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Rassemblement des cinq Kage !.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le bandeau de l'alliance créé par Mifune.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le serment de Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les cinq Kage contre les Susanô de Madara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lotus Recto Lee.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Main du Désert.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Naruto vainc Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ninjas de Suna célébrant leur victoire.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Première tenue de Gaara dans la Partie I.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Prison de Sable.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Rock Lee Symbole.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Stats-Gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton des Pantins - Danse de la Pluie.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suna Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Urashiki Vs Gaara.png"
+          }
+        ]
+      },
+      {
+        "pageid": 441,
+        "ns": 0,
+        "title": "Mabui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-11-21T19:38:47Z",
+        "lastrevid": 221814,
+        "length": 3919,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Mabui",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Mabui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Mabui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Aquarius.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Féminin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kumo Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Mabui.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Transfert Instantané 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ébauche.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 909,
+        "ns": 0,
+        "title": "Izumo Kamizuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 211579,
+        "length": 13287,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Izumo_Kamizuki",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Izumo_Kamizuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Izumo_Kamizuki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Sagittarius.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Garde Barrière Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hidan Immortalité.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ibiki et les surveillants.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Izumo Kamizuki.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Izumo et Kotetsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakuzu tranché.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton - Mare de Mucus.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ébauche.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 911,
+        "ns": 0,
+        "title": "Kotetsu Hagane",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 209590,
+        "length": 11534,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Kotetsu_Hagane",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Kotetsu_Hagane?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Kotetsu_Hagane",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hidan Immortalité.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ibiki et les surveillants.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Izumo et Kotetsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kakuzu tranché.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kotetsu Hagane.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Suiton Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Ébauche.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 915,
+        "ns": 0,
+        "title": "Genma Shiranui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 218950,
+        "length": 10220,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Genma_Shiranui",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Genma_Shiranui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Genma_Shiranui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Shinobi Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Appareil Photo police awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gaara contre Sasuke.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Genma Shiranui.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Genma contre le Quartet du Son.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Konoha Symbole.svg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Masculin.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 937,
+        "ns": 0,
+        "title": "Tsume Inuzuka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 216356,
+        "length": 2990,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Tsume_Inuzuka",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Tsume_Inuzuka?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Tsume_Inuzuka"
+      },
+      {
+        "pageid": 985,
+        "ns": 0,
+        "title": "Koharu Utatane",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 209985,
+        "length": 5465,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Koharu_Utatane",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Koharu_Utatane?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Koharu_Utatane"
+      },
+      {
+        "pageid": 1344,
+        "ns": 0,
+        "title": "Karui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 218415,
+        "length": 8811,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Karui",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Karui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Karui"
+      },
+      {
+        "pageid": 2208,
+        "ns": 0,
+        "title": "Ibiki Morino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-30T13:02:31Z",
+        "lastrevid": 223661,
+        "length": 12737,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ibiki_Morino",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ibiki_Morino?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ibiki_Morino"
+      },
+      {
+        "pageid": 2259,
+        "ns": 0,
+        "title": "Motoï",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 207585,
+        "length": 4099,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Moto%C3%AF",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Moto%C3%AF?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Moto%C3%AF"
+      },
+      {
+        "pageid": 3120,
+        "ns": 0,
+        "title": "Okisuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 195640,
+        "length": 2580,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Okisuke",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Okisuke?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Okisuke"
+      },
+      {
+        "pageid": 3874,
+        "ns": 0,
+        "title": "Ibuse",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-09-09T14:42:20Z",
+        "lastrevid": 196565,
+        "length": 1719,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Ibuse",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Ibuse?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Ibuse"
+      },
+      {
+        "pageid": 4036,
+        "ns": 0,
+        "title": "Oboro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 210429,
+        "length": 6633,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Oboro",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Oboro?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Oboro"
+      },
+      {
+        "pageid": 6547,
+        "ns": 0,
+        "title": "Mahiru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 211609,
+        "length": 2569,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Mahiru",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Mahiru?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Mahiru"
+      },
+      {
+        "pageid": 19823,
+        "ns": 0,
+        "title": "Daï Maito",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 216389,
+        "length": 5148,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Da%C3%AF_Maito",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Da%C3%AF_Maito?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Da%C3%AF_Maito"
+      },
+      {
+        "pageid": 31946,
+        "ns": 0,
+        "title": "Sumashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-09-03T22:22:45Z",
+        "lastrevid": 216363,
+        "length": 2064,
+        "fullurl": "https://naruto.fandom.com/fr/wiki/Sumashi",
+        "editurl": "https://naruto.fandom.com/fr/wiki/Sumashi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/fr/wiki/Sumashi"
+      }
+    ]
+  }
+}

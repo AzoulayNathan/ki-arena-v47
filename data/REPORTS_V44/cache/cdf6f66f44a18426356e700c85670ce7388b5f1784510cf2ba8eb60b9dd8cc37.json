@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 321248,
+        "ns": 6,
+        "title": "File:Taro Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 77607,
+            "width": 353,
+            "height": 298,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Taro_Manga_Infobox.png/revision/latest?cb=20200401212758",
+            "thumbwidth": 353,
+            "thumbheight": 298,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Taro_Manga_Infobox.png/revision/latest?cb=20200401212758",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Taro_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=321248",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-01T21:27:58Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Taro Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 321249,
+        "ns": 6,
+        "title": "File:Taro Second Outfit.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37777,
+            "width": 184,
+            "height": 257,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/a/aa/Taro_Second_Outfit.png/revision/latest?cb=20200401212811",
+            "thumbwidth": 184,
+            "thumbheight": 257,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/a/aa/Taro_Second_Outfit.png/revision/latest?cb=20200401212811",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Taro_Second_Outfit.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=321249",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-01T21:28:11Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Taro Second Outfit",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 321292,
+        "ns": 6,
+        "title": "File:Taro Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1353958,
+            "width": 820,
+            "height": 1400,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Taro_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20210403112556",
+            "thumbwidth": 768,
+            "thumbheight": 1311,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Taro_Anime_Infobox.png/revision/latest?cb=20210403112556",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Taro_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=321292",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-04-03T11:25:56Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Taro Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

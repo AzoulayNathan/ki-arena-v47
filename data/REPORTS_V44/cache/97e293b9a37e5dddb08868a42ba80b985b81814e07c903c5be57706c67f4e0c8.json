@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 330787,
+        "ns": 6,
+        "title": "File:Asashichi Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 34353,
+            "width": 255,
+            "height": 229,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Asashichi_Manga_Infobox.png/revision/latest?cb=20211010093506",
+            "thumbwidth": 255,
+            "thumbheight": 229,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Asashichi_Manga_Infobox.png/revision/latest?cb=20211010093506",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Asashichi_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330787",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-10T09:35:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Asashichi Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 330789,
+        "ns": 6,
+        "title": "File:Asashichi Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1206059,
+            "width": 1489,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Asashichi_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20211010093618",
+            "thumbwidth": 768,
+            "thumbheight": 557,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Asashichi_Anime_Infobox.png/revision/latest?cb=20211010093618",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Asashichi_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330789",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-10T09:36:18Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Asashichi Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

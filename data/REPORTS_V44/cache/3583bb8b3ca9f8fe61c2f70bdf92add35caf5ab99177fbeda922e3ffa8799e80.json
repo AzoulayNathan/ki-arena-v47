@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 609132,
+        "ns": 0,
+        "title": "Brululu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481217,
+        "length": 4031,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Brululu",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Brululu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Brululu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Brululu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Brululu Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Brululu Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ER.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

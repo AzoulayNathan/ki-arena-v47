@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Monster",
+        "pageid": 8302,
+        "size": 5861,
+        "wordcount": 857,
+        "snippet": "",
+        "timestamp": "2026-12-04T02:37:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lord of the Coast",
+        "pageid": 3136,
+        "size": 8588,
+        "wordcount": 1380,
+        "snippet": "",
+        "timestamp": "2026-11-29T13:18:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hito Hito no Mi",
+        "pageid": 2632,
+        "size": 52663,
+        "wordcount": 8291,
+        "snippet": "",
+        "timestamp": "2026-11-29T18:07:44Z"
+      }
+    ]
+  }
+}

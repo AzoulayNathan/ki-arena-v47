@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Weather Report",
+        "pageid": 3892,
+        "size": 15073,
+        "wordcount": 2335,
+        "snippet": "",
+        "timestamp": "2026-10-28T10:05:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Weather Report (Stand)",
+        "pageid": 3776,
+        "size": 6189,
+        "wordcount": 962,
+        "snippet": "",
+        "timestamp": "2022-12-04T10:23:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Heavy Weather",
+        "pageid": 8469,
+        "size": 3312,
+        "wordcount": 498,
+        "snippet": "",
+        "timestamp": "2022-12-04T10:23:33Z"
+      }
+    ]
+  }
+}

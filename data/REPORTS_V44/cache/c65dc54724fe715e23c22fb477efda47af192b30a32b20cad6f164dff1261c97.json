@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bandeau Frontal",
+        "pageid": 62,
+        "size": 9637,
+        "wordcount": 1496,
+        "snippet": "",
+        "timestamp": "2025-11-09T21:58:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tatsuma Aburame",
+        "pageid": 25799,
+        "size": 2217,
+        "wordcount": 313,
+        "snippet": "",
+        "timestamp": "2020-08-24T16:33:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tsunade",
+        "pageid": 727,
+        "size": 76223,
+        "wordcount": 12328,
+        "snippet": "",
+        "timestamp": "2025-08-30T11:23:09Z"
+      }
+    ]
+  }
+}

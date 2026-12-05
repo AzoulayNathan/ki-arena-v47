@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 96716,
+        "ns": 0,
+        "title": "Otocin",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425497,
+        "length": 9148,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Otocin",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Otocin?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Otocin",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Borksen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 394 - Gipper threatening Otocin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Otocin.png"
+          }
+        ]
+      }
+    ]
+  }
+}

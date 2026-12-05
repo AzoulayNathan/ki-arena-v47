@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Magnolia",
+        "pageid": 354151,
+        "size": 3242,
+        "wordcount": 476,
+        "snippet": "",
+        "timestamp": "2026-03-23T01:54:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Figarland Family",
+        "pageid": 335967,
+        "size": 5551,
+        "wordcount": 821,
+        "snippet": "",
+        "timestamp": "2026-08-09T23:27:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Figarland Garling",
+        "pageid": 341491,
+        "size": 30844,
+        "wordcount": 4795,
+        "snippet": "",
+        "timestamp": "2026-08-02T23:52:50Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zoldyck Family",
+        "pageid": 2036,
+        "size": 43844,
+        "wordcount": 6835,
+        "snippet": "",
+        "timestamp": "2026-11-27T21:35:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kikyo Zoldyck",
+        "pageid": 2031,
+        "size": 19907,
+        "wordcount": 2971,
+        "snippet": "",
+        "timestamp": "2026-11-25T11:24:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zoldyck Personal Transmitter",
+        "pageid": 4492,
+        "size": 3717,
+        "wordcount": 475,
+        "snippet": "",
+        "timestamp": "2026-08-29T19:06:09Z"
+      }
+    ]
+  }
+}

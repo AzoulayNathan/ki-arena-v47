@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3928,
+        "ns": 6,
+        "title": "Fichier:Toshikazu Hazamada.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 166020,
+            "width": 350,
+            "height": 421,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/9/93/Toshikazu_Hazamada.png/revision/latest?cb=20180412120450&path-prefix=fr",
+            "thumbwidth": 350,
+            "thumbheight": 421,
+            "url": "https://static.wikia.nocookie.net/jjba/images/9/93/Toshikazu_Hazamada.png/revision/latest?cb=20180412120450&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:Toshikazu_Hazamada.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=3928",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-12T12:04:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Toshikazu Hazamada",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 7745,
+        "ns": 6,
+        "title": "Fichier:NenaOAV.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 155742,
+            "width": 270,
+            "height": 332,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/1/1a/NenaOAV.png/revision/latest?cb=20210623145048&path-prefix=fr",
+            "thumbwidth": 270,
+            "thumbheight": 332,
+            "url": "https://static.wikia.nocookie.net/jjba/images/1/1a/NenaOAV.png/revision/latest?cb=20210623145048&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:NenaOAV.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=7745",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-06-23T14:50:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "NenaOAV",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

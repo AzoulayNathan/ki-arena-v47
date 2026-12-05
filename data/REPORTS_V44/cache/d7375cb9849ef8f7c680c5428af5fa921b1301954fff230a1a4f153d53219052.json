@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 219
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "The Grateful Dead",
+        "pageid": 4285,
+        "size": 18832,
+        "wordcount": 1971,
+        "snippet": "(488): <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Grateful</span> <span class=\"searchmatch\">Dead</span>, Part 1 <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Grateful</span> <span class=\"searchmatch\">Dead</span> (ザ・グレイトフル・デッド, Za Gureitofuru Deddo) is <span class=\"searchmatch\">the</span> Stand of <span class=\"searchmatch\">Prosciutto</span>, featured in <span class=\"searchmatch\">the</span> fifth part of <span class=\"searchmatch\">the</span> JoJo&#039;s",
+        "timestamp": "2026-11-18T05:49:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Prosciutto",
+        "pageid": 3340,
+        "size": 29755,
+        "wordcount": 4694,
+        "snippet": "Thanks to <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Grateful</span> <span class=\"searchmatch\">Dead</span>, <span class=\"searchmatch\">Prosciutto</span> gains a physical advantage over Bucciarati, but <span class=\"searchmatch\">the</span> capo then grabs <span class=\"searchmatch\">Prosciutto</span> and throws himself off of <span class=\"searchmatch\">the</span> fast-moving",
+        "timestamp": "2026-11-29T20:58:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pesci",
+        "pageid": 3286,
+        "size": 42883,
+        "wordcount": 4760,
+        "snippet": "49 (488): <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Grateful</span> <span class=\"searchmatch\">Dead</span>, Part 1 Vento Aureo Chapter 50 (489): <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Grateful</span> <span class=\"searchmatch\">Dead</span>, Part 2 Vento Aureo Chapter 51 (490): <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Grateful</span> <span class=\"searchmatch\">Dead</span>, Part 3 Vento",
+        "timestamp": "2026-11-22T14:02:47Z"
+      }
+    ]
+  }
+}

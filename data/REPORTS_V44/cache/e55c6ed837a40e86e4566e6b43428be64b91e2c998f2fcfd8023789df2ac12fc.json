@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4708,
+        "ns": 0,
+        "title": "Idasa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2278784,
+        "length": 4873,
+        "fullurl": "https://dragonball.fandom.com/wiki/Idasa",
+        "editurl": "https://dragonball.fandom.com/wiki/Idasa?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Idasa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:197 20120224-19222472.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dragon Ball Z - Buu's Fury 1402644016802.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:IdasaWMATnv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Trunks vs. Idasa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:WorldMartialArtsTSymbol.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

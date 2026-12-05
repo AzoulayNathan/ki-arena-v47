@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "SBS Volume 49",
+        "pageid": 15694,
+        "size": 10123,
+        "wordcount": 1758,
+        "snippet": "",
+        "timestamp": "2025-02-01T20:40:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "S-Bear",
+        "pageid": 338491,
+        "size": 9691,
+        "wordcount": 1380,
+        "snippet": "",
+        "timestamp": "2026-06-15T20:14:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Poneglyph",
+        "pageid": 1662,
+        "size": 41663,
+        "wordcount": 6433,
+        "snippet": "",
+        "timestamp": "2026-11-30T03:40:23Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77821,
+        "ns": 0,
+        "title": "Sora (Sirène)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471851,
+        "length": 2149,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sora_(Sir%C3%A8ne)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sora_(Sir%C3%A8ne)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sora_(Sir%C3%A8ne)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Sora (Sirène) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sora (Sirène) Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sora (Sirène) Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

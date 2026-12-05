@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Île de Drum",
+        "pageid": 8797,
+        "size": 4087,
+        "wordcount": 650,
+        "snippet": "",
+        "timestamp": "2026-10-09T14:12:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Royaume de Drum",
+        "pageid": 29269,
+        "size": 14824,
+        "wordcount": 2583,
+        "snippet": "",
+        "timestamp": "2025-05-08T19:24:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Royaume maléfique de Black Drum",
+        "pageid": 198285,
+        "size": 2469,
+        "wordcount": 349,
+        "snippet": "",
+        "timestamp": "2026-06-15T13:14:08Z"
+      }
+    ]
+  }
+}

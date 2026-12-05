@@ -1,0 +1,842 @@
+[
+  {
+    "id": "DB:db-arme-epee-z",
+    "name": "DB:db-arme-epee-z",
+    "query": "DB:db-arme-epee-z anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-z.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://imgv2-2-f.scribdassets.com/img/document/767687112/original/6ffe0c5cb0/1?v=1",
+    "size": 43906
+  },
+  {
+    "id": "DB:db-arme-basho-sen-item",
+    "name": "DB:db-arme-basho-sen-item",
+    "query": "DB:db-arme-basho-sen-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-basho-sen-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.actualitix.com/wp-content/uploads/2017/03/carte-des-regions-et-departements-france.jpg",
+    "size": 44692
+  },
+  {
+    "id": "DB:db-arme-epee-de-shu",
+    "name": "DB:db-arme-epee-de-shu",
+    "query": "DB:db-arme-epee-de-shu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-de-shu.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.semesterende-skireisen.de/fileadmin/user_upload/Gebiete/Davos/Davos-Parsenn-Lift.jpg",
+    "size": 38556
+  },
+  {
+    "id": "DB:db-arme-baton-de-kami-item",
+    "name": "DB:db-arme-baton-de-kami-item",
+    "query": "DB:db-arme-baton-de-kami-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-baton-de-kami-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://cdn.brawlfind.com/maps/15000014.webp",
+    "size": 61752
+  },
+  {
+    "id": "DB:db-outil-baton-magique-item",
+    "name": "DB:db-outil-baton-magique-item",
+    "query": "DB:db-outil-baton-magique-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-baton-magique-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://tse1.mm.bing.net/th/id/OIP.SpWSrjjfPsnA8qpIZUzDvAHaEK?w=333&h=187&c=7&r=0&o=7&pid=1.7&rm=3",
+    "size": 29050
+  },
+  {
+    "id": "DB:db-arme-baton-de-karin-item",
+    "name": "DB:db-arme-baton-de-karin-item",
+    "query": "DB:db-arme-baton-de-karin-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-baton-de-karin-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://t3.ftcdn.net/jpg/08/13/86/88/360_F_813868821_7rLyp9Z6AEInwHKv9k9snWpKBFb6l4l7.jpg",
+    "size": 62360
+  },
+  {
+    "id": "DB:db-arme-canon-de-pilaf-item",
+    "name": "DB:db-arme-canon-de-pilaf-item",
+    "query": "DB:db-arme-canon-de-pilaf-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-canon-de-pilaf-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://static.wixstatic.com/media/8be047_8f7f54436cd74b87adcb85cf0740afcc~mv2.jpeg/v1/fill/w_768,h_614,al_c,lg_1,q_85/8be047_8f7f54436cd74b87adcb85cf0740afcc~mv2.jpeg",
+    "size": 82822
+  },
+  {
+    "id": "DB:db-arme-epee-de-trunks-item",
+    "name": "DB:db-arme-epee-de-trunks-item",
+    "query": "DB:db-arme-epee-de-trunks-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-de-trunks-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.pinimg.com/originals/9a/ac/fa/9aacfac09ec36a3295b7d2a68a042d65.jpg",
+    "size": 30302
+  },
+  {
+    "id": "DB:db-arme-fusil-de-lunch",
+    "name": "DB:db-arme-fusil-de-lunch",
+    "query": "DB:db-arme-fusil-de-lunch anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-de-lunch.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.pinimg.com/originals/88/86/48/88864860da317d3f7f730d0cd52a7f9b.jpg",
+    "size": 75718
+  },
+  {
+    "id": "DB:db-arme-arbalete-de-mai-item",
+    "name": "DB:db-arme-arbalete-de-mai-item",
+    "query": "DB:db-arme-arbalete-de-mai-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-arbalete-de-mai-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.canadafrancais.com/wp-content/uploads/sites/11/2020/05/Depositphotos_50243141_xl-2015.jpg",
+    "size": 33824
+  },
+  {
+    "id": "DB:db-arme-epee-des-demons-item",
+    "name": "DB:db-arme-epee-des-demons-item",
+    "query": "DB:db-arme-epee-des-demons-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-des-demons-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://tse2.mm.bing.net/th/id/OIP.zq4hLN8ayZaxmLYxbjH9TAHaD4?w=345&h=181&c=7&r=0&o=7&pid=1.7&rm=3",
+    "size": 51680
+  },
+  {
+    "id": "DB:db-arme-pistolet-de-mai",
+    "name": "DB:db-arme-pistolet-de-mai",
+    "query": "DB:db-arme-pistolet-de-mai anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-pistolet-de-mai.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://ci.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/77/559023/1.jpg?5958",
+    "size": 40560
+  },
+  {
+    "id": "DB:db-arme-katana-de-yajirobe",
+    "name": "DB:db-arme-katana-de-yajirobe",
+    "query": "DB:db-arme-katana-de-yajirobe anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-katana-de-yajirobe.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.pyramydair.com/images/zoomed/ad1ef452b7384ac1afa16bdc001a6627.jpg",
+    "size": 24496
+  },
+  {
+    "id": "DB:db-arme-epee-de-tao-pai-pai",
+    "name": "DB:db-arme-epee-de-tao-pai-pai",
+    "query": "DB:db-arme-epee-de-tao-pai-pai anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-de-tao-pai-pai.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/03/new-pokemon-anime-series-official-trailer.jpg",
+    "size": 65168
+  },
+  {
+    "id": "DB:db-arme-canon-du-ruban-rouge-item",
+    "name": "DB:db-arme-canon-du-ruban-rouge-item",
+    "query": "DB:db-arme-canon-du-ruban-rouge-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-canon-du-ruban-rouge-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://media-cdn.tripadvisor.com/media/photo-m/1280/19/47/78/9a/facade.jpg",
+    "size": 43718
+  },
+  {
+    "id": "DB:db-arme-fusil-de-mai-du-futur",
+    "name": "DB:db-arme-fusil-de-mai-du-futur",
+    "query": "DB:db-arme-fusil-de-mai-du-futur anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-de-mai-du-futur.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://geoestrategiayseguridad.es/wp-content/uploads/2025/12/cceac715-b53e-4d5a-9e61-5290817c083c-1024x683.png",
+    "size": 66726
+  },
+  {
+    "id": "DB:db-arme-casque-lame-de-chi-chi",
+    "name": "DB:db-arme-casque-lame-de-chi-chi",
+    "query": "DB:db-arme-casque-lame-de-chi-chi anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-casque-lame-de-chi-chi.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://japantraveldiscovery.com/wp-content/uploads/2026/01/Osaka-Castle1.webp",
+    "size": 80200
+  },
+  {
+    "id": "DB:db-arme-marteau-de-goku-enfant-item",
+    "name": "DB:db-arme-marteau-de-goku-enfant-item",
+    "query": "DB:db-arme-marteau-de-goku-enfant-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-marteau-de-goku-enfant-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.jeuxetcompagnie.fr/wp-content/uploads/2023/08/dessin-boule-noel-32.jpg",
+    "size": 29456
+  },
+  {
+    "id": "DB:db-arme-lames-du-ninja-murasaki",
+    "name": "DB:db-arme-lames-du-ninja-murasaki",
+    "query": "DB:db-arme-lames-du-ninja-murasaki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-lames-du-ninja-murasaki.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  {
+    "id": "DB:db-arme-lance-ki-du-ruban-rouge",
+    "name": "DB:db-arme-lance-ki-du-ruban-rouge",
+    "query": "DB:db-arme-lance-ki-du-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-lance-ki-du-ruban-rouge.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.pinimg.com/originals/1d/b9/1d/1db91ddc0beba212da86c0dc990e3445.jpg",
+    "size": 35742
+  },
+  {
+    "id": "DB:db-arme-pistolet-laser-de-garde",
+    "name": "DB:db-arme-pistolet-laser-de-garde",
+    "query": "DB:db-arme-pistolet-laser-de-garde anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-pistolet-laser-de-garde.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.clubalfa.it/wp-content/uploads/2026/02/Nuova-Fiat-Pandina-1-3.jpg",
+    "size": 29936
+  },
+  {
+    "id": "DB:db-arme-sabre-du-ninja-murasaki",
+    "name": "DB:db-arme-sabre-du-ninja-murasaki",
+    "query": "DB:db-arme-sabre-du-ninja-murasaki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-sabre-du-ninja-murasaki.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "'ascii' codec can't encode character '\\xe9' in position 33: ordinal not in range(128)"
+  },
+  {
+    "id": "DB:db-arme-arme-energetique-de-jaco-item",
+    "name": "DB:db-arme-arme-energetique-de-jaco-item",
+    "query": "DB:db-arme-arme-energetique-de-jaco-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-arme-energetique-de-jaco-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://static.vecteezy.com/system/resources/thumbnails/024/990/568/small_2x/40-percent-off-3d-sign-special-offer-40-percent-discount-tag-flash-sale-up-to-fourty-percent-off-big-offer-sale-offer-label-sticker-banner-advertising-offer-icon-flasher-3d-illustration-png.png",
+    "size": 30896
+  },
+  {
+    "id": "DB:db-arme-canon-de-la-capsule-corp",
+    "name": "DB:db-arme-canon-de-la-capsule-corp",
+    "query": "DB:db-arme-canon-de-la-capsule-corp anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-canon-de-la-capsule-corp.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://bibliotheca.aubel.be/thematiques/guerres/guerre-1940-1945/soldats-americains-devant-la-siroperie-meurens-en-1944/@@images/8ca9e450-c2e8-4950-809d-c21735b4994c.jpeg",
+    "size": 29260
+  },
+  {
+    "id": "DB:db-arme-fusil-d-assaut-ruban-rouge",
+    "name": "DB:db-arme-fusil-d-assaut-ruban-rouge",
+    "query": "DB:db-arme-fusil-d-assaut-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-d-assaut-ruban-rouge.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://fr.shop-orchestra.com/on/demandware.static/-/Sites-orchestra-master/default/dw38463bfa/images/view/P/J/Q/W/D/PJQWD8_NoColor_2_X.jpg",
+    "size": 64498
+  },
+  {
+    "id": "DB:db-arme-hache-du-roi-demon-taureau",
+    "name": "DB:db-arme-hache-du-roi-demon-taureau",
+    "query": "DB:db-arme-hache-du-roi-demon-taureau anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-hache-du-roi-demon-taureau.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-arme-fusil-de-l-armee-de-freezer",
+    "name": "DB:db-arme-fusil-de-l-armee-de-freezer",
+    "query": "DB:db-arme-fusil-de-l-armee-de-freezer anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-fusil-de-l-armee-de-freezer.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://tse3.mm.bing.net/th/id/OIP.B8fnhvlmLdu4qVP6jSHABQHaHa?w=200&h=200&c=7&r=0&o=7&pid=1.7&rm=3",
+    "size": 3948
+  },
+  {
+    "id": "DB:db-arme-lance-roquettes-ruban-rouge",
+    "name": "DB:db-arme-lance-roquettes-ruban-rouge",
+    "query": "DB:db-arme-lance-roquettes-ruban-rouge anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-lance-roquettes-ruban-rouge.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "DB:db-arme-epee-d-entrainement-de-gohan",
+    "name": "DB:db-arme-epee-d-entrainement-de-gohan",
+    "query": "DB:db-arme-epee-d-entrainement-de-gohan anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-epee-d-entrainement-de-gohan.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://media.beauxarts.com/uploads/2023/07/vue-aerienne-de-lile-musee-de-naoshima-tadao-ando-architect-associates.jpg",
+    "size": 103732
+  },
+  {
+    "id": "DB:db-arme-etoiles-de-ninja-de-murasaki",
+    "name": "DB:db-arme-etoiles-de-ninja-de-murasaki",
+    "query": "DB:db-arme-etoiles-de-ninja-de-murasaki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-etoiles-de-ninja-de-murasaki.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.delcampe.net/static/img_large/auction/000/332/993/752_001.jpg",
+    "size": 52466
+  },
+  {
+    "id": "DB:db-arme-arbalete-de-la-planete-vegeta",
+    "name": "DB:db-arme-arbalete-de-la-planete-vegeta",
+    "query": "DB:db-arme-arbalete-de-la-planete-vegeta anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-arbalete-de-la-planete-vegeta.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.parking-actus.com/wp-content/uploads/2024/10/Jasper_2025-01-14T133A463A29.170Z.png",
+    "size": 78668
+  },
+  {
+    "id": "DB:db-arme-blaster-de-la-patrouille-galactique",
+    "name": "DB:db-arme-blaster-de-la-patrouille-galactique",
+    "query": "DB:db-arme-blaster-de-la-patrouille-galactique anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-arme-blaster-de-la-patrouille-galactique.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://thumbs.dreamstime.com/z/couples-de-randonneur-62113695.jpg",
+    "size": 50830
+  },
+  {
+    "id": "DB:db-editorial-arme-lame-du-relais",
+    "name": "DB:db-editorial-arme-lame-du-relais",
+    "query": "DB:db-editorial-arme-lame-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-lame-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://media.vogue.co.uk/photos/652f9b6d8298c1802c54e869/2:3/w_2560%2Cc_limit/VO1123_Jolie_01.jpg",
+    "size": 25518
+  },
+  {
+    "id": "DB:db-editorial-arme-baton-du-relais",
+    "name": "DB:db-editorial-arme-baton-du-relais",
+    "query": "DB:db-editorial-arme-baton-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-baton-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://content.presspage.com/uploads/1523/2869d275-fa65-4c93-a07b-7b286bb6ef82/toyotaproacecity-exterior.jpg?10000",
+    "size": 41424
+  },
+  {
+    "id": "DB:db-editorial-arme-arc-du-relais",
+    "name": "DB:db-editorial-arme-arc-du-relais",
+    "query": "DB:db-editorial-arme-arc-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-arc-du-relais.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-editorial-arme-marteau-du-relais",
+    "name": "DB:db-editorial-arme-marteau-du-relais",
+    "query": "DB:db-editorial-arme-marteau-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-marteau-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.lesamantsdugoutetduvin.fr/img/p/1/2/1/2/1212-large_default.jpg",
+    "size": 59946
+  },
+  {
+    "id": "DB:db-editorial-arme-lance-du-relais",
+    "name": "DB:db-editorial-arme-lance-du-relais",
+    "query": "DB:db-editorial-arme-lance-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-lance-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.chamina-voyages.com/sites/default/files/GR34_tour-bretagne-sentier-douaniers_.jpg",
+    "size": 43206
+  },
+  {
+    "id": "DB:db-editorial-arme-dague-du-relais",
+    "name": "DB:db-editorial-arme-dague-du-relais",
+    "query": "DB:db-editorial-arme-dague-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-dague-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://tse1.mm.bing.net/th/id/OIP.hhBW6gB81-DeOI3qJ8e8HQHaEK?w=333&h=187&c=7&r=0&o=7&pid=1.7&rm=3",
+    "size": 13282
+  },
+  {
+    "id": "DB:db-editorial-arme-arbalete-du-relais",
+    "name": "DB:db-editorial-arme-arbalete-du-relais",
+    "query": "DB:db-editorial-arme-arbalete-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-arme-arbalete-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i5.walmartimages.com/seo/Sony-PlayStation-5-PS5-Disc-Console-Slim_20785f28-4770-431e-a43f-626f79505c31.5804d76023f90d099f6d3ecd476948eb.jpeg",
+    "size": 13698
+  },
+  {
+    "id": "DB:db-armure-uniforme-ginyu",
+    "name": "DB:db-armure-uniforme-ginyu",
+    "query": "DB:db-armure-uniforme-ginyu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-armure-uniforme-ginyu.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.pinimg.com/originals/fd/31/af/fd31afc4fcd115f3aa2b2261cb3a9119.jpg",
+    "size": 43064
+  },
+  {
+    "id": "DB:db-editorial-armure-veste-du-relais",
+    "name": "DB:db-editorial-armure-veste-du-relais",
+    "query": "DB:db-editorial-armure-veste-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-veste-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://img.freepik.com/vecteurs-premium/noel-pikachu-illustration-vectorielle-etage-2_764382-27180.jpg",
+    "size": 22876
+  },
+  {
+    "id": "DB:db-editorial-armure-cuirasse-du-relais",
+    "name": "DB:db-editorial-armure-cuirasse-du-relais",
+    "query": "DB:db-editorial-armure-cuirasse-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-cuirasse-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://s2.dmcdn.net/v/XHpWw1fxFEEGQNbzD/x720",
+    "size": 23988
+  },
+  {
+    "id": "DB:db-editorial-armure-epaulieres-du-relais",
+    "name": "DB:db-editorial-armure-epaulieres-du-relais",
+    "query": "DB:db-editorial-armure-epaulieres-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-armure-epaulieres-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://c8.alamy.com/comp/3G8MRJF/lisa-bonet-at-the-world-premiere-of-the-feature-film-dune-part-three-at-the-tcl-chinese-theatre-los-angeles-december-2-2026-3G8MRJF.jpg",
+    "size": 50114
+  },
+  {
+    "id": "DB:db-outil-anneau-du-temps",
+    "name": "DB:db-outil-anneau-du-temps",
+    "query": "DB:db-outil-anneau-du-temps anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-anneau-du-temps.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-outil-balise-de-namek",
+    "name": "DB:db-outil-balise-de-namek",
+    "query": "DB:db-outil-balise-de-namek anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-balise-de-namek.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://handsgallery.com/wp-content/uploads/2023/07/66f2e6b6450d1ba54983a95528504291496d3633b34707c7085d622f387416b5.jpeg",
+    "size": 33222
+  },
+  {
+    "id": "DB:db-outil-capsule-de-moto",
+    "name": "DB:db-outil-capsule-de-moto",
+    "query": "DB:db-outil-capsule-de-moto anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-capsule-de-moto.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://p4.wallpaperbetter.com/wallpaper/752/487/660/shoes-sports-black-background-football-wallpaper-preview.jpg",
+    "size": 21042
+  },
+  {
+    "id": "DB:db-outil-capsule-hoi-poi",
+    "name": "DB:db-outil-capsule-hoi-poi",
+    "query": "DB:db-outil-capsule-hoi-poi anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-capsule-hoi-poi.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.ytimg.com/vi/d91Z83RAv9o/maxresdefault.jpg",
+    "size": 43478
+  },
+  {
+    "id": "DB:db-outil-sceau-du-mafuba",
+    "name": "DB:db-outil-sceau-du-mafuba",
+    "query": "DB:db-outil-sceau-du-mafuba anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-sceau-du-mafuba.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://lematindalgerie.com/wp-content/uploads/2018/04/999244-000_m76zl.jpg?itok=1MNDv4uI",
+    "size": 56586
+  },
+  {
+    "id": "DB:db-outil-scouter-d-elite",
+    "name": "DB:db-outil-scouter-d-elite",
+    "query": "DB:db-outil-scouter-d-elite anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-scouter-d-elite.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.actustars.fr/wp-content/uploads/2026/06/Shana-Loustau-journaliste-et-chroniqueuse-francaise.jpg",
+    "size": 29958
+  },
+  {
+    "id": "DB:db-outil-balise-de-riposte",
+    "name": "DB:db-outil-balise-de-riposte",
+    "query": "DB:db-outil-balise-de-riposte anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-balise-de-riposte.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.gutjahr.com/Bilder/Produktaufbauten/Drainroste/1154/image-thumb__1154__system-complete-system/AquaDrain_FLEX_Produktaufbau@2x.png",
+    "size": 44026
+  },
+  {
+    "id": "DB:db-outil-boussole-des-kaio",
+    "name": "DB:db-outil-boussole-des-kaio",
+    "query": "DB:db-outil-boussole-des-kaio anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-boussole-des-kaio.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.f1g.fr/media/gala/1200x630_crop/2022/04/14/1730fb03-37ad-4ee0-8900-b353d1d8cb90.jpeg",
+    "size": 27408
+  },
+  {
+    "id": "DB:db-outil-bracelet-de-bulma",
+    "name": "DB:db-outil-bracelet-de-bulma",
+    "query": "DB:db-outil-bracelet-de-bulma anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-bracelet-de-bulma.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://thumbs.dreamstime.com/b/vibrant-colorful-mural-depicting-diverse-group-people-celebrating-togetherness-community-artwork-features-wide-array-405606469.jpg",
+    "size": 71890
+  },
+  {
+    "id": "DB:db-outil-module-de-gravite",
+    "name": "DB:db-outil-module-de-gravite",
+    "query": "DB:db-outil-module-de-gravite anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-module-de-gravite.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://saintmalo-spa.fr/wp-content/uploads/2019/10/1-femelle-1.jpg",
+    "size": 76994
+  },
+  {
+    "id": "DB:db-outil-scouter-de-raditz",
+    "name": "DB:db-outil-scouter-de-raditz",
+    "query": "DB:db-outil-scouter-de-raditz anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-scouter-de-raditz.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://d2p1cf6997m1ir.cloudfront.net/media/thumbnails/05/6d/056dd6fd6f4724bff91aca783df539d0.webp",
+    "size": 62872
+  },
+  {
+    "id": "DB:db-outil-machine-de-gravite-item",
+    "name": "DB:db-outil-machine-de-gravite-item",
+    "query": "DB:db-outil-machine-de-gravite-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-machine-de-gravite-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://m2.jardinetsaisons.fr/13311-thickbox_default/kit-tuyau-microporeux-lifecell-20-metres.jpg",
+    "size": 133370
+  },
+  {
+    "id": "DB:db-outil-satellite-de-pilaf",
+    "name": "DB:db-outil-satellite-de-pilaf",
+    "query": "DB:db-outil-satellite-de-pilaf anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-satellite-de-pilaf.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://cdn-s-www.republicain-lorrain.fr/images/b1fa2547-4058-4697-a885-29a7b78208b7/NW_raw/le-docteur-alain-ferretti-etait-ponctuellement-remplace-par-sophie-rundstadler-photo-rl-cedric-brout-1678995032.jpg",
+    "size": 34114
+  },
+  {
+    "id": "DB:db-outil-amplificateur-de-ki",
+    "name": "DB:db-outil-amplificateur-de-ki",
+    "query": "DB:db-outil-amplificateur-de-ki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-amplificateur-de-ki.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://global-uploads.webflow.com/5e157548d6f7910beea4e2d6/635a95f7c27d130bd1c9d592_oPRfC3an70m5XzoiFkhSU95TTroHffn_G2PHxNfXIkXeK2js6idPoJ5tDstrP9GE3Kb3ec2WLmcDx-8JnVh88a69r91e1_zY9N3nBxElv0TMCE-fDC5ZQwwMzXPx2DcVX4yF5Ulyeg0lgam3b_U0rfnZwY5deyo1_lFU32uu0nqoM85JZpxNhFev.png",
+    "size": 4418
+  },
+  {
+    "id": "DB:db-outil-bulma-s-dragon-radar-item",
+    "name": "DB:db-outil-bulma-s-dragon-radar-item",
+    "query": "DB:db-outil-bulma-s-dragon-radar-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-bulma-s-dragon-radar-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://ds.static.rtbf.be/article/image/1920x1080/8/1/d/85f75fc9e18ea0a5b112a285a295f2e2-1721832540.jpg",
+    "size": 78518
+  },
+  {
+    "id": "DB:db-outil-capsule-d-observation",
+    "name": "DB:db-outil-capsule-d-observation",
+    "query": "DB:db-outil-capsule-d-observation anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-capsule-d-observation.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://gokuraku.es/164518-superlarge_default/demon-slayer-kimetsu-no-yaiba-figuarts-zero-startune-tanjiro-kamado-awakening-to-the-transparent-world.jpg",
+    "size": 15958
+  },
+  {
+    "id": "DB:db-outil-detecteur-de-puissance-item",
+    "name": "DB:db-outil-detecteur-de-puissance-item",
+    "query": "DB:db-outil-detecteur-de-puissance-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-detecteur-de-puissance-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://pbs.twimg.com/media/HLdZU7paQAEq4h9.jpg",
+    "size": 42338
+  },
+  {
+    "id": "DB:db-outil-cellule-de-regeneration",
+    "name": "DB:db-outil-cellule-de-regeneration",
+    "query": "DB:db-outil-cellule-de-regeneration anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-cellule-de-regeneration.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-outil-navette-de-capsule-corp-item",
+    "name": "DB:db-outil-navette-de-capsule-corp-item",
+    "query": "DB:db-outil-navette-de-capsule-corp-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-navette-de-capsule-corp-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://tse3.mm.bing.net/th/id/OIF.gCOUOsGMPaMNGMJmiRCoyw?w=333&h=187&c=7&r=0&o=7&pid=1.7&rm=3",
+    "size": 18652
+  },
+  {
+    "id": "DB:db-outil-projecteur-capsule-corp",
+    "name": "DB:db-outil-projecteur-capsule-corp",
+    "query": "DB:db-outil-projecteur-capsule-corp anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-projecteur-capsule-corp.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://cdn-s-www.ledauphine.com/images/35F154A8-7AE1-420F-9B2A-8870FC2834F1/NW_raw/l-equipe-qui-accompagne-les-enfants-dans-la-creation-d-un-court-metrage-entre-documentaire-et-fiction-melanie-jossier-emmanuel-assayah-wadee-hanani-et-anne-dominique-blanc-photo-melanie-jossier-1709056829.jpg",
+    "size": 45078
+  },
+  {
+    "id": "DB:db-outil-turban-leste-de-piccolo",
+    "name": "DB:db-outil-turban-leste-de-piccolo",
+    "query": "DB:db-outil-turban-leste-de-piccolo anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-turban-leste-de-piccolo.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://cdn.generationvoyage.fr/2022/10/cabane-dans-les-arbres-bretagne-2-.png",
+    "size": 70488
+  },
+  {
+    "id": "DB:db-outil-telecommande-des-cyborgs",
+    "name": "DB:db-outil-telecommande-des-cyborgs",
+    "query": "DB:db-outil-telecommande-des-cyborgs anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-telecommande-des-cyborgs.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://trobairiz.fr/wp-content/uploads/2021/05/Loup-Garou.jpg",
+    "size": 14828
+  },
+  {
+    "id": "DB:db-outil-dispositif-de-transmission",
+    "name": "DB:db-outil-dispositif-de-transmission",
+    "query": "DB:db-outil-dispositif-de-transmission anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-dispositif-de-transmission.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://cdn.pixabay.com/photo/2015/10/12/23/57/spain-985372_640.jpg",
+    "size": 76206
+  },
+  {
+    "id": "DB:db-outil-machine-a-remonter-le-temps-item",
+    "name": "DB:db-outil-machine-a-remonter-le-temps-item",
+    "query": "DB:db-outil-machine-a-remonter-le-temps-item anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-machine-a-remonter-le-temps-item.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "http://mondecarte.o.m.f.unblog.fr/files/2014/11/carte-du-monde.png",
+    "size": 42790
+  },
+  {
+    "id": "DB:db-outil-horloge-de-la-salle-du-temps",
+    "name": "DB:db-outil-horloge-de-la-salle-du-temps",
+    "query": "DB:db-outil-horloge-de-la-salle-du-temps anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-horloge-de-la-salle-du-temps.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-outil-scanner-de-la-patrouille-galactique",
+    "name": "DB:db-outil-scanner-de-la-patrouille-galactique",
+    "query": "DB:db-outil-scanner-de-la-patrouille-galactique anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-outil-scanner-de-la-patrouille-galactique.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://magazine.culturius.com/wp-content/uploads/2023/10/leuven_10416_xl.jpg",
+    "size": 85742
+  },
+  {
+    "id": "DB:db-editorial-outil-boussole-du-relais",
+    "name": "DB:db-editorial-outil-boussole-du-relais",
+    "query": "DB:db-editorial-outil-boussole-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-boussole-du-relais.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-editorial-outil-lentille-du-relais",
+    "name": "DB:db-editorial-outil-lentille-du-relais",
+    "query": "DB:db-editorial-outil-lentille-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-lentille-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://cdn-s-www.vosgesmatin.fr/images/9F9D8C18-99C6-4EDB-94A3-43F21C73316A/NW_raw/arrivee-d-un-patient-atteint-de-coronavirus-aux-urgences-de-la-polyclinique-de-gentilly-pres-de-nancy-pour-le-diriger-au-sein-du-service-de-reanimation-ou-six-lits-sont-disponibles-photo-er-alexandre-marchi-1584653940.jpg",
+    "size": 51828
+  },
+  {
+    "id": "DB:db-editorial-outil-sifflet-du-relais",
+    "name": "DB:db-editorial-outil-sifflet-du-relais",
+    "query": "DB:db-editorial-outil-sifflet-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-sifflet-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://decorexpro.com/images/article/thumb/718-0/2018/02/cherdachnye-lyuki-vidy-i-osobennosti-ustanovki-6.jpg",
+    "size": 23032
+  },
+  {
+    "id": "DB:db-editorial-outil-balise-du-relais",
+    "name": "DB:db-editorial-outil-balise-du-relais",
+    "query": "DB:db-editorial-outil-balise-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-balise-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://www.imprimercoloriage.com/wp-content/uploads/2022/08/coloriage-maison-noel-6-768x434.jpg",
+    "size": 50092
+  },
+  {
+    "id": "DB:db-editorial-outil-parchemin-du-relais",
+    "name": "DB:db-editorial-outil-parchemin-du-relais",
+    "query": "DB:db-editorial-outil-parchemin-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-parchemin-du-relais.webp",
+    "kind": "equip",
+    "ok": false,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "DB:db-editorial-outil-corde-du-relais",
+    "name": "DB:db-editorial-outil-corde-du-relais",
+    "query": "DB:db-editorial-outil-corde-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-corde-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://timbresfrance.net/wp-content/image/Collection_exceptionnelle_du_premier_timbre_de_France_Ceres_20c_noir_de_1849_03_hbwq.jpg",
+    "size": 38162
+  },
+  {
+    "id": "DB:db-editorial-outil-grapin-du-relais",
+    "name": "DB:db-editorial-outil-grapin-du-relais",
+    "query": "DB:db-editorial-outil-grapin-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-grapin-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://assets.st-note.com/img/1692070149890-DcuObIhYmE.png?width=1200",
+    "size": 66178
+  },
+  {
+    "id": "DB:db-editorial-outil-insigne-du-relais",
+    "name": "DB:db-editorial-outil-insigne-du-relais",
+    "query": "DB:db-editorial-outil-insigne-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-insigne-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://img.freepik.com/vecteurs-premium/trou-dechire-dans-feuille-papier-fond-transparent_257312-1024.jpg?w=2000",
+    "size": 9362
+  },
+  {
+    "id": "DB:db-editorial-outil-trousse-du-relais",
+    "name": "DB:db-editorial-outil-trousse-du-relais",
+    "query": "DB:db-editorial-outil-trousse-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-trousse-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.ytimg.com/vi/dVim71pGaBg/maxresdefault.jpg",
+    "size": 26870
+  },
+  {
+    "id": "DB:db-editorial-outil-sceau-du-relais",
+    "name": "DB:db-editorial-outil-sceau-du-relais",
+    "query": "DB:db-editorial-outil-sceau-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-sceau-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://pbs.twimg.com/media/HI-Q9BubcAAKhPe.jpg",
+    "size": 29656
+  },
+  {
+    "id": "DB:db-editorial-outil-chronometre-du-relais",
+    "name": "DB:db-editorial-outil-chronometre-du-relais",
+    "query": "DB:db-editorial-outil-chronometre-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-chronometre-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://tse2.mm.bing.net/th/id/OIP.zXnRqZXObn235khO5bDcBQHaLE?w=187&h=280&c=7&r=0&o=7&pid=1.7&rm=3",
+    "size": 12484
+  },
+  {
+    "id": "DB:db-editorial-outil-eclaireur-du-relais",
+    "name": "DB:db-editorial-outil-eclaireur-du-relais",
+    "query": "DB:db-editorial-outil-eclaireur-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-eclaireur-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://goodmorning-hoian.com/wp-content/uploads/position-col-des-nuages-vietnam.jpg",
+    "size": 32860
+  },
+  {
+    "id": "DB:db-editorial-outil-bracelet-du-relais",
+    "name": "DB:db-editorial-outil-bracelet-du-relais",
+    "query": "DB:db-editorial-outil-bracelet-du-relais anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-editorial-outil-bracelet-du-relais.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://images.carsguide.com.au/image/upload/c_fit,h_810,w_1215,f_auto,t_cg_base/v1/editorial/2025-Alfa-Romeo-Junior-Elettrica-Veloce-208-SUV-Red-1200x800-(1).jpg",
+    "size": 47454
+  },
+  {
+    "id": "DB:db-consommable-essence-de-ki",
+    "name": "DB:db-consommable-essence-de-ki",
+    "query": "DB:db-consommable-essence-de-ki anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-consommable-essence-de-ki.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://img.freepik.com/vecteurs-premium/drapeau-iran-couleur-originale_967740-1189.jpg?w=996",
+    "size": 19648
+  },
+  {
+    "id": "DB:db-consommable-haricot-senzu",
+    "name": "DB:db-consommable-haricot-senzu",
+    "query": "DB:db-consommable-haricot-senzu anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-consommable-haricot-senzu.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://file.hstatic.net/200000456445/file/new-balance-574-core-327-9060-ba89f7fc0b224fb889136b829166103c_c5015ee0eab249749e71a14fc3c6b8f8_2048x2048.jpg",
+    "size": 69134
+  },
+  {
+    "id": "DB:db-consommable-senzu-partage",
+    "name": "DB:db-consommable-senzu-partage",
+    "query": "DB:db-consommable-senzu-partage anime item weapon artifact transparent",
+    "dest": "assets/v43/objects/DB:db-consommable-senzu-partage.webp",
+    "kind": "equip",
+    "ok": true,
+    "url": "https://i.pinimg.com/736x/90/8b/2c/908b2cf2ada2ae5ca26bd3766d0349d8.jpg",
+    "size": 57540
+  }
+]

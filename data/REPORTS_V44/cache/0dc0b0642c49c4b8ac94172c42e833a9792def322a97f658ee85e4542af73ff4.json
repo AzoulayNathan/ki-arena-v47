@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 612386,
+        "ns": 0,
+        "title": "Piglion",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472495,
+        "length": 2543,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Piglion",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Piglion?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Piglion",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Piglion Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piglion Coloré.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piglion Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Piglion Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

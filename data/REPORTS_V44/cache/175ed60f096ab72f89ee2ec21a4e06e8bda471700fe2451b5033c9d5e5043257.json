@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Fugetsu Hui Guo Rou",
+        "pageid": 30295,
+        "size": 40135,
+        "wordcount": 6607,
+        "snippet": "",
+        "timestamp": "2026-10-31T09:25:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fugetsu Hui Guo Rou/Image Gallery",
+        "pageid": 65315,
+        "size": 3868,
+        "wordcount": 581,
+        "snippet": "",
+        "timestamp": "2024-10-30T06:47:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kacho Hui Guo Rou",
+        "pageid": 30293,
+        "size": 39122,
+        "wordcount": 6383,
+        "snippet": "",
+        "timestamp": "2026-08-22T13:38:30Z"
+      }
+    ]
+  }
+}

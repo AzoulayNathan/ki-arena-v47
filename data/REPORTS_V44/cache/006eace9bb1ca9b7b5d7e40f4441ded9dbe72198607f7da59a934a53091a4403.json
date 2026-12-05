@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shu",
+        "pageid": 2916,
+        "size": 28198,
+        "wordcount": 4491,
+        "snippet": "",
+        "timestamp": "2026-11-23T14:45:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shu/Gallery",
+        "pageid": 679974,
+        "size": 6089,
+        "wordcount": 1022,
+        "snippet": "",
+        "timestamp": "2026-11-26T03:19:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sasanishiki",
+        "pageid": 135324,
+        "size": 5989,
+        "wordcount": 891,
+        "snippet": "",
+        "timestamp": "2026-09-22T01:55:34Z"
+      }
+    ]
+  }
+}

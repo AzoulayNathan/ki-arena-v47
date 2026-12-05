@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Skypiea",
+        "pageid": 2133,
+        "size": 16089,
+        "wordcount": 2481,
+        "snippet": "",
+        "timestamp": "2026-11-23T09:28:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Devil Fruit",
+        "pageid": 324425,
+        "size": 93541,
+        "wordcount": 14931,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:44:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Enel",
+        "pageid": 1957,
+        "size": 57371,
+        "wordcount": 9392,
+        "snippet": "",
+        "timestamp": "2026-11-28T20:27:29Z"
+      }
+    ]
+  }
+}

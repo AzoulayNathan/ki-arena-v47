@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hody Jones",
+        "pageid": 4529,
+        "size": 19715,
+        "wordcount": 3142,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:32:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Trident",
+        "pageid": 24042,
+        "size": 1698,
+        "wordcount": 241,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:32:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ministre dextre",
+        "pageid": 58045,
+        "size": 16381,
+        "wordcount": 2721,
+        "snippet": "",
+        "timestamp": "2026-10-12T09:39:09Z"
+      }
+    ]
+  }
+}

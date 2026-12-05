@@ -1,0 +1,157 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 25978,
+        "ns": 6,
+        "title": "File:Sarah.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 674766,
+            "width": 657,
+            "height": 768,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/f/fd/Sarah.png/revision/latest?cb=20220418000748",
+            "thumbwidth": 657,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/f/fd/Sarah.png/revision/latest?cb=20220418000748",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Sarah.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=25978",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-04-18T00:07:48Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sarah",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 49886,
+        "ns": 6,
+        "title": "File:Female.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4767,
+            "width": 400,
+            "height": 400,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "thumbwidth": 400,
+            "thumbheight": 400,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/9/99/Female.png/revision/latest?cb=20151105095053",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Female.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49886",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:50:53Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Female",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73786,
+        "ns": 6,
+        "title": "File:France Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:France_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:49:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "France Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 91069,
+        "ns": 6,
+        "title": "File:Saramanga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 50693,
+            "width": 285,
+            "height": 442,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/52/Saramanga.png/revision/latest?cb=20221106232812",
+            "thumbwidth": 285,
+            "thumbheight": 442,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/52/Saramanga.png/revision/latest?cb=20221106232812",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Saramanga.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=91069",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-06T23:28:12Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Saramanga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 91109,
+        "ns": 6,
+        "title": "File:Sarahair1999.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1207746,
+            "width": 1440,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/8/83/Sarahair1999.png/revision/latest/scale-to-width-down/768?cb=20221202071750",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/8/83/Sarahair1999.png/revision/latest?cb=20221202071750",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Sarahair1999.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=91109",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-12-02T07:17:50Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sarahair1999",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

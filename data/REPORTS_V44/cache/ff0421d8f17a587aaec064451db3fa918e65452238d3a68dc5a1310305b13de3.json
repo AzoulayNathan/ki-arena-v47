@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Royal Guard",
+        "pageid": 6344,
+        "size": 14493,
+        "wordcount": 2124,
+        "snippet": "",
+        "timestamp": "2026-10-07T02:52:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece (Live-Action Series)",
+        "pageid": 301990,
+        "size": 61888,
+        "wordcount": 8665,
+        "snippet": "",
+        "timestamp": "2026-12-03T23:15:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dressrosa",
+        "pageid": 161471,
+        "size": 30736,
+        "wordcount": 4721,
+        "snippet": "",
+        "timestamp": "2026-09-12T20:18:11Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114283,
+        "ns": 6,
+        "title": "File:403 - Worio.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 353082,
+            "width": 603,
+            "height": 492,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/55/403_-_Worio.png/revision/latest?cb=20241022015542",
+            "thumbwidth": 603,
+            "thumbheight": 492,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/55/403_-_Worio.png/revision/latest?cb=20241022015542",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:403_-_Worio.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114283",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-22T01:55:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "403 - Worio",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 114330,
+        "ns": 6,
+        "title": "File:Chap 403 - Kaiser and Worio.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1016296,
+            "width": 1297,
+            "height": 1151,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/c/ce/Chap_403_-_Kaiser_and_Worio.png/revision/latest/scale-to-width-down/768?cb=20241030205324",
+            "thumbwidth": 768,
+            "thumbheight": 682,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/c/ce/Chap_403_-_Kaiser_and_Worio.png/revision/latest?cb=20241030205324",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_403_-_Kaiser_and_Worio.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=114330",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-30T20:53:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 403 - Kaiser and Worio",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

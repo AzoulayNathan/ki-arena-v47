@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 348096,
+        "ns": 6,
+        "title": "File:Chokyumei-no Chosuke Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 448357,
+            "width": 471,
+            "height": 866,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/21/Chokyumei-no_Chosuke_Anime_Infobox.png/revision/latest?cb=20240911050808",
+            "thumbwidth": 471,
+            "thumbheight": 866,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/21/Chokyumei-no_Chosuke_Anime_Infobox.png/revision/latest?cb=20240911050808",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Chokyumei-no_Chosuke_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348096",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-11T05:08:08Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chokyumei-no Chosuke Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 348097,
+        "ns": 6,
+        "title": "File:Chokyumei-no Chosuke Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 47552,
+            "width": 114,
+            "height": 221,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/13/Chokyumei-no_Chosuke_Manga_Infobox.png/revision/latest?cb=20240911050810",
+            "thumbwidth": 114,
+            "thumbheight": 221,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/13/Chokyumei-no_Chosuke_Manga_Infobox.png/revision/latest?cb=20240911050810",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Chokyumei-no_Chosuke_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348097",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-11T05:08:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chokyumei-no Chosuke Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

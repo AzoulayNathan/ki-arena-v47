@@ -1,0 +1,553 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Octopus Mash",
+        "to": "Mash"
+      },
+      {
+        "from": "Elio",
+        "to": "Erio"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Capone Pets",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Capone_Pets",
+        "editurl": "https://onepiece.fandom.com/wiki/Capone_Pets?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Capone_Pets"
+      },
+      {
+        "ns": 0,
+        "title": "Sodom et Gomorrhe",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sodom_et_Gomorrhe",
+        "editurl": "https://onepiece.fandom.com/wiki/Sodom_et_Gomorrhe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sodom_et_Gomorrhe"
+      },
+      {
+        "ns": 0,
+        "title": "Carotte",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Carotte",
+        "editurl": "https://onepiece.fandom.com/wiki/Carotte?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Carotte"
+      },
+      {
+        "ns": 0,
+        "title": "Zunesh",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Zunesh",
+        "editurl": "https://onepiece.fandom.com/wiki/Zunesh?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Zunesh"
+      },
+      {
+        "pageid": 3545,
+        "ns": 0,
+        "title": "Miss Tuesday",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2127852,
+        "length": 1942,
+        "fullurl": "https://onepiece.fandom.com/wiki/Miss_Tuesday",
+        "editurl": "https://onepiece.fandom.com/wiki/Miss_Tuesday?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Miss_Tuesday",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Miss Tuesday Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 36666,
+        "ns": 0,
+        "title": "Pekkori",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2071551,
+        "length": 4694,
+        "fullurl": "https://onepiece.fandom.com/wiki/Pekkori",
+        "editurl": "https://onepiece.fandom.com/wiki/Pekkori?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pekkori",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Pekkori Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pekkori Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pekkori Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 46275,
+        "ns": 0,
+        "title": "Mash",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1966303,
+        "length": 3165,
+        "fullurl": "https://onepiece.fandom.com/wiki/Mash",
+        "editurl": "https://onepiece.fandom.com/wiki/Mash?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Mash",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Mash (Octopus) in Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mash Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mash in Movie 11.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51788,
+        "ns": 0,
+        "title": "Cands",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108366,
+        "length": 3562,
+        "fullurl": "https://onepiece.fandom.com/wiki/Cands",
+        "editurl": "https://onepiece.fandom.com/wiki/Cands?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cands",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Cands Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cands Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cands Navy.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cands Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 203410,
+        "ns": 0,
+        "title": "Damask",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2085979,
+        "length": 3796,
+        "fullurl": "https://onepiece.fandom.com/wiki/Damask",
+        "editurl": "https://onepiece.fandom.com/wiki/Damask?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Damask",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Damask's Flamethrower.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Damask Anime Full Body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Damask Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Damask Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hakuba Defeats D Block Competitors.png"
+          }
+        ]
+      },
+      {
+        "pageid": 258583,
+        "ns": 0,
+        "title": "Uholisia",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2128712,
+        "length": 3630,
+        "fullurl": "https://onepiece.fandom.com/wiki/Uholisia",
+        "editurl": "https://onepiece.fandom.com/wiki/Uholisia?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Uholisia",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:SBS77 5 Uholisia.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uholisia Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uholisia Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uholisia Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uholisia in the Anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 285974,
+        "ns": 0,
+        "title": "Rabiyan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2117126,
+        "length": 5528,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rabiyan",
+        "editurl": "https://onepiece.fandom.com/wiki/Rabiyan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rabiyan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Pudding Bounty Rush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pudding Clear a Path Using Flashback.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rabiyan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rabiyan Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 295756,
+        "ns": 0,
+        "title": "Jigra",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2124318,
+        "length": 5555,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jigra",
+        "editurl": "https://onepiece.fandom.com/wiki/Jigra?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jigra",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jigra's Death.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jigra Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jigra Burning Will.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jigra Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301753,
+        "ns": 0,
+        "title": "Hublot",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2069701,
+        "length": 4453,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hublot",
+        "editurl": "https://onepiece.fandom.com/wiki/Hublot?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hublot",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hublot Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hublot Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hublot Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310853,
+        "ns": 0,
+        "title": "Charlotte Prim",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126072,
+        "length": 4639,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Prim",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Prim?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Prim",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Prim Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Prim Manga Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Prim Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prim Cover Story Outfit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Prim Mirror Luffy.png"
+          }
+        ]
+      },
+      {
+        "pageid": 312966,
+        "ns": 0,
+        "title": "Candy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107454,
+        "length": 3647,
+        "fullurl": "https://onepiece.fandom.com/wiki/Candy",
+        "editurl": "https://onepiece.fandom.com/wiki/Candy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Candy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Candy Digital Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Candy Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Excessive Justice.png"
+          }
+        ]
+      },
+      {
+        "pageid": 314220,
+        "ns": 0,
+        "title": "Solitaire",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2088309,
+        "length": 5039,
+        "fullurl": "https://onepiece.fandom.com/wiki/Solitaire",
+        "editurl": "https://onepiece.fandom.com/wiki/Solitaire?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Solitaire",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Solitaire Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Solitaire Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Solitaire Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 322721,
+        "ns": 0,
+        "title": "Erio",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:19:48Z",
+        "lastrevid": 2131054,
+        "length": 3427,
+        "fullurl": "https://onepiece.fandom.com/wiki/Erio",
+        "editurl": "https://onepiece.fandom.com/wiki/Erio?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Erio",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Erio's concept art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erio Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Erio Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 328898,
+        "ns": 0,
+        "title": "Massui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104778,
+        "length": 3255,
+        "fullurl": "https://onepiece.fandom.com/wiki/Massui",
+        "editurl": "https://onepiece.fandom.com/wiki/Massui?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Massui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Luffy Punches Massui.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Massui Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Massui Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329380,
+        "ns": 0,
+        "title": "Saikoro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104782,
+        "length": 1312,
+        "fullurl": "https://onepiece.fandom.com/wiki/Saikoro",
+        "editurl": "https://onepiece.fandom.com/wiki/Saikoro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Saikoro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Saikoro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Saikoro Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330775,
+        "ns": 0,
+        "title": "Hanji",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104819,
+        "length": 1726,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hanji",
+        "editurl": "https://onepiece.fandom.com/wiki/Hanji?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hanji",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hanji Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hanji Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

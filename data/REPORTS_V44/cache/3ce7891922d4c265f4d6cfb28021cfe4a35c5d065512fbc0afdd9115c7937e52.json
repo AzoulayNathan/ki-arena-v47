@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ninja Murasaki",
+        "pageid": 3330,
+        "size": 27230,
+        "wordcount": 4223,
+        "snippet": "",
+        "timestamp": "2026-10-14T06:00:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Murasaki Brothers",
+        "pageid": 20145,
+        "size": 15382,
+        "wordcount": 2337,
+        "snippet": "",
+        "timestamp": "2026-04-02T04:20:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ninja Murasaki is Coming!",
+        "pageid": 5637,
+        "size": 9234,
+        "wordcount": 1453,
+        "snippet": "",
+        "timestamp": "2026-11-02T16:19:55Z"
+      }
+    ]
+  }
+}

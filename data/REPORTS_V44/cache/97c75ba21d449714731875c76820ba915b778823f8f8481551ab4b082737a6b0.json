@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2742,
+        "ns": 6,
+        "title": "Fichier:Umi Gamé.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 348528,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/b/b0/Umi_Gam%C3%A9.png/revision/latest?cb=20130528122139&path-prefix=fr",
+            "thumbwidth": 640,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/b/b0/Umi_Gam%C3%A9.png/revision/latest?cb=20130528122139&path-prefix=fr",
+            "descriptionurl": "https://dragonball.fandom.com/fr/wiki/Fichier:Umi_Gam%C3%A9.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/fr/index.php?curid=2742",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-05-28T12:21:39Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Umi Gamé",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

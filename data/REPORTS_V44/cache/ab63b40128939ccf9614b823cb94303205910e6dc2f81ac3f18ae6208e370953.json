@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 330772,
+        "ns": 6,
+        "title": "File:Sandayu Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 76390,
+            "width": 326,
+            "height": 371,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d0/Sandayu_Manga_Infobox.png/revision/latest?cb=20211007090617",
+            "thumbwidth": 326,
+            "thumbheight": 371,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d0/Sandayu_Manga_Infobox.png/revision/latest?cb=20211007090617",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Sandayu_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330772",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-07T09:06:17Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sandayu Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 330773,
+        "ns": 6,
+        "title": "File:Sandayu Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 493910,
+            "width": 755,
+            "height": 678,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/3/31/Sandayu_Anime_Infobox.png/revision/latest?cb=20211007090652",
+            "thumbwidth": 755,
+            "thumbheight": 678,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/3/31/Sandayu_Anime_Infobox.png/revision/latest?cb=20211007090652",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Sandayu_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=330773",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-07T09:06:52Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sandayu Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

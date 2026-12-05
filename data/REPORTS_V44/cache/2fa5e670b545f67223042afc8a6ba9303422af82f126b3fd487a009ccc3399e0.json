@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mr. 12",
+        "pageid": 3550,
+        "size": 1801,
+        "wordcount": 238,
+        "snippet": "",
+        "timestamp": "2026-02-03T16:13:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mr. 11",
+        "pageid": 3015,
+        "size": 5599,
+        "wordcount": 808,
+        "snippet": "",
+        "timestamp": "2026-04-09T14:07:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mr. 6",
+        "pageid": 3250,
+        "size": 2148,
+        "wordcount": 297,
+        "snippet": "",
+        "timestamp": "2026-02-03T16:11:41Z"
+      }
+    ]
+  }
+}

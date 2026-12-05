@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77915,
+        "ns": 0,
+        "title": "Umanma",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 423937,
+        "length": 3301,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Umanma",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Umanma?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Umanma",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Umanma SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unseen Ability.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jotaro Kujo",
+        "pageid": 2196,
+        "size": 72978,
+        "wordcount": 12385,
+        "snippet": "",
+        "timestamp": "2026-05-17T11:46:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "L'esprit maléfique (OAV)",
+        "pageid": 2642,
+        "size": 4411,
+        "wordcount": 749,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:40:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hierophant Green (OAV)",
+        "pageid": 2644,
+        "size": 5417,
+        "wordcount": 863,
+        "snippet": "",
+        "timestamp": "2023-02-07T11:31:29Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Chief (Tequila Wolf)",
+        "pageid": 355738,
+        "size": 4090,
+        "wordcount": 603,
+        "snippet": "",
+        "timestamp": "2026-07-04T14:15:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tequila Wolf",
+        "pageid": 10871,
+        "size": 5434,
+        "wordcount": 787,
+        "snippet": "",
+        "timestamp": "2025-12-28T19:02:22Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shutai",
+        "pageid": 18036,
+        "size": 2286,
+        "wordcount": 337,
+        "snippet": "",
+        "timestamp": "2025-07-09T20:32:19Z"
+      }
+    ]
+  }
+}

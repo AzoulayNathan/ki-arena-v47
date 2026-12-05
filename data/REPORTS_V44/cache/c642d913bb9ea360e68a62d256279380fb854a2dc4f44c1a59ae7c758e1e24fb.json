@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Future Bulma",
+        "pageid": 16943,
+        "size": 38173,
+        "wordcount": 6272,
+        "snippet": "",
+        "timestamp": "2026-06-03T21:49:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bulma",
+        "pageid": 1691,
+        "size": 25899,
+        "wordcount": 4208,
+        "snippet": "",
+        "timestamp": "2026-10-29T14:15:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "\"Future\" Trunks Saga",
+        "pageid": 551540,
+        "size": 141961,
+        "wordcount": 24302,
+        "snippet": "",
+        "timestamp": "2026-10-29T03:49:58Z"
+      }
+    ]
+  }
+}

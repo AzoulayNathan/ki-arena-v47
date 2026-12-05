@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Décuplés",
+        "pageid": 437635,
+        "size": 16176,
+        "wordcount": 2489,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:13:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Archipel Totto Land",
+        "pageid": 332444,
+        "size": 6305,
+        "wordcount": 935,
+        "snippet": "",
+        "timestamp": "2026-10-29T23:02:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Princesse",
+        "pageid": 73942,
+        "size": 4020,
+        "wordcount": 640,
+        "snippet": "",
+        "timestamp": "2026-02-08T18:18:38Z"
+      }
+    ]
+  }
+}

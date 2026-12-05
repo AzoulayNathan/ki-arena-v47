@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 355738,
+        "ns": 0,
+        "title": "Chief (Tequila Wolf)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2124377,
+        "length": 4090,
+        "fullurl": "https://onepiece.fandom.com/wiki/Chief_(Tequila_Wolf)",
+        "editurl": "https://onepiece.fandom.com/wiki/Chief_(Tequila_Wolf)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Chief_(Tequila_Wolf)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chief (Tequila Wolf) Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chief (Tequila Wolf) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chief (Tequila Wolf) Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tequila Wolf Chief Pajamas.png"
+          }
+        ]
+      }
+    ]
+  }
+}

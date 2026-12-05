@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 114533,
+        "ns": 0,
+        "title": "Narumi McGait",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424250,
+        "length": 4183,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Narumi_McGait",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Narumi_McGait?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Narumi_McGait",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:406 - Love Dial 6700.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Female.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Narumi McGait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

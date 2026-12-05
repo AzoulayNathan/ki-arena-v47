@@ -1,0 +1,28 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 2
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Iggy/fr",
+        "pageid": 126911,
+        "size": 43593,
+        "wordcount": 5748,
+        "snippet": "pas l&#039;attitude arrogante et impertinente <span class=\"searchmatch\">d&#039;Iggy</span>. Polnareff était la cible la plus courante des pitreries <span class=\"searchmatch\">d&#039;Iggy</span> lorsqu&#039;il s&#039;agissait de se faire mordre",
+        "timestamp": "2026-11-22T15:42:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Muhammad Avdol/fr",
+        "pageid": 126665,
+        "size": 25690,
+        "wordcount": 4293,
+        "snippet": "Abdul recruterait plus tard Iggy dans le groupe Joestar et utilisait de la <span class=\"searchmatch\">gomme</span> à café pour le calmer. Après Abdul s&#039;est sacrifié dans la bataille contre",
+        "timestamp": "2026-11-20T01:24:54Z"
+      }
+    ]
+  }
+}

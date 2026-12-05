@@ -1,0 +1,544 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Corlumbus",
+        "to": "Columbus"
+      },
+      {
+        "from": "Charlotte Dragée",
+        "to": "Charlotte Dolce and Dragée"
+      },
+      {
+        "from": "Du Feld",
+        "to": "Lu Feld"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Thorman",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Thorman",
+        "editurl": "https://onepiece.fandom.com/wiki/Thorman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Thorman"
+      },
+      {
+        "ns": 0,
+        "title": "Hoop Slap",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Hoop_Slap",
+        "editurl": "https://onepiece.fandom.com/wiki/Hoop_Slap?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hoop_Slap"
+      },
+      {
+        "ns": 0,
+        "title": "Morge",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Morge",
+        "editurl": "https://onepiece.fandom.com/wiki/Morge?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Morge"
+      },
+      {
+        "ns": 0,
+        "title": "Kangourou-Zèbre",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kangourou-Z%C3%A8bre",
+        "editurl": "https://onepiece.fandom.com/wiki/Kangourou-Z%C3%A8bre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kangourou-Z%C3%A8bre"
+      },
+      {
+        "ns": 0,
+        "title": "Iskatt",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Iskatt",
+        "editurl": "https://onepiece.fandom.com/wiki/Iskatt?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Iskatt"
+      },
+      {
+        "pageid": 2044,
+        "ns": 0,
+        "title": "Jinbe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2130854,
+        "length": 8615,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jinbe",
+        "editurl": "https://onepiece.fandom.com/wiki/Jinbe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jinbe",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinbe Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinbe Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4526,
+        "ns": 0,
+        "title": "Kumadori Yamanbako",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2127634,
+        "length": 2221,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kumadori_Yamanbako",
+        "editurl": "https://onepiece.fandom.com/wiki/Kumadori_Yamanbako?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kumadori_Yamanbako",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kumadori Yamanbako Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 141100,
+        "ns": 0,
+        "title": "Kasa",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2073402,
+        "length": 1668,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kasa",
+        "editurl": "https://onepiece.fandom.com/wiki/Kasa?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kasa",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kasa Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kasa Appears.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kasa Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 275639,
+        "ns": 0,
+        "title": "Columbus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2128693,
+        "length": 3453,
+        "fullurl": "https://onepiece.fandom.com/wiki/Columbus",
+        "editurl": "https://onepiece.fandom.com/wiki/Columbus?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Columbus",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Columbus Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Columbus Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 291778,
+        "ns": 0,
+        "title": "Charlotte Dolce and Dragée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126044,
+        "length": 4246,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Dolce and Dragée Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Dolce and Dragée Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Charlotte Dolce Anime Concept.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Charlotte Dragée Anime Concept.png"
+          }
+        ]
+      },
+      {
+        "pageid": 295732,
+        "ns": 0,
+        "title": "Lu Feld",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T18:29:57Z",
+        "lastrevid": 2101394,
+        "length": 7588,
+        "fullurl": "https://onepiece.fandom.com/wiki/Lu_Feld",
+        "editurl": "https://onepiece.fandom.com/wiki/Lu_Feld?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lu_Feld",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Lu Feld Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lu Feld Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lu Feld Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stussy Shoots Lu Feld.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tea Party Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Younger Lu Feld.png"
+          }
+        ]
+      },
+      {
+        "pageid": 310843,
+        "ns": 0,
+        "title": "Charlotte Hachée",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2126103,
+        "length": 3262,
+        "fullurl": "https://onepiece.fandom.com/wiki/Charlotte_Hach%C3%A9e",
+        "editurl": "https://onepiece.fandom.com/wiki/Charlotte_Hach%C3%A9e?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Charlotte_Hach%C3%A9e",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Charlotte Hachée Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 314084,
+        "ns": 0,
+        "title": "Minatomo (East Blue)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137806,
+        "length": 4953,
+        "fullurl": "https://onepiece.fandom.com/wiki/Minatomo_(East_Blue)",
+        "editurl": "https://onepiece.fandom.com/wiki/Minatomo_(East_Blue)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Minatomo_(East_Blue)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Minatomo (East Blue) Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minatomo (East Blue) Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minatomo in Warship Island.png"
+          }
+        ]
+      },
+      {
+        "pageid": 316135,
+        "ns": 0,
+        "title": "Lemoncheese",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2111953,
+        "length": 3505,
+        "fullurl": "https://onepiece.fandom.com/wiki/Lemoncheese",
+        "editurl": "https://onepiece.fandom.com/wiki/Lemoncheese?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lemoncheese",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Lemoncheese Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lemoncheese Initial Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lemoncheese Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lemoncheese Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329436,
+        "ns": 0,
+        "title": "Furrari",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2122396,
+        "length": 5546,
+        "fullurl": "https://onepiece.fandom.com/wiki/Furrari",
+        "editurl": "https://onepiece.fandom.com/wiki/Furrari?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Furrari",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Furrari's Third Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Furrari Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Furrari Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Furrari Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Furrari Second Color Scheme.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330515,
+        "ns": 0,
+        "title": "Uwattsura",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104829,
+        "length": 2377,
+        "fullurl": "https://onepiece.fandom.com/wiki/Uwattsura",
+        "editurl": "https://onepiece.fandom.com/wiki/Uwattsura?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Uwattsura",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Uwattsura Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Uwattsura Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 337894,
+        "ns": 0,
+        "title": "Sennorikyuru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2019052,
+        "length": 2219,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sennorikyuru",
+        "editurl": "https://onepiece.fandom.com/wiki/Sennorikyuru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sennorikyuru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sennorikyuru Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sennorikyuru Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 348948,
+        "ns": 0,
+        "title": "Sukare Karehosui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2132705,
+        "length": 2960,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sukare_Karehosui",
+        "editurl": "https://onepiece.fandom.com/wiki/Sukare_Karehosui?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sukare_Karehosui",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Sukare Karehosui Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sukare Karehosui Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 350494,
+        "ns": 0,
+        "title": "Ragnir",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:40Z",
+        "lastrevid": 2138502,
+        "length": 17784,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ragnir",
+        "editurl": "https://onepiece.fandom.com/wiki/Ragnir?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ragnir",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Imu Struck By Niflheim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinbe Defends Loki Omen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Loki Strikes Down Harald.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Omen Lightning Clash.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ragnir Hammer Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ragnir Hammer Squirrel Face.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ragnir Hybrid Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ragnir Ice Cloud Creation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ragnir Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ratatoskr Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 356467,
+        "ns": 0,
+        "title": "Hogan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2133922,
+        "length": 3687,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hogan",
+        "editurl": "https://onepiece.fandom.com/wiki/Hogan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hogan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hogan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hogan Demonic Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hogan Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

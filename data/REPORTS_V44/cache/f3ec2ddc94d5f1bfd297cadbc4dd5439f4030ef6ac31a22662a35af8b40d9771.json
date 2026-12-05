@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Kiba (Erbaf)",
+        "pageid": 616409,
+        "size": 4578,
+        "wordcount": 728,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:41:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Erbaf",
+        "pageid": 12774,
+        "size": 30201,
+        "wordcount": 4934,
+        "snippet": "",
+        "timestamp": "2026-07-28T23:07:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Arc Erbaf",
+        "pageid": 615554,
+        "size": 46429,
+        "wordcount": 7760,
+        "snippet": "",
+        "timestamp": "2026-10-11T10:18:40Z"
+      }
+    ]
+  }
+}

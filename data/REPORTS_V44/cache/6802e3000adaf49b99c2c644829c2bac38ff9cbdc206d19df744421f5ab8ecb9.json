@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 287
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yoshikage Kira",
+        "pageid": 4912,
+        "size": 52318,
+        "wordcount": 8949,
+        "snippet": "the <span class=\"searchmatch\">Dust</span> Killer Queen <span class=\"searchmatch\">Bites</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Dust</span> (Tertiary Bomb): Created by a second pierce of <span class=\"searchmatch\">the</span> Arrow, <span class=\"searchmatch\">Bites</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Dust</span> is an independent bomb that implants Killer",
+        "timestamp": "2026-11-25T00:30:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hayato Kawajiri",
+        "pageid": 2040,
+        "size": 28733,
+        "wordcount": 3607,
+        "snippet": "Interrogated by <span class=\"searchmatch\">the</span> Joestar group Suicide attempt stopped by <span class=\"searchmatch\">Bites</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Dust</span> Sent back in time Weeping over <span class=\"searchmatch\">the</span> deaths of <span class=\"searchmatch\">the</span> Joestar group <span class=\"searchmatch\">Bites</span> <span class=\"searchmatch\">The</span> <span class=\"searchmatch\">Dust</span> appears",
+        "timestamp": "2026-11-30T04:10:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Killer Queen",
+        "pageid": 2791,
+        "size": 17956,
+        "wordcount": 3266,
+        "snippet": "the <span class=\"searchmatch\">Dust</span> <span class=\"searchmatch\">Bites</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Dust</span> is Killer Queen&#039;s tertiary bomb. Created by a second pierce of <span class=\"searchmatch\">the</span> Arrow, <span class=\"searchmatch\">Bites</span> <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">Dust</span> is an independent bomb that implants Killer",
+        "timestamp": "2026-12-04T00:51:54Z"
+      }
+    ]
+  }
+}

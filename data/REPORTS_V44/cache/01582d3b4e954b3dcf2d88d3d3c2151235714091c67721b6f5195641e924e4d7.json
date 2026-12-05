@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Saint Ethanbaron V. Nusjuro",
+        "pageid": 609886,
+        "size": 32876,
+        "wordcount": 5199,
+        "snippet": "",
+        "timestamp": "2026-11-01T15:26:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fruit de Ethanbaron V. Nusjuro",
+        "pageid": 614186,
+        "size": 4521,
+        "wordcount": 691,
+        "snippet": "",
+        "timestamp": "2026-11-19T21:17:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Famille Ethanbaron",
+        "pageid": 611602,
+        "size": 1911,
+        "wordcount": 241,
+        "snippet": "",
+        "timestamp": "2025-09-14T15:30:04Z"
+      }
+    ]
+  }
+}

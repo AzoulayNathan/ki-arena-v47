@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Akatsuki",
+        "pageid": 109,
+        "size": 41741,
+        "wordcount": 6560,
+        "snippet": "",
+        "timestamp": "2026-09-29T13:38:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Naruto Shippûden: Ultimate Ninja Storm Revolution",
+        "pageid": 19006,
+        "size": 9569,
+        "wordcount": 1141,
+        "snippet": "",
+        "timestamp": "2024-04-18T10:08:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Naruto x Boruto: Ninja Tribes",
+        "pageid": 38246,
+        "size": 4215,
+        "wordcount": 583,
+        "snippet": "",
+        "timestamp": "2022-12-24T17:45:58Z"
+      }
+    ]
+  }
+}

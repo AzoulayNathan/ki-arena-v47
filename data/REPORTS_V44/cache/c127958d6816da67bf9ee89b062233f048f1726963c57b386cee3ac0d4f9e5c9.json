@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lisa Lisa",
+        "pageid": 2555,
+        "size": 17669,
+        "wordcount": 2815,
+        "snippet": "",
+        "timestamp": "2026-10-27T16:05:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Loggins",
+        "pageid": 2166,
+        "size": 3772,
+        "wordcount": 552,
+        "snippet": "",
+        "timestamp": "2024-03-04T20:53:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pierre rouge d'Aja",
+        "pageid": 7413,
+        "size": 8361,
+        "wordcount": 1355,
+        "snippet": "",
+        "timestamp": "2025-07-18T21:36:38Z"
+      }
+    ]
+  }
+}

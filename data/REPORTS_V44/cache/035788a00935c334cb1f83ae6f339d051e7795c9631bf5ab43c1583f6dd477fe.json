@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Battle Frankies/General Franky",
+        "pageid": 99394,
+        "size": 12865,
+        "wordcount": 1899,
+        "snippet": "",
+        "timestamp": "2025-04-14T15:11:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Franky",
+        "pageid": 1959,
+        "size": 12811,
+        "wordcount": 2104,
+        "snippet": "",
+        "timestamp": "2026-08-27T02:38:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Battle Frankies/BF-37",
+        "pageid": 99775,
+        "size": 21764,
+        "wordcount": 3242,
+        "snippet": "",
+        "timestamp": "2026-07-20T13:12:09Z"
+      }
+    ]
+  }
+}

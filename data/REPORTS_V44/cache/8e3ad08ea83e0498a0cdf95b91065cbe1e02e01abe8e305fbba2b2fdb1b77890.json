@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 341183,
+        "ns": 0,
+        "title": "Pluming",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2112827,
+        "length": 2579,
+        "fullurl": "https://onepiece.fandom.com/wiki/Pluming",
+        "editurl": "https://onepiece.fandom.com/wiki/Pluming?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Pluming",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Pluming Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pluming Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

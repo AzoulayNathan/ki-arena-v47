@@ -1,0 +1,411 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Ryu",
+        "to": "Nen",
+        "tofragment": "Principes avancés"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Goz",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Goz",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Goz?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Goz"
+      },
+      {
+        "ns": 0,
+        "title": "Maenole",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Maenole",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Maenole?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Maenole"
+      },
+      {
+        "ns": 0,
+        "title": "Likke",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Likke",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Likke?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Likke"
+      },
+      {
+        "ns": 0,
+        "title": "Gaftz",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Gaftz",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Gaftz?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Gaftz"
+      },
+      {
+        "ns": 0,
+        "title": "Octopus",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Octopus",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Octopus?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Octopus"
+      },
+      {
+        "ns": 0,
+        "title": "Montreux",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Montreux",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Montreux?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Montreux"
+      },
+      {
+        "ns": 0,
+        "title": "Borizoi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Borizoi",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Borizoi?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Borizoi"
+      },
+      {
+        "ns": 0,
+        "title": "Longhorn Beetle",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Longhorn_Beetle",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Longhorn_Beetle?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Longhorn_Beetle"
+      },
+      {
+        "ns": 0,
+        "title": "Hollow",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Hollow",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Hollow?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Hollow"
+      },
+      {
+        "ns": 0,
+        "title": "Shishito",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Shishito",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Shishito?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Shishito"
+      },
+      {
+        "ns": 0,
+        "title": "Linn",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Linn",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Linn?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Linn"
+      },
+      {
+        "ns": 0,
+        "title": "Grachan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Grachan",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Grachan?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Grachan"
+      },
+      {
+        "ns": 0,
+        "title": "Shark",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Shark",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Shark?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Shark"
+      },
+      {
+        "ns": 0,
+        "title": "Jeet",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Jeet",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Jeet?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Jeet"
+      },
+      {
+        "ns": 0,
+        "title": "Jail (humain, identité antérieure de Meleoron)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Jail_(humain,_identit%C3%A9_ant%C3%A9rieure_de_Meleoron)",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Jail_(humain,_identit%C3%A9_ant%C3%A9rieure_de_Meleoron)?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Jail_(humain,_identit%C3%A9_ant%C3%A9rieure_de_Meleoron)"
+      },
+      {
+        "pageid": 332,
+        "ns": 0,
+        "title": "Nen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-14T15:22:14Z",
+        "lastrevid": 53201,
+        "length": 41322,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Nen",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Nen?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Nen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:120px-AuraExplained.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:180px-Nen Principles.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Biscuit's Ryu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Biscuit ko 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon Ken.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon Killua Zushi Ren.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon Shu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gon Ten.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Génies autour du monde.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hisoka episode 16.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Huntercyclopedia Nen"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:IllumiTenDons.webp"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:JankenRock.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Killua Zetsu.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Killua transmuting electricity.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kurapika Chains.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:LaserNenBall.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Learning by Water Divination.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lovely Ghost Writer 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Pitou EN.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Self imposed restriction.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Shema nen.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Uvogin in Chains.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Wing initie Gon et Killua au Nen.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Wooden Effigy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zushi Gyo 2011.png"
+          }
+        ]
+      },
+      {
+        "pageid": 908,
+        "ns": 0,
+        "title": "Arka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2014-01-31T15:30:05Z",
+        "lastrevid": 7765,
+        "length": 594,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Arka",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Arka?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Arka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Arka.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 949,
+        "ns": 0,
+        "title": "Pongo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2014-01-31T15:26:35Z",
+        "lastrevid": 8084,
+        "length": 557,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Pongo",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Pongo?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Pongo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Pongo.png"
+          }
+        ]
+      },
+      {
+        "pageid": 972,
+        "ns": 0,
+        "title": "Yabibi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2022-12-02T22:45:15Z",
+        "lastrevid": 42629,
+        "length": 1379,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Yabibi",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Yabibi?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Yabibi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Dhfugxu.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Yabibi99.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zksgxgb.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1900,
+        "ns": 0,
+        "title": "Aruto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2015-04-08T13:03:20Z",
+        "lastrevid": 33740,
+        "length": 337,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Aruto",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Aruto?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Aruto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Aruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Leolio.png"
+          }
+        ]
+      }
+    ]
+  }
+}

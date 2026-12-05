@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 49887,
+        "ns": 6,
+        "title": "File:Male.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 21887,
+            "width": 1200,
+            "height": 1200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest/scale-to-width-down/768?cb=20151105095102",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/b/b1/Male.png/revision/latest?cb=20151105095102",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Male.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=49887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-05T09:51:02Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Male",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 73786,
+        "ns": 6,
+        "title": "File:France Flag.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185,
+            "width": 100,
+            "height": 67,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "thumbwidth": 100,
+            "thumbheight": 67,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/5/57/France_Flag.png/revision/latest?cb=20180626124923",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:France_Flag.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=73786",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-26T12:49:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "France Flag",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 84683,
+        "ns": 6,
+        "title": "File:Chap 133 - Vice (p14f5).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39785,
+            "width": 208,
+            "height": 450,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/7/70/Chap_133_-_Vice_%28p14f5%29.png/revision/latest?cb=20191125182722",
+            "thumbwidth": 208,
+            "thumbheight": 450,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/7/70/Chap_133_-_Vice_%28p14f5%29.png/revision/latest?cb=20191125182722",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Chap_133_-_Vice_(p14f5).png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=84683",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-25T18:27:22Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chap 133 - Vice (p14f5)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 84684,
+        "ns": 6,
+        "title": "File:Vice GI Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 22062,
+            "width": 200,
+            "height": 200,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/f/ff/Vice_GI_Portrait.png/revision/latest?cb=20191125182723",
+            "thumbwidth": 200,
+            "thumbheight": 200,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/f/ff/Vice_GI_Portrait.png/revision/latest?cb=20191125182723",
+            "descriptionurl": "https://hunterxhunter.fandom.com/wiki/File:Vice_GI_Portrait.png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/index.php?curid=84684",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-11-25T18:27:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vice GI Portrait",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

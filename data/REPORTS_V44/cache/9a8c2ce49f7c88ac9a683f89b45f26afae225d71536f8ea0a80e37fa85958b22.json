@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Charlotte Kanten",
+        "pageid": 307939,
+        "size": 5024,
+        "wordcount": 737,
+        "snippet": "",
+        "timestamp": "2026-08-30T03:57:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Pudding",
+        "pageid": 281414,
+        "size": 64362,
+        "wordcount": 10499,
+        "snippet": "",
+        "timestamp": "2026-07-16T09:00:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Charlotte Broyé",
+        "pageid": 308458,
+        "size": 6774,
+        "wordcount": 1023,
+        "snippet": "",
+        "timestamp": "2026-07-16T13:07:44Z"
+      }
+    ]
+  }
+}

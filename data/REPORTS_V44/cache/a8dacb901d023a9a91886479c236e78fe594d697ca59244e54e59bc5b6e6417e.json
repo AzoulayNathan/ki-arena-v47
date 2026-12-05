@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cook",
+        "pageid": 3747,
+        "size": 10200,
+        "wordcount": 1594,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:43:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeff",
+        "pageid": 1825,
+        "size": 32293,
+        "wordcount": 5277,
+        "snippet": "",
+        "timestamp": "2026-11-04T19:32:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shinpachi",
+        "pageid": 43886,
+        "size": 1523,
+        "wordcount": 187,
+        "snippet": "",
+        "timestamp": "2024-10-30T21:26:14Z"
+      }
+    ]
+  }
+}

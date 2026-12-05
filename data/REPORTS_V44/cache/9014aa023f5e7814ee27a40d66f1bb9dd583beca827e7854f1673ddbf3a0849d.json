@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Super Shenron",
+        "pageid": 550365,
+        "size": 18170,
+        "wordcount": 2833,
+        "snippet": "",
+        "timestamp": "2026-11-06T16:59:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Syn Shenron",
+        "pageid": 2828,
+        "size": 63685,
+        "wordcount": 10210,
+        "snippet": "",
+        "timestamp": "2026-11-12T06:37:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shenron",
+        "pageid": 1628,
+        "size": 55834,
+        "wordcount": 8924,
+        "snippet": "",
+        "timestamp": "2026-11-26T05:17:45Z"
+      }
+    ]
+  }
+}

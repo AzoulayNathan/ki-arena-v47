@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Art of Weather/Sorcery Clima-Tact",
+        "pageid": 104006,
+        "size": 10180,
+        "wordcount": 1549,
+        "snippet": "",
+        "timestamp": "2026-07-05T23:21:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Art of Weather/Clima-Tact",
+        "pageid": 104008,
+        "size": 17432,
+        "wordcount": 2679,
+        "snippet": "",
+        "timestamp": "2026-07-02T17:41:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nami/Abilities and Powers",
+        "pageid": 65075,
+        "size": 21328,
+        "wordcount": 3389,
+        "snippet": "",
+        "timestamp": "2026-09-17T15:36:34Z"
+      }
+    ]
+  }
+}

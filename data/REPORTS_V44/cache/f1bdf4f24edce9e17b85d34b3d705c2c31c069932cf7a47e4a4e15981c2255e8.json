@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dabra",
+        "pageid": 4977,
+        "size": 8498,
+        "wordcount": 1392,
+        "snippet": "",
+        "timestamp": "2026-06-05T14:25:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dabra (Xeno)",
+        "pageid": 33946,
+        "size": 4094,
+        "wordcount": 580,
+        "snippet": "",
+        "timestamp": "2026-09-19T19:12:34Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dabra (futur)",
+        "pageid": 33925,
+        "size": 1829,
+        "wordcount": 249,
+        "snippet": "",
+        "timestamp": "2026-09-19T19:13:02Z"
+      }
+    ]
+  }
+}

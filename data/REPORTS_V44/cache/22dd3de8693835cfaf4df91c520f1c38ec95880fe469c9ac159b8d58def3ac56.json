@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shosa",
+        "pageid": 590513,
+        "size": 7532,
+        "wordcount": 1140,
+        "snippet": "",
+        "timestamp": "2026-05-28T19:54:40Z"
+      },
+      {
+        "ns": 0,
+        "title": "Raccoon Dog Sleep",
+        "pageid": 670372,
+        "size": 1187,
+        "wordcount": 169,
+        "snippet": "",
+        "timestamp": "2025-05-05T18:30:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nink",
+        "pageid": 590110,
+        "size": 5233,
+        "wordcount": 788,
+        "snippet": "",
+        "timestamp": "2026-05-26T18:56:32Z"
+      }
+    ]
+  }
+}

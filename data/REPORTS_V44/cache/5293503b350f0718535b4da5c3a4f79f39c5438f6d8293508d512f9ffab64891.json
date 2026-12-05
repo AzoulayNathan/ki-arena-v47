@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 615163,
+        "ns": 6,
+        "title": "Fichier:Glutton Bunny Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1086576,
+            "width": 975,
+            "height": 975,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Glutton_Bunny_Portrait.png/revision/latest/scale-to-width-down/768?cb=20260426162014&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 768,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/73/Glutton_Bunny_Portrait.png/revision/latest?cb=20260426162014&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Glutton_Bunny_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=615163",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-04-26T16:20:14Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Glutton Bunny Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 615164,
+        "ns": 6,
+        "title": "Fichier:Reste de Glutton Bunny.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 416435,
+            "width": 800,
+            "height": 368,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Reste_de_Glutton_Bunny.png/revision/latest/scale-to-width-down/768?cb=20260426162106&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 353,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Reste_de_Glutton_Bunny.png/revision/latest?cb=20260426162106&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Reste_de_Glutton_Bunny.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=615164",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-04-26T16:21:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Reste de Glutton Bunny",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 615165,
+        "ns": 6,
+        "title": "Fichier:Glutton Bunny Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 241400,
+            "width": 327,
+            "height": 437,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9a/Glutton_Bunny_Manga_Infobox.png/revision/latest?cb=20241013153844&path-prefix=fr",
+            "thumbwidth": 327,
+            "thumbheight": 437,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9a/Glutton_Bunny_Manga_Infobox.png/revision/latest?cb=20241013153844&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Glutton_Bunny_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=615165",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-10-13T15:38:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Glutton Bunny Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 620614,
+        "ns": 6,
+        "title": "Fichier:Glutton Bunny Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1683858,
+            "width": 1884,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Glutton_Bunny_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20260426161747&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 440,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Glutton_Bunny_Anime_Infobox.png/revision/latest?cb=20260426161747&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Glutton_Bunny_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=620614",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-04-26T16:17:47Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Glutton Bunny Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

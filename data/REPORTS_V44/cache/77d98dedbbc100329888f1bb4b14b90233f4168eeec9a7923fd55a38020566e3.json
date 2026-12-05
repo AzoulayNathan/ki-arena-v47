@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 376,
+      "suggestion": "nijimura's father",
+      "suggestionsnippet": "<em>nijimura&#039;s</em> father"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mansaku Nijimura",
+        "pageid": 3166,
+        "size": 18594,
+        "wordcount": 2069,
+        "snippet": "<span class=\"searchmatch\">Father</span> <span class=\"searchmatch\">Nijimura</span> grabbing Koichi&#039;s leg <span class=\"searchmatch\">Father</span> <span class=\"searchmatch\">Nijimura</span> after getting punched by Josuke <span class=\"searchmatch\">Father</span> <span class=\"searchmatch\">Nijimura</span> looking for pieces of his old photograph A young",
+        "timestamp": "2026-11-22T03:25:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Okuyasu Nijimura",
+        "pageid": 3218,
+        "size": 29770,
+        "wordcount": 5273,
+        "snippet": "〜〜〜〜.) ” —Okuyasu <span class=\"searchmatch\">Nijimura</span>, Diamond is Unbreakable Chapter 49 (314): Red Hot Chili Pepper, Part 8 Okuyasu <span class=\"searchmatch\">Nijimura</span> (虹村 億泰, <span class=\"searchmatch\">Nijimura</span> Okuyasu) is a primary",
+        "timestamp": "2026-11-24T22:54:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Keicho Nijimura",
+        "pageid": 2777,
+        "size": 29812,
+        "wordcount": 3620,
+        "snippet": "my plan. ” —Keicho <span class=\"searchmatch\">Nijimura</span>, Diamond is Unbreakable Chapter 15 (280): The <span class=\"searchmatch\">Nijimura</span> Brothers, Part 7 Keicho <span class=\"searchmatch\">Nijimura</span> (虹村 形兆, <span class=\"searchmatch\">Nijimura</span> Keichō) is a primary",
+        "timestamp": "2026-11-30T03:58:51Z"
+      }
+    ]
+  }
+}

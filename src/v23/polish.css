@@ -1,0 +1,96 @@
+/* Boss loot: take the three heroes, then the three weapons, then pick one of two relics. */
+.v23-boss-claim{display:flex;justify-content:center;margin:18px 0 8px}
+.v23-boss-claim .a-button{min-height:48px;padding:14px 22px;font-weight:800}
+.v23-boss-loot .v22-card-pick[disabled]{opacity:1;filter:none;cursor:default}
+.v23-record-chip{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:4px 10px 4px 8px;border:0;border-radius:999px;background:transparent;box-shadow:none;color:#ffe7c2}
+.v23-record-chip.is-empty{opacity:.45}
+.v23-record-num{font:800 22px/1 var(--a-display,Arena Display,Impact,sans-serif);color:#ffd27a;text-shadow:0 0 10px #ff6a2066}
+.v23-flames{position:relative;width:18px;height:22px;flex:0 0 auto}
+.v23-flames i{position:absolute;bottom:0;left:50%;width:7px;height:14px;border-radius:50% 50% 20% 20%;background:linear-gradient(#fff3a8,#ff8a1a 55%,#ff3b00);transform:translateX(-50%);animation:v23-flame 0.7s ease-in-out infinite;opacity:.95;filter:drop-shadow(0 0 4px #ff6a20)}
+.v23-flames i:nth-child(1){left:30%;animation-delay:-.2s;height:12px;width:6px}
+.v23-flames i:nth-child(2){left:50%;height:16px}
+.v23-flames i:nth-child(3){left:70%;animation-delay:-.35s;height:11px;width:5px}
+@keyframes v23-flame{0%,100%{transform:translateX(-50%) scaleY(1) translateY(0);opacity:.85}50%{transform:translateX(-50%) scaleY(1.18) translateY(-2px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.v23-flames i{animation:none}}
+/* Three accumulated rewards: one decision at a time, with explicit saved progress. */
+.v23-reward-steps{display:flex;justify-content:center;gap:clamp(12px,4vw,64px);list-style:none;margin:24px auto 16px;padding:0;max-width:760px}
+.v23-reward-steps li{display:flex;align-items:center;gap:10px;color:#65746e;font-size:15px}
+.v23-reward-steps li>span{display:grid;place-items:center;width:34px;height:34px;border:1px solid #b7c4b5;border-radius:50%;font-weight:800;flex-shrink:0}
+.v23-reward-steps .current{color:#132f3c}.v23-reward-steps .current>span{background:#ffad55;border-color:#d97a25;box-shadow:0 3px 0 #d88232}.v23-reward-steps .done{color:#347164}.v23-reward-steps .done>span{background:#d8e9d9;border-color:#7fa28b}
+.v23-victory .v22-loot-cards{padding-top:8px}.v23-earned{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:28px auto 16px;font-size:14px;color:#47645b}.v23-earned>span:first-child{font-weight:800;letter-spacing:.12em}.v23-earned>span:not(:first-child){background:#e1ebdc;border:1px solid #c0d3b9;border-radius:30px;padding:8px 14px}
+.v23-boons{max-width:1000px;margin:35px auto!important}.v23-boons .v22-loot-alt{min-height:260px!important;align-items:flex-end!important;padding:30px!important}.v23-boons .v22-loot-alt b{font-size:clamp(23px,3vw,34px)!important}.v23-boons .v22-loot-alt small{font-size:16px!important;line-height:1.45}.v23-boons .v22-loot-alt:disabled{opacity:.52!important}
+.v23-victory[data-reward-stage] .v22-card-pick{animation:v23-loot-in .26s both}.v23-victory .v22-loot-cards article:nth-child(2){animation-delay:50ms}.v23-victory .v22-loot-cards article:nth-child(3){animation-delay:100ms}
+@keyframes v23-loot-in{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:600px){.v23-reward-steps{gap:14px}.v23-reward-steps li{flex-direction:column;gap:7px;text-align:center;font-size:13px;flex:1}.v23-reward-steps li b{font-weight:700}.v23-boons{display:grid!important;grid-template-columns:1fr!important;gap:14px!important}.v23-boons .v22-loot-alt{min-height:190px!important;padding:24px!important}.v23-victory .v22-screen-head p{font-size:15px}.v23-earned{margin:18px 8px}}
+@media(prefers-reduced-motion:reduce){.v23-victory .v22-card-pick{animation:none!important}}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-reward-steps li{color:#cadbd5}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-reward-steps .current{color:#ffe0a0}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-reward-steps .done{color:#a9ecd2}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-reward-steps li>span{color:#e4eee6;border-color:#93b5af}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-reward-steps .current>span{color:#17313b}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-reward-steps .done>span{color:#235d4c}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-loot-cards{grid-template-columns:repeat(3,minmax(0,225px));gap:32px}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-screen-head{margin-bottom:15px}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-screen-head h1{font-size:clamp(30px,3.6vw,48px)!important}
+@media(max-width:720px){
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-loot-cards,body.v22-app.v21-app.arena-v10.arena-v11 .v22-draft-grid{display:flex;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;gap:16px;padding:10px max(12px,calc((100% - min(72vw,270px))/2)) 20px;margin-inline:0;width:100%;max-width:100%;box-sizing:border-box;scrollbar-width:thin;overscroll-behavior-x:contain}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-loot-cards>article,body.v22-app.v21-app.arena-v10.arena-v11 .v22-draft-grid>article{flex:0 0 min(72vw,270px);scroll-snap-align:center}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-choice-label{font-size:12px!important}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v22-card-pick.v22-mystery strong{font-size:20px!important}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v22-card-pick.v22-mystery small{font-size:14px!important;line-height:1.45}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v22-eye{font-size:14px!important}
+}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-earned{color:#b9dfd2}
+@media(max-width:600px){body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory[data-reward-stage="2"]{padding-top:15px;padding-bottom:18px}body.v22-app.v21-app.arena-v10.arena-v11 .v23-boons{margin:20px auto!important}body.v22-app.v21-app.arena-v10.arena-v11 .v23-boons .v22-loot-alt{min-height:160px!important;padding:20px!important}body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v23-reward-steps{margin:18px auto 12px}}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-eye{display:block;margin:12px auto 0;min-height:44px!important;padding:9px 15px!important;color:#fff3d8!important;background:#234759!important;border:1px solid #8aa9a6!important;font-size:14px!important}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-eye:hover,body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-eye:focus-visible{background:#ffb658!important;color:#17303b!important}
+/* A reward is one visible decision on a phone; progress replaces repeated explanation. */
+@media(max-width:720px){
+ body.v22-app.v21-app.arena-v10.arena-v11[data-phase="reward"] .a-main{padding-bottom:24px!important}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory{padding-top:15px!important}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-screen-head{margin-bottom:6px!important}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-victory-seal,body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-screen-head>p{display:none}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-screen-head h1{font-size:29px!important;margin:8px 0!important}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .a-eyebrow{font-size:10px!important;letter-spacing:.08em}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v23-reward-steps{margin:13px auto 9px!important;gap:8px}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v23-reward-steps li{font-size:12px;gap:5px}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v23-reward-steps li>span{width:28px;height:28px}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-victory-gains{margin:7px auto 4px}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-victory-gains span{font-size:11px;padding:5px 8px}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-victory-gains span+span{display:none}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-loot-cards{padding-inline:max(12px,calc((100% - min(66vw,250px))/2))}
+ body.v22-app.v21-app.arena-v10.arena-v11 .v23-victory .v22-loot-cards>article{flex-basis:min(66vw,250px)}
+}
+body.v22-app.v21-app.arena-v10.arena-v11 .v23-earned>span:not(:first-child){color:#244b43!important}
+/* Merchant single-target heal chips. */
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-market-heal{margin:28px 0 18px;padding:18px 20px;border:1px solid #d9c5a5;border-radius:14px;background:#fff8ec}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-market-heal h2{margin:6px 0;font:italic 900 28px 'Arena Display';color:#18394c}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-market-heal p{margin:0 0 14px;color:#49656a}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-heal-targets{display:flex;flex-wrap:wrap;gap:10px}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-heal-chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:140px;padding:12px 14px;border:1px solid #c9d5c8;border-radius:12px;background:#fff;cursor:pointer;text-align:left}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-heal-chip:disabled{opacity:.45;cursor:not-allowed}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-heal-chip b{font:700 15px/1.2 'Arena Display';color:#18394c}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-heal-chip small{color:#5a7278}
+body.v22-app.v21-app.arena-v10.arena-v11 .v22-heal-chip em{font-style:normal;font-size:12px;color:#2f7a63;font-weight:700}
+/* Bilan contribution cards must show the full V21 face. */
+body.v22-app.v21-app.arena-v10.arena-v11 .a-honor-row{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+body.v22-app.v21-app.arena-v10.arena-v11 .a-honor-art{display:block!important;width:100%}
+body.v22-app.v21-app.arena-v10.arena-v11 .a-honor-art .v19-face,body.v22-app.v21-app.arena-v10.arena-v11 .a-honor-art .v21-face,body.v22-app.v21-app.arena-v10.arena-v11 .v20-top-card-face .v19-face,body.v22-app.v21-app.arena-v10.arena-v11 .v20-top-card-face .v21-face,body.v22-app.v21-app.arena-v10.arena-v11 .a-memory-card .v19-face,body.v22-app.v21-app.arena-v10.arena-v11 .a-memory-card .v21-face{width:100%!important;max-width:220px;margin:0 auto;display:block}
+body.v22-app.v21-app.arena-v10.arena-v11 .a-honor-art>.v21-face .v21-card-art img,body.v22-app.v21-app.arena-v10.arena-v11 .v20-top-card-face .v21-card-art img,body.v22-app.v21-app.arena-v10.arena-v11 .a-memory-card .v21-card-art img{max-width:none!important;width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:50% 18%!important;border-radius:0!important;display:block}
+body.v22-app.v21-app.arena-v10.arena-v11 .a-honor-card,body.v22-app.v21-app.arena-v10.arena-v11 .v20-top-card-face{overflow:visible!important}
+body.v22-app.v21-app.arena-v10.arena-v11 .v20-memory-fallback{display:grid;place-items:center;aspect-ratio:2/3;background:#e8eee6;border-radius:10px;min-height:160px}
+body.v22-app.v21-app.arena-v10.arena-v11 .v20-memory-fallback strong{font:700 64px/1 'Arena Display';color:#5c8b95;opacity:.75}
+body.v22-app.v21-app.arena-v10.arena-v11 .v191-copy-badge{display:inline-block;margin-top:4px;padding:3px 8px;border-radius:999px;background:#e8f1ea;color:#1f5a4a;font-weight:700;font-size:12px}
+body.v22-app.v21-app.arena-v10.arena-v11 .v191-pack-pending{display:block;margin-top:8px;color:#49656a}
+body.v22-app.v21-app.arena-v10.arena-v11 .v19-creator-packs{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:14px 0}
+body.v22-app.v21-app.arena-v10.arena-v11 .v19-creator-packs label{display:flex;flex-direction:column;gap:4px;font-size:13px}
+
+/* Combat + inspect: speed and equipped gear */
+.v193-unit-label small{display:block;margin-top:2px;font-size:11px;letter-spacing:.02em;opacity:.92}
+.v20-inspect-vit{margin:10px 0 0;font-size:15px;color:#2c4a40}
+.v20-inspect-gear{margin-top:16px}
+.v20-inspect-gear-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.v20-inspect-gear-card{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:transparent;cursor:pointer;max-width:140px;padding:0}
+.v20-inspect-gear-card .v21-card,.v20-inspect-gear-card .a-card{transform:scale(.72);transform-origin:top center;margin-bottom:-40px}
+.v20-inspect-gear-card b{font-size:12px;text-align:center}
+body.v22-app.v21-app.arena-v10.arena-v11 .v20-inspect-vit{color:#d7ebe1}

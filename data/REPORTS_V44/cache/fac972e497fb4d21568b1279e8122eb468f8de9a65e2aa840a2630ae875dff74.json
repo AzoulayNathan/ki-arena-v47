@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347909,
+        "ns": 6,
+        "title": "File:Battaman Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 78940,
+            "width": 183,
+            "height": 165,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/85/Battaman_Manga_Infobox.png/revision/latest?cb=20240907134124",
+            "thumbwidth": 183,
+            "thumbheight": 165,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/85/Battaman_Manga_Infobox.png/revision/latest?cb=20240907134124",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Battaman_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347909",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-07T13:41:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Battaman Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347911,
+        "ns": 6,
+        "title": "File:Battaman Digitally Colored Manga.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 68276,
+            "width": 108,
+            "height": 172,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/56/Battaman_Digitally_Colored_Manga.png/revision/latest?cb=20240905152309",
+            "thumbwidth": 108,
+            "thumbheight": 172,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/56/Battaman_Digitally_Colored_Manga.png/revision/latest?cb=20240905152309",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Battaman_Digitally_Colored_Manga.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347911",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-05T15:23:09Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Battaman Digitally Colored Manga",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347920,
+        "ns": 6,
+        "title": "File:Battaman's Anime Appearance.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 697623,
+            "width": 684,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Battaman%27s_Anime_Appearance.png/revision/latest?cb=20240905151219",
+            "thumbwidth": 684,
+            "thumbheight": 1080,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Battaman%27s_Anime_Appearance.png/revision/latest?cb=20240905151219",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Battaman%27s_Anime_Appearance.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347920",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-05T15:12:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Battaman's Anime Appearance",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 347973,
+        "ns": 6,
+        "title": "File:Battaman Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1855775,
+            "width": 1487,
+            "height": 1071,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/58/Battaman_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240907132442",
+            "thumbwidth": 768,
+            "thumbheight": 553,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/58/Battaman_Anime_Infobox.png/revision/latest?cb=20240907132442",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Battaman_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347973",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-07T13:24:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Battaman Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

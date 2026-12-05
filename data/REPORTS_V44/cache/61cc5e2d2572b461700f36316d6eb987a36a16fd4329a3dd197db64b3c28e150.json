@@ -1,0 +1,127 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 109285,
+        "ns": 6,
+        "title": "File:CellConcepts.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 211161,
+            "width": 500,
+            "height": 265,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/4/47/CellConcepts.png/revision/latest?cb=20110618205541",
+            "thumbwidth": 500,
+            "thumbheight": 265,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/4/47/CellConcepts.png/revision/latest?cb=20110618205541",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:CellConcepts.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=109285",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-06-18T20:55:41Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "CellConcepts",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 292441,
+        "ns": 6,
+        "title": "File:TimeBreakerLogo.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 16931,
+            "width": 167,
+            "height": 103,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/7a/TimeBreakerLogo.png/revision/latest?cb=20120301014230",
+            "thumbwidth": 167,
+            "thumbheight": 103,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/7a/TimeBreakerLogo.png/revision/latest?cb=20120301014230",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:TimeBreakerLogo.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=292441",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-03-01T01:42:30Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "TimeBreakerLogo",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 621478,
+        "ns": 6,
+        "title": "File:Red Ribbon Army DB Ep 68 001.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 413594,
+            "width": 1280,
+            "height": 960,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/7/76/Red_Ribbon_Army_DB_Ep_68_001.png/revision/latest/scale-to-width-down/768?cb=20180818161907",
+            "thumbwidth": 768,
+            "thumbheight": 576,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/7/76/Red_Ribbon_Army_DB_Ep_68_001.png/revision/latest?cb=20180818161907",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:Red_Ribbon_Army_DB_Ep_68_001.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=621478",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-08-18T16:19:07Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Red Ribbon Army DB Ep 68 001",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 660731,
+        "ns": 6,
+        "title": "File:PCFullBodyColored.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 787448,
+            "width": 804,
+            "height": 2288,
+            "thumburl": "https://static.wikia.nocookie.net/dragonball/images/3/38/PCFullBodyColored.png/revision/latest/scale-to-width-down/768?cb=20211027114554",
+            "thumbwidth": 768,
+            "thumbheight": 2186,
+            "url": "https://static.wikia.nocookie.net/dragonball/images/3/38/PCFullBodyColored.png/revision/latest?cb=20211027114554",
+            "descriptionurl": "https://dragonball.fandom.com/wiki/File:PCFullBodyColored.png",
+            "descriptionshorturl": "https://dragonball.fandom.com/index.php?curid=660731",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-27T11:45:54Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "PCFullBodyColored",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

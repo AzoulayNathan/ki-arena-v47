@@ -1,0 +1,22 @@
+{
+  "name": "ki-arena-arene-local",
+  "version": "43.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/local-server-v19.mjs",
+    "test": "node --test tests/v40.test.mjs tests/v43.test.mjs tests/cinema44.test.mjs",
+    "test:v40": "node --test tests/v40.test.mjs",
+    "simulate:v40": "node scripts/simulate-v40.mjs",
+    "simulate:long": "node scripts/simulate-v40.mjs --long",
+    "export:catalog": "node scripts/export-v40.mjs",
+    "check:assets": "node scripts/check-assets-v40.mjs",
+    "art:plan44": "python scripts/sources-art-v44.py --plan",
+    "art:test44": "python tests/test_art_v44.py",
+    "art:discover44": "python scripts/sources-art-v44.py --discover --search-fallback --stage"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

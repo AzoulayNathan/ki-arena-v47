@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Tarkus",
+        "pageid": 1888,
+        "size": 4554,
+        "wordcount": 710,
+        "snippet": "",
+        "timestamp": "2026-10-28T09:55:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bruford",
+        "pageid": 1899,
+        "size": 9197,
+        "wordcount": 1493,
+        "snippet": "",
+        "timestamp": "2023-09-30T10:53:11Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kars",
+        "pageid": 1627,
+        "size": 27949,
+        "wordcount": 4522,
+        "snippet": "",
+        "timestamp": "2026-02-03T12:03:22Z"
+      }
+    ]
+  }
+}

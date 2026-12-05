@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sabre de Nobunaga",
+        "pageid": 1596,
+        "size": 208,
+        "wordcount": 31,
+        "snippet": "",
+        "timestamp": "2014-05-04T13:28:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sabre de Darzolne",
+        "pageid": 1564,
+        "size": 471,
+        "wordcount": 72,
+        "snippet": "",
+        "timestamp": "2014-07-30T16:47:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bois Biska",
+        "pageid": 418,
+        "size": 394,
+        "wordcount": 66,
+        "snippet": "",
+        "timestamp": "2012-10-04T09:29:14Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 616255,
+        "ns": 0,
+        "title": "Le Tacheté",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1473095,
+        "length": 4300,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Le_Tachet%C3%A9",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Le_Tachet%C3%A9?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Le_Tachet%C3%A9",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Le Tacheté Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Tacheté Arashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Tacheté Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Le Tacheté Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

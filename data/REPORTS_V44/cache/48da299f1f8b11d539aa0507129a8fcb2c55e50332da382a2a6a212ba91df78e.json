@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pilules de Trois Couleurs",
+        "pageid": 1828,
+        "size": 2229,
+        "wordcount": 331,
+        "snippet": "",
+        "timestamp": "2025-10-20T22:25:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pilule Énergétique",
+        "pageid": 2848,
+        "size": 2518,
+        "wordcount": 376,
+        "snippet": "",
+        "timestamp": "2021-08-19T00:48:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Clan Akimichi",
+        "pageid": 254,
+        "size": 5260,
+        "wordcount": 808,
+        "snippet": "",
+        "timestamp": "2024-11-17T17:23:23Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 519
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gold Experience Requiem",
+        "pageid": 1947,
+        "size": 21505,
+        "wordcount": 2115,
+        "snippet": "unending fate <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Requiem&#039;s render for All-Star Battle <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Requiem Normal <span class=\"searchmatch\">Giorno</span> &amp; <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Requiem <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Requiem returns",
+        "timestamp": "2026-12-02T15:48:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shin-ichiro Natsusaka",
+        "pageid": 308204,
+        "size": 18081,
+        "wordcount": 1440,
+        "snippet": "(Last Chance Color ver.) Golden Wind <span class=\"searchmatch\">Giorno</span> <span class=\"searchmatch\">Giovanna</span> &amp; <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Figure Golden Wind <span class=\"searchmatch\">Giorno</span> <span class=\"searchmatch\">Giovanna</span> &amp; <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Figure (Last Chance ver.) Golden",
+        "timestamp": "2026-06-16T14:40:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giorno Giovanna",
+        "pageid": 1921,
+        "size": 57783,
+        "wordcount": 10015,
+        "snippet": "capabilities A Main article: <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Requiem <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> Requiem is obtained after <span class=\"searchmatch\">Giorno</span> pierces <span class=\"searchmatch\">Gold</span> <span class=\"searchmatch\">Experience</span> with the Stand-creating Arrow",
+        "timestamp": "2026-11-25T04:47:04Z"
+      }
+    ]
+  }
+}

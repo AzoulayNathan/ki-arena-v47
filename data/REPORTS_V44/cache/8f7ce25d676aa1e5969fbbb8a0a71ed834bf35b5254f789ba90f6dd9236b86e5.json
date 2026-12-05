@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Headband Catfish Village",
+        "pageid": 15368,
+        "size": 3163,
+        "wordcount": 437,
+        "snippet": "",
+        "timestamp": "2026-08-13T19:46:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Headband Catfish Village Elder",
+        "pageid": 348727,
+        "size": 2642,
+        "wordcount": 352,
+        "snippet": "",
+        "timestamp": "2026-08-15T20:21:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hatchan's Sea-Floor Stroll",
+        "pageid": 3294,
+        "size": 7078,
+        "wordcount": 993,
+        "snippet": "",
+        "timestamp": "2025-08-03T14:15:34Z"
+      }
+    ]
+  }
+}

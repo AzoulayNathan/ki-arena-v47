@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Les Traces de Kara",
+        "pageid": 34599,
+        "size": 5569,
+        "wordcount": 890,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:47:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Inojin vs Hôki",
+        "pageid": 36811,
+        "size": 5577,
+        "wordcount": 911,
+        "snippet": "",
+        "timestamp": "2026-11-03T21:46:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shigezane",
+        "pageid": 38666,
+        "size": 5519,
+        "wordcount": 878,
+        "snippet": "",
+        "timestamp": "2024-02-03T22:13:33Z"
+      }
+    ]
+  }
+}

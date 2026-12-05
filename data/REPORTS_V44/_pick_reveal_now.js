@@ -1,0 +1,5 @@
+ose'),'close','aria-label="Fermer"','quiet')}</header>${content}</section></div>`}
+function revealMarkup(){return `<div class="pick-reveal" role="status" aria-label="Carte obtenue : ${esc(reveal.h.name)}"><div class="reveal-rays"></div><span class="eyebrow">${esc(reveal.label)}</span>${card(reveal.h,{finish:reveal.finish||'black',inspect:false})}<h2>${esc(reveal.h.name)}</h2><div class="reveal-duration"><i></i></div></div>`}
+function showReveal(h,finish='black',label='CARTE OBTENUE'){if(!h)return;reveal={h,finish,label};render();cue('reward');clearTimeout(revealTimer);revealTimer=setTimeout(()=>{reveal=null;render()},S.settings.motion?2300:650)}
+function showInspect(id,finish='black',unit=null){modal={type:'inspect',id,finish,unit};render()}
+function finishRun(){const r=R();if(!r||r.phase!=='end'||S.records.some(x=>x.id===r.id))return;const x=E.summary(r);delete x.replay;S.records.push(x);S.records=S.records.slice(-30);S.wins+=x.wins;{const current=collectionState();const packs=!r.history.length||current.

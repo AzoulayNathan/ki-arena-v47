@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 354151,
+        "ns": 0,
+        "title": "Magnolia",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:39:42Z",
+        "lastrevid": 2109033,
+        "length": 3242,
+        "fullurl": "https://onepiece.fandom.com/wiki/Magnolia",
+        "editurl": "https://onepiece.fandom.com/wiki/Magnolia?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Magnolia",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Garling Stabs Shanks & Shamrock Mother.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Magnolia 39 Years Ago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Magnolia Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

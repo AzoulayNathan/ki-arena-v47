@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Marshall D. Teach",
+        "pageid": 1698,
+        "size": 86353,
+        "wordcount": 13955,
+        "snippet": "",
+        "timestamp": "2026-12-04T04:00:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Marshall D. Teach/History",
+        "pageid": 341395,
+        "size": 40465,
+        "wordcount": 6697,
+        "snippet": "",
+        "timestamp": "2026-07-02T15:31:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pirate",
+        "pageid": 1855,
+        "size": 52331,
+        "wordcount": 7981,
+        "snippet": "",
+        "timestamp": "2026-10-15T14:04:38Z"
+      }
+    ]
+  }
+}

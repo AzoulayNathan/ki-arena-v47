@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Zangirimaru",
+        "pageid": 326032,
+        "size": 4180,
+        "wordcount": 573,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:31:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hanji (Prisoner)",
+        "pageid": 326033,
+        "size": 4067,
+        "wordcount": 569,
+        "snippet": "",
+        "timestamp": "2025-09-08T23:58:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hareji",
+        "pageid": 326029,
+        "size": 5742,
+        "wordcount": 846,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:31:08Z"
+      }
+    ]
+  }
+}

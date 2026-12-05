@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 20107,
+        "ns": 0,
+        "title": "Centipede",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-01T18:21:47Z",
+        "lastrevid": 422162,
+        "length": 4104,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Centipede",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Centipede?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Centipede",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:82 - Centipede's appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:82 - Centipede defeated by Gon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:82 - Centipede vs Gon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Centipede CA Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Centipedeportrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

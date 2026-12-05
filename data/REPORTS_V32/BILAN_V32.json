@@ -1,0 +1,79 @@
+{
+  "build": "32.0.0",
+  "base": "V31",
+  "cards_total": 4867,
+  "per_world_category": {
+    "BERSERK": {
+      "arme": 18,
+      "armure": 18,
+      "consommable": 18,
+      "outil": 18,
+      "personnage": 174,
+      "relique": 18
+    },
+    "DB": {
+      "arme": 39,
+      "armure": 39,
+      "consommable": 39,
+      "outil": 39,
+      "personnage": 388,
+      "relique": 39
+    },
+    "HXH": {
+      "arme": 51,
+      "armure": 51,
+      "consommable": 51,
+      "outil": 51,
+      "personnage": 504,
+      "relique": 51
+    },
+    "JOJO": {
+      "arme": 21,
+      "armure": 21,
+      "consommable": 21,
+      "outil": 21,
+      "personnage": 209,
+      "relique": 21
+    },
+    "NARUTO": {
+      "arme": 29,
+      "armure": 29,
+      "consommable": 29,
+      "outil": 29,
+      "personnage": 284,
+      "relique": 29
+    },
+    "ONEPIECE": {
+      "arme": 309,
+      "armure": 158,
+      "consommable": 158,
+      "outil": 158,
+      "personnage": 1577,
+      "relique": 158
+    }
+  },
+  "originals_generated_and_integrated": 8,
+  "previously_confirmed_wrong_unfixed": 0,
+  "berserk_fallback_remaining": 162,
+  "same_image_hero_groups_after": 52,
+  "same_image_cross_character_hero_groups_after": 20,
+  "file_missing_after": 0,
+  "status_counts": {
+    "FALLBACK_ART_V27_NON_CANON": 162,
+    "REVIEW": 2917,
+    "ORIGINAL_ILLUSTRATION_V27": 15,
+    "ILLUSTRATION_ORIGINALE_V32_NON_CANON": 8,
+    "ORIGINAL_ILLUSTRATION_V30": 16,
+    "EXACT_FORM_REVIEWED": 4,
+    "CHARACTER_REFERENCE_REVIEWED": 4,
+    "ORIGINAL_ILLUSTRATION_V31": 1,
+    "ORIGINAL_ILLUSTRATION_V28": 9,
+    "FILE_EXISTS_UNVERIFIED": 1723,
+    "ORIGINAL_STYLIZED_V31": 8
+  },
+  "canonical_validation_complete": false,
+  "web_scrape_complete": false,
+  "note": "8 illustrations originales (7 anomalies flagrantes + 1 mélange d’identités) intégrées; vérification intégrale des œuvres, des variantes et droits non effectuée.",
+  "technical_image_decode_coverage": 4867,
+  "technical_image_decode_failures": 0
+}

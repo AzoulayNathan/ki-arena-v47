@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Oto and Kogarashi",
+        "pageid": 24751,
+        "size": 7116,
+        "wordcount": 1053,
+        "snippet": "",
+        "timestamp": "2026-07-14T13:00:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shiki",
+        "pageid": 11745,
+        "size": 49079,
+        "wordcount": 8039,
+        "snippet": "",
+        "timestamp": "2026-10-31T03:05:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fuwa Fuwa no Mi",
+        "pageid": 24903,
+        "size": 14969,
+        "wordcount": 2393,
+        "snippet": "",
+        "timestamp": "2026-05-07T04:13:54Z"
+      }
+    ]
+  }
+}

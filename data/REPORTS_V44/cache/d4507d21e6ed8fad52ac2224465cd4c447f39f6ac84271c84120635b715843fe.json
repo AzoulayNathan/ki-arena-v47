@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ubik",
+        "pageid": 2068,
+        "size": 6917,
+        "wordcount": 1038,
+        "snippet": "",
+        "timestamp": "2026-07-14T10:52:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "God Hand",
+        "pageid": 1894,
+        "size": 12695,
+        "wordcount": 1977,
+        "snippet": "",
+        "timestamp": "2026-07-05T11:20:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Ubik",
+        "pageid": 17261,
+        "size": 1889,
+        "wordcount": 266,
+        "snippet": "",
+        "timestamp": "2025-12-07T08:13:58Z"
+      }
+    ]
+  }
+}

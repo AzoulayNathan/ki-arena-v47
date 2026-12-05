@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Minotaure",
+        "pageid": 6388,
+        "size": 5585,
+        "wordcount": 856,
+        "snippet": "",
+        "timestamp": "2026-11-11T17:54:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zushi Zushi no Mi",
+        "pageid": 134753,
+        "size": 6843,
+        "wordcount": 1033,
+        "snippet": "",
+        "timestamp": "2026-10-15T13:32:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nerona Imu",
+        "pageid": 620808,
+        "size": 33,
+        "wordcount": 4,
+        "snippet": "",
+        "timestamp": "2026-05-13T08:59:21Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 29
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vinegar Doppio/fr",
+        "pageid": 157106,
+        "size": 35336,
+        "wordcount": 4939,
+        "snippet": "habitants <span class=\"searchmatch\">de</span> Rome à échanger <span class=\"searchmatch\">de</span> corps et Doppio se retrouve alors dans le corps <span class=\"searchmatch\">de</span> Buccellati. Doppio voit aussi l&#039;âme <span class=\"searchmatch\">de</span> Diavolo aller dans le corps <span class=\"searchmatch\">de</span> Guido",
+        "timestamp": "2026-11-20T01:30:12Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vento Aureo/fr",
+        "pageid": 154129,
+        "size": 59910,
+        "wordcount": 6865,
+        "snippet": "Arc) La nouvelle du &quot;suicide&quot; <span class=\"searchmatch\">de</span> Polpo se répand et deux membres <span class=\"searchmatch\">de</span> <span class=\"searchmatch\">Passione</span> discutent que le trésor caché du capo (un tas <span class=\"searchmatch\">de</span> billets et bijoux précieux représentant",
+        "timestamp": "2026-10-25T05:14:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Coco Jumbo/fr",
+        "pageid": 150313,
+        "size": 9503,
+        "wordcount": 1458,
+        "snippet": "sauvetage <span class=\"searchmatch\">de</span> la vie <span class=\"searchmatch\">de</span> Buccellati et Trish lors <span class=\"searchmatch\">de</span> leur première rencontre avec Diavolo. Giorno prend l&#039;ADN <span class=\"searchmatch\">de</span> la tortue et le transforme en une <span class=\"searchmatch\">de</span> ses broches",
+        "timestamp": "2026-11-19T20:39:07Z"
+      }
+    ]
+  }
+}

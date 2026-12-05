@@ -1,0 +1,67 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 347449,
+        "ns": 6,
+        "title": "File:Scimitarta Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 200543,
+            "width": 382,
+            "height": 374,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Scimitarta_Manga_Infobox.png/revision/latest?cb=20251214163946",
+            "thumbwidth": 382,
+            "thumbheight": 374,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Scimitarta_Manga_Infobox.png/revision/latest?cb=20251214163946",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Scimitarta_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=347449",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-12-14T16:39:46Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Scimitarta Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 353497,
+        "ns": 6,
+        "title": "File:Scimitarta Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 607082,
+            "width": 496,
+            "height": 891,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Scimitarta_Anime_Infobox.png/revision/latest?cb=20251214161425",
+            "thumbwidth": 496,
+            "thumbheight": 891,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/ca/Scimitarta_Anime_Infobox.png/revision/latest?cb=20251214161425",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Scimitarta_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=353497",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-12-14T16:14:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Scimitarta Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

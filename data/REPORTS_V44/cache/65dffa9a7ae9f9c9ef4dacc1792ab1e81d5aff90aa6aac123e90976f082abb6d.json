@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2018-07-21T20:07:27Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 35651,
+        "ns": 6,
+        "title": "File:NoPicAvailable.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 27697,
+            "width": 600,
+            "height": 600,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/d/d5/NoPicAvailable.png/revision/latest?cb=20210110135101",
+            "thumbwidth": 600,
+            "thumbheight": 600,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/d/d5/NoPicAvailable.png/revision/latest?cb=20210110135101",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:NoPicAvailable.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=35651",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-10T13:51:01Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "NoPicAvailable",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

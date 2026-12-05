@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 15854,
+        "ns": 0,
+        "title": "Arc de Greed Island",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2024-10-23T17:46:12Z",
+        "lastrevid": 52706,
+        "length": 975,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/Arc_de_Greed_Island",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/Arc_de_Greed_Island?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/Arc_de_Greed_Island",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Gi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Images site all 104.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Future Zeno",
+        "pageid": 570063,
+        "size": 36496,
+        "wordcount": 6064,
+        "snippet": "",
+        "timestamp": "2026-10-08T21:07:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Future Zamasu",
+        "pageid": 562001,
+        "size": 60274,
+        "wordcount": 9946,
+        "snippet": "",
+        "timestamp": "2026-12-04T00:11:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeno's Attendants",
+        "pageid": 550111,
+        "size": 7207,
+        "wordcount": 1076,
+        "snippet": "",
+        "timestamp": "2026-04-03T04:42:35Z"
+      }
+    ]
+  }
+}

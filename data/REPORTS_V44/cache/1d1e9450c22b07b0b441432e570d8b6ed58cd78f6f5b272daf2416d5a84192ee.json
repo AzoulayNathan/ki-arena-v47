@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "César Clown",
+        "pageid": 8218,
+        "size": 72715,
+        "wordcount": 12574,
+        "snippet": "",
+        "timestamp": "2026-12-03T10:53:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fen Bock",
+        "pageid": 16365,
+        "size": 3884,
+        "wordcount": 632,
+        "snippet": "",
+        "timestamp": "2026-06-15T20:31:23Z"
+      },
+      {
+        "ns": 0,
+        "title": "H₂S",
+        "pageid": 27342,
+        "size": 4329,
+        "wordcount": 695,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:08:41Z"
+      }
+    ]
+  }
+}

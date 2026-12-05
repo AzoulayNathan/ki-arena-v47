@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329634,
+        "ns": 0,
+        "title": "Hidayu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104807,
+        "length": 5978,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hidayu",
+        "editurl": "https://onepiece.fandom.com/wiki/Hidayu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hidayu",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Anonymous Samurai Replacing Hidayu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hidayu Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hidayu Beasts Pirates Disguise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hidayu Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hidayu Wearing a Cloak.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Roundworm",
+        "pageid": 30744,
+        "size": 4313,
+        "wordcount": 639,
+        "snippet": "",
+        "timestamp": "2023-07-08T19:38:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Energy Shield",
+        "pageid": 6094,
+        "size": 28065,
+        "wordcount": 4369,
+        "snippet": "",
+        "timestamp": "2026-11-13T06:53:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Frost",
+        "pageid": 537514,
+        "size": 49495,
+        "wordcount": 8302,
+        "snippet": "",
+        "timestamp": "2026-10-13T17:42:45Z"
+      }
+    ]
+  }
+}

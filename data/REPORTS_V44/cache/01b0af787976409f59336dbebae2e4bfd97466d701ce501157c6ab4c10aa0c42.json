@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 51802,
+        "ns": 0,
+        "title": "Great Michael",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2108364,
+        "length": 2728,
+        "fullurl": "https://onepiece.fandom.com/wiki/Great_Michael",
+        "editurl": "https://onepiece.fandom.com/wiki/Great_Michael?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Great_Michael",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Great Michael Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Great Michael Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

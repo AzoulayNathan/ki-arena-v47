@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Knuckle Bine",
+        "pageid": 561,
+        "size": 44899,
+        "wordcount": 7432,
+        "snippet": "",
+        "timestamp": "2026-09-11T13:21:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gon Freecss",
+        "pageid": 230,
+        "size": 80524,
+        "wordcount": 13500,
+        "snippet": "",
+        "timestamp": "2026-01-08T00:30:09Z"
+      }
+    ]
+  }
+}

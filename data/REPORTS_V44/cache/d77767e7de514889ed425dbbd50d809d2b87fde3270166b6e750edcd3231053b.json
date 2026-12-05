@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Camparri",
+        "pageid": 578241,
+        "size": 6841,
+        "wordcount": 997,
+        "snippet": "",
+        "timestamp": "2026-10-30T06:01:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Mule",
+        "pageid": 578207,
+        "size": 13848,
+        "wordcount": 2169,
+        "snippet": "",
+        "timestamp": "2026-11-28T23:55:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Universe 3",
+        "pageid": 565277,
+        "size": 2952,
+        "wordcount": 391,
+        "snippet": "",
+        "timestamp": "2026-05-31T01:03:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 204317,
+        "ns": 0,
+        "title": "Maître des Eaux",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472472,
+        "length": 2511,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ma%C3%AEtre_des_Eaux",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ma%C3%AEtre_des_Eaux?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ma%C3%AEtre_des_Eaux",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Ice Age.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maître des Eaux Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maître des Mers Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Maître des Mers Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

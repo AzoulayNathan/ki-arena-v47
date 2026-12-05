@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Takamaru",
+        "pageid": 15585,
+        "size": 1353,
+        "wordcount": 186,
+        "snippet": "",
+        "timestamp": "2022-05-12T19:28:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lézard Messager",
+        "pageid": 28107,
+        "size": 1218,
+        "wordcount": 193,
+        "snippet": "",
+        "timestamp": "2020-07-28T19:33:55Z"
+      },
+      {
+        "ns": 0,
+        "title": "Konoha, théâtre de guerre !! (tome)",
+        "pageid": 10692,
+        "size": 3011,
+        "wordcount": 377,
+        "snippet": "",
+        "timestamp": "2025-04-06T16:55:38Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 608090,
+        "ns": 6,
+        "title": "Fichier:Concept de Yamato 2.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 56019,
+            "width": 184,
+            "height": 286,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Concept_de_Yamato_2.png/revision/latest?cb=20230118220324&path-prefix=fr",
+            "thumbwidth": 184,
+            "thumbheight": 286,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/8/8d/Concept_de_Yamato_2.png/revision/latest?cb=20230118220324&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Concept_de_Yamato_2.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=608090",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-18T22:03:24Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Concept de Yamato 2",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 608091,
+        "ns": 6,
+        "title": "Fichier:Concept de Yamato 3.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 57026,
+            "width": 257,
+            "height": 224,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Concept_de_Yamato_3.png/revision/latest?cb=20230118220525&path-prefix=fr",
+            "thumbwidth": 257,
+            "thumbheight": 224,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Concept_de_Yamato_3.png/revision/latest?cb=20230118220525&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Concept_de_Yamato_3.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=608091",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-18T22:05:25Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Concept de Yamato 3",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 608099,
+        "ns": 6,
+        "title": "Fichier:Concept de Yamato 10.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 332919,
+            "width": 516,
+            "height": 546,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/5/58/Concept_de_Yamato_10.png/revision/latest?cb=20230118222419&path-prefix=fr",
+            "thumbwidth": 516,
+            "thumbheight": 546,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/5/58/Concept_de_Yamato_10.png/revision/latest?cb=20230118222419&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Concept_de_Yamato_10.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=608099",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-18T22:24:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Concept de Yamato 10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 608102,
+        "ns": 6,
+        "title": "Fichier:Concept de Yamato 11.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 147327,
+            "width": 522,
+            "height": 272,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Concept_de_Yamato_11.png/revision/latest?cb=20230118222908&path-prefix=fr",
+            "thumbwidth": 522,
+            "thumbheight": 272,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/49/Concept_de_Yamato_11.png/revision/latest?cb=20230118222908&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Concept_de_Yamato_11.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=608102",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-18T22:29:08Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Concept de Yamato 11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

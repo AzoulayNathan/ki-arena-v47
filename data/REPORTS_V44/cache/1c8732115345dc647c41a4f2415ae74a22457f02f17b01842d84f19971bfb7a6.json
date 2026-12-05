@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Shanks",
+        "pageid": 1617,
+        "size": 83699,
+        "wordcount": 13745,
+        "snippet": "",
+        "timestamp": "2026-12-04T03:08:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Twin Cape",
+        "pageid": 8487,
+        "size": 1931,
+        "wordcount": 278,
+        "snippet": "",
+        "timestamp": "2026-10-11T07:21:09Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shanks/History",
+        "pageid": 340079,
+        "size": 41435,
+        "wordcount": 6891,
+        "snippet": "",
+        "timestamp": "2026-11-29T00:14:16Z"
+      }
+    ]
+  }
+}

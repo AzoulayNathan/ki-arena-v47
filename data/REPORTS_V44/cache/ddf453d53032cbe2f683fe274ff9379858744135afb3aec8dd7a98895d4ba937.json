@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 2647,
+        "ns": 0,
+        "title": "Jeet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-16T12:58:36Z",
+        "lastrevid": 424652,
+        "length": 3368,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Jeet",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Jeet?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Jeet",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jeet's dead body.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jeet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jeet 125.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jito.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Marine",
+        "pageid": 299,
+        "size": 72333,
+        "wordcount": 11254,
+        "snippet": "",
+        "timestamp": "2026-10-09T20:07:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "Navires de la Marine",
+        "pageid": 84604,
+        "size": 7773,
+        "wordcount": 1278,
+        "snippet": "",
+        "timestamp": "2026-10-26T11:55:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Bismarck",
+        "pageid": 20265,
+        "size": 2578,
+        "wordcount": 367,
+        "snippet": "",
+        "timestamp": "2026-10-08T18:08:19Z"
+      }
+    ]
+  }
+}

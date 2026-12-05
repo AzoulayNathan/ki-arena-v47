@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Cell",
+        "pageid": 1776,
+        "size": 29412,
+        "wordcount": 4820,
+        "snippet": "",
+        "timestamp": "2026-10-29T21:15:31Z"
+      },
+      {
+        "ns": 0,
+        "title": "Saga de Cell",
+        "pageid": 1098,
+        "size": 12573,
+        "wordcount": 1981,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:05:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Cell Max",
+        "pageid": 43196,
+        "size": 2558,
+        "wordcount": 383,
+        "snippet": "",
+        "timestamp": "2026-12-01T08:19:36Z"
+      }
+    ]
+  }
+}

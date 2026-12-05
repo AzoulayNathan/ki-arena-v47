@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ikkaku (Wano)",
+        "pageid": 329458,
+        "size": 2268,
+        "wordcount": 311,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:12:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ikkaku",
+        "pageid": 291699,
+        "size": 7271,
+        "wordcount": 1078,
+        "snippet": "",
+        "timestamp": "2026-11-01T21:47:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Minatomo (Wano)",
+        "pageid": 314083,
+        "size": 4234,
+        "wordcount": 583,
+        "snippet": "",
+        "timestamp": "2026-11-16T00:52:51Z"
+      }
+    ]
+  }
+}

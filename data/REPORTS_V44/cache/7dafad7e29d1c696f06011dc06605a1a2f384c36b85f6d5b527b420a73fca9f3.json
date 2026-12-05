@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Killer",
+        "pageid": 1670,
+        "size": 29624,
+        "wordcount": 4677,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:15:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "Punishers",
+        "pageid": 600829,
+        "size": 4228,
+        "wordcount": 601,
+        "snippet": "",
+        "timestamp": "2026-10-09T09:04:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lames Noires",
+        "pageid": 603764,
+        "size": 2291,
+        "wordcount": 322,
+        "snippet": "",
+        "timestamp": "2022-05-02T14:41:44Z"
+      }
+    ]
+  }
+}

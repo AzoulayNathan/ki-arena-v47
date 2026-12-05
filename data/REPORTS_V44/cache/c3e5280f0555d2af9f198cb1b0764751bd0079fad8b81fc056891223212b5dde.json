@@ -1,0 +1,747 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Mule Wolflame",
+        "to": "Mule"
+      },
+      {
+        "from": "Adon Coborlwitz",
+        "to": "Adon"
+      },
+      {
+        "from": "Samson Coborlwitz",
+        "to": "Samson"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Capitaine Bonebeard",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Capitaine_Bonebeard",
+        "editurl": "https://berserk.fandom.com/wiki/Capitaine_Bonebeard?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Capitaine_Bonebeard"
+      },
+      {
+        "ns": 0,
+        "title": "Jérôme",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/J%C3%A9r%C3%B4me",
+        "editurl": "https://berserk.fandom.com/wiki/J%C3%A9r%C3%B4me?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/J%C3%A9r%C3%B4me"
+      },
+      {
+        "pageid": 1911,
+        "ns": 0,
+        "title": "Ganishka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99725,
+        "length": 13399,
+        "fullurl": "https://berserk.fandom.com/wiki/Ganishka",
+        "editurl": "https://berserk.fandom.com/wiki/Ganishka?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Ganishka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Manga E274 Ganishka Lightning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E274 Ganishka True Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E283 Ganishka Kneels.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E297 Ganishka Hail-Fire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E303 Assassination Attempt.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E303 Den of Vipers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E304 Ganishka Explodes.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V32 Ganishka.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1917,
+        "ns": 0,
+        "title": "Corkus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 97765,
+        "length": 12755,
+        "fullurl": "https://berserk.fandom.com/wiki/Corkus",
+        "editurl": "https://berserk.fandom.com/wiki/Corkus?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Corkus",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:CorkusDies.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Corkus Manga Profile.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1919,
+        "ns": 0,
+        "title": "Casca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100148,
+        "length": 39962,
+        "fullurl": "https://berserk.fandom.com/wiki/Casca",
+        "editurl": "https://berserk.fandom.com/wiki/Casca?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Casca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTCG Casca and Puck.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-13 Casca Hiding.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E148 Reunion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E15 Rewarming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E166 Witch Burning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E16 Griffith Saves Casca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E187 Casca Old Self.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E238 Like a Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Casca Outmaneuvers Adon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Doldrey Recaptured.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E35 Casca Devotion Shaken.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E47 Sleeping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E78 Casca Branded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Femto Kisses Casca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V40 Casca Restored.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 1948,
+        "ns": 0,
+        "title": "Adon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99762,
+        "length": 7236,
+        "fullurl": "https://berserk.fandom.com/wiki/Adon",
+        "editurl": "https://berserk.fandom.com/wiki/Adon?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Adon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Adon's Shark armor (1997 anime).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adon's helmet (1997 anime).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AdonBegsForForgiveness.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adon Coborlwitz (1997 anime).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adon Coborlwitz Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adon Coborlwitz in armor (1997 anime).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Adon on horse (1997 anime).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CascaPoleVault.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GutsSavesCasca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E26.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samson Coborlwitz Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:TGAA Adon.jpeg"
+          }
+        ]
+      },
+      {
+        "pageid": 1986,
+        "ns": 0,
+        "title": "Laban",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98693,
+        "length": 14962,
+        "fullurl": "https://berserk.fandom.com/wiki/Laban",
+        "editurl": "https://berserk.fandom.com/wiki/Laban?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Laban",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:294.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:E304 Midlanders and Kushan hit by Blast of the Astral World.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Laban AV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Laban Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E129 Laban associates dream with Griffith.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E230 Arklow Knights infiltrate in Wyndham.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E23 Owen and Laban talk about Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E293 Arklow Knights.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E298 Nobles protect Midlanders, Pontiff and Charlotte.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E31 Owen and Laban lead security.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E332 Laban leads a Band of the Falcon group.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E333 Laban meets Rickert.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E356 Laban and Mule fight against jötnar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E357 Laban talks to Mule.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OwenAndLaban.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SealedWindow.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1993,
+        "ns": 0,
+        "title": "Owen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98462,
+        "length": 11108,
+        "fullurl": "https://berserk.fandom.com/wiki/Owen",
+        "editurl": "https://berserk.fandom.com/wiki/Owen?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Owen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:E304 Midlanders and Kushan hit by Blast of the Astral World.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E23 Owen and Laban talk about Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E255 Owen thinks about Laban's infiltration.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E298 Nobles protect Midlanders, Pontiff and Charlotte.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E31 Owen and Laban lead security.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:OwenAndLaban.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Owen Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2011,
+        "ns": 0,
+        "title": "Farnese",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-24T23:14:29Z",
+        "lastrevid": 100416,
+        "length": 31607,
+        "fullurl": "https://berserk.fandom.com/wiki/Farnese",
+        "editurl": "https://berserk.fandom.com/wiki/Farnese?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Farnese",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Farnese de Vandimion Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E119 Falcon of Darkness.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E191.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E286 Luminous Bodies.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2020,
+        "ns": 0,
+        "title": "Gambino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98050,
+        "length": 8103,
+        "fullurl": "https://berserk.fandom.com/wiki/Gambino",
+        "editurl": "https://berserk.fandom.com/wiki/Gambino?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Gambino",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gambino Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2026,
+        "ns": 0,
+        "title": "Julius",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98400,
+        "length": 5469,
+        "fullurl": "https://berserk.fandom.com/wiki/Julius",
+        "editurl": "https://berserk.fandom.com/wiki/Julius?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Julius",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Julius Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2104,
+        "ns": 0,
+        "title": "Gaston",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 97778,
+        "length": 5250,
+        "fullurl": "https://berserk.fandom.com/wiki/Gaston",
+        "editurl": "https://berserk.fandom.com/wiki/Gaston?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Gaston",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gaston Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stub.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2173,
+        "ns": 0,
+        "title": "Samson",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100027,
+        "length": 2393,
+        "fullurl": "https://berserk.fandom.com/wiki/Samson",
+        "editurl": "https://berserk.fandom.com/wiki/Samson?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Samson",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Samson Coborlwitz (1997 anime).jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samson Coborlwitz Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2175,
+        "ns": 0,
+        "title": "Mule",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98369,
+        "length": 4854,
+        "fullurl": "https://berserk.fandom.com/wiki/Mule",
+        "editurl": "https://berserk.fandom.com/wiki/Mule?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Mule",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:E304 Midlanders and Kushan hit by Blast of the Astral World.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Griffith inducts Mule.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E356 Laban and Mule fight against jötnar.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E357 Laban talks to Mule.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MuleCharges.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MuleOffersAllegiance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule 1st.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule Wolflame Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule meets Locus.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule meets Sonia.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule overcome by Griffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mule taken to Griffith's camp.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sonia leads Mule through Demon Camp.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2179,
+        "ns": 0,
+        "title": "Zondark",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98957,
+        "length": 6678,
+        "fullurl": "https://berserk.fandom.com/wiki/Zondark",
+        "editurl": "https://berserk.fandom.com/wiki/Zondark?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Zondark",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Berserk v2 p036.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Berserk v2 p055.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Berserk v2 p139.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GutsBeatsSlugCount.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zondark armor.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zondark disfigured.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2808,
+        "ns": 0,
+        "title": "Gerico",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99636,
+        "length": 1616,
+        "fullurl": "https://berserk.fandom.com/wiki/Gerico",
+        "editurl": "https://berserk.fandom.com/wiki/Gerico?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Gerico",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Greico's Face.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-5 Gerico.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3533,
+        "ns": 0,
+        "title": "Martino",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-10T12:53:16Z",
+        "lastrevid": 100406,
+        "length": 3341,
+        "fullurl": "https://berserk.fandom.com/wiki/Martino",
+        "editurl": "https://berserk.fandom.com/wiki/Martino?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Martino",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Martino.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:MartinoEscapes.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4596,
+        "ns": 0,
+        "title": "Gien",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100227,
+        "length": 1991,
+        "fullurl": "https://berserk.fandom.com/wiki/Gien",
+        "editurl": "https://berserk.fandom.com/wiki/Gien?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Gien",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gien Anime.png"
+          }
+        ]
+      },
+      {
+        "pageid": 5509,
+        "ns": 0,
+        "title": "Saritus",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-10-10T18:32:06Z",
+        "lastrevid": 100424,
+        "length": 1846,
+        "fullurl": "https://berserk.fandom.com/wiki/Saritus",
+        "editurl": "https://berserk.fandom.com/wiki/Saritus?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Saritus",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Saritus Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stub.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 13276,
+        "ns": 0,
+        "title": "Jarif",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99036,
+        "length": 3083,
+        "fullurl": "https://berserk.fandom.com/wiki/Jarif",
+        "editurl": "https://berserk.fandom.com/wiki/Jarif?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Jarif",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jaris.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stub.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

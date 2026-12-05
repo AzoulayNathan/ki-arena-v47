@@ -1,0 +1,40 @@
+{
+  "continue": {
+    "iistart": "2024-11-01T17:09:36Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 348881,
+        "ns": 6,
+        "title": "File:Tonsfer Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 118290,
+            "width": 364,
+            "height": 718,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Tonsfer_Manga_Infobox.png/revision/latest?cb=20241102012738",
+            "thumbwidth": 364,
+            "thumbheight": 718,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/06/Tonsfer_Manga_Infobox.png/revision/latest?cb=20241102012738",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Tonsfer_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=348881",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-02T01:27:38Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tonsfer Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

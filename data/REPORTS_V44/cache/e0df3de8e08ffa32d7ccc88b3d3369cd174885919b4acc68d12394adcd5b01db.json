@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5667,
+        "ns": 6,
+        "title": "Fichier:Kabuto Sensei.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 19035,
+            "width": 271,
+            "height": 287,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/6/66/Kabuto_Sensei.jpg/revision/latest?cb=20131001213842&path-prefix=fr",
+            "thumbwidth": 271,
+            "thumbheight": 287,
+            "url": "https://static.wikia.nocookie.net/naruto/images/6/66/Kabuto_Sensei.jpg/revision/latest?cb=20131001213842&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Kabuto_Sensei.jpg",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=5667",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-10-01T21:38:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kabuto Sensei",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34521,
+        "ns": 6,
+        "title": "Fichier:Équipe Anko vs Équipe Hayate.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2516746,
+            "width": 1913,
+            "height": 1079,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/6/60/%C3%89quipe_Anko_vs_%C3%89quipe_Hayate.png/revision/latest/scale-to-width-down/768?cb=20200714101923&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 433,
+            "url": "https://static.wikia.nocookie.net/naruto/images/6/60/%C3%89quipe_Anko_vs_%C3%89quipe_Hayate.png/revision/latest?cb=20200714101923&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:%C3%89quipe_Anko_vs_%C3%89quipe_Hayate.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=34521",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-14T10:19:23Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Équipe Anko vs Équipe Hayate",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34522,
+        "ns": 6,
+        "title": "Fichier:Sensei de Kabuto Jeune.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1578300,
+            "width": 1910,
+            "height": 1076,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/2/2c/Sensei_de_Kabuto_Jeune.png/revision/latest/scale-to-width-down/768?cb=20200714102708&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 433,
+            "url": "https://static.wikia.nocookie.net/naruto/images/2/2c/Sensei_de_Kabuto_Jeune.png/revision/latest?cb=20200714102708&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Sensei_de_Kabuto_Jeune.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=34522",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-14T10:27:08Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sensei de Kabuto Jeune",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 34523,
+        "ns": 6,
+        "title": "Fichier:Nijû Shôtai du Sensei de Kabuto.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1286697,
+            "width": 1280,
+            "height": 720,
+            "thumburl": "https://static.wikia.nocookie.net/naruto/images/8/8d/Nij%C3%BB_Sh%C3%B4tai_du_Sensei_de_Kabuto.png/revision/latest/scale-to-width-down/768?cb=20200714104244&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/naruto/images/8/8d/Nij%C3%BB_Sh%C3%B4tai_du_Sensei_de_Kabuto.png/revision/latest?cb=20200714104244&path-prefix=fr",
+            "descriptionurl": "https://naruto.fandom.com/fr/wiki/Fichier:Nij%C3%BB_Sh%C3%B4tai_du_Sensei_de_Kabuto.png",
+            "descriptionshorturl": "https://naruto.fandom.com/fr/index.php?curid=34523",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-14T10:42:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nijû Shôtai du Sensei de Kabuto",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

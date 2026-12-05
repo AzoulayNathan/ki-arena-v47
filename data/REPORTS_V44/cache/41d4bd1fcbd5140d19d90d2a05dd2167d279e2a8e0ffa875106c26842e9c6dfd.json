@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Colette",
+        "pageid": 2838,
+        "size": 195,
+        "wordcount": 29,
+        "snippet": "",
+        "timestamp": "2025-11-08T12:54:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dale",
+        "pageid": 2636,
+        "size": 179,
+        "wordcount": 32,
+        "snippet": "",
+        "timestamp": "2025-10-10T19:26:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "Zeppeck",
+        "pageid": 2777,
+        "size": 141,
+        "wordcount": 23,
+        "snippet": "",
+        "timestamp": "2025-09-22T18:35:49Z"
+      }
+    ]
+  }
+}

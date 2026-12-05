@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 504276,
+        "ns": 0,
+        "title": "Eggplant",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1475935,
+        "length": 4935,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Eggplant",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Eggplant?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Eggplant",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Big Mom Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Eggplant Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Eggplant Choqué.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Eggplant Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Eggplant Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Eggplant sans chapeau.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

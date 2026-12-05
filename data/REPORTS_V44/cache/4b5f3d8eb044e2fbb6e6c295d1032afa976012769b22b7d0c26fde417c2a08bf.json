@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Caterpy",
+        "pageid": 4623,
+        "size": 4561,
+        "wordcount": 648,
+        "snippet": "",
+        "timestamp": "2026-10-30T10:54:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chico Torture",
+        "pageid": 187881,
+        "size": 3169,
+        "wordcount": 481,
+        "snippet": "",
+        "timestamp": "2026-11-01T04:48:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tournament Begins",
+        "pageid": 4418,
+        "size": 7497,
+        "wordcount": 1127,
+        "snippet": "",
+        "timestamp": "2026-10-07T05:14:58Z"
+      }
+    ]
+  }
+}

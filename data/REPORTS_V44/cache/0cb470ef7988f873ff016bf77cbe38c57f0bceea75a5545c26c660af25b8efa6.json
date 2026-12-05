@@ -1,0 +1,169 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 120343,
+        "ns": 6,
+        "title": "File:Wang Chan Evil.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 648783,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.jojowiki.com/images/thumb/e/ec/latest/20200509204204/Wang_Chan_Evil.jpg/768px-Wang_Chan_Evil.jpg",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/e/ec/latest/20200509204204/Wang_Chan_Evil.jpg/1152px-Wang_Chan_Evil.jpg",
+              "2": "https://static.jojowiki.com/images/thumb/e/ec/latest/20200509204204/Wang_Chan_Evil.jpg/1536px-Wang_Chan_Evil.jpg"
+            },
+            "url": "https://static.jojowiki.com/images/e/ec/latest/20200509204204/Wang_Chan_Evil.jpg",
+            "descriptionurl": "https://jojowiki.com/File:Wang_Chan_Evil.jpg",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=120343",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-05-09T20:42:04Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wang Chan Evil",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 120344,
+        "ns": 6,
+        "title": "File:Wang Chan Jump.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3186090,
+            "width": 1889,
+            "height": 2195,
+            "thumburl": "https://static.jojowiki.com/images/thumb/7/7b/latest/20201019014901/Wang_Chan_Jump.jpg/768px-Wang_Chan_Jump.jpg",
+            "thumbwidth": 768,
+            "thumbheight": 892,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/7/7b/latest/20201019014901/Wang_Chan_Jump.jpg/1151px-Wang_Chan_Jump.jpg",
+              "2": "https://static.jojowiki.com/images/thumb/7/7b/latest/20201019014901/Wang_Chan_Jump.jpg/1535px-Wang_Chan_Jump.jpg"
+            },
+            "url": "https://static.jojowiki.com/images/7/7b/latest/20201019014901/Wang_Chan_Jump.jpg",
+            "descriptionurl": "https://jojowiki.com/File:Wang_Chan_Jump.jpg",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=120344",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-19T01:49:01Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wang Chan Jump",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 120347,
+        "ns": 6,
+        "title": "File:Wang Chan Clinging.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 527993,
+            "width": 1920,
+            "height": 1080,
+            "thumburl": "https://static.jojowiki.com/images/thumb/6/61/latest/20200509204206/Wang_Chan_Clinging.jpg/768px-Wang_Chan_Clinging.jpg",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "responsiveUrls": {
+              "1.5": "https://static.jojowiki.com/images/thumb/6/61/latest/20200509204206/Wang_Chan_Clinging.jpg/1152px-Wang_Chan_Clinging.jpg",
+              "2": "https://static.jojowiki.com/images/thumb/6/61/latest/20200509204206/Wang_Chan_Clinging.jpg/1536px-Wang_Chan_Clinging.jpg"
+            },
+            "url": "https://static.jojowiki.com/images/6/61/latest/20200509204206/Wang_Chan_Clinging.jpg",
+            "descriptionurl": "https://jojowiki.com/File:Wang_Chan_Clinging.jpg",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=120347",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-05-09T20:42:06Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Wang Chan Clinging",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 233821,
+        "ns": 6,
+        "title": "File:Unit Wang Chan (Eastern Poison).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 140836,
+            "width": 720,
+            "height": 800,
+            "thumburl": "https://static.jojowiki.com/images/7/7b/latest/20230808084129/Unit_Wang_Chan_%28Eastern_Poison%29.png",
+            "thumbwidth": 720,
+            "thumbheight": 800,
+            "url": "https://static.jojowiki.com/images/7/7b/latest/20230808084129/Unit_Wang_Chan_%28Eastern_Poison%29.png",
+            "descriptionurl": "https://jojowiki.com/File:Unit_Wang_Chan_(Eastern_Poison).png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=233821",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-08-08T08:41:29Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unit Wang Chan (Eastern Poison)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 233822,
+        "ns": 6,
+        "title": "File:Unit Wang Chan (Poison trap).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 160243,
+            "width": 720,
+            "height": 800,
+            "thumburl": "https://static.jojowiki.com/images/d/d2/latest/20230808084142/Unit_Wang_Chan_%28Poison_trap%29.png",
+            "thumbwidth": 720,
+            "thumbheight": 800,
+            "url": "https://static.jojowiki.com/images/d/d2/latest/20230808084142/Unit_Wang_Chan_%28Poison_trap%29.png",
+            "descriptionurl": "https://jojowiki.com/File:Unit_Wang_Chan_(Poison_trap).png",
+            "descriptionshorturl": "https://jojowiki.com/index.php?curid=233822",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-08-08T08:41:42Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Unit Wang Chan (Poison trap)",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

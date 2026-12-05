@@ -1,0 +1,1 @@
+self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(Promise.all([caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('ki-arena-')).map(k=>caches.delete(k)))),self.registration.unregister()]).then(()=>self.clients.claim())));

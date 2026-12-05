@@ -1,0 +1,241 @@
+{
+  "version": 40,
+  "date": "2026-12-03",
+  "status": "JOUABLE_VALIDEE_TECHNIQUEMENT_AVEC_LIMITES_DOCUMENTEES",
+  "catalogue": {
+    "version": 40,
+    "active": {
+      "heroes": 3063,
+      "equipment": 1415,
+      "relics": 310,
+      "total": 4788
+    },
+    "quarantine": 73,
+    "worlds": [
+      {
+        "id": "DB",
+        "name": "Dragon Ball",
+        "heroes": 387,
+        "equipment": 156,
+        "relics": 39,
+        "rarities": {
+          "common": 97,
+          "uncommon": 81,
+          "rare": 66,
+          "super_rare": 54,
+          "epic": 43,
+          "legendary": 31,
+          "divine": 15
+        }
+      },
+      {
+        "id": "ONEPIECE",
+        "name": "One Piece",
+        "heroes": 1562,
+        "equipment": 783,
+        "relics": 157,
+        "rarities": {
+          "common": 390,
+          "uncommon": 328,
+          "rare": 266,
+          "super_rare": 219,
+          "epic": 172,
+          "legendary": 125,
+          "divine": 62
+        }
+      },
+      {
+        "id": "NARUTO",
+        "name": "Naruto",
+        "heroes": 283,
+        "equipment": 116,
+        "relics": 29,
+        "rarities": {
+          "common": 71,
+          "uncommon": 59,
+          "rare": 48,
+          "super_rare": 40,
+          "epic": 31,
+          "legendary": 23,
+          "divine": 11
+        }
+      },
+      {
+        "id": "HXH",
+        "name": "Hunter × Hunter",
+        "heroes": 502,
+        "equipment": 204,
+        "relics": 51,
+        "rarities": {
+          "common": 126,
+          "uncommon": 106,
+          "rare": 85,
+          "super_rare": 70,
+          "epic": 55,
+          "legendary": 40,
+          "divine": 20
+        }
+      },
+      {
+        "id": "JOJO",
+        "name": "JoJo",
+        "heroes": 186,
+        "equipment": 84,
+        "relics": 19,
+        "rarities": {
+          "common": 47,
+          "uncommon": 39,
+          "rare": 32,
+          "super_rare": 26,
+          "epic": 20,
+          "legendary": 15,
+          "divine": 7
+        }
+      },
+      {
+        "id": "BERSERK",
+        "name": "Berserk",
+        "heroes": 143,
+        "equipment": 72,
+        "relics": 15,
+        "rarities": {
+          "common": 36,
+          "uncommon": 30,
+          "rare": 24,
+          "super_rare": 20,
+          "epic": 16,
+          "legendary": 11,
+          "divine": 6
+        }
+      }
+    ],
+    "modes": [
+      {
+        "id": "solo",
+        "name": "Aventure solo",
+        "category": "solo"
+      },
+      {
+        "id": "draft",
+        "name": "Draft Budget",
+        "category": "solo"
+      },
+      {
+        "id": "auto5",
+        "name": "Duel libre",
+        "category": "solo"
+      },
+      {
+        "id": "tournament",
+        "name": "Arena Cup",
+        "category": "solo"
+      },
+      {
+        "id": "auction",
+        "name": "Enchères",
+        "category": "multi"
+      },
+      {
+        "id": "cup",
+        "name": "Coupe multijoueur",
+        "category": "multi"
+      },
+      {
+        "id": "keep",
+        "name": "Garder ou tenter",
+        "category": "multi"
+      },
+      {
+        "id": "preferences",
+        "name": "Préférences",
+        "category": "multi"
+      },
+      {
+        "id": "duel",
+        "name": "Power Duel",
+        "category": "arcade"
+      },
+      {
+        "id": "rank",
+        "name": "Blind Rank",
+        "category": "arcade"
+      },
+      {
+        "id": "pairs",
+        "name": "Paires du destin",
+        "category": "arcade"
+      },
+      {
+        "id": "intruder",
+        "name": "Un visage de trop",
+        "category": "arcade"
+      },
+      {
+        "id": "relay",
+        "name": "Relais des signes",
+        "category": "arcade"
+      }
+    ]
+  },
+  "tests": {
+    "passed": 19,
+    "failed": 0,
+    "log": "data/REPORTS_V40/TESTS.log"
+  },
+  "browser": {
+    "main_checks": 75,
+    "final_checks": 17,
+    "javascript_errors": [],
+    "missing_resources": [],
+    "horizontal_overflows": [],
+    "widths": [
+      320,
+      390,
+      768,
+      1672
+    ]
+  },
+  "campaigns": {
+    "first_chapter": {
+      "discovery": {
+        "n": 280,
+        "clears": 276,
+        "stuck": 0
+      },
+      "adventure": {
+        "n": 280,
+        "clears": 247,
+        "stuck": 0
+      },
+      "challenge": {
+        "n": 280,
+        "clears": 155,
+        "stuck": 0
+      }
+    },
+    "three_chapters": {
+      "n": 105,
+      "clears": 82,
+      "stuck": 0
+    },
+    "protocol": "Première offre de draft, route la plus à gauche, meilleures statistiques ou soins, achats et équipement simples. Pas de joueurs humains."
+  },
+  "audit_resolution": {
+    "total": 93,
+    "delivered": 73,
+    "delivered_with_reservation": 20
+  },
+  "limitations": [
+    "73 entrées historiques hors nouveaux tirages faute de portrait suffisamment fiable.",
+    "Certaines formes partagent le portrait du personnage ; 16 familles de visuels d’objets au lieu d’un art canonique unique par objet.",
+    "Équilibrage éditorial et simulations de campagnes, sans certification compétitive ou panel humain.",
+    "Tests Chromium uniquement ; pas de Safari/iOS physique, audit WCAG exhaustif ou contrôle audio perceptif."
+  ],
+  "asset_checks": {
+    "version": 40,
+    "cards": 4788,
+    "unique_ids": 4788,
+    "missing_images": 0,
+    "effect_quotas_valid": true
+  }
+}

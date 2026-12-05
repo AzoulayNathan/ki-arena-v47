@@ -1,0 +1,131 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 227563,
+        "ns": 6,
+        "title": "Fichier:Flèche Main.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 478,
+            "width": 20,
+            "height": 16,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "thumbwidth": 20,
+            "thumbheight": 16,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Fl%C3%A8che_Main.png/revision/latest?cb=20150324170110&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Fl%C3%A8che_Main.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=227563",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-24T17:01:10Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flèche Main",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 321644,
+        "ns": 6,
+        "title": "Fichier:Jade Ormami Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 730489,
+            "width": 544,
+            "height": 826,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2a/Jade_Ormami_Anime_Infobox.png/revision/latest?cb=20200411132703&path-prefix=fr",
+            "thumbwidth": 544,
+            "thumbheight": 826,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2a/Jade_Ormami_Anime_Infobox.png/revision/latest?cb=20200411132703&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Jade_Ormami_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=321644",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-11T13:27:03Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jade Ormami Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 321645,
+        "ns": 6,
+        "title": "Fichier:Jade Ormami Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 12281,
+            "width": 102,
+            "height": 192,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/07/Jade_Ormami_Manga_Infobox.png/revision/latest?cb=20160406134935&path-prefix=fr",
+            "thumbwidth": 102,
+            "thumbheight": 192,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/07/Jade_Ormami_Manga_Infobox.png/revision/latest?cb=20160406134935&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Jade_Ormami_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=321645",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-04-06T13:49:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jade Ormami Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 400758,
+        "ns": 6,
+        "title": "Fichier:Jade Ormami Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 154370,
+            "width": 309,
+            "height": 309,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Jade_Ormami_Portrait.png/revision/latest?cb=20200411134900&path-prefix=fr",
+            "thumbwidth": 309,
+            "thumbheight": 309,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/c/c0/Jade_Ormami_Portrait.png/revision/latest?cb=20200411134900&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Jade_Ormami_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=400758",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-04-11T13:49:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jade Ormami Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

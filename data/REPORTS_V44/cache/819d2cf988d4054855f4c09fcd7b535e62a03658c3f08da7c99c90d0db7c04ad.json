@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lola (Zombie)",
+        "pageid": 26165,
+        "size": 17277,
+        "wordcount": 2724,
+        "snippet": "",
+        "timestamp": "2026-04-22T09:29:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Rolling Pirates",
+        "pageid": 7370,
+        "size": 7442,
+        "wordcount": 1158,
+        "snippet": "",
+        "timestamp": "2026-10-14T18:44:53Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dosundada",
+        "pageid": 350127,
+        "size": 2088,
+        "wordcount": 285,
+        "snippet": "",
+        "timestamp": "2026-07-13T14:15:28Z"
+      }
+    ]
+  }
+}

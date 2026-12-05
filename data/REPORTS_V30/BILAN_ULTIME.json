@@ -1,0 +1,115 @@
+{
+  "version": "V30 ULTIME",
+  "cartes": 4867,
+  "repartition": {
+    "personnage": 3136,
+    "arme": 467,
+    "armure": 316,
+    "outil": 316,
+    "bonus": 316,
+    "relique": 316
+  },
+  "visuels_presents": 4867,
+  "visuels_absents": 0,
+  "nouveaux_decors_univers": 6,
+  "effets_et_stats": "moteur V30 conserve sans modification de gameplay",
+  "reliques_avec_webp": 316,
+  "reliques_migrees_svg_vers_webp": 247,
+  "nombre_tests_attendu": 22,
+  "statuts_images": {
+    "PRESENT_CANON_NON_CERTIFIE": 4197,
+    "ILLUSTRATION_ORIGINALE_CANON_A_CONTROLER": 337,
+    "ERREUR_VISUELLE_CONFIRMEE_NON_CORRIGEE": 16,
+    "WEBP_ILLUSTRATION_GAMEPLAY_NON_CANONIQUE": 316,
+    "CORRIGE_VISUEL_REUTILISE": 1
+  },
+  "images_hors_sujet_confirmees_restantes": 16,
+  "images_hors_sujet_listees": [
+    {
+      "id": "DB:db-dium-base",
+      "nom": "Dium",
+      "probleme": "Capture d’interface à la place du personnage"
+    },
+    {
+      "id": "DB:db-arale-norimaki-base",
+      "nom": "Aralé Norimaki",
+      "probleme": "Photo réelle à la place du personnage"
+    },
+    {
+      "id": "DB:db-outil-capsule-de-moto",
+      "nom": "Capsule de moto",
+      "probleme": "Portrait photographique hors sujet"
+    },
+    {
+      "id": "DB:db-outil-module-de-gravite",
+      "nom": "Module de gravité",
+      "probleme": "Photographie/document animalier hors sujet"
+    },
+    {
+      "id": "DB:db-outil-satellite-de-pilaf",
+      "nom": "Satellite de Pilaf",
+      "probleme": "Photographie de ville hors sujet"
+    },
+    {
+      "id": "HXH:hxh-cheadle-yorkshire-source",
+      "nom": "Cheadle Yorkshire",
+      "probleme": "Photo d’architecture au lieu du personnage"
+    },
+    {
+      "id": "HXH:hxh-baise-source",
+      "nom": "Baise",
+      "probleme": "Photo de voiture au lieu du personnage"
+    },
+    {
+      "id": "HXH:hxh-knuckle-bine-base",
+      "nom": "Knuckle Bine",
+      "probleme": "Produit alimentaire au lieu du personnage"
+    },
+    {
+      "id": "HXH:hxh-uvogin-base",
+      "nom": "Uvogin",
+      "probleme": "Photo de personne réelle au lieu du personnage"
+    },
+    {
+      "id": "HXH:hxh-outil-carte-trace",
+      "nom": "Carte Trace",
+      "probleme": "Photo de sportif hors sujet"
+    },
+    {
+      "id": "HXH:hxh-outil-carte-risky-dice-item",
+      "nom": "Carte Risky Dice",
+      "probleme": "Visuel commercial hors sujet"
+    },
+    {
+      "id": "NARUTO:naruto-motoi-base",
+      "nom": "Motoi",
+      "probleme": "Photographie de moto au lieu du personnage"
+    },
+    {
+      "id": "NARUTO:naruto-naruto-uzumaki-shippuden-base",
+      "nom": "Naruto Uzumaki",
+      "probleme": "Logo Naruto à la place du portrait"
+    },
+    {
+      "id": "NARUTO:naruto-armure-veste-du-clan-aburame",
+      "nom": "Veste du clan Aburame",
+      "probleme": "Tableur/document à la place du vêtement"
+    },
+    {
+      "id": "NARUTO:naruto-consommable-bandages-d-iruka",
+      "nom": "Bandages d'Iruka",
+      "probleme": "Logo d’anime à la place de l’objet"
+    },
+    {
+      "id": "ONEPIECE:onepiece-editorial-arme-dague-du-rempart",
+      "nom": "Dague du rempart",
+      "probleme": "Schéma d’entreprise à la place de la dague"
+    }
+  ],
+  "limites": [
+    "Les chemins présents ne prouvent pas que tous les personnages sont illustrés correctement.",
+    "Des images hors sujet restent signalées et doivent être remplacées avec des visuels authentiques ou illustrés à la bonne identité.",
+    "L’optimisation des images de cartes réduit leur résolution pour permettre un ZIP unique.",
+    "Les styles sont implémentés mais un parcours de validation interactive de tous les écrans n’est pas certifié."
+  ]
+}

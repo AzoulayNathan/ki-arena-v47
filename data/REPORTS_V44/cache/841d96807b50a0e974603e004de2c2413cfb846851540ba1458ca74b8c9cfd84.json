@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 77872,
+        "ns": 0,
+        "title": "Bucket",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424956,
+        "length": 4147,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Bucket",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Bucket?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Bucket",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Bucket SC Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unknown.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unseen Ability.png"
+          }
+        ]
+      }
+    ]
+  }
+}

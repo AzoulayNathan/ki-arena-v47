@@ -1,0 +1,69 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4025,
+        "ns": 6,
+        "title": "Fichier:AtomHeartFatherAnime.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 217667,
+            "width": 350,
+            "height": 371,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/60/AtomHeartFatherAnime.png/revision/latest?cb=20180414160845&path-prefix=fr",
+            "thumbwidth": 350,
+            "thumbheight": 371,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/60/AtomHeartFatherAnime.png/revision/latest?cb=20180414160845&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:AtomHeartFatherAnime.png",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=4025",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14T16:08:45Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AtomHeartFatherAnime",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 4026,
+        "ns": 6,
+        "title": "Fichier:AtomHeartFatherstat.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 53169,
+            "width": 480,
+            "height": 480,
+            "thumburl": "https://static.wikia.nocookie.net/jjba/images/6/65/AtomHeartFatherstat.jpg/revision/latest?cb=20180414160900&path-prefix=fr",
+            "thumbwidth": 480,
+            "thumbheight": 480,
+            "url": "https://static.wikia.nocookie.net/jjba/images/6/65/AtomHeartFatherstat.jpg/revision/latest?cb=20180414160900&path-prefix=fr",
+            "descriptionurl": "https://jjba.fandom.com/fr/wiki/Fichier:AtomHeartFatherstat.jpg",
+            "descriptionshorturl": "https://jjba.fandom.com/fr/index.php?curid=4026",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14T16:09:00Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AtomHeartFatherstat",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

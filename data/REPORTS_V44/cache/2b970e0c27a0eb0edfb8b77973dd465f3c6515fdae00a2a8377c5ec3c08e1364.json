@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Pinnacle",
+        "pageid": 402890,
+        "size": 5050,
+        "wordcount": 756,
+        "snippet": "",
+        "timestamp": "2026-11-07T21:59:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Équipage des Spade",
+        "pageid": 1207,
+        "size": 6830,
+        "wordcount": 1103,
+        "snippet": "",
+        "timestamp": "2026-11-07T21:20:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Leonero",
+        "pageid": 403632,
+        "size": 4540,
+        "wordcount": 684,
+        "snippet": "",
+        "timestamp": "2026-11-07T21:56:09Z"
+      }
+    ]
+  }
+}

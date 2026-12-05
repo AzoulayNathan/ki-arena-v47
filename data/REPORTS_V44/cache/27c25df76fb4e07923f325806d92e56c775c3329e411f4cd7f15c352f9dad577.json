@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 32085,
+        "ns": 0,
+        "title": "Patrouille galactique",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-05-23T19:10:18Z",
+        "lastrevid": 113722,
+        "length": 2081,
+        "fullurl": "https://dragonball.fandom.com/fr/wiki/Patrouille_galactique",
+        "editurl": "https://dragonball.fandom.com/fr/wiki/Patrouille_galactique?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/fr/wiki/Patrouille_galactique",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Jaco.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Merus.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:QG de la Patrouille Galactique.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 609124,
+        "ns": 0,
+        "title": "Croâtini",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470849,
+        "length": 2741,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Cro%C3%A2tini",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Cro%C3%A2tini?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Cro%C3%A2tini",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Croâtini Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Croâtini Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Croâtini Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ER.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          }
+        ]
+      }
+    ]
+  }
+}

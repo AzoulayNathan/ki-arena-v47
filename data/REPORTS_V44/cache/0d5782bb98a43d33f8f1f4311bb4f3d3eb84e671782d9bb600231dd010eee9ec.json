@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Vegapunk",
+        "pageid": 2809,
+        "size": 51587,
+        "wordcount": 8322,
+        "snippet": "",
+        "timestamp": "2026-12-03T13:40:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Vegapunk/York",
+        "pageid": 606106,
+        "size": 14745,
+        "wordcount": 2329,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:31:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Punk Records",
+        "pageid": 606846,
+        "size": 5152,
+        "wordcount": 798,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:41:21Z"
+      }
+    ]
+  }
+}

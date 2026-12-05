@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Teradein Neutral",
+        "pageid": 4274,
+        "size": 8547,
+        "wordcount": 1254,
+        "snippet": "",
+        "timestamp": "2026-08-09T22:51:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Teradein Neutral/Image Gallery",
+        "pageid": 30908,
+        "size": 1516,
+        "wordcount": 195,
+        "snippet": "",
+        "timestamp": "2026-05-17T20:30:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Kenzaki",
+        "pageid": 48031,
+        "size": 2995,
+        "wordcount": 403,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:14:37Z"
+      }
+    ]
+  }
+}

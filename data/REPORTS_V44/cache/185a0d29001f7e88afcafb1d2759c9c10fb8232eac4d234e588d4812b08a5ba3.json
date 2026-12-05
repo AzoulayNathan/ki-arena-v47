@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Battle Armor",
+        "pageid": 24075,
+        "size": 50482,
+        "wordcount": 8277,
+        "snippet": "",
+        "timestamp": "2026-11-20T03:43:18Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gohan",
+        "pageid": 1650,
+        "size": 28649,
+        "wordcount": 4697,
+        "snippet": "",
+        "timestamp": "2026-10-28T18:44:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gohan/Power and Abilities",
+        "pageid": 669911,
+        "size": 58821,
+        "wordcount": 9688,
+        "snippet": "",
+        "timestamp": "2026-11-16T18:21:33Z"
+      }
+    ]
+  }
+}

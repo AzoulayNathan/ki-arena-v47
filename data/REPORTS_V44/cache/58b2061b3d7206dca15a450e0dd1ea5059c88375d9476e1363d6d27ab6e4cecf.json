@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Liquiir",
+        "pageid": 630108,
+        "size": 13110,
+        "wordcount": 2012,
+        "snippet": "",
+        "timestamp": "2026-11-01T02:02:44Z"
+      },
+      {
+        "ns": 0,
+        "title": "God of Destruction's Rapture",
+        "pageid": 594488,
+        "size": 2494,
+        "wordcount": 362,
+        "snippet": "",
+        "timestamp": "2025-03-06T21:55:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Korn",
+        "pageid": 582990,
+        "size": 5621,
+        "wordcount": 836,
+        "snippet": "",
+        "timestamp": "2026-11-01T02:02:42Z"
+      }
+    ]
+  }
+}

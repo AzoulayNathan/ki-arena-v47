@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Heles",
+        "pageid": 578171,
+        "size": 17350,
+        "wordcount": 2749,
+        "snippet": "",
+        "timestamp": "2026-11-17T22:48:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Heles/Gallery",
+        "pageid": 602672,
+        "size": 2368,
+        "wordcount": 363,
+        "snippet": "",
+        "timestamp": "2026-09-22T18:07:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "God of Destruction's Banquet",
+        "pageid": 594250,
+        "size": 2037,
+        "wordcount": 281,
+        "snippet": "",
+        "timestamp": "2022-05-24T05:57:04Z"
+      }
+    ]
+  }
+}

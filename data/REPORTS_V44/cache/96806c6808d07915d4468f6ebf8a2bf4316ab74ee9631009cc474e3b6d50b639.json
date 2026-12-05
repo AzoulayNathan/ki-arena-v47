@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4532,
+        "ns": 6,
+        "title": "Fichier:Lis G.I Design (2011 Anime).png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1045922,
+            "width": 694,
+            "height": 980,
+            "thumburl": "https://static.wikia.nocookie.net/hunterxhunter/images/f/f1/Lis_G.I_Design_%282011_Anime%29.png/revision/latest?cb=20140501115008&path-prefix=fr",
+            "thumbwidth": 694,
+            "thumbheight": 980,
+            "url": "https://static.wikia.nocookie.net/hunterxhunter/images/f/f1/Lis_G.I_Design_%282011_Anime%29.png/revision/latest?cb=20140501115008&path-prefix=fr",
+            "descriptionurl": "https://hunterxhunter.fandom.com/fr/wiki/Fichier:Lis_G.I_Design_(2011_Anime).png",
+            "descriptionshorturl": "https://hunterxhunter.fandom.com/fr/index.php?curid=4532",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-01T11:50:08Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lis G.I Design (2011 Anime)",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

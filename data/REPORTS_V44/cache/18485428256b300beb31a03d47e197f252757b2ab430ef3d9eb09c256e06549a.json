@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Dials",
+        "pageid": 1714,
+        "size": 28114,
+        "wordcount": 4292,
+        "snippet": "",
+        "timestamp": "2026-10-14T13:08:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 465",
+        "pageid": 1012,
+        "size": 8729,
+        "wordcount": 1418,
+        "snippet": "",
+        "timestamp": "2026-03-17T13:42:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Daisenso",
+        "pageid": 605553,
+        "size": 2360,
+        "wordcount": 341,
+        "snippet": "",
+        "timestamp": "2022-09-20T10:05:42Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,663 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Le Comte",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Le_Comte",
+        "editurl": "https://berserk.fandom.com/wiki/Le_Comte?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Le_Comte"
+      },
+      {
+        "ns": 0,
+        "title": "Sam",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Sam",
+        "editurl": "https://berserk.fandom.com/wiki/Sam?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Sam"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Bouc",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Grand_Bouc",
+        "editurl": "https://berserk.fandom.com/wiki/Grand_Bouc?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Grand_Bouc"
+      },
+      {
+        "ns": 0,
+        "title": "Magnifico de Vandimion",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Magnifico_de_Vandimion",
+        "editurl": "https://berserk.fandom.com/wiki/Magnifico_de_Vandimion?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Magnifico_de_Vandimion"
+      },
+      {
+        "ns": 0,
+        "title": "Pontife",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Pontife",
+        "editurl": "https://berserk.fandom.com/wiki/Pontife?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Pontife"
+      },
+      {
+        "ns": 0,
+        "title": "Federico de Vandimion III",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Federico_de_Vandimion_III",
+        "editurl": "https://berserk.fandom.com/wiki/Federico_de_Vandimion_III?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Federico_de_Vandimion_III"
+      },
+      {
+        "ns": 0,
+        "title": "Dame Vandimion",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Dame_Vandimion",
+        "editurl": "https://berserk.fandom.com/wiki/Dame_Vandimion?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Dame_Vandimion"
+      },
+      {
+        "ns": 0,
+        "title": "Poliziano de Vandimion",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Poliziano_de_Vandimion",
+        "editurl": "https://berserk.fandom.com/wiki/Poliziano_de_Vandimion?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Poliziano_de_Vandimion"
+      },
+      {
+        "pageid": 1891,
+        "ns": 0,
+        "title": "Guts",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100150,
+        "length": 88378,
+        "fullurl": "https://berserk.fandom.com/wiki/Guts",
+        "editurl": "https://berserk.fandom.com/wiki/Guts?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Guts",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTP Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early concept art - Guts.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GutsNewFriends.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-11 Father Killer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-14 Griffith Claims Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-1 Guts Defeats Snake Lord.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-6 Guts Battles the Count.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-9 Infant Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E115 Guts Fatally Wounds Rosine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E119 Falcon of Darkness.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E12 Friend.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E130 Temptation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E148 Reunion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E15 Rewarming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E170 Mozgus Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E175 Pause.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E179 Swordplay.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E180 HoS Battle Climax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E189 Impulse Kiss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E199 MotST.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E21.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E220 Pierced.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E226 Guts Enthralled.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E238 Like a Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E256 Duel Begins.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E277 Human Bullet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Boscogn Beheaded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E316 Guts Pacified.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E327 Surfacing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E330 Chitch Expended.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E344 Elfhelm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E35 Morning Duel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E3 Zodd Wounded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E47 Sleeping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E54 Embrace.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E82 Struggler.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Guts Armless Wrath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E87 Betrayal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E94 Apostle Slain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E94 Cannon Fire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V38 Guts.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1920,
+        "ns": 0,
+        "title": "Rickert",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99000,
+        "length": 13662,
+        "fullurl": "https://berserk.fandom.com/wiki/Rickert",
+        "editurl": "https://berserk.fandom.com/wiki/Rickert?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Rickert",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Manga E340 Bakiraka use flamethrower.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E341 Rickert uses launcher.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V37 Rickert.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1991,
+        "ns": 0,
+        "title": "Morgan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98914,
+        "length": 5211,
+        "fullurl": "https://berserk.fandom.com/wiki/Morgan",
+        "editurl": "https://berserk.fandom.com/wiki/Morgan?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Morgan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Morgan Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2037,
+        "ns": 0,
+        "title": "Donovan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 92749,
+        "length": 3786,
+        "fullurl": "https://berserk.fandom.com/wiki/Donovan",
+        "editurl": "https://berserk.fandom.com/wiki/Donovan?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Donovan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Donovan Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2065,
+        "ns": 0,
+        "title": "Isidro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98131,
+        "length": 12543,
+        "fullurl": "https://berserk.fandom.com/wiki/Isidro",
+        "editurl": "https://berserk.fandom.com/wiki/Isidro?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Isidro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Guts accepts Isidro.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Isidro.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:TCG Isidro.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2133,
+        "ns": 0,
+        "title": "Ivalera",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 97241,
+        "length": 4629,
+        "fullurl": "https://berserk.fandom.com/wiki/Ivalera",
+        "editurl": "https://berserk.fandom.com/wiki/Ivalera?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Ivalera",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ivalera Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stub.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2176,
+        "ns": 0,
+        "title": "Puck",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99734,
+        "length": 19982,
+        "fullurl": "https://berserk.fandom.com/wiki/Puck",
+        "editurl": "https://berserk.fandom.com/wiki/Puck?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Puck",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chibi Puck-Casca.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puck.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puck Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puck Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puck frees Guts.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2423,
+        "ns": 0,
+        "title": "Zepek",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98276,
+        "length": 1046,
+        "fullurl": "https://berserk.fandom.com/wiki/Zepek",
+        "editurl": "https://berserk.fandom.com/wiki/Zepek?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Zepek",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Stub.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zepek Manga.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2426,
+        "ns": 0,
+        "title": "Luca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98499,
+        "length": 7852,
+        "fullurl": "https://berserk.fandom.com/wiki/Luca",
+        "editurl": "https://berserk.fandom.com/wiki/Luca?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Luca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Azan and the others hide from the Kushans.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Casca interrupts Jerome.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Casca lead away.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ESAShrine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Guts and company storm the Tower.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Isidro flirts with hookers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca AV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca bids farewell to SK.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca cheeky.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca comforts Nina.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca distracts the old attendant.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca finds Nina.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca hiding in the well.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca holds flowers for those killed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca not amused.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca protects Pepe.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca sees the heretic alter.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luca thanks SK for her rescue.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E136 Defenseless Beauty.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nina Luca Print hq.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Puck intoduces himself to the hookers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:SK and Luca witnessing the ceremony begin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Skull Knight rescues Luca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Skull Knight with Luca.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2752,
+        "ns": 0,
+        "title": "Isma",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99972,
+        "length": 4421,
+        "fullurl": "https://berserk.fandom.com/wiki/Isma",
+        "editurl": "https://berserk.fandom.com/wiki/Isma?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Isma",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Isma-0.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Isma Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Isma Saves Isidro.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3602,
+        "ns": 0,
+        "title": "Chitch",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-03T20:18:52Z",
+        "lastrevid": 100436,
+        "length": 5060,
+        "fullurl": "https://berserk.fandom.com/wiki/Chitch",
+        "editurl": "https://berserk.fandom.com/wiki/Chitch?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Chitch",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chitchi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tumblr o2nwish02U1ur2jxyo1 500.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 11729,
+        "ns": 0,
+        "title": "Deg",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T11:58:05Z",
+        "lastrevid": 100465,
+        "length": 3031,
+        "fullurl": "https://berserk.fandom.com/wiki/Deg",
+        "editurl": "https://berserk.fandom.com/wiki/Deg?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Deg",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Deg.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}

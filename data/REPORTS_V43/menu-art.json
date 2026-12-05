@@ -1,0 +1,1116 @@
+{
+  "DB:world": {
+    "path": "assets/v43/worlds/DB.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:solo": {
+    "path": "assets/v43/modes/DB-solo.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:draft": {
+    "path": "assets/v43/modes/DB-draft.webp",
+    "sources": [
+      "assets/v33/draft/DB_recrutement.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:auto5": {
+    "path": "assets/v43/modes/DB-auto5.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:tournament": {
+    "path": "assets/v43/modes/DB-tournament.webp",
+    "sources": [
+      "assets/v16/tournament-gates.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:auction": {
+    "path": "assets/v43/modes/DB-auction.webp",
+    "sources": [
+      "assets/v13/auction.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:cup": {
+    "path": "assets/v43/modes/DB-cup.webp",
+    "sources": [
+      "assets/v33/solo/acts/act-05-citadelle-celeste.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:keep": {
+    "path": "assets/v43/modes/DB-keep.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:preferences": {
+    "path": "assets/v43/modes/DB-preferences.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:duel": {
+    "path": "assets/v43/modes/DB-duel.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:rank": {
+    "path": "assets/v43/modes/DB-rank.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:pairs": {
+    "path": "assets/v43/modes/DB-pairs.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:intruder": {
+    "path": "assets/v43/modes/DB-intruder.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "DB:relay": {
+    "path": "assets/v43/modes/DB-relay.webp",
+    "sources": [
+      "assets/v33/univers/fonds/DB_fond.webp",
+      "assets/v36/hero-goku-approved.png",
+      "assets/v30/portraits/db-vegeta-super-saiyan-2.webp",
+      "assets/v40/portraits/DB_piccolo.webp",
+      "assets/v40/portraits/form-db-freezer-premiere-forme.webp",
+      "assets/v40/portraits/DB_trunks.webp",
+      "assets/v40/portraits/form-db-cell-imparfait.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:world": {
+    "path": "assets/v43/worlds/HXH.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:solo": {
+    "path": "assets/v43/modes/HXH-solo.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:draft": {
+    "path": "assets/v43/modes/HXH-draft.webp",
+    "sources": [
+      "assets/v33/draft/HXH_recrutement.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:auto5": {
+    "path": "assets/v43/modes/HXH-auto5.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:tournament": {
+    "path": "assets/v43/modes/HXH-tournament.webp",
+    "sources": [
+      "assets/v16/tournament-gates.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:auction": {
+    "path": "assets/v43/modes/HXH-auction.webp",
+    "sources": [
+      "assets/v13/auction.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:cup": {
+    "path": "assets/v43/modes/HXH-cup.webp",
+    "sources": [
+      "assets/v33/solo/acts/act-05-citadelle-celeste.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:keep": {
+    "path": "assets/v43/modes/HXH-keep.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:preferences": {
+    "path": "assets/v43/modes/HXH-preferences.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:duel": {
+    "path": "assets/v43/modes/HXH-duel.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:rank": {
+    "path": "assets/v43/modes/HXH-rank.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:pairs": {
+    "path": "assets/v43/modes/HXH-pairs.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:intruder": {
+    "path": "assets/v43/modes/HXH-intruder.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "HXH:relay": {
+    "path": "assets/v43/modes/HXH-relay.webp",
+    "sources": [
+      "assets/v33/univers/fonds/HXH_fond.webp",
+      "assets/v28/portraits/killua-godspeed.webp",
+      "assets/v40/portraits/form-hxh-gon-freecss-transformation-adulte.webp",
+      "assets/v40/portraits/HXH_kurapika.webp",
+      "assets/v40/portraits/HXH_leorio-paradinight.webp",
+      "assets/v40/portraits/HXH_hisoka-morow.webp",
+      "assets/v40/portraits/HXH_chrollo-lucilfer.webp",
+      "assets/v40/portraits/HXH_biscuit-krueger.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:world": {
+    "path": "assets/v43/worlds/NARUTO.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:solo": {
+    "path": "assets/v43/modes/NARUTO-solo.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:draft": {
+    "path": "assets/v43/modes/NARUTO-draft.webp",
+    "sources": [
+      "assets/v33/draft/NARUTO_recrutement.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:auto5": {
+    "path": "assets/v43/modes/NARUTO-auto5.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:tournament": {
+    "path": "assets/v43/modes/NARUTO-tournament.webp",
+    "sources": [
+      "assets/v16/tournament-gates.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:auction": {
+    "path": "assets/v43/modes/NARUTO-auction.webp",
+    "sources": [
+      "assets/v13/auction.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:cup": {
+    "path": "assets/v43/modes/NARUTO-cup.webp",
+    "sources": [
+      "assets/v33/solo/acts/act-05-citadelle-celeste.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:keep": {
+    "path": "assets/v43/modes/NARUTO-keep.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:preferences": {
+    "path": "assets/v43/modes/NARUTO-preferences.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:duel": {
+    "path": "assets/v43/modes/NARUTO-duel.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:rank": {
+    "path": "assets/v43/modes/NARUTO-rank.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:pairs": {
+    "path": "assets/v43/modes/NARUTO-pairs.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:intruder": {
+    "path": "assets/v43/modes/NARUTO-intruder.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "NARUTO:relay": {
+    "path": "assets/v43/modes/NARUTO-relay.webp",
+    "sources": [
+      "assets/v33/univers/fonds/NARUTO_fond.webp",
+      "assets/v40/portraits/form-naruto-naruto-uzumaki-mode-ermite.webp",
+      "assets/v28/portraits/sasuke-rinnegan.webp",
+      "assets/v40/portraits/NARUTO_sakura-haruno.webp",
+      "assets/v40/portraits/NARUTO_kakashi-hatake.webp",
+      "assets/v40/portraits/NARUTO_gaara.webp",
+      "assets/v40/portraits/NARUTO_itachi-uchiha.webp",
+      "assets/v40/portraits/NARUTO_rock-lee.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:world": {
+    "path": "assets/v43/worlds/ONEPIECE.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:solo": {
+    "path": "assets/v43/modes/ONEPIECE-solo.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:draft": {
+    "path": "assets/v43/modes/ONEPIECE-draft.webp",
+    "sources": [
+      "assets/v33/draft/ONEPIECE_recrutement.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:auto5": {
+    "path": "assets/v43/modes/ONEPIECE-auto5.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:tournament": {
+    "path": "assets/v43/modes/ONEPIECE-tournament.webp",
+    "sources": [
+      "assets/v16/tournament-gates.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:auction": {
+    "path": "assets/v43/modes/ONEPIECE-auction.webp",
+    "sources": [
+      "assets/v13/auction.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:cup": {
+    "path": "assets/v43/modes/ONEPIECE-cup.webp",
+    "sources": [
+      "assets/v33/solo/acts/act-05-citadelle-celeste.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:keep": {
+    "path": "assets/v43/modes/ONEPIECE-keep.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:preferences": {
+    "path": "assets/v43/modes/ONEPIECE-preferences.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:duel": {
+    "path": "assets/v43/modes/ONEPIECE-duel.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:rank": {
+    "path": "assets/v43/modes/ONEPIECE-rank.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:pairs": {
+    "path": "assets/v43/modes/ONEPIECE-pairs.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:intruder": {
+    "path": "assets/v43/modes/ONEPIECE-intruder.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "ONEPIECE:relay": {
+    "path": "assets/v43/modes/ONEPIECE-relay.webp",
+    "sources": [
+      "assets/v33/univers/fonds/ONEPIECE_fond.webp",
+      "assets/v27/portraits/luffy-gear5.webp",
+      "assets/v40/portraits/ONEPIECE_roronoa-zoro.webp",
+      "assets/v40/portraits/ONEPIECE_nami.webp",
+      "assets/v40/portraits/ONEPIECE_sanji.webp",
+      "assets/v40/portraits/ONEPIECE_nico-robin.webp",
+      "assets/v40/portraits/ONEPIECE_usopp.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:world": {
+    "path": "assets/v43/worlds/JOJO.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:solo": {
+    "path": "assets/v43/modes/JOJO-solo.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:draft": {
+    "path": "assets/v43/modes/JOJO-draft.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:auto5": {
+    "path": "assets/v43/modes/JOJO-auto5.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:tournament": {
+    "path": "assets/v43/modes/JOJO-tournament.webp",
+    "sources": [
+      "assets/v16/tournament-gates.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:auction": {
+    "path": "assets/v43/modes/JOJO-auction.webp",
+    "sources": [
+      "assets/v13/auction.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:cup": {
+    "path": "assets/v43/modes/JOJO-cup.webp",
+    "sources": [
+      "assets/v33/solo/acts/act-05-citadelle-celeste.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:keep": {
+    "path": "assets/v43/modes/JOJO-keep.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:preferences": {
+    "path": "assets/v43/modes/JOJO-preferences.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:duel": {
+    "path": "assets/v43/modes/JOJO-duel.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:rank": {
+    "path": "assets/v43/modes/JOJO-rank.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:pairs": {
+    "path": "assets/v43/modes/JOJO-pairs.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:intruder": {
+    "path": "assets/v43/modes/JOJO-intruder.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "JOJO:relay": {
+    "path": "assets/v43/modes/JOJO-relay.webp",
+    "sources": [
+      "assets/v33/univers/fonds/JOJO_fond.webp",
+      "assets/v27/portraits/jotaro-star-platinum.webp",
+      "assets/v40/portraits/JOJO_dio.webp",
+      "assets/v40/portraits/JOJO_joseph-joestar.webp",
+      "assets/v40/portraits/JOJO_josuke-higashikata.webp",
+      "assets/v40/portraits/JOJO_giorno-giovanna.webp",
+      "assets/v25/reviewed/so-01.webp",
+      "assets/v40/portraits/JOJO_jean-pierre-polnareff.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:world": {
+    "path": "assets/v43/worlds/BERSERK.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:solo": {
+    "path": "assets/v43/modes/BERSERK-solo.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:draft": {
+    "path": "assets/v43/modes/BERSERK-draft.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:auto5": {
+    "path": "assets/v43/modes/BERSERK-auto5.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:tournament": {
+    "path": "assets/v43/modes/BERSERK-tournament.webp",
+    "sources": [
+      "assets/v16/tournament-gates.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:auction": {
+    "path": "assets/v43/modes/BERSERK-auction.webp",
+    "sources": [
+      "assets/v13/auction.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:cup": {
+    "path": "assets/v43/modes/BERSERK-cup.webp",
+    "sources": [
+      "assets/v33/solo/acts/act-05-citadelle-celeste.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:keep": {
+    "path": "assets/v43/modes/BERSERK-keep.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:preferences": {
+    "path": "assets/v43/modes/BERSERK-preferences.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:duel": {
+    "path": "assets/v43/modes/BERSERK-duel.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:rank": {
+    "path": "assets/v43/modes/BERSERK-rank.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:pairs": {
+    "path": "assets/v43/modes/BERSERK-pairs.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:intruder": {
+    "path": "assets/v43/modes/BERSERK-intruder.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  },
+  "BERSERK:relay": {
+    "path": "assets/v43/modes/BERSERK-relay.webp",
+    "sources": [
+      "assets/v33/univers/fonds/BERSERK_fond.webp",
+      "assets/v27/portraits/guts-berserker-armor.webp",
+      "assets/v27/portraits/griffith-hawk.webp",
+      "assets/v40/portraits/BERSERK_casca.webp",
+      "assets/v40/portraits/BERSERK_schierke.webp",
+      "assets/v40/portraits/BERSERK_farnese.webp",
+      "assets/v40/portraits/BERSERK_serpico.webp",
+      "assets/v40/portraits/BERSERK_zodd.webp"
+    ],
+    "status": "LOCAL_EDITORIAL_COMPOSITION"
+  }
+}

@@ -1,0 +1,29 @@
+pack db/pack-closed.webp <- V40 (45566b)
+pack db/pack-open.webp <- V40 (45036b)
+pack hxh/pack-closed.webp <- V40 (53418b)
+pack hxh/pack-open.webp <- V40 (49970b)
+pack naruto/pack-closed.webp <- V40 (44186b)
+pack naruto/pack-open.webp <- V40 (43520b)
+pack onepiece/pack-closed.webp <- V40 (49962b)
+pack onepiece/pack-open.webp <- V40 (48346b)
+pack jojo/pack-closed.webp <- V40 (49776b)
+pack jojo/pack-open.webp <- V40 (48412b)
+pack berserk/pack-closed.webp <- V40 (43228b)
+pack berserk/pack-open.webp <- V40 (41308b)
+packs copied: 12
+skip restore assets/v43 (no old root)
+skip restore assets/objects (no old root)
+skip restore assets/v47/recovered (no old root)
+object/missing arts copied: 0
+object-art paths: 1725; fixed missing from V40: 0
+cards.css CTA+KO appended
+game47 fallen tweak
+cue() wav wiring installed
+fightUnit KO stamp
+paintBattle KO stamp
+art() inventory fallback improved
+atelier FX gallery markup
+actions sample: page, back, world, mode-preview, mode-filter, expand, start-mode, new-run, offer, offer-inspect, draft-choose, inspect, inspect-unit, node, inventory, equip-select, equip-cancel, equip-to, unequip, relic-toggle, fight, pause, speed, skip, reward
+preview-fx handler inserted before if(a==='page')
+experience.js sfx aliases added
+fx gallery css

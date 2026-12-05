@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Samurai Batts",
+        "pageid": 8342,
+        "size": 1969,
+        "wordcount": 254,
+        "snippet": "",
+        "timestamp": "2026-07-16T02:46:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 70",
+        "pageid": 11214,
+        "size": 6026,
+        "wordcount": 927,
+        "snippet": "",
+        "timestamp": "2026-01-28T15:52:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gantetsu",
+        "pageid": 346672,
+        "size": 1834,
+        "wordcount": 250,
+        "snippet": "",
+        "timestamp": "2024-06-20T04:45:54Z"
+      }
+    ]
+  }
+}

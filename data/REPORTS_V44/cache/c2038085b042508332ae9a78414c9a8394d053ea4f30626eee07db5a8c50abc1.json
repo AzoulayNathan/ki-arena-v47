@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Giro Chintaro",
+        "pageid": 328907,
+        "size": 2351,
+        "wordcount": 308,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:09:20Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ginnosuke",
+        "pageid": 329658,
+        "size": 1658,
+        "wordcount": 220,
+        "snippet": "",
+        "timestamp": "2026-03-03T19:14:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gurutaro",
+        "pageid": 349032,
+        "size": 3091,
+        "wordcount": 428,
+        "snippet": "",
+        "timestamp": "2026-07-29T16:01:47Z"
+      }
+    ]
+  }
+}

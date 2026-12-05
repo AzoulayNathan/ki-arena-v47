@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 98241,
+        "ns": 0,
+        "title": "Anzel",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 425052,
+        "length": 2037,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Anzel",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Anzel?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Anzel",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:375 - Tyson's guards.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chap 400 - Anzel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

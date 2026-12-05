@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 7,
+      "suggestion": "hacca de speedwagon",
+      "suggestionsnippet": "<em>hacca</em> de speedwagon"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Rudol von Stroheim/fr",
+        "pageid": 126627,
+        "size": 40488,
+        "wordcount": 5583,
+        "snippet": "avec l&#039;aide <span class=\"searchmatch\">de</span> la division scientifique <span class=\"searchmatch\">de</span> Fondation <span class=\"searchmatch\">Speedwagon</span> et sauve Joseph <span class=\"searchmatch\">de</span> l&#039;armée <span class=\"searchmatch\">de</span> Vampires <span class=\"searchmatch\">de</span> Cars. Cars est vaincu par Joseph peu <span class=\"searchmatch\">de</span> temps après",
+        "timestamp": "2026-11-20T01:15:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Stardust Crusaders/fr",
+        "pageid": 153903,
+        "size": 70267,
+        "wordcount": 7392,
+        "snippet": "tentative <span class=\"searchmatch\">de</span> meurtre. Avec le pouvoir <span class=\"searchmatch\">de</span> transformation du Khnum d&#039;Oingo et le pouvoir <span class=\"searchmatch\">de</span> prédiction du Thoth <span class=\"searchmatch\">de</span> Boingo, ces deux frères prévoient <span class=\"searchmatch\">de</span> voir comment",
+        "timestamp": "2026-11-22T02:04:52Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tarkus/fr",
+        "pageid": 156019,
+        "size": 21883,
+        "wordcount": 2418,
+        "snippet": "Zeppeli par la suite. Un coup <span class=\"searchmatch\">de</span> pied <span class=\"searchmatch\">de</span> sa part est assez fort pour briser l&#039;os du bras <span class=\"searchmatch\">de</span> Jonathan. En dehors <span class=\"searchmatch\">de</span> sa force, Tarkus est aussi un guerrier expérimenté",
+        "timestamp": "2026-11-20T01:23:43Z"
+      }
+    ]
+  }
+}

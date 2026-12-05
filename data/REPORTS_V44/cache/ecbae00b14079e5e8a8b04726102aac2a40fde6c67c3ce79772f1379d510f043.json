@@ -1,0 +1,427 @@
+{
+  "continue": {
+    "imcontinue": "4811|LS_Weather_Ref_Pose_8M.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "pageid": 4811,
+        "ns": 0,
+        "title": "Weather Report (Stand)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T10:51:42Z",
+        "lastrevid": 1365514,
+        "length": 28297,
+        "fullurl": "https://jojowiki.com/Weather_Report_(Stand)",
+        "editurl": "https://jojowiki.com/index.php?title=Weather_Report_(Stand)&action=edit",
+        "canonicalurl": "https://jojowiki.com/Weather_Report_(Stand)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:10weatherzap.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:11weatherbloodspike.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:12weatherpuccipummel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:13weatherstandDISC.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:15emporiofirstuse.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:16emporioweather.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:17weatherdance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:18weatherattack.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:19weatherrush.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:20weatherslapupsidethehead.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:22weatherfinalhit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:2weatherchara.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:2weatherfull.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:320designPicks6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:3weatherclouds.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:4weatherfrogs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:6weathersun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:8weathercushion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:9weatherwater.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:ASBR Weather Report (Stand) Models 1-2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleWeatherEarrings.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:AccColleWeatherPierce.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni MobileTumbler6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Anime10thAnni PassCase6.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:ArtOfManga-JoJo-PostcardSet3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Book Icon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:BroderieSOBadge5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:BroderieSOKeychain5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Corsair x JoJo Mousepad 4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:CraneGame SO GlitterBadge.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:DomiSuicide.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EditTab.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio'sWeatherAcceleration.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio'sWeatherBarrage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio'sWeatherDISC.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio'sWeatherFormation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio'sWeatherOxygen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio'sWeatherPressing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:EmporioDISC.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:EmporioWeather.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Emporio WR anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ensky-SO-ClearCardCollectionGum5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ensky-SO-MetalCollection3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ensky-SO-MiniSensuCollection3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ensky-SO-PT-298-1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Escape Nightmare Badges.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Escape Nightmare Coasters.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of Japan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flag of the United States.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:FlatGashapon JoJoNailStickerSO.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GashaponAcrylicCharm WeatherStand.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GashaponClearBoardSO Weather.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0325JJ07Black.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0325JJ07White.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Glamb0422JJ06Black.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Graniph - GDstJAIL ShoulderBag.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Graniph - WeatherReportVSPucci LongSleeveTShirt.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO-SO-KirattoDeviceSticker5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO-SO-MemoryCutSticker8.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO AcrylicBadge4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO AuroraAcrylicKeychainVol2-5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO DecoFlaAcrylicKeychain5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO FamousSceneAcrylicStandKeyholder5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO GlitterCanBadgeVol2-5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO PhotoStandAcrylicKeychain10.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO PlasticBoardCollectionVol1-5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HASEPRO SO PuraPuraAcrylicKeychain5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HG×SO Weather Handkerchief1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:HeavyWeatherAv.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HeavyWeatherPucci'sRoom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HeavyWeatherSnailsSnailsSnails.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HeavyWeatherSnailsandSnailsandSnails.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HeavyWeather stats.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:HirohikoArakiRippleTraitor3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hyakunin Isshu The World Cards 7.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ichiban Kuji Coaster.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ichiban Kuji Tumbler.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-651.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-698.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-750.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-794.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:J-803.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JHM HWNecklace.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JOJOCARAVAN SO Original Bromide 28.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JOJOCARAVAN SO Original Bromide 38.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJo x Glamb T-Shirt.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoJo×AcstarsSO-BoxB2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jojo × Graniph GDst JAIL 1.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jojo × Graniph GDst JAIL 3.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jojo × Graniph Narciso A & Weather R 2.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jolyne snail trouble.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jouetie×SO4-OversizedT-shirt38.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoyCityPopUpStore-SO-AcrylicCharacterSceneStand4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoyCityPopUpStore-SO-AcrylicCoaster5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoyCityPopUpStore-SO-AcrylicPanel5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoyCityPopUpStore-SO-AcrylicRefrigeratorMagnet4.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoyCityPopUpStore-SO-AcrylicShakerKeychain&PostcardSet.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JoyCityPopUpStore-SO-FilmBookmark5.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:JumpShopSOPinSetWeatherReportStand.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jump Festa Stone Ocean Rubber Strap Collection Vol 2.jpeg"
+          }
+        ]
+      }
+    ]
+  }
+}

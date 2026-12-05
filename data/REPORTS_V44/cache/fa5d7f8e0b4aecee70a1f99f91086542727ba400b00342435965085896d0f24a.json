@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 194240,
+        "ns": 6,
+        "title": "File:Kairiken Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 191499,
+            "width": 572,
+            "height": 520,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Kairiken_Manga_Infobox.png/revision/latest?cb=20240429005729",
+            "thumbwidth": 572,
+            "thumbheight": 520,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Kairiken_Manga_Infobox.png/revision/latest?cb=20240429005729",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kairiken_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=194240",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-04-29T00:57:29Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kairiken Manga Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 194889,
+        "ns": 6,
+        "title": "File:Kairiken Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1374769,
+            "width": 1576,
+            "height": 1068,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/9/9b/Kairiken_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20240429005744",
+            "thumbwidth": 768,
+            "thumbheight": 520,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/9/9b/Kairiken_Anime_Infobox.png/revision/latest?cb=20240429005744",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kairiken_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=194889",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-04-29T00:57:44Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kairiken Anime Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 346068,
+        "ns": 6,
+        "title": "File:Kairiken Full Appearance.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 778828,
+            "width": 636,
+            "height": 816,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/7/7d/Kairiken_Full_Appearance.png/revision/latest?cb=20240429005833",
+            "thumbwidth": 636,
+            "thumbheight": 816,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/7/7d/Kairiken_Full_Appearance.png/revision/latest?cb=20240429005833",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Kairiken_Full_Appearance.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=346068",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-04-29T00:58:33Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kairiken Full Appearance",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

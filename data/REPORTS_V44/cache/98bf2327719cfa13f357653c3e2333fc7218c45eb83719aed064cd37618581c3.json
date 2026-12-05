@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Demon Clothes",
+        "pageid": 589387,
+        "size": 19073,
+        "wordcount": 3134,
+        "snippet": "",
+        "timestamp": "2026-11-04T15:09:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Piccolo",
+        "pageid": 1813,
+        "size": 19956,
+        "wordcount": 3155,
+        "snippet": "",
+        "timestamp": "2026-09-22T03:11:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tsumuri (Dragon Ball Heroes)",
+        "pageid": 378063,
+        "size": 9018,
+        "wordcount": 1385,
+        "snippet": "",
+        "timestamp": "2026-09-21T18:37:57Z"
+      }
+    ]
+  }
+}

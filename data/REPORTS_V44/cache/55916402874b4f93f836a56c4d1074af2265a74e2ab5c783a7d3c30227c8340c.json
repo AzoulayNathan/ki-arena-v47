@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Flûte Démoniaque - Mélodie de Manipulation des Guerriers Illusoires",
+        "pageid": 17273,
+        "size": 1463,
+        "wordcount": 216,
+        "snippet": "",
+        "timestamp": "2025-01-03T14:39:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Flûte Démoniaque - Dissonance Hallucinatoire",
+        "pageid": 15697,
+        "size": 2931,
+        "wordcount": 441,
+        "snippet": "",
+        "timestamp": "2020-07-28T20:10:43Z"
+      },
+      {
+        "ns": 0,
+        "title": "Flûte Démoniaque",
+        "pageid": 12745,
+        "size": 1933,
+        "wordcount": 290,
+        "snippet": "",
+        "timestamp": "2025-10-17T10:16:28Z"
+      }
+    ]
+  }
+}

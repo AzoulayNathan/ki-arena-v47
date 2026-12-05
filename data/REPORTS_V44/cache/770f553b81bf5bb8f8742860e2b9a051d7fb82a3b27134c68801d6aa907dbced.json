@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yeti Cool Brothers",
+        "pageid": 151968,
+        "size": 13882,
+        "wordcount": 2122,
+        "snippet": "",
+        "timestamp": "2026-08-14T15:27:58Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 666",
+        "pageid": 153804,
+        "size": 6815,
+        "wordcount": 1147,
+        "snippet": "",
+        "timestamp": "2023-07-30T14:32:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 667",
+        "pageid": 154830,
+        "size": 8295,
+        "wordcount": 1415,
+        "snippet": "",
+        "timestamp": "2024-08-24T05:37:13Z"
+      }
+    ]
+  }
+}

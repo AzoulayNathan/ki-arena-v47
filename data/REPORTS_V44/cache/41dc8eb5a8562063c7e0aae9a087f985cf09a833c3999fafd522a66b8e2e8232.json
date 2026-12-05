@@ -1,0 +1,100 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 600274,
+        "ns": 6,
+        "title": "Fichier:Four Tricks Portrait.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 200990,
+            "width": 360,
+            "height": 360,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/0/02/Four_Tricks_Portrait.png/revision/latest?cb=20220116174335&path-prefix=fr",
+            "thumbwidth": 360,
+            "thumbheight": 360,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/0/02/Four_Tricks_Portrait.png/revision/latest?cb=20220116174335&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Four_Tricks_Portrait.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=600274",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-01-16T17:43:35Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Four Tricks Portrait",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 600290,
+        "ns": 6,
+        "title": "Fichier:Four Tricks Manga Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 439753,
+            "width": 628,
+            "height": 488,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Four_Tricks_Manga_Infobox.png/revision/latest?cb=20201106072827&path-prefix=fr",
+            "thumbwidth": 628,
+            "thumbheight": 488,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/4/49/Four_Tricks_Manga_Infobox.png/revision/latest?cb=20201106072827&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Four_Tricks_Manga_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=600290",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-11-06T07:28:27Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Four Tricks Manga Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 603612,
+        "ns": 6,
+        "title": "Fichier:Four Tricks Anime Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4331581,
+            "width": 2560,
+            "height": 1440,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/1/15/Four_Tricks_Anime_Infobox.png/revision/latest/scale-to-width-down/768?cb=20220116174534&path-prefix=fr",
+            "thumbwidth": 768,
+            "thumbheight": 432,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/1/15/Four_Tricks_Anime_Infobox.png/revision/latest?cb=20220116174534&path-prefix=fr",
+            "descriptionurl": "https://onepiece.fandom.com/fr/wiki/Fichier:Four_Tricks_Anime_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/fr/index.php?curid=603612",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-01-16T17:45:34Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Four Tricks Anime Infobox",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

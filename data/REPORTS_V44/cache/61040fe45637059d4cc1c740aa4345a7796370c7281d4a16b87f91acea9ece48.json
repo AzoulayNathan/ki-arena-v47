@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Scopper Gaban",
+        "pageid": 19156,
+        "size": 47241,
+        "wordcount": 7721,
+        "snippet": "",
+        "timestamp": "2026-12-04T04:16:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 1190",
+        "pageid": 622980,
+        "size": 6099,
+        "wordcount": 1002,
+        "snippet": "",
+        "timestamp": "2026-11-03T16:18:38Z"
+      },
+      {
+        "ns": 0,
+        "title": "Maison familiale de Gaban",
+        "pageid": 617216,
+        "size": 1549,
+        "wordcount": 244,
+        "snippet": "",
+        "timestamp": "2025-06-25T07:31:24Z"
+      }
+    ]
+  }
+}

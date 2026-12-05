@@ -1,0 +1,694 @@
+{
+  "continue": {
+    "imcontinue": "3087|Roger_Pirates'_Grand_Line_Map.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Treasure Map",
+        "to": "Map"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Dial d’impact",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99impact",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99impact?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99impact"
+      },
+      {
+        "ns": 0,
+        "title": "Dial d’éclair",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99%C3%A9clair",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99%C3%A9clair?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99%C3%A9clair"
+      },
+      {
+        "ns": 0,
+        "title": "Dial de rejet",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_de_rejet",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_de_rejet?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_de_rejet"
+      },
+      {
+        "ns": 0,
+        "title": "Dial à impact",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_impact",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_impact?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_impact"
+      },
+      {
+        "ns": 0,
+        "title": "Carte d'Ohara",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Carte_d%27Ohara",
+        "editurl": "https://onepiece.fandom.com/wiki/Carte_d%27Ohara?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Carte_d%27Ohara"
+      },
+      {
+        "ns": 0,
+        "title": "Bubble shield",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Bubble_shield",
+        "editurl": "https://onepiece.fandom.com/wiki/Bubble_shield?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bubble_shield"
+      },
+      {
+        "ns": 0,
+        "title": "Balise de Zou",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Balise_de_Zou",
+        "editurl": "https://onepiece.fandom.com/wiki/Balise_de_Zou?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Balise_de_Zou"
+      },
+      {
+        "ns": 0,
+        "title": "Seastone tip",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Seastone_tip",
+        "editurl": "https://onepiece.fandom.com/wiki/Seastone_tip?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Seastone_tip"
+      },
+      {
+        "ns": 0,
+        "title": "Bubble Coral",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Bubble_Coral",
+        "editurl": "https://onepiece.fandom.com/wiki/Bubble_Coral?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Bubble_Coral"
+      },
+      {
+        "ns": 0,
+        "title": "Dial de feu",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_de_feu",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_de_feu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_de_feu"
+      },
+      {
+        "ns": 0,
+        "title": "Dial d’axe",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99axe",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99axe?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_d%E2%80%99axe"
+      },
+      {
+        "ns": 0,
+        "title": "Dial à feu",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_feu",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_feu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_feu"
+      },
+      {
+        "pageid": 1660,
+        "ns": 0,
+        "title": "Log Pose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:22:35Z",
+        "lastrevid": 2137473,
+        "length": 19279,
+        "fullurl": "https://onepiece.fandom.com/wiki/Log_Pose",
+        "editurl": "https://onepiece.fandom.com/wiki/Log_Pose?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Log_Pose",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Live Action Log Pose.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy Finds Log Pose.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:New World Log Pose.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paradise Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Paradise Log Pose.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pudding's Secret Map.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1661,
+        "ns": 0,
+        "title": "Eternal Pose",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:22:35Z",
+        "lastrevid": 2094978,
+        "length": 5177,
+        "fullurl": "https://onepiece.fandom.com/wiki/Eternal_Pose",
+        "editurl": "https://onepiece.fandom.com/wiki/Eternal_Pose?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Eternal_Pose",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Eternal Pose Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1662,
+        "ns": 0,
+        "title": "Poneglyph",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T03:40:23Z",
+        "lastrevid": 2138965,
+        "length": 41663,
+        "fullurl": "https://onepiece.fandom.com/wiki/Poneglyph",
+        "editurl": "https://onepiece.fandom.com/wiki/Poneglyph?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Poneglyph",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Arabasta Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Mom's Road Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Mom's Second Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Coastal Ruins Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Copying Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fish-Man Island's Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fish-Man Island Road Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flower Capital Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kouzuki Family Carving Poneglyphs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Non-Canon Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ohara Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Onigashima Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Poneglyph Division.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Poneglyph Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Discovers the Ryugu Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Reading Skypiea Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Reading Zou Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roger Pirates's Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Room of Treasure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ryugu Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shandora Ruins Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Skypiea Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sukiyaki Reveals Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomb of the Kings Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tree of Knowledge Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unknown Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wano Road Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zou's Poneglyph.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2210,
+        "ns": 0,
+        "title": "Den Den Mushi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:06:03Z",
+        "lastrevid": 2138625,
+        "length": 35562,
+        "fullurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi",
+        "editurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:16th Branch's Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caesar Clown Talking Through Trafalgar Law's Den Den Mushi.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cellphone Den Den Mushi One Piece School.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Den Den Mushi Freed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Den Den Mushi Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dengo Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earpiece Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earpiece Den Den Mushi Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:F-Wani Summoning-Exclusive Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Garp Den Den Mushi Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Golden Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Horned Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Livestream Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mihawk Using an Earpiece Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mont-d'Or's personalized Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mosa Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Projector Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roger At Age 33.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sabaody Archipelago Proko.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shiki's Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Silver Alliance's Den Den Mushi Earpiece.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Silver Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Small Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smart Tanishi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snail Projector.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Virtual Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Visual Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:White Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wild Den Den Mushi.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2541,
+        "ns": 0,
+        "title": "Seastone",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:40Z",
+        "lastrevid": 2124153,
+        "length": 17127,
+        "fullurl": "https://onepiece.fandom.com/wiki/Seastone",
+        "editurl": "https://onepiece.fandom.com/wiki/Seastone?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Seastone",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Crocodile Captures Smoker and Straw Hats.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seastone Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seastone Nail.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Seastone Ship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smoker Subdues Luffy at Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zephyr with new Arm.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3017,
+        "ns": 0,
+        "title": "Rumble Ball",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-23T05:43:36Z",
+        "lastrevid": 2109438,
+        "length": 12331,
+        "fullurl": "https://onepiece.fandom.com/wiki/Rumble_Ball",
+        "editurl": "https://onepiece.fandom.com/wiki/Rumble_Ball?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Rumble_Ball",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Babyjiji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Monster Chopper Out of Control.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rumble Ball Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sbs ch462 1.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3087,
+        "ns": 0,
+        "title": "Map",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:22:35Z",
+        "lastrevid": 2135807,
+        "length": 8493,
+        "fullurl": "https://onepiece.fandom.com/wiki/Map",
+        "editurl": "https://onepiece.fandom.com/wiki/Map?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Map",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:About Reverse Mountain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Amanda's Back Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Arabasta Kingdom Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Back Street Map In The Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Buggy's Treasure Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Calm Belt Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chiffon's Map of Totto Land.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dressrosa and Green Bit Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:East Blue Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fish-Man Island Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Goa Kingdom Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JayaSkullMap.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jaya Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kokoro's Water 7 Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Long Ring Long Land's Donut Race Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Map RUN! RUN! RUN!.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Map of Dressrosa in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Map of Sabaody Archipelago.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nami's Conomi Island Map.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:North Blue Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Omatsuri Island Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Onigashima Diagram.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Pudding's Secret Map.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8079,
+        "ns": 0,
+        "title": "Vivre Card",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:22:35Z",
+        "lastrevid": 2085864,
+        "length": 9026,
+        "fullurl": "https://onepiece.fandom.com/wiki/Vivre_Card",
+        "editurl": "https://onepiece.fandom.com/wiki/Vivre_Card?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Vivre_Card"
+      }
+    ]
+  }
+}

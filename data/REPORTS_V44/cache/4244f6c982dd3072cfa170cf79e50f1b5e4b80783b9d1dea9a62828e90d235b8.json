@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 75923,
+        "ns": 0,
+        "title": "Chiona",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:06:13Z",
+        "lastrevid": 426902,
+        "length": 2424,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Chiona",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Chiona?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Chiona",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Sumidori",
+        "pageid": 77279,
+        "size": 9263,
+        "wordcount": 1449,
+        "snippet": "",
+        "timestamp": "2026-08-10T09:53:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sumidori/Image Gallery",
+        "pageid": 77282,
+        "size": 1269,
+        "wordcount": 158,
+        "snippet": "",
+        "timestamp": "2024-12-18T21:52:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapter 386",
+        "pageid": 77276,
+        "size": 9028,
+        "wordcount": 1379,
+        "snippet": "",
+        "timestamp": "2026-07-06T19:30:06Z"
+      }
+    ]
+  }
+}

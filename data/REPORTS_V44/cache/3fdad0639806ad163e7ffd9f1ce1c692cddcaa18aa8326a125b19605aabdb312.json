@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 22254,
+        "ns": 0,
+        "title": "General Blue's Camp",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-04T04:17:17Z",
+        "lastrevid": 2211598,
+        "length": 3199,
+        "fullurl": "https://dragonball.fandom.com/wiki/General_Blue%27s_Camp",
+        "editurl": "https://dragonball.fandom.com/wiki/General_Blue%27s_Camp?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/General_Blue%27s_Camp",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BlueCampSoldiers.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:General Blue's Camp.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:General Blue's Camp (Kanzenban Manga).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Red Ribbon Army DB Ep 68 001.png"
+          }
+        ]
+      }
+    ]
+  }
+}

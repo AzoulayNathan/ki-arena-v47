@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Hack",
+        "pageid": 203535,
+        "size": 17286,
+        "wordcount": 2653,
+        "snippet": "",
+        "timestamp": "2026-04-27T20:55:47Z"
+      },
+      {
+        "ns": 0,
+        "title": "Humans",
+        "pageid": 324279,
+        "size": 18024,
+        "wordcount": 2764,
+        "snippet": "",
+        "timestamp": "2026-08-07T10:08:25Z"
+      },
+      {
+        "ns": 0,
+        "title": "Human Auctioning House",
+        "pageid": 8928,
+        "size": 6125,
+        "wordcount": 854,
+        "snippet": "",
+        "timestamp": "2025-09-28T13:19:55Z"
+      }
+    ]
+  }
+}

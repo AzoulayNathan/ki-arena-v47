@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4755,
+        "ns": 0,
+        "title": "Wong Li",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-09T22:07:13Z",
+        "lastrevid": 423908,
+        "length": 5430,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Wong_Li",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Wong_Li?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Wong_Li",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Asta In Meeting About The Bomber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Won ri.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong Li 157.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wong Li GI Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

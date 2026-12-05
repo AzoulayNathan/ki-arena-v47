@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 16043,
+        "ns": 0,
+        "title": "La famille zoldyck",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2022-11-06T18:29:00Z",
+        "lastrevid": 50809,
+        "length": 3217,
+        "fullurl": "https://hunterxhunter.fandom.com/fr/wiki/La_famille_zoldyck",
+        "editurl": "https://hunterxhunter.fandom.com/fr/wiki/La_famille_zoldyck?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/fr/wiki/La_famille_zoldyck",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:200px-Killua-2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:260px-Zoldyck sons - anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Aruka-Portrait(anime).png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Illumi Gittarackur HQ.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Irumi.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kikyo.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Kukuru.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Silva Zoldyck 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Zeno Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

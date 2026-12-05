@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Îles Célestes",
+        "pageid": 603042,
+        "size": 5765,
+        "wordcount": 881,
+        "snippet": "",
+        "timestamp": "2026-10-08T23:45:39Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tribut céleste",
+        "pageid": 604209,
+        "size": 5241,
+        "wordcount": 801,
+        "snippet": "",
+        "timestamp": "2026-09-02T06:20:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Skypiea",
+        "pageid": 367,
+        "size": 15568,
+        "wordcount": 2491,
+        "snippet": "",
+        "timestamp": "2026-10-09T21:28:46Z"
+      }
+    ]
+  }
+}

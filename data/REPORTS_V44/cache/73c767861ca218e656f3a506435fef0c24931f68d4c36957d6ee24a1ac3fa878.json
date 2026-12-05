@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 547089,
+        "ns": 0,
+        "title": "Hitsughiskhan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1476559,
+        "length": 3563,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hitsughiskhan",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hitsughiskhan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hitsughiskhan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hitsughiskhan Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hitsughiskhan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hitsughiskhan Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hitsughiskhan Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

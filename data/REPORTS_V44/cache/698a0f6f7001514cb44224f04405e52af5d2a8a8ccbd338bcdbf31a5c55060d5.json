@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Lizlura",
+        "pageid": 116640,
+        "size": 2023,
+        "wordcount": 293,
+        "snippet": "",
+        "timestamp": "2026-08-12T13:50:17Z"
+      },
+      {
+        "ns": 0,
+        "title": "Lizlura/Image Gallery",
+        "pageid": 116758,
+        "size": 486,
+        "wordcount": 57,
+        "snippet": "",
+        "timestamp": "2026-07-15T21:32:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Toneaster",
+        "pageid": 116638,
+        "size": 2388,
+        "wordcount": 338,
+        "snippet": "",
+        "timestamp": "2026-08-09T22:44:21Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "continue": {
+    "imcontinue": "2177|Jill_affected_during_the_battle_of_Guts_and_Rosine.jpg",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Giorgio de Vandimion",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Giorgio_de_Vandimion",
+        "editurl": "https://berserk.fandom.com/wiki/Giorgio_de_Vandimion?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Giorgio_de_Vandimion"
+      },
+      {
+        "ns": 0,
+        "title": "Roi de Midland",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Roi_de_Midland",
+        "editurl": "https://berserk.fandom.com/wiki/Roi_de_Midland?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Roi_de_Midland"
+      },
+      {
+        "ns": 0,
+        "title": "Reine de Midland",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://berserk.fandom.com/wiki/Reine_de_Midland",
+        "editurl": "https://berserk.fandom.com/wiki/Reine_de_Midland?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Reine_de_Midland"
+      },
+      {
+        "pageid": 1891,
+        "ns": 0,
+        "title": "Guts",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100150,
+        "length": 88378,
+        "fullurl": "https://berserk.fandom.com/wiki/Guts",
+        "editurl": "https://berserk.fandom.com/wiki/Guts?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Guts",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTP Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Early concept art - Guts.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:GutsNewFriends.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-11 Father Killer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-14 Griffith Claims Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-1 Guts Defeats Snake Lord.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-6 Guts Battles the Count.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-9 Infant Guts.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E115 Guts Fatally Wounds Rosine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E119 Falcon of Darkness.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E12 Friend.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E130 Temptation.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E148 Reunion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E15 Rewarming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E170 Mozgus Defeated.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E175 Pause.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E179 Swordplay.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E180 HoS Battle Climax.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E189 Impulse Kiss.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E199 MotST.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E21.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E220 Pierced.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E226 Guts Enthralled.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E238 Like a Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E256 Duel Begins.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E277 Human Bullet.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Boscogn Beheaded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E316 Guts Pacified.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E327 Surfacing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E330 Chitch Expended.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E344 Elfhelm.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E35 Morning Duel.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E3 Zodd Wounded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E47 Sleeping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E54 Embrace.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E82 Struggler.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Guts Armless Wrath.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E87 Betrayal.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E94 Apostle Slain.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E94 Cannon Fire.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V38 Guts.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1919,
+        "ns": 0,
+        "title": "Casca",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100148,
+        "length": 39962,
+        "fullurl": "https://berserk.fandom.com/wiki/Casca",
+        "editurl": "https://berserk.fandom.com/wiki/Casca?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Casca",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTCG Casca and Puck.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-13 Casca Hiding.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E148 Reunion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E15 Rewarming.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E166 Witch Burning.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E16 Griffith Saves Casca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E187 Casca Old Self.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E238 Like a Family.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Casca Outmaneuvers Adon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E27 Doldrey Recaptured.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E35 Casca Devotion Shaken.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E47 Sleeping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E78 Casca Branded.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E86 Femto Kisses Casca.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga V40 Casca Restored.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 1926,
+        "ns": 0,
+        "title": "Godot",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98550,
+        "length": 7177,
+        "fullurl": "https://berserk.fandom.com/wiki/Godot",
+        "editurl": "https://berserk.fandom.com/wiki/Godot?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Godot",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:BTCG Godot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E129 Godot Speech.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E131 Godot Adopts Erica.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E93 Dragon Slayer.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E93 Dragon Slayer Forged.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2019,
+        "ns": 0,
+        "title": "Foss",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99940,
+        "length": 3901,
+        "fullurl": "https://berserk.fandom.com/wiki/Foss",
+        "editurl": "https://berserk.fandom.com/wiki/Foss?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Foss",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:05EXTRA-A.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:E304 Midlanders and Kushan hit by Blast of the Astral World.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Foss Anime.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E298 Nobles protect Midlanders, Pontiff and Charlotte.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Minister Foss's Plot.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Stub.jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2047,
+        "ns": 0,
+        "title": "Vargas",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98219,
+        "length": 6314,
+        "fullurl": "https://berserk.fandom.com/wiki/Vargas",
+        "editurl": "https://berserk.fandom.com/wiki/Vargas?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Vargas",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Manga E0-4 Vargas.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-4 Vargas Captive.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-4 Vargas Shielding Puck.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-4 Vargas Showing Beherit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E0-8 The Count Taken Away.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2049,
+        "ns": 0,
+        "title": "Gennon",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 100174,
+        "length": 3486,
+        "fullurl": "https://berserk.fandom.com/wiki/Gennon",
+        "editurl": "https://berserk.fandom.com/wiki/Gennon?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Gennon",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gennon (1997 anime).jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gennon Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E24 Gennon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E28 Griffith Kills Gennon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Scorpion Serpent Knights (1997 Anime).jpg"
+          }
+        ]
+      },
+      {
+        "pageid": 2090,
+        "ns": 0,
+        "title": "Charlotte",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99938,
+        "length": 32076,
+        "fullurl": "https://berserk.fandom.com/wiki/Charlotte",
+        "editurl": "https://berserk.fandom.com/wiki/Charlotte?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Charlotte",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:CharlotteDart.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Charlotte Midland hq.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:FalconOfLightGriffith.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GriffithInCharlottesRoom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E38 Seduction.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Manga E7 Griffith Catches Charlotte.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2155,
+        "ns": 0,
+        "title": "Joachim",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T12:00:10Z",
+        "lastrevid": 100466,
+        "length": 5235,
+        "fullurl": "https://berserk.fandom.com/wiki/Joachim",
+        "editurl": "https://berserk.fandom.com/wiki/Joachim?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Joachim",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beherit Apostle watching.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jerome talks to Joachim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joachim AV.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joachim Manga.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joachim being seduced.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Joachim informs the knights.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nina and Joachim.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nina and Joachim reunited.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2177,
+        "ns": 0,
+        "title": "Jill",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98467,
+        "length": 7728,
+        "fullurl": "https://berserk.fandom.com/wiki/Jill",
+        "editurl": "https://berserk.fandom.com/wiki/Jill?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Jill",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:ElfFrolic.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Elf body falls on Jill.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:FlyingWithJill.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:GutsAttacksRosine.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JillAndRosineReunited.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JillHostage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:JillSleeping.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jill Manga Profile.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jill Rosine Together hq.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2189,
+        "ns": 0,
+        "title": "Peekaf",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98931,
+        "length": 4667,
+        "fullurl": "https://berserk.fandom.com/wiki/Peekaf",
+        "editurl": "https://berserk.fandom.com/wiki/Peekaf?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Peekaf"
+      },
+      {
+        "pageid": 2744,
+        "ns": 0,
+        "title": "Dahl",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99633,
+        "length": 3615,
+        "fullurl": "https://berserk.fandom.com/wiki/Dahl",
+        "editurl": "https://berserk.fandom.com/wiki/Dahl?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Dahl"
+      },
+      {
+        "pageid": 2781,
+        "ns": 0,
+        "title": "Adolf",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99109,
+        "length": 4425,
+        "fullurl": "https://berserk.fandom.com/wiki/Adolf",
+        "editurl": "https://berserk.fandom.com/wiki/Adolf?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Adolf"
+      },
+      {
+        "pageid": 3413,
+        "ns": 0,
+        "title": "Elize",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98705,
+        "length": 2396,
+        "fullurl": "https://berserk.fandom.com/wiki/Elize",
+        "editurl": "https://berserk.fandom.com/wiki/Elize?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Elize"
+      },
+      {
+        "pageid": 4491,
+        "ns": 0,
+        "title": "Anna",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 98391,
+        "length": 2832,
+        "fullurl": "https://berserk.fandom.com/wiki/Anna",
+        "editurl": "https://berserk.fandom.com/wiki/Anna?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Anna"
+      },
+      {
+        "pageid": 17548,
+        "ns": 0,
+        "title": "Pepe",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 99681,
+        "length": 2176,
+        "fullurl": "https://berserk.fandom.com/wiki/Pepe",
+        "editurl": "https://berserk.fandom.com/wiki/Pepe?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Pepe"
+      },
+      {
+        "pageid": 17563,
+        "ns": 0,
+        "title": "Fouquet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 96383,
+        "length": 1304,
+        "fullurl": "https://berserk.fandom.com/wiki/Fouquet",
+        "editurl": "https://berserk.fandom.com/wiki/Fouquet?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Fouquet"
+      },
+      {
+        "pageid": 17656,
+        "ns": 0,
+        "title": "Lucie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-31T16:28:11Z",
+        "lastrevid": 96278,
+        "length": 1289,
+        "fullurl": "https://berserk.fandom.com/wiki/Lucie",
+        "editurl": "https://berserk.fandom.com/wiki/Lucie?action=edit",
+        "canonicalurl": "https://berserk.fandom.com/wiki/Lucie"
+      }
+    ]
+  }
+}

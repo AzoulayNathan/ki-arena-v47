@@ -1,0 +1,97 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 168111,
+        "ns": 6,
+        "title": "File:Monkey D. Luffy Anime Post Timeskip Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1090297,
+            "width": 686,
+            "height": 1435,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260611004637",
+            "thumbwidth": 686,
+            "thumbheight": 1435,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest?cb=20260611004637",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=168111",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-06-11T00:46:37Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monkey D. Luffy Anime Post Timeskip Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 169990,
+        "ns": 6,
+        "title": "File:Monkey D. Luffy Anime Pre Timeskip Infobox.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1014892,
+            "width": 843,
+            "height": 1080,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Monkey_D._Luffy_Anime_Pre_Timeskip_Infobox.png/revision/latest/scale-to-width-down/768?cb=20260611005119",
+            "thumbwidth": 768,
+            "thumbheight": 984,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Monkey_D._Luffy_Anime_Pre_Timeskip_Infobox.png/revision/latest?cb=20260611005119",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Monkey_D._Luffy_Anime_Pre_Timeskip_Infobox.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=169990",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-06-11T00:51:19Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Monkey D. Luffy Anime Pre Timeskip Infobox",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 189341,
+        "ns": 6,
+        "title": "File:Featured Article.png",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 185896,
+            "width": 331,
+            "height": 254,
+            "thumburl": "https://static.wikia.nocookie.net/onepiece/images/2/2f/Featured_Article.png/revision/latest?cb=20130203135905",
+            "thumbwidth": 331,
+            "thumbheight": 254,
+            "url": "https://static.wikia.nocookie.net/onepiece/images/2/2f/Featured_Article.png/revision/latest?cb=20130203135905",
+            "descriptionurl": "https://onepiece.fandom.com/wiki/File:Featured_Article.png",
+            "descriptionshorturl": "https://onepiece.fandom.com/index.php?curid=189341",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-02-03T13:59:05Z",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Featured Article",
+                "source": "mediawiki-metadata"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

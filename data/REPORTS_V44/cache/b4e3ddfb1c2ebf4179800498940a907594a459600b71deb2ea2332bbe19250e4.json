@@ -1,0 +1,651 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Lassou",
+        "to": "Lassoo"
+      },
+      {
+        "from": "Snakeman",
+        "to": "Gomu Gomu no Mi/Gear 4 Techniques",
+        "tofragment": "Snakeman"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Sonier",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Sonier",
+        "editurl": "https://onepiece.fandom.com/wiki/Sonier?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sonier"
+      },
+      {
+        "ns": 0,
+        "title": "Kentarôs",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Kentar%C3%B4s",
+        "editurl": "https://onepiece.fandom.com/wiki/Kentar%C3%B4s?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kentar%C3%B4s"
+      },
+      {
+        "ns": 0,
+        "title": "Dozan",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dozan",
+        "editurl": "https://onepiece.fandom.com/wiki/Dozan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dozan"
+      },
+      {
+        "pageid": 1621,
+        "ns": 0,
+        "title": "Sanji",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:33Z",
+        "lastrevid": 2139139,
+        "length": 14408,
+        "fullurl": "https://onepiece.fandom.com/wiki/Sanji",
+        "editurl": "https://onepiece.fandom.com/wiki/Sanji?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Sanji",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Featured Article.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Anime Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Anime Pre Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Manga Post Timeskip Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sanji Manga Pre Timeskip Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2993,
+        "ns": 0,
+        "title": "Lassoo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T23:03:40Z",
+        "lastrevid": 2101932,
+        "length": 6763,
+        "fullurl": "https://onepiece.fandom.com/wiki/Lassoo",
+        "editurl": "https://onepiece.fandom.com/wiki/Lassoo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Lassoo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Lassoo's Tank Form.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lassoo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lassoo Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lassoo Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lassoo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lassoo The Dawn of the Adventure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lassou Gun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mr. 4 Anime Concept Art.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3078,
+        "ns": 0,
+        "title": "Kurotsuru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2077360,
+        "length": 2468,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kurotsuru",
+        "editurl": "https://onepiece.fandom.com/wiki/Kurotsuru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kurotsuru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kurotsuru Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurotsuru in the Digitally Colored Manga.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8345,
+        "ns": 0,
+        "title": "Yoshimoto",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2134113,
+        "length": 1991,
+        "fullurl": "https://onepiece.fandom.com/wiki/Yoshimoto",
+        "editurl": "https://onepiece.fandom.com/wiki/Yoshimoto?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Yoshimoto",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Yoshimoto Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yoshimoto Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Yoshimoto Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 9625,
+        "ns": 0,
+        "title": "Unforgivable Mask",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T19:46:44Z",
+        "lastrevid": 2134312,
+        "length": 1844,
+        "fullurl": "https://onepiece.fandom.com/wiki/Unforgivable_Mask",
+        "editurl": "https://onepiece.fandom.com/wiki/Unforgivable_Mask?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Unforgivable_Mask",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Unforgivable Mask Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 15599,
+        "ns": 0,
+        "title": "Kibagaeru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2107806,
+        "length": 4858,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kibagaeru",
+        "editurl": "https://onepiece.fandom.com/wiki/Kibagaeru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kibagaeru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kibagaeru Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kibagaeru As A Foxy Pirate.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kibagaeru Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 35985,
+        "ns": 0,
+        "title": "Jalmack",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:28Z",
+        "lastrevid": 2120165,
+        "length": 4584,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jalmack",
+        "editurl": "https://onepiece.fandom.com/wiki/Jalmack?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jalmack",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jalmack's Ship.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jalmack Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jalmack Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jalmack Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 51738,
+        "ns": 0,
+        "title": "Kechatch",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2100349,
+        "length": 3782,
+        "fullurl": "https://onepiece.fandom.com/wiki/Kechatch",
+        "editurl": "https://onepiece.fandom.com/wiki/Kechatch?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Kechatch",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kechatch Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kechatch Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kechatch Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 142016,
+        "ns": 0,
+        "title": "Ahho Desunen IX",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T11:57:45Z",
+        "lastrevid": 2139354,
+        "length": 2518,
+        "fullurl": "https://onepiece.fandom.com/wiki/Ahho_Desunen_IX",
+        "editurl": "https://onepiece.fandom.com/wiki/Ahho_Desunen_IX?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Ahho_Desunen_IX",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ahho Desunen IX Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ahho Desunen IX Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 264199,
+        "ns": 0,
+        "title": "Gomu Gomu no Mi/Gear 4 Techniques",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T04:53:56Z",
+        "lastrevid": 2137569,
+        "length": 46816,
+        "fullurl": "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_4_Techniques",
+        "editurl": "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_4_Techniques?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_4_Techniques",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Athlete.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boundman.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gear 4 Boundman Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gear 4 Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gear 4 Official Anime Artwork.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gear 4 Snakeman Manga Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giafosu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu No- Hydra.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu no Black Mamba.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu no King Kong Gun.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu no Kong Gun.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu no Kong Organ.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gomu Gomu no Leo Bazooka.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kin'niku Fusen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Luffy Defeats Cracker.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mini Gear 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Burning Blood Gear 4 Luffy (Artwork).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Python.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snakeman.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tankman Manpuku Version.png"
+          }
+        ]
+      },
+      {
+        "pageid": 301749,
+        "ns": 0,
+        "title": "Dogya",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 1850651,
+        "length": 4042,
+        "fullurl": "https://onepiece.fandom.com/wiki/Dogya",
+        "editurl": "https://onepiece.fandom.com/wiki/Dogya?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dogya",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Dogya Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dogya in the Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Spade Pirates Prepare to Fight Whitebeard.png"
+          }
+        ]
+      },
+      {
+        "pageid": 314803,
+        "ns": 0,
+        "title": "Jean Goen",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2091256,
+        "length": 3589,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jean_Goen",
+        "editurl": "https://onepiece.fandom.com/wiki/Jean_Goen?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jean_Goen",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Beli.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Goen Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jean Goen Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 329962,
+        "ns": 0,
+        "title": "Tenjo-Sagari",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2041897,
+        "length": 6410,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tenjo-Sagari",
+        "editurl": "https://onepiece.fandom.com/wiki/Tenjo-Sagari?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tenjo-Sagari",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Phrase d'armes Orchestra.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenjo-Sagari Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenjo-Sagari Initial Color Scheme.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenjo-Sagari Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenjo-Sagari SMILE.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330512,
+        "ns": 0,
+        "title": "Nokotti",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104828,
+        "length": 2064,
+        "fullurl": "https://onepiece.fandom.com/wiki/Nokotti",
+        "editurl": "https://onepiece.fandom.com/wiki/Nokotti?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Nokotti",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Nokotti Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nokotti Full View.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nokotti Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 330758,
+        "ns": 0,
+        "title": "Dotaku",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104813,
+        "length": 2706,
+        "fullurl": "https://onepiece.fandom.com/wiki/Dotaku",
+        "editurl": "https://onepiece.fandom.com/wiki/Dotaku?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dotaku",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Dotaku Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dotaku Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 347032,
+        "ns": 0,
+        "title": "Jigokukamabuta Megatenpanchiro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2104835,
+        "length": 2788,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jigokukamabuta_Megatenpanchiro",
+        "editurl": "https://onepiece.fandom.com/wiki/Jigokukamabuta_Megatenpanchiro?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jigokukamabuta_Megatenpanchiro",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jigokukamabuta Megatenpanchiro Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jigokukamabuta Megatenpanchiro Manga Infobox.png"
+          }
+        ]
+      },
+      {
+        "pageid": 347849,
+        "ns": 0,
+        "title": "Jumper",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2122879,
+        "length": 4671,
+        "fullurl": "https://onepiece.fandom.com/wiki/Jumper",
+        "editurl": "https://onepiece.fandom.com/wiki/Jumper?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Jumper",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jumper Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jumper Digitally Colored Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jumper Fighting.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jumper Initial Anime Appearance.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jumper Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jumper Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

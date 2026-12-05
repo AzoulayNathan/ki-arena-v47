@@ -1,0 +1,49 @@
+
+.fx50-canvas{position:fixed;inset:0;pointer-events:none;z-index:110;mix-blend-mode:screen}
+.fighter,.lab-fighter{position:relative;isolation:isolate}
+.fx50-source{z-index:12!important;filter:drop-shadow(0 0 7px #ffe0a6)}
+.fx50-target{z-index:10!important;outline:2px solid #ff7b76;outline-offset:3px}
+.fx50-role,.fx50-gear{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;pointer-events:none;z-index:15;font:800 10px/1.1 system-ui,sans-serif;letter-spacing:.1em;padding:5px 8px;border:1px solid #ffe6a5;background:#0b0a10ed;color:#ffe4a8;border-radius:4px;box-shadow:0 3px 14px #000b}
+.fx50-role{top:-13px}.fx50-role.fx50-target{outline:none!important;color:#ffd9d5;border-color:#ff726e;filter:none}
+.fx50-gear{bottom:22%;max-width:95%;overflow:hidden;text-overflow:ellipsis;letter-spacing:0;font-size:10px;color:#ffdd91}
+.fx50-impact .battle-seal{animation:seal50 .55s both}.fx50-impact .env50{animation:shock50 .55s both}
+@keyframes seal50{35%{filter:brightness(1.7);transform:scale(1.05)}}@keyframes shock50{30%{filter:brightness(1.4);translate:3px -2px}}
+.fighter.fx50-shielded:after,.lab-fighter.fx50-shielded:after{content:'';position:absolute;inset:1px 1px 28px;border:2px solid #74dfff88;border-radius:8px;box-shadow:inset 0 0 12px #63d4ff55;pointer-events:none;z-index:2}
+.fx50-wounded .battle-hp i{background:#ff4d61!important;box-shadow:0 0 12px #ff4d61;animation:wounded50 1.1s infinite}
+.fx50-poison .battle-hp{box-shadow:0 0 9px #81d658}.fx50-bleed .battle-hp{box-shadow:0 0 9px #f04472}.fx50-slow .status-list{color:#8feaff}.fx50-fast .status-list{color:#60f6d2}.fx50-silenced .status-list{color:#d8b8ff}.fx50-buffed .status-list{color:#ffdc81}.fx50-curse .status-list{color:#d49ce8}.fx50-mark .status-list{color:#ffcf80}
+@keyframes wounded50{50%{opacity:.55}}
+.env50{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;isolation:isolate}
+.env50 i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:calc(var(--s)*1.5);opacity:0;background:#f78991;animation:petal50 var(--dur) var(--delay) linear infinite}
+.env50-petal i{border-radius:95% 0 95% 0;background:linear-gradient(140deg,#ffc4bb,#b9395d)}
+.env50-sand i{height:2px;width:calc(var(--s)*3);background:#d9af75;animation-name:sand50}
+.env50-rain i,.env50-storm i{width:1px;height:40px;background:linear-gradient(transparent,#cbecff);animation-name:rain50;animation-duration:1.3s}
+.env50-mote i{border-radius:50%;background:#c9a1ff;box-shadow:0 0 11px #9f6bff;animation-name:mote50}
+.env50-ember i{border-radius:50%;background:#ffb35a;box-shadow:0 0 7px #fd5322;animation-name:ember50}
+.env50-fog{position:absolute;inset:0;background:radial-gradient(ellipse at 15% 80%,#c9dded35,transparent 58%),radial-gradient(ellipse at 85% 70%,#e0eaff20,transparent 53%);animation:fog50 18s ease-in-out infinite alternate}
+.env50-sand .env50-fog{background:linear-gradient(8deg,#d1aa7244,transparent 55%)}.env50-ember .env50-fog{background:linear-gradient(0deg,#ee65252a,transparent 60%)}.env50-mote .env50-fog{background:radial-gradient(ellipse at 50% 20%,#b07dfd30,transparent 70%)}
+.env50-light{position:absolute;inset:0;background:radial-gradient(ellipse at 35% 0,#e3f0ff28,transparent 65%);animation:light50 9s ease-in-out infinite alternate}
+.env50-storm .env50-light{background:#b4c6ff;opacity:0;animation:storm50 15s linear infinite}
+@keyframes petal50{0%{opacity:0;transform:translate(-45px,-55px) rotate(0)}20%{opacity:.75}100%{opacity:0;transform:translate(150px,170px) rotate(320deg)}}
+@keyframes sand50{0%{opacity:0;translate:-160px 0}20%{opacity:.6}100%{opacity:0;translate:240px -25px}}
+@keyframes rain50{0%{opacity:0;transform:translate(40px,-100px) rotate(16deg)}25%{opacity:.6}100%{opacity:0;transform:translate(-60px,170px) rotate(16deg)}}
+@keyframes mote50{0%{opacity:0;transform:translate(-25px,25px) scale(.5)}40%{opacity:.8}100%{opacity:0;transform:translate(45px,-60px) scale(1.2)}}
+@keyframes ember50{0%{opacity:0;translate:0 70px}25%{opacity:.8}100%{opacity:0;translate:50px -170px}}
+@keyframes fog50{from{transform:translateX(-5%) scale(1.1)}to{transform:translateX(5%) scale(1.25)}}@keyframes light50{from{opacity:.3}to{opacity:.85}}
+@keyframes storm50{0%,88%,91%,95%,100%{opacity:0}89%{opacity:.15}92%{opacity:.07}}
+.battlefield:has(.env50) .weather49,.battlefield:has(.env50) .v47-atmosphere{display:none}
+.reduced .env50,.reduced .fx50-canvas{display:none}
+.reduced .fx50-wounded .battle-hp i{animation:none}
+@media(prefers-reduced-motion:reduce){.env50,.fx50-canvas{display:none}.fx50-wounded .battle-hp i{animation:none}}
+
+.fighter.fallen.fx50-dying{opacity:1!important;filter:none!important}.fighter.fx50-dying .royal48{opacity:1!important;filter:none!important}
+
+.fx50-env-wind .env50,.fx50-env-gravity .env50{animation:windshock50 .7s ease-out both}
+.fx50-env-fire .env50,.fx50-env-blast .env50{animation:heatshock50 .7s ease-out both}
+.fx50-env-water .env50,.fx50-env-freeze .env50{animation:coldshock50 .7s ease-out both}
+.fx50-env-lightning .env50,.fx50-env-earth .env50{animation:stormshock50 .6s ease-out both}
+@keyframes windshock50{30%{transform:translateX(18px) scale(1.04);opacity:.65}}
+@keyframes heatshock50{35%{background:#ff632d18;filter:brightness(1.65)}}
+@keyframes coldshock50{40%{background:#91d9ff22;filter:brightness(1.15)}}
+@keyframes stormshock50{32%{background:#e2e8ff28;transform:translate(-3px,3px)}}
+
+.fighter .ko-stamp{z-index:50!important}.fighter.fx50-dying .ko-stamp{opacity:1!important;animation:koStamp47 .5s forwards!important}

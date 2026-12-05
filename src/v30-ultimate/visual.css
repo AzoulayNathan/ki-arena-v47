@@ -1,0 +1,60 @@
+/* KI ARENA V30 ULTIMATE — cinematic art direction, CSS only, all mechanics inherited */
+:root{--ultimate-ink:#0b1220;--ultimate-gold:#f3c77b;--ultimate-ice:#d5eafa;--ultimate-card:#0d1928}
+body.v15-app{background:#0b1220!important}
+body.v15-app .a-header{background:linear-gradient(180deg,rgba(5,10,19,.94),rgba(9,15,27,.78))!important;border-bottom:1px solid rgba(242,203,137,.32)!important;box-shadow:0 20px 40px #0004}
+body.v15-app .a-header .a-brand{font-weight:950!important;letter-spacing:-.035em;text-shadow:0 3px 14px rgba(245,195,102,.2)}
+body.v15-app .a-header nav .a-button.selected{background:linear-gradient(120deg,#f5cc82,#d4933a)!important;color:#09121f!important;border:1px solid #ffe5aa!important}
+body.v15-app .v15-home{border-bottom:1px solid #e9d5a542!important;min-height:640px;box-shadow:inset 0 -20px 36px rgba(0,0,0,.2)}
+body.v15-app .v15-backdrop.active{animation:ultimate-home-drift 24s ease-in-out infinite alternate;transform-origin:center 42%}
+body.v15-app .v15-title h1{font-style:italic!important;font-weight:950!important;letter-spacing:-.055em!important;filter:drop-shadow(0 10px 26px #0008)}
+body.v15-app .v15-title h1 em{background:linear-gradient(120deg,#ffe6ad,#e8a445 50%,#fff4ca);background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 14px #dc953266)}
+body.v15-app .v15-title .v15-subtitle{font-weight:650;letter-spacing:.02em}
+body.v15-app .v15-wheel{border:1px solid #ffdf9d44!important;background:linear-gradient(150deg,#111d30c7,#0a101ec0)!important;box-shadow:0 20px 60px #0009,0 0 40px #e7b45822!important;backdrop-filter:blur(20px)}
+body.v15-app .v15-seal{border:1px solid #f6d28a99!important;box-shadow:0 0 26px #efca7255!important;transform:scale(1.03)}
+body.v15-app .v15-world-line{font-size:15px!important;color:#f9f0da!important}
+body.v15-app .v15-dots [aria-pressed=true] span{background:#ffe2a0!important;box-shadow:0 0 16px #f0c37099}
+body.v15-app .v15-arrow{border:1px solid #e9c99388!important;background:linear-gradient(130deg,#2c3446ee,#142030ee)!important;color:#ffebbe!important}
+body.v15-app .v16-play{color:#faf0da!important;padding:32px max(22px,calc((100vw - 1500px)/2)) 52px!important;background:radial-gradient(ellipse at 0% 0%,#1b2942,#0b1423 65%)!important}
+body.v15-app .v16-play>header h2{color:#fff1cf!important;font-weight:850!important}
+body.v15-app .v16-play .a-eyebrow{color:#edc078!important}
+body.v15-app .v16-mode{min-height:380px!important;border:1px solid #f3d39844!important;border-radius:20px!important;box-shadow:0 16px 36px #0009,inset 0 1px #ffffff20!important;transition:transform .2s ease,box-shadow .25s ease!important}
+body.v15-app .v16-mode:before{background:linear-gradient(180deg,transparent 8%,#09142633 35%,#070d18fa 96%),var(--mode-art) center/cover!important}
+body.v15-app .v16-mode:hover{transform:translateY(-7px)!important;box-shadow:0 26px 58px #000b,0 0 22px #cda46338!important}
+body.v15-app .v16-mode h3{color:#fff4db!important;text-shadow:0 4px 18px #000d;font-size:clamp(32px,3vw,44px)!important}
+body.v15-app .v16-mode p{color:#f5e9c9!important;font-size:12px!important;max-width:290px}
+body.v15-app .v16-mode .a-button.primary{background:linear-gradient(120deg,#ffe1a6,#e7a44d)!important;color:#12202e!important;border-color:#f5cb7d!important;font-weight:850!important}
+body.v15-app .v16-mode .a-button.primary:hover{filter:brightness(1.06)}
+body.v15-app .v16-mode.solo{border-color:#eab86a88!important}
+body.v17-app .v17-start-hero{border:1px solid #f6d69e66!important;min-height:310px!important;box-shadow:0 24px 55px #04101e66!important}
+body.v17-app .v17-start-hero h1{color:#fff8e9!important;text-shadow:0 4px 20px #000a}
+body.v17-app .v17-world-choice .a-world:hover{transform:translateY(-3px);box-shadow:0 12px 25px #091a2b44!important}
+body.v22-app .v22-draft-grid{gap:clamp(12px,2vw,34px)!important}
+body.v22-app .v22-card-pick{box-shadow:0 25px 44px #06111b55,0 0 0 1px #e6c88b44!important;border-radius:16px!important;transition:translate .22s ease,transform .22s ease,filter .22s ease!important}
+body.v22-app .v22-card-pick:hover:not(:disabled){transform:perspective(800px) rotateX(2deg) scale(1.025);filter:saturate(1.1) contrast(1.025)}
+body.v22-app .v22-card-pick.v22-mystery{box-shadow:0 24px 50px #0008,0 0 38px #eac78166!important}
+body.v22-app .v22-mystery-face{background:radial-gradient(ellipse at 50% 15%,#385665,#091622 85%)}
+body.v19-app .a-map-scene{border:1px solid #ffe2a066!important;border-radius:26px!important;box-shadow:0 25px 65px #0008,0 0 35px #bcd8f527!important;background-blend-mode:normal;background-size:cover!important;background-position:center!important}
+body.v19-app .a-map-scene:before{background:linear-gradient(95deg,#050d19de,#08122244 50%,#040b17be)!important}
+body.v19-app .a-map-intro h1{color:#fff4d7!important;letter-spacing:-.02em!important;text-shadow:0 4px 16px #000a!important}
+body.v19-app .a-map-intro p{color:#f0e4d2!important;text-shadow:0 2px 10px #000c!important}
+body.v19-app .a-map-step{color:#ffedc7!important;box-shadow:0 10px 25px #0006!important;background:#081626cc!important}
+body.v19-app .a-map-local{background:linear-gradient(165deg,#0c142d80,#11283744)!important;border-radius:22px!important;border:1px solid #e6dfb52f!important;backdrop-filter:blur(4px)}
+body.v19-app .a-route-card{border:1px solid #ffe5ab77!important;border-radius:18px!important;background:linear-gradient(95deg,#0a1526f5,#162b3bdd),var(--route-art) center/cover!important;box-shadow:0 12px 30px #0008!important}
+body.v19-app .a-route-card b{color:#fff0c8!important}
+body.v19-app .a-route-card em{color:#d9e7e9!important}
+body.v19-app .a-map-svg .a-node.reachable circle{stroke:#ffe0a0!important;filter:drop-shadow(0 0 12px #fcd291aa)}
+body.v25-app .v21-face:hover{box-shadow:0 18px 36px #0007,0 0 18px #efd19544!important}
+body.v25-app .v21-card-art img{object-fit:cover;object-position:center 30%}
+body.v25-app .v21-card-copy strong{letter-spacing:-.025em;text-shadow:0 3px 8px #000a}
+body.v25-app .v21-rarity-fx{pointer-events:none}
+body[data-visual-world="DB"].v19-app .a-map-scene{background-image:linear-gradient(#0e18275a,#0b142585),url("../../assets/ultimate/db-realm.webp")!important}
+body[data-visual-world="HXH"].v19-app .a-map-scene{background-image:linear-gradient(#0e18275a,#0b142585),url("../../assets/ultimate/hxh-realm.webp")!important}
+body[data-visual-world="NARUTO"].v19-app .a-map-scene{background-image:linear-gradient(#0e18275a,#0b142585),url("../../assets/ultimate/naruto-realm.webp")!important}
+body[data-visual-world="ONEPIECE"].v19-app .a-map-scene{background-image:linear-gradient(#0e18275a,#0b142585),url("../../assets/ultimate/onepiece-realm.webp")!important}
+body[data-visual-world="JOJO"].v19-app .a-map-scene{background-image:linear-gradient(#0e18275a,#0b142585),url("../../assets/ultimate/jojo-realm.webp")!important}
+body[data-visual-world="BERSERK"].v19-app .a-map-scene{background-image:linear-gradient(#0e18275a,#0b142585),url("../../assets/ultimate/berserk-realm.webp")!important}
+
+@keyframes ultimate-home-drift{0%{transform:scale(1.02) translateX(-.7%)}100%{transform:scale(1.075) translateX(.7%)}}
+@media(max-width:980px){body.v15-app .v16-play{padding-inline:18px!important}body.v15-app .v15-home{min-height:620px}body.v19-app .a-map-scene{background-position:center!important}}
+@media(max-width:720px){body.v15-app .v15-title h1{font-size:clamp(52px,14vw,92px)!important}body.v15-app .v15-home{min-height:550px}body.v15-app .v16-mode{min-height:320px!important}body.v19-app .a-map-scene{border-radius:18px!important}body.v19-app .a-map-local{min-height:240px!important}}
+@media(prefers-reduced-motion:reduce){body.v15-app .v15-backdrop.active{animation:none!important}body.v15-app .v16-mode,body.v22-app .v22-card-pick{transition:none!important;transform:none!important}}

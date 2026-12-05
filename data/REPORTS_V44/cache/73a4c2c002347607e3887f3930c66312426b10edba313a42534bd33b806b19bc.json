@@ -1,0 +1,43 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 18,
+      "suggestion": "production de f.f",
+      "suggestionsnippet": "<em>production</em> de f.f"
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ermes Costello",
+        "pageid": 1752,
+        "size": 58171,
+        "wordcount": 9232,
+        "snippet": "purposefully avoids revealing the actual reason for her arrest to Jolyne or <span class=\"searchmatch\">F.F</span>., preferring not to drag anyone else into her personal matters. However, when",
+        "timestamp": "2026-11-19T09:09:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wamuu",
+        "pageid": 4805,
+        "size": 56230,
+        "wordcount": 6721,
+        "snippet": "B-SIDE LABEL Sticker <span class=\"searchmatch\">F</span>-toys Mini Clear File Folder <span class=\"searchmatch\">F</span>-toys Die-Cut Clear Sticker <span class=\"searchmatch\">F</span>-toys Die-Cut Clear Sticker <span class=\"searchmatch\">F</span>-toys Clear Photo Card <span class=\"searchmatch\">F</span>-toys Square Coaster",
+        "timestamp": "2026-12-01T09:21:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Robert E. O. Speedwagon",
+        "pageid": 3401,
+        "size": 73624,
+        "wordcount": 9727,
+        "snippet": "o umarete kara zutto ankokugai <span class=\"searchmatch\">de</span> iki iron&#039;na akutō o mite kita, dakara warui ningen to ī ningen no kubetsu wa &#039;nioi&#039; <span class=\"searchmatch\">de</span> wakaru! Koitsu wa kusē! Gero ika",
+        "timestamp": "2026-11-28T12:23:49Z"
+      }
+    ]
+  }
+}

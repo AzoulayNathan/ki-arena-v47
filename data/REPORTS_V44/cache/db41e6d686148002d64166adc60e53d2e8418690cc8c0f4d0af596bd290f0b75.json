@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Asura",
+        "pageid": 617404,
+        "size": 2339,
+        "wordcount": 346,
+        "snippet": "",
+        "timestamp": "2026-10-08T20:46:00Z"
+      },
+      {
+        "ns": 0,
+        "title": "Pierre de Soleil",
+        "pageid": 615627,
+        "size": 2280,
+        "wordcount": 340,
+        "snippet": "",
+        "timestamp": "2026-05-22T12:23:42Z"
+      },
+      {
+        "ns": 0,
+        "title": "Peinture Murale d'Erbaf",
+        "pageid": 616275,
+        "size": 4155,
+        "wordcount": 573,
+        "snippet": "",
+        "timestamp": "2026-07-10T13:39:15Z"
+      }
+    ]
+  }
+}

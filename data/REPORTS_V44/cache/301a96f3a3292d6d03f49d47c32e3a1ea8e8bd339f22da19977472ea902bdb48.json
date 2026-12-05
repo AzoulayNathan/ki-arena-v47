@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gamisalas",
+        "pageid": 594777,
+        "size": 6945,
+        "wordcount": 1007,
+        "snippet": "",
+        "timestamp": "2025-08-14T04:23:49Z"
+      },
+      {
+        "ns": 0,
+        "title": "Invisibility",
+        "pageid": 596014,
+        "size": 2686,
+        "wordcount": 389,
+        "snippet": "",
+        "timestamp": "2024-08-14T20:58:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Team Universe 4",
+        "pageid": 578246,
+        "size": 6368,
+        "wordcount": 983,
+        "snippet": "",
+        "timestamp": "2025-12-12T19:52:15Z"
+      }
+    ]
+  }
+}

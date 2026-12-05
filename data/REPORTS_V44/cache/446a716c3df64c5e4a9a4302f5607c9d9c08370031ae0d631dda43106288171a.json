@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Piment",
+        "pageid": 1118,
+        "size": 7376,
+        "wordcount": 1081,
+        "snippet": "",
+        "timestamp": "2026-11-11T21:17:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "Oignon",
+        "pageid": 1117,
+        "size": 7220,
+        "wordcount": 1050,
+        "snippet": "",
+        "timestamp": "2026-10-08T19:47:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chapitre 35",
+        "pageid": 456,
+        "size": 3111,
+        "wordcount": 445,
+        "snippet": "",
+        "timestamp": "2026-02-25T21:09:12Z"
+      }
+    ]
+  }
+}

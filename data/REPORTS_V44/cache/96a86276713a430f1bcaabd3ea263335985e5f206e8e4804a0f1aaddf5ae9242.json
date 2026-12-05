@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Piège à Idiots",
+        "pageid": 36302,
+        "size": 3018,
+        "wordcount": 461,
+        "snippet": "",
+        "timestamp": "2025-01-03T15:08:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Piège Clonique",
+        "pageid": 36027,
+        "size": 1098,
+        "wordcount": 161,
+        "snippet": "",
+        "timestamp": "2026-08-26T20:50:06Z"
+      },
+      {
+        "ns": 0,
+        "title": "Fil Métallique",
+        "pageid": 21677,
+        "size": 1670,
+        "wordcount": 246,
+        "snippet": "",
+        "timestamp": "2025-09-03T22:05:17Z"
+      }
+    ]
+  }
+}

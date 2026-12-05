@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "One Piece Soundtracks",
+        "pageid": 116687,
+        "size": 12259,
+        "wordcount": 1766,
+        "snippet": "",
+        "timestamp": "2026-05-14T18:19:32Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Music",
+        "pageid": 1615,
+        "size": 15725,
+        "wordcount": 2115,
+        "snippet": "",
+        "timestamp": "2026-11-27T22:35:21Z"
+      },
+      {
+        "ns": 0,
+        "title": "Soul Solid",
+        "pageid": 108819,
+        "size": 23685,
+        "wordcount": 3552,
+        "snippet": "",
+        "timestamp": "2026-08-30T16:45:34Z"
+      }
+    ]
+  }
+}

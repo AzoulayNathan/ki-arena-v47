@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "New World",
+        "pageid": 2954,
+        "size": 17767,
+        "wordcount": 2581,
+        "snippet": "",
+        "timestamp": "2026-10-25T06:01:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Blue Planet",
+        "pageid": 33427,
+        "size": 40049,
+        "wordcount": 6384,
+        "snippet": "",
+        "timestamp": "2026-11-25T23:48:02Z"
+      },
+      {
+        "ns": 0,
+        "title": "Grand Line",
+        "pageid": 2595,
+        "size": 22278,
+        "wordcount": 3410,
+        "snippet": "",
+        "timestamp": "2026-09-20T06:10:29Z"
+      }
+    ]
+  }
+}

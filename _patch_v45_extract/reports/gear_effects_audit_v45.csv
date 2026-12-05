@@ -1,0 +1,1416 @@
+id;universe;name;category;rarity;atk;hp;speed;effectCount;effects;summary
+DB:db-arme-epee-z;DB;Épée Z;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+DB:db-arme-basho-sen-item;DB;Bashō-sen;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+DB:db-arme-epee-de-shu;DB;Épée de Shu;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+DB:db-arme-baton-de-kami-item;DB;Bâton de Kami;arme;common;6;0;0;1;bleed;ATQ +6 %
+DB:db-outil-baton-magique-item;DB;Bâton magique;arme;divine;29;5;8;4;pierce|mark|barrage|echo;ATQ +29 % · PV +5 % · VIT +8 %
+DB:db-arme-baton-de-karin-item;DB;Bâton de Karin;arme;common;6;0;0;1;sever;ATQ +6 %
+DB:db-arme-canon-de-pilaf-item;DB;Canon de Pilaf;arme;common;7;0;1;1;barrage;ATQ +7 % · VIT +1 %
+DB:db-arme-epee-de-trunks-item;DB;Épée de Trunks;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+DB:db-arme-fusil-de-lunch;DB;Fusil de Lunch;arme;rare;13;0;2;2;barrage|sever;ATQ +13 % · VIT +2 %
+DB:db-arme-arbalete-de-mai-item;DB;Arbalète de Mai;arme;common;8;0;0;1;pierce;ATQ +8 %
+DB:db-arme-epee-des-demons-item;DB;Épée des démons;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+DB:db-arme-pistolet-de-mai;DB;Pistolet de Mai;arme;super_rare;17;0;1;2;pierce|sever;ATQ +17 % · VIT +1 %
+DB:db-arme-katana-de-yajirobe;DB;Katana de Yajirobé;arme;rare;12;0;3;2;shatter|mark;ATQ +12 % · VIT +3 %
+DB:db-arme-epee-de-tao-pai-pai;DB;Épée de Tao Pai Pai;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+DB:db-arme-canon-du-ruban-rouge-item;DB;Canon du Ruban Rouge;arme;common;7;0;0;1;bleed;ATQ +7 %
+DB:db-arme-fusil-de-mai-du-futur;DB;Fusil de Mai du futur;arme;rare;13;0;2;2;shatter|barrage;ATQ +13 % · VIT +2 %
+DB:db-arme-casque-lame-de-chi-chi;DB;Casque-lame de Chi-Chi;arme;uncommon;9;2;0;1;shatter;ATQ +9 % · PV +2 %
+DB:db-arme-marteau-de-goku-enfant-item;DB;Marteau de Goku enfant;arme;super_rare;17;0;1;2;bleed|pierce;ATQ +17 % · VIT +1 %
+DB:db-arme-lames-du-ninja-murasaki;DB;Lames du ninja Murasaki;arme;rare;12;0;3;2;shatter|mark;ATQ +12 % · VIT +3 %
+DB:db-arme-lance-ki-du-ruban-rouge;DB;Lance-ki du Ruban Rouge;arme;super_rare;15;1;1;2;retaliate|shatter;ATQ +15 % · PV +1 % · VIT +1 %
+DB:db-arme-pistolet-laser-de-garde;DB;Pistolet laser de garde;arme;super_rare;16;1;1;2;retaliate|pierce;ATQ +16 % · PV +1 % · VIT +1 %
+DB:db-arme-sabre-du-ninja-murasaki;DB;Sabre du ninja Murasaki;arme;epic;21;2;3;3;shatter|barrage|sever;ATQ +21 % · PV +2 % · VIT +3 %
+DB:db-arme-arme-energetique-de-jaco-item;DB;Arme énergétique de Jaco;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+DB:db-arme-canon-de-la-capsule-corp;DB;Canon de la Capsule Corp;arme;common;7;0;1;1;barrage;ATQ +7 % · VIT +1 %
+DB:db-arme-fusil-d-assaut-ruban-rouge;DB;Fusil d'assaut Ruban Rouge;arme;rare;13;0;1;2;bleed|sever;ATQ +13 % · VIT +1 %
+DB:db-arme-hache-du-roi-demon-taureau;DB;Hache du Roi Démon Taureau;arme;rare;14;0;2;2;barrage|pierce;ATQ +14 % · VIT +2 %
+DB:db-arme-fusil-de-l-armee-de-freezer;DB;Fusil de l'armée de Freezer;arme;rare;13;0;3;2;mark|pierce;ATQ +13 % · VIT +3 %
+DB:db-arme-lance-roquettes-ruban-rouge;DB;Lance-roquettes Ruban Rouge;arme;super_rare;16;0;2;2;barrage|sever;ATQ +16 % · VIT +2 %
+DB:db-arme-epee-d-entrainement-de-gohan;DB;Épée d'entraînement de Gohan;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+DB:db-arme-etoiles-de-ninja-de-murasaki;DB;Étoiles de ninja de Murasaki;arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+DB:db-arme-arbalete-de-la-planete-vegeta;DB;Arbalète de la planète Vegeta;arme;common;7;0;1;1;barrage;ATQ +7 % · VIT +1 %
+DB:db-arme-blaster-de-la-patrouille-galactique;DB;Blaster de la Patrouille Galactique;arme;common;6;0;2;1;mark;ATQ +6 % · VIT +2 %
+DB:db-editorial-arme-lame-du-relais;DB;Lame du relais;arme;legendary;24;3;5;3;shatter|mark|pierce;ATQ +24 % · PV +3 % · VIT +5 %
+DB:db-editorial-arme-baton-du-relais;DB;Bâton du relais;arme;epic;18;3;2;3;sever|retaliate|shatter;ATQ +18 % · PV +3 % · VIT +2 %
+DB:db-editorial-arme-arc-du-relais;DB;Arc du relais;arme;epic;22;2;3;3;pierce|barrage|sever;ATQ +22 % · PV +2 % · VIT +3 %
+DB:db-editorial-arme-marteau-du-relais;DB;Marteau du relais;arme;divine;30;6;5;4;sever|barrage|retaliate|pierce;ATQ +30 % · PV +6 % · VIT +5 %
+DB:db-editorial-arme-lance-du-relais;DB;Lance du relais;arme;legendary;23;4;3;3;retaliate|shatter|bleed;ATQ +23 % · PV +4 % · VIT +3 %
+DB:db-editorial-arme-dague-du-relais;DB;Dague du relais;arme;legendary;24;3;6;3;mark|pierce|barrage;ATQ +24 % · PV +3 % · VIT +6 %
+DB:db-editorial-arme-arbalete-du-relais;DB;Arbalète du relais;arme;epic;20;3;3;3;retaliate|barrage|sever;ATQ +20 % · PV +3 % · VIT +3 %
+DB:db-armure-uniforme-ginyu;DB;Uniforme Ginyu;armure;super_rare;1;16;0;2;rebuke|mend;ATQ +1 % · PV +16 %
+DB:db-armure-armure-de-nappa-item;DB;Armure de Nappa;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-cape-de-piccolo;DB;Cape de Piccolo;armure;uncommon;0;10;0;1;guardian;PV +10 %
+DB:db-armure-kimono-de-videl;DB;Kimono de Videl;armure;rare;0;14;0;2;ward|bastion;PV +14 %
+DB:db-armure-veste-de-trunks;DB;Veste de Trunks;armure;super_rare;1;19;0;2;rebuke|mend;ATQ +1 % · PV +19 %
+DB:db-armure-armure-de-raditz-item;DB;Armure de Raditz;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-gi-leste-de-goku;DB;Gi lesté de Goku;armure;rare;0;13;0;2;bastion|mend;PV +13 %
+DB:db-armure-gilet-du-tournoi;DB;Gilet du tournoi;armure;rare;0;14;0;2;guardian|ward;PV +14 %
+DB:db-armure-vetement-de-whis;DB;Vêtement de Whis;armure;epic;1;21;1;3;bastion|purify|ward;ATQ +1 % · PV +21 % · VIT +1 %
+DB:db-armure-armure-de-bardock;DB;Armure de Bardock;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-armure-de-paragus;DB;Armure de Paragus;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-combinaison-de-c-17;DB;Combinaison de C-17;armure;uncommon;0;8;0;1;bastion;PV +8 %
+DB:db-armure-armure-d-elite-ginyu;DB;Armure d'élite Ginyu;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-armure-du-roi-vegeta;DB;Armure du Roi Vegeta;armure;uncommon;0;10;0;1;guardian;PV +10 %
+DB:db-armure-armure-du-ruban-rouge-item;DB;Armure du Ruban Rouge;armure;uncommon;0;10;0;1;guardian;PV +10 %
+DB:db-armure-robe-du-gardien-namek;DB;Robe du gardien Namek;armure;rare;0;14;0;2;ward|rebuke;PV +14 %
+DB:db-armure-tenue-saiyan-de-gohan;DB;Tenue Saiyan de Gohan;armure;super_rare;1;14;0;2;rebuke|guardian;ATQ +1 % · PV +14 %
+DB:db-armure-cape-du-grand-kaioshin;DB;Cape du Grand Kaioshin;armure;uncommon;0;10;0;1;guardian;PV +10 %
+DB:db-armure-armure-de-combat-saiyan;DB;Armure de combat Saiyan;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-armure-de-freezer-force;DB;Armure de Freezer Force;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-armure-delite-de-vegeta-item;DB;Armure d’élite de Vegeta;armure;uncommon;0;10;0;1;guardian;PV +10 %
+DB:db-armure-garde-du-palais-de-zen-o;DB;Garde du Palais de Zen'ô;armure;uncommon;0;10;0;1;cover;PV +10 %
+DB:db-armure-tenue-de-combat-de-gohan-item;DB;Tenue de combat de Gohan;armure;rare;0;13;0;2;cover|bastion;PV +13 %
+DB:db-armure-tenue-de-combat-de-trunks-item;DB;Tenue de combat de Trunks;armure;super_rare;1;14;0;2;bastion|rebuke;ATQ +1 % · PV +14 %
+DB:db-armure-armure-de-vegeta-saiyans;DB;Armure de Vegeta (Saiyans);armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-tenue-de-combat-de-freezer-item;DB;Tenue de combat de Freezer;armure;rare;0;11;0;2;rebuke|bastion;PV +11 %
+DB:db-armure-tenue-de-patrouille-galactique;DB;Tenue de patrouille galactique;armure;super_rare;1;16;0;2;purify|mend;ATQ +1 % · PV +16 %
+DB:db-armure-armure-capsule-de-gohan-namek;DB;Armure capsule de Gohan (Namek);armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-armure-de-l-armee-du-ruban-rouge;DB;Armure de l'armée du Ruban Rouge;armure;common;0;8;0;1;guardian;PV +8 %
+DB:db-armure-gilet-de-la-patrouille-galactique;DB;Gilet de la Patrouille Galactique;armure;rare;0;13;0;2;guardian|cover;PV +13 %
+DB:db-armure-carapace-d-entrainement-de-kame-sennin;DB;Carapace d'entraînement de Kamé Sennin;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+DB:db-editorial-armure-plastron-du-relais;DB;Plastron du relais;armure;divine;3;34;2;4;guardian|cover|bastion|ward;ATQ +3 % · PV +34 % · VIT +2 %
+DB:db-editorial-armure-gants-du-relais;DB;Gants du relais;armure;legendary;2;30;1;3;ward|guardian|cover;ATQ +2 % · PV +30 % · VIT +1 %
+DB:db-editorial-armure-manteau-du-relais;DB;Manteau du relais;armure;legendary;2;28;1;3;rebuke|purify|ward;ATQ +2 % · PV +28 % · VIT +1 %
+DB:db-editorial-armure-brassards-du-relais;DB;Brassards du relais;armure;epic;1;20;1;3;bastion|rebuke|mend;ATQ +1 % · PV +20 % · VIT +1 %
+DB:db-editorial-armure-garde-du-relais;DB;Garde du relais;armure;legendary;2;25;1;3;bastion|purify|ward;ATQ +2 % · PV +25 % · VIT +1 %
+DB:db-editorial-armure-veste-du-relais;DB;Veste du relais;armure;divine;3;34;2;4;guardian|purify|ward|cover;ATQ +3 % · PV +34 % · VIT +2 %
+DB:db-editorial-armure-cuirasse-du-relais;DB;Cuirasse du relais;armure;epic;1;26;1;3;cover|ward|rebuke;ATQ +1 % · PV +26 % · VIT +1 %
+DB:db-editorial-armure-epaulieres-du-relais;DB;Épaulières du relais;armure;epic;1;21;1;3;bastion|ward|rebuke;ATQ +1 % · PV +21 % · VIT +1 %
+DB:db-outil-anneau-du-temps;DB;Anneau du temps;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+DB:db-outil-balise-de-namek;DB;Balise de Namek;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+DB:db-outil-capsule-de-moto;DB;Capsule de moto;outil;rare;2;4;6;2;haste|omen;ATQ +2 % · PV +4 % · VIT +6 %
+DB:db-outil-capsule-hoi-poi;DB;Capsule Hoï-Poï;outil;rare;3;4;6;2;mark|slow;ATQ +3 % · PV +4 % · VIT +6 %
+DB:db-outil-sceau-du-mafuba;DB;Sceau du Mafūba;outil;legendary;6;9;9;3;rescue|slow|mark;ATQ +6 % · PV +9 % · VIT +9 %
+DB:db-outil-scouter-d-elite;DB;Scouter d'élite;outil;legendary;5;9;7;3;omen|silence|disperse;ATQ +5 % · PV +9 % · VIT +7 %
+DB:db-outil-balise-de-riposte;DB;Balise de riposte;outil;uncommon;1;3;3;1;silence;ATQ +1 % · PV +3 % · VIT +3 %
+DB:db-outil-boussole-des-kaio;DB;Boussole des Kaio;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+DB:db-outil-bracelet-de-bulma;DB;Bracelet de Bulma;outil;rare;2;6;4;2;omen|slow;ATQ +2 % · PV +6 % · VIT +4 %
+DB:db-outil-module-de-gravite;DB;Module de gravité;outil;super_rare;4;5;6;2;mark|disperse;ATQ +4 % · PV +5 % · VIT +6 %
+DB:db-outil-scouter-de-raditz;DB;Scouter de Raditz;outil;legendary;5;9;9;3;omen|haste|rescue;ATQ +5 % · PV +9 % · VIT +9 %
+DB:db-outil-machine-de-gravite-item;DB;Machine de gravité;outil;super_rare;4;5;9;2;haste|mark;ATQ +4 % · PV +5 % · VIT +9 %
+DB:db-outil-satellite-de-pilaf;DB;Satellite de Pilaf;outil;epic;5;7;11;3;haste|slow|mark;ATQ +5 % · PV +7 % · VIT +11 %
+DB:db-outil-amplificateur-de-ki;DB;Amplificateur de ki;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+DB:db-outil-bulma-s-dragon-radar-item;DB;Bulma's Dragon Radar;outil;rare;3;4;6;2;mark|silence;ATQ +3 % · PV +4 % · VIT +6 %
+DB:db-outil-capsule-d-observation;DB;Capsule d'observation;outil;rare;2;4;6;2;haste|disperse;ATQ +2 % · PV +4 % · VIT +6 %
+DB:db-outil-detecteur-de-puissance-item;DB;Détecteur de puissance;outil;rare;2;4;6;2;haste|omen;ATQ +2 % · PV +4 % · VIT +6 %
+DB:db-outil-cellule-de-regeneration;DB;Cellule de régénération;outil;rare;2;6;4;2;rescue|slow;ATQ +2 % · PV +6 % · VIT +4 %
+DB:db-outil-navette-de-capsule-corp-item;DB;Navette de Capsule Corp;outil;epic;5;7;7;3;mark|disperse|omen;ATQ +5 % · PV +7 % · VIT +7 %
+DB:db-outil-projecteur-capsule-corp;DB;Projecteur Capsule Corp;outil;epic;4;7;8;3;disperse|omen|haste;ATQ +4 % · PV +7 % · VIT +8 %
+DB:db-outil-turban-leste-de-piccolo;DB;Turban lesté de Piccolo;outil;divine;9;11;11;4;omen|haste|rescue|pierce;ATQ +9 % · PV +11 % · VIT +11 %
+DB:db-outil-telecommande-des-cyborgs;DB;Télécommande des cyborgs;outil;divine;9;11;12;4;slow|omen|haste|pierce;ATQ +9 % · PV +11 % · VIT +12 %
+DB:db-outil-dispositif-de-transmission;DB;Dispositif de transmission;outil;super_rare;4;5;6;2;disperse|mark;ATQ +4 % · PV +5 % · VIT +6 %
+DB:db-outil-machine-a-remonter-le-temps-item;DB;Machine à remonter le temps;outil;super_rare;3;5;5;2;silence|disperse;ATQ +3 % · PV +5 % · VIT +5 %
+DB:db-outil-horloge-de-la-salle-du-temps;DB;Horloge de la salle du temps;outil;super_rare;4;5;7;2;silence|mark;ATQ +4 % · PV +5 % · VIT +7 %
+DB:db-outil-scanner-de-la-patrouille-galactique;DB;Scanner de la Patrouille Galactique;outil;epic;4;7;8;3;haste|disperse|omen;ATQ +4 % · PV +7 % · VIT +8 %
+DB:db-editorial-outil-boussole-du-relais;DB;Boussole du relais;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+DB:db-editorial-outil-lentille-du-relais;DB;Lentille du relais;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+DB:db-editorial-outil-sifflet-du-relais;DB;Sifflet du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+DB:db-editorial-outil-balise-du-relais;DB;Balise du relais;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+DB:db-editorial-outil-parchemin-du-relais;DB;Parchemin du relais;outil;common;2;2;3;1;mark;ATQ +2 % · PV +2 % · VIT +3 %
+DB:db-editorial-outil-corde-du-relais;DB;Corde du relais;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+DB:db-editorial-outil-grapin-du-relais;DB;Grapin du relais;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+DB:db-editorial-outil-insigne-du-relais;DB;Insigne du relais;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+DB:db-editorial-outil-trousse-du-relais;DB;Trousse du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+DB:db-editorial-outil-sceau-du-relais;DB;Sceau du relais;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+DB:db-editorial-outil-chronometre-du-relais;DB;Chronomètre du relais;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+DB:db-editorial-outil-eclaireur-du-relais;DB;Éclaireur du relais;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+DB:db-editorial-outil-bracelet-du-relais;DB;Bracelet du relais;outil;common;0;4;1;1;disperse;PV +4 % · VIT +1 %
+DB:db-consommable-essence-de-ki;DB;Essence de ki;consommable;common;0;0;0;1;rescue;
+DB:db-consommable-haricot-senzu;DB;Haricot Senzu;consommable;common;0;0;0;1;rescue;
+DB:db-consommable-senzu-partage;DB;Senzu partagé;consommable;super_rare;0;0;0;2;rescue|purify;
+DB:db-consommable-remede-de-bulma;DB;Remède de Bulma;consommable;rare;0;0;0;2;purify|rescue;
+DB:db-outil-haricot-magique-item;DB;Haricot magique;consommable;divine;0;0;0;4;rescue|purify|ward|mend;
+DB:db-consommable-capsule-de-fumee;DB;Capsule de fumée;consommable;common;0;0;0;1;mend;
+DB:db-consommable-capsule-anti-choc;DB;Capsule anti-choc;consommable;common;0;0;0;1;haste;
+DB:db-consommable-charge-de-scouter;DB;Charge de scouter;consommable;common;0;0;0;1;omen;
+DB:db-consommable-infusion-de-karin;DB;Infusion de Karin;consommable;common;0;0;0;1;aid;
+DB:db-consommable-batterie-de-cyborg;DB;Batterie de cyborg;consommable;common;0;0;0;1;ward;
+DB:db-consommable-boisson-du-tournoi;DB;Boisson du tournoi;consommable;common;0;0;0;1;ward;
+DB:db-consommable-ration-capsule-corp;DB;Ration Capsule Corp;consommable;uncommon;0;0;0;1;rallying;
+DB:db-consommable-kit-d-urgence-de-jaco;DB;Kit d'urgence de Jaco;consommable;uncommon;0;0;0;1;rescue;
+DB:db-consommable-poussiere-d-asteroide;DB;Poussière d'astéroïde;consommable;uncommon;0;0;0;1;aid;
+DB:db-consommable-rechange-de-detecteur;DB;Rechange de détecteur;consommable;rare;0;0;0;2;purify|ward;
+DB:db-consommable-reserve-de-kamehameha;DB;Réserve de Kamehameha;consommable;rare;0;0;0;2;purify|mend;
+DB:db-consommable-machine-de-soins-namek;DB;Machine de soins Namek;consommable;uncommon;0;0;0;1;rescue;
+DB:db-consommable-sceau-papier-du-mafuba;DB;Sceau papier du Mafūba;consommable;rare;0;0;0;2;purify|aid;
+DB:db-consommable-stimulateur-de-gravite;DB;Stimulateur de gravité;consommable;super_rare;0;0;0;2;rescue|ward;
+DB:db-consommable-capsule-de-recuperation;DB;Capsule de récupération;consommable;common;0;0;0;1;ward;
+DB:db-consommable-injecteur-de-reparation;DB;Injecteur de réparation;consommable;uncommon;0;0;0;1;haste;
+DB:db-consommable-vague-d-energie-stockee;DB;Vague d'énergie stockée;consommable;super_rare;0;0;0;2;mend|haste;
+DB:db-consommable-pot-de-scellement-mafuba;DB;Pot de scellement Mafūba;consommable;uncommon;0;0;0;1;ward;
+DB:db-consommable-soin-de-la-machine-namek;DB;Soin de la machine Namek;consommable;super_rare;0;0;0;2;rescue|rallying;
+DB:db-consommable-potion-de-baba-la-voyante;DB;Potion de Baba la voyante;consommable;uncommon;0;0;0;1;haste;
+DB:db-consommable-solution-anti-poison-namek;DB;Solution anti-poison Namek;consommable;super_rare;0;0;0;2;poison|rescue;
+DB:db-consommable-baume-de-la-planete-yardrat;DB;Baume de la planète Yardrat;consommable;common;0;0;0;1;rescue;
+DB:db-consommable-recharge-de-bouclier-saiyan;DB;Recharge de bouclier Saiyan;consommable;rare;0;0;0;2;guardian|ward;
+DB:db-consommable-sceau-mafuba-a-usage-unique;DB;Sceau Mafūba à usage unique;consommable;rare;0;0;0;2;rallying|haste;
+DB:db-consommable-kit-de-secours-du-ruban-rouge;DB;Kit de secours du Ruban Rouge;consommable;uncommon;0;0;0;1;rallying;
+DB:db-consommable-rations-de-l-armee-de-freezer;DB;Rations de l'armée de Freezer;consommable;rare;0;0;0;2;rallying|haste;
+DB:db-editorial-consommable-baume-du-relais;DB;Baume du relais;consommable;epic;0;0;0;3;rescue|purify|mend;
+DB:db-editorial-consommable-infusion-du-relais;DB;Infusion du relais;consommable;legendary;0;0;0;3;mend|purify|aid;
+DB:db-editorial-consommable-ration-du-relais;DB;Ration du relais;consommable;divine;0;0;0;4;haste|rescue|purify|mend;
+DB:db-editorial-consommable-bandage-du-relais;DB;Bandage du relais;consommable;epic;0;0;0;3;rescue|haste|purify;
+DB:db-editorial-consommable-elixir-du-relais;DB;Élixir du relais;consommable;epic;0;0;0;3;ward|purify|mend;
+DB:db-editorial-consommable-poudre-du-relais;DB;Poudre du relais;consommable;legendary;0;0;0;3;rallying|purify|mend;
+DB:db-editorial-consommable-encens-du-relais;DB;Encens du relais;consommable;legendary;0;0;0;3;purify|mend|aid;
+DB:db-editorial-consommable-cristal-du-relais;DB;Cristal du relais;consommable;epic;0;0;0;3;purify|rallying|haste;
+ONEPIECE:onepiece-arme-oto-item;ONEPIECE;Oto;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-enma;ONEPIECE;Enma;arme;common;4;0;0;1;soul_cut;ATQ +4 %
+ONEPIECE:onepiece-arme-raiu-item;ONEPIECE;Raiu;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+ONEPIECE:onepiece-arme-yoru-item;ONEPIECE;Yoru;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-arme-zeus-item;ONEPIECE;Zeus;arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+ONEPIECE:onepiece-arme-kashu-item;ONEPIECE;Kashu;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-kabuto-item;ONEPIECE;Kabuto;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-kikoku-item;ONEPIECE;Kikoku;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-lassoo-item;ONEPIECE;Lassoo;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-shusui;ONEPIECE;Shusui;arme;common;7;0;0;1;pierce;ATQ +7 %
+ONEPIECE:onepiece-arme-gryphon-item;ONEPIECE;Gryphon;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+ONEPIECE:onepiece-arme-shigure-item;ONEPIECE;Shigure;arme;common;7;0;0;1;pierce;ATQ +7 %
+ONEPIECE:onepiece-arme-durandal-item;ONEPIECE;Durandal;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-napoleon-item;ONEPIECE;Napoléon;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-funkfreed-item;ONEPIECE;Funkfreed;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+ONEPIECE:onepiece-arme-kogarashi-item;ONEPIECE;Kogarashi;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-soto-muso-item;ONEPIECE;Soto Muso;arme;common;6;0;0;1;bleed;ATQ +6 %
+ONEPIECE:onepiece-arme-yubashiri;ONEPIECE;Yubashiri;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-arme-clima-tact;ONEPIECE;Clima-Tact;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-soul-solid-item;ONEPIECE;Soul Solid;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-arme-ace-sabre-item;ONEPIECE;Ace (sabre);arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-kuro-kabuto;ONEPIECE;Kuro Kabuto;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-baton-d-enel;ONEPIECE;Bâton d'Enel;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-black-kabuto-item;ONEPIECE;Black Kabuto;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+ONEPIECE:onepiece-arme-fusil-de-izo;ONEPIECE;Fusil de Izo;arme;common;7;0;0;1;sever;ATQ +7 %
+ONEPIECE:onepiece-arme-murakumogiri-item;ONEPIECE;Murakumogiri;arme;common;7;0;0;1;pierce;ATQ +7 %
+ONEPIECE:onepiece-arme-radical-beam-item;ONEPIECE;Radical Beam;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-sabre-de-cp0;ONEPIECE;Sabre de CP0;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-baton-de-nami-item;ONEPIECE;Bâton de Nami;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-kikoku-de-law;ONEPIECE;Kikoku de Law;arme;common;6;0;0;1;sever;ATQ +6 %
+ONEPIECE:onepiece-arme-kirin-fusil-item;ONEPIECE;Kirin (fusil);arme;common;7;0;0;1;sever;ATQ +7 %
+ONEPIECE:onepiece-arme-nidai-kitetsu;ONEPIECE;Nidai Kitetsu;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-epees-de-hachi;ONEPIECE;Épées de Hachi;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-general-franky-item;ONEPIECE;General Franky;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+ONEPIECE:onepiece-arme-jitte-de-vergo;ONEPIECE;Jitte de Vergo;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+ONEPIECE:onepiece-arme-kabuto-d-usopp;ONEPIECE;Kabuto d'Usopp;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-nitoryu-d-oden;ONEPIECE;Nitoryu d'Oden;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-sandai-kitetsu;ONEPIECE;Sandai Kitetsu;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-shodai-kitetsu;ONEPIECE;Shodai Kitetsu;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-sling-de-usopp-item;ONEPIECE;Sling de Usopp;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-wado-ichimonji;ONEPIECE;Wadō Ichimonji;arme;uncommon;8;0;0;1;bleed;ATQ +8 %
+ONEPIECE:onepiece-arme-yoru-de-mihawk;ONEPIECE;Yoru de Mihawk;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-arme-ame-no-habakiri;ONEPIECE;Ame no Habakiri;arme;common;4;0;0;1;soul_cut;ATQ +4 %
+ONEPIECE:onepiece-arme-bambou-de-vergo;ONEPIECE;Bambou de Vergo;arme;common;7;0;0;1;pierce;ATQ +7 %
+ONEPIECE:onepiece-arme-fusil-de-yasopp;ONEPIECE;Fusil de Yasopp;arme;common;8;0;0;1;pierce;ATQ +8 %
+ONEPIECE:onepiece-arme-griffes-de-mink;ONEPIECE;Griffes de Mink;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-hache-de-edward;ONEPIECE;Hache de Edward;arme;common;6;0;2;1;mark;ATQ +6 % · VIT +2 %
+ONEPIECE:onepiece-arme-jitte-de-smoker;ONEPIECE;Jitte de Smoker;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-lames-de-killer;ONEPIECE;Lames de Killer;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-sabre-de-pirate;ONEPIECE;Sabre de pirate;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-yoru-replique;ONEPIECE;Yoru (réplique);arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+ONEPIECE:onepiece-arme-gourdin-de-krieg;ONEPIECE;Gourdin de Krieg;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+ONEPIECE:onepiece-arme-kanabo-hassaikai;ONEPIECE;Kanabō Hassaikai;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-lance-de-neptune;ONEPIECE;Lance de Neptune;arme;common;6;1;0;1;retaliate;ATQ +6 % · PV +1 %
+ONEPIECE:onepiece-arme-meito-yamaoroshi-item;ONEPIECE;Meitô Yamaoroshi;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-rapiere-de-brook;ONEPIECE;Rapière de Brook;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+ONEPIECE:onepiece-arme-tonfas-de-smoker;ONEPIECE;Tonfas de Smoker;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-arme-fronde-de-skypiea;ONEPIECE;Fronde de Skypiea;arme;common;7;0;0;1;pierce;ATQ +7 %
+ONEPIECE:onepiece-arme-gryphon-de-shanks;ONEPIECE;Gryphon de Shanks;arme;common;6;0;0;1;bleed;ATQ +6 %
+ONEPIECE:onepiece-arme-clima-tact-de-nami;ONEPIECE;Clima-Tact de Nami;arme;common;6;0;0;1;bleed;ATQ +6 %
+ONEPIECE:onepiece-arme-couteau-de-cuisine;ONEPIECE;Couteau de cuisine;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-hache-de-sentomaru;ONEPIECE;Hache de Sentomaru;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-mogura-de-katakuri;ONEPIECE;Mogura de Katakuri;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+ONEPIECE:onepiece-arme-perfect-clima-tact-item;ONEPIECE;Perfect Clima-Tact;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-pistolet-de-yasopp;ONEPIECE;Pistolet de Yasopp;arme;common;6;1;0;1;retaliate;ATQ +6 % · PV +1 %
+ONEPIECE:onepiece-arme-pretzel-de-cracker-item;ONEPIECE;Pretzel de Cracker;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-shigure-de-tashigi;ONEPIECE;Shigure de Tashigi;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-sorcery-clima-tact-item;ONEPIECE;Sorcery Clima-Tact;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-napoleon-de-big-mom;ONEPIECE;Napoleon de Big Mom;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-pistolet-de-beckman;ONEPIECE;Pistolet de Beckman;arme;common;7;0;0;1;bleed;ATQ +7 %
+ONEPIECE:onepiece-arme-bisento-de-hannyabal;ONEPIECE;Bisento de Hannyabal;arme;common;6;0;0;1;bleed;ATQ +6 %
+ONEPIECE:onepiece-arme-rapiere-de-cavendish-item;ONEPIECE;Rapière de Cavendish;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-tire-pierres-d-usopp;ONEPIECE;Tire-pierres d'Usopp;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+ONEPIECE:onepiece-arme-trident-d-hody-jones;ONEPIECE;Trident d'Hody Jones;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-arme-mousquet-de-van-augur;ONEPIECE;Mousquet de Van Augur;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+ONEPIECE:onepiece-arme-pistolet-de-la-marine;ONEPIECE;Pistolet de la Marine;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-griffes-de-nekomamushi;ONEPIECE;Griffes de Nekomamushi;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-soto-muso-de-kawamatsu;ONEPIECE;Soto Muso de Kawamatsu;arme;common;6;0;0;1;bleed;ATQ +6 %
+ONEPIECE:onepiece-pouvoir-inconnu-imu;ONEPIECE;Pouvoir sans nom · Imu;arme;rare;11;1;1;2;sever|retaliate;ATQ +11 % · PV +1 % · VIT +1 %
+ONEPIECE:onepiece-arme-coup-de-poing-de-franky;ONEPIECE;Coup de poing de Franky;arme;common;6;0;0;1;shatter;ATQ +6 %
+ONEPIECE:onepiece-arme-hallebarde-de-don-krieg-item;ONEPIECE;Hallebarde de Don Krieg;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-lance-du-guerrier-wiper;ONEPIECE;Lance du guerrier Wiper;arme;common;7;0;0;1;sever;ATQ +7 %
+ONEPIECE:onepiece-arme-murakumogiri-de-newgate;ONEPIECE;Murakumogiri de Newgate;arme;common;6;0;0;1;bleed;ATQ +6 %
+ONEPIECE:onepiece-arme-dagues-de-vinsmoke-reiju;ONEPIECE;Dagues de Vinsmoke Reiju;arme;common;6;0;2;1;mark;ATQ +6 % · VIT +2 %
+ONEPIECE:onepiece-arme-gantelets-de-don-chinjao;ONEPIECE;Gantelets de Don Chinjao;arme;common;5;2;2;1;mark;ATQ +5 % · PV +2 % · VIT +2 %
+ONEPIECE:onepiece-arme-oto-et-kogarashi-de-shiki;ONEPIECE;Oto et Kogarashi de Shiki;arme;common;7;0;0;1;pierce;ATQ +7 %
+ONEPIECE:onepiece-pouvoir-inconnu-epoida;ONEPIECE;Pouvoir sans nom · Epoida;arme;rare;11;0;4;2;mark|barrage;ATQ +11 % · VIT +4 %
+ONEPIECE:onepiece-pouvoir-inconnu-urouge;ONEPIECE;Pouvoir sans nom · Urouge;arme;rare;12;0;1;2;shatter|sever;ATQ +12 % · VIT +1 %
+ONEPIECE:onepiece-arme-epee-durandal-de-cavendish;ONEPIECE;Épée Durandal de Cavendish;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-arme-lance-de-charlotte-cracker;ONEPIECE;Lance de Charlotte Cracker;arme;common;7;0;0;1;shatter;ATQ +7 %
+ONEPIECE:onepiece-pouvoir-inconnu-onigumo;ONEPIECE;Pouvoir sans nom · Onigumo;arme;rare;12;0;2;2;barrage|shatter;ATQ +12 % · VIT +2 %
+ONEPIECE:onepiece-pouvoir-inconnu-laffitte;ONEPIECE;Pouvoir sans nom · Laffitte;arme;rare;11;1;1;2;shatter|retaliate;ATQ +11 % · PV +1 % · VIT +1 %
+ONEPIECE:onepiece-pouvoir-inconnu-dalmatian;ONEPIECE;Pouvoir sans nom · Dalmatian;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-pouvoir-inconnu-minokoala;ONEPIECE;Pouvoir sans nom · Minokoala;arme;rare;12;1;1;2;retaliate|pierce;ATQ +12 % · PV +1 % · VIT +1 %
+ONEPIECE:onepiece-pouvoir-inconnu-minozebra;ONEPIECE;Pouvoir sans nom · Minozebra;arme;rare;11;0;3;2;bleed|mark;ATQ +11 % · VIT +3 %
+ONEPIECE:onepiece-arme-trident-de-charlotte-katakuri;ONEPIECE;Trident de Charlotte Katakuri;arme;uncommon;8;0;0;1;sever;ATQ +8 %
+ONEPIECE:onepiece-pouvoir-inconnu-minotaurus;ONEPIECE;Pouvoir sans nom · Minotaurus;arme;rare;11;0;4;2;mark|barrage;ATQ +11 % · VIT +4 %
+ONEPIECE:onepiece-pouvoir-inconnu-minochihuahua;ONEPIECE;Pouvoir sans nom · Minochihuahua;arme;rare;12;0;3;2;pierce|mark;ATQ +12 % · VIT +3 %
+ONEPIECE:onepiece-pouvoir-inconnu-minorhinoceros;ONEPIECE;Pouvoir sans nom · Minorhinoceros;arme;rare;12;1;1;2;pierce|retaliate;ATQ +12 % · PV +1 % · VIT +1 %
+ONEPIECE:onepiece-pouvoir-inconnu-saint-marcus-mars;ONEPIECE;Pouvoir sans nom · Saint Marcus Mars;arme;rare;13;0;2;2;shatter|barrage;ATQ +13 % · VIT +2 %
+ONEPIECE:onepiece-pouvoir-inconnu-requin-panda-observe;ONEPIECE;Pouvoir sans nom · Requin-panda observé;arme;rare;12;0;3;2;pierce|mark;ATQ +12 % · VIT +3 %
+ONEPIECE:onepiece-pouvoir-inconnu-saint-topman-warcury;ONEPIECE;Pouvoir sans nom · Saint Topman Warcury;arme;rare;12;0;3;2;bleed|mark;ATQ +12 % · VIT +3 %
+ONEPIECE:onepiece-pouvoir-inconnu-saint-jaygarcia-saturn;ONEPIECE;Pouvoir sans nom · Saint Jaygarcia Saturn;arme;rare;13;0;1;2;shatter|bleed;ATQ +13 % · VIT +1 %
+ONEPIECE:onepiece-pouvoir-inconnu-saint-shepherd-ju-peter;ONEPIECE;Pouvoir sans nom · Saint Shepherd Ju Peter;arme;rare;11;0;3;2;mark|shatter;ATQ +11 % · VIT +3 %
+ONEPIECE:onepiece-pouvoir-inconnu-epee-de-figarland-shamrock;ONEPIECE;Pouvoir sans nom · Épée de Figarland Shamrock;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-pouvoir-inconnu-saint-ethanbaron-v-nusjuro;ONEPIECE;Pouvoir sans nom · Saint Ethanbaron V. Nusjuro;arme;rare;13;0;2;2;pierce|barrage;ATQ +13 % · VIT +2 %
+ONEPIECE:onepiece-editorial-arme-lame-du-relais;ONEPIECE;Lame du relais;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-baton-du-relais;ONEPIECE;Bâton du relais;arme;uncommon;8;0;0;1;sever;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-arc-du-relais;ONEPIECE;Arc du relais;arme;uncommon;10;0;0;1;pierce;ATQ +10 %
+ONEPIECE:onepiece-editorial-arme-marteau-du-relais;ONEPIECE;Marteau du relais;arme;uncommon;9;0;0;1;sever;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-lance-du-relais;ONEPIECE;Lance du relais;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-dague-du-relais;ONEPIECE;Dague du relais;arme;uncommon;8;0;2;1;mark;ATQ +8 % · VIT +2 %
+ONEPIECE:onepiece-editorial-arme-arbalete-du-relais;ONEPIECE;Arbalète du relais;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-sabre-du-relais;ONEPIECE;Sabre du relais;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-fronde-du-relais;ONEPIECE;Fronde du relais;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-hache-du-relais;ONEPIECE;Hache du relais;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-tonfa-du-relais;ONEPIECE;Tonfa du relais;arme;uncommon;8;0;0;1;bleed;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-fauchon-du-relais;ONEPIECE;Fauchon du relais;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+ONEPIECE:onepiece-editorial-arme-javelot-du-relais;ONEPIECE;Javelot du relais;arme;uncommon;8;0;0;1;sever;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-epieu-du-relais;ONEPIECE;Épieu du relais;arme;uncommon;8;0;0;1;sever;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-glaive-du-relais;ONEPIECE;Glaive du relais;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-masse-du-relais;ONEPIECE;Masse du relais;arme;uncommon;10;0;0;1;pierce;ATQ +10 %
+ONEPIECE:onepiece-editorial-arme-lame-de-lelan;ONEPIECE;Lame de l’élan;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-baton-de-lelan;ONEPIECE;Bâton de l’élan;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-arc-de-lelan;ONEPIECE;Arc de l’élan;arme;uncommon;9;0;0;1;bleed;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-marteau-de-lelan;ONEPIECE;Marteau de l’élan;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-lance-de-lelan;ONEPIECE;Lance de l’élan;arme;uncommon;9;0;0;1;bleed;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-dague-de-lelan;ONEPIECE;Dague de l’élan;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-arbalete-de-lelan;ONEPIECE;Arbalète de l’élan;arme;uncommon;9;0;1;1;barrage;ATQ +9 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-sabre-de-lelan;ONEPIECE;Sabre de l’élan;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-fronde-de-lelan;ONEPIECE;Fronde de l’élan;arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-hache-de-lelan;ONEPIECE;Hache de l’élan;arme;uncommon;9;0;1;1;barrage;ATQ +9 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-tonfa-de-lelan;ONEPIECE;Tonfa de l’élan;arme;uncommon;8;0;0;1;shatter;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-fauchon-de-lelan;ONEPIECE;Fauchon de l’élan;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-javelot-de-lelan;ONEPIECE;Javelot de l’élan;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-epieu-de-lelan;ONEPIECE;Épieu de l’élan;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+ONEPIECE:onepiece-editorial-arme-glaive-de-lelan;ONEPIECE;Glaive de l’élan;arme;uncommon;8;0;0;1;sever;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-masse-de-lelan;ONEPIECE;Masse de l’élan;arme;uncommon;9;0;1;1;barrage;ATQ +9 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-lame-du-rempart;ONEPIECE;Lame du rempart;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-baton-du-rempart;ONEPIECE;Bâton du rempart;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-arc-du-rempart;ONEPIECE;Arc du rempart;arme;uncommon;9;0;0;1;bleed;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-marteau-du-rempart;ONEPIECE;Marteau du rempart;arme;uncommon;9;0;1;1;barrage;ATQ +9 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-lance-du-rempart;ONEPIECE;Lance du rempart;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-dague-du-rempart;ONEPIECE;Dague du rempart;arme;uncommon;9;0;0;1;bleed;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-arbalete-du-rempart;ONEPIECE;Arbalète du rempart;arme;uncommon;9;0;0;1;bleed;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-sabre-du-rempart;ONEPIECE;Sabre du rempart;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-fronde-du-rempart;ONEPIECE;Fronde du rempart;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+ONEPIECE:onepiece-editorial-arme-hache-du-rempart;ONEPIECE;Hache du rempart;arme;uncommon;9;0;1;1;barrage;ATQ +9 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-tonfa-du-rempart;ONEPIECE;Tonfa du rempart;arme;uncommon;7;1;0;1;retaliate;ATQ +7 % · PV +1 %
+ONEPIECE:onepiece-editorial-arme-fauchon-du-rempart;ONEPIECE;Fauchon du rempart;arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-javelot-du-rempart;ONEPIECE;Javelot du rempart;arme;uncommon;8;0;0;1;shatter;ATQ +8 %
+ONEPIECE:onepiece-editorial-arme-epieu-du-rempart;ONEPIECE;Épieu du rempart;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+ONEPIECE:onepiece-editorial-arme-glaive-du-rempart;ONEPIECE;Glaive du rempart;arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-masse-du-rempart;ONEPIECE;Masse du rempart;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-lame-du-souffle;ONEPIECE;Lame du souffle;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+ONEPIECE:onepiece-editorial-arme-baton-du-souffle;ONEPIECE;Bâton du souffle;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-arc-du-souffle;ONEPIECE;Arc du souffle;arme;uncommon;9;0;1;1;barrage;ATQ +9 % · VIT +1 %
+ONEPIECE:onepiece-editorial-arme-marteau-du-souffle;ONEPIECE;Marteau du souffle;arme;uncommon;9;0;0;1;sever;ATQ +9 %
+ONEPIECE:onepiece-armure-veste-du-cp9;ONEPIECE;Veste du CP9;armure;uncommon;0;10;0;1;guardian;PV +10 %
+ONEPIECE:onepiece-armure-cape-de-shanks;ONEPIECE;Cape de Shanks;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-garde-de-sanji-item;ONEPIECE;Garde de Sanji;armure;common;0;6;0;1;rebuke;PV +6 %
+ONEPIECE:onepiece-armure-casque-de-wapol-item;ONEPIECE;Casque de Wapol;armure;common;0;8;0;1;purify;PV +8 %
+ONEPIECE:onepiece-armure-coiffe-de-wiper;ONEPIECE;Coiffe de Wiper;armure;common;0;6;0;1;rebuke;PV +6 %
+ONEPIECE:onepiece-armure-robe-d-alabasta;ONEPIECE;Robe d'Alabasta;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+ONEPIECE:onepiece-armure-tunique-de-wano;ONEPIECE;Tunique de Wano;armure;uncommon;0;10;0;1;guardian;PV +10 %
+ONEPIECE:onepiece-armure-uniforme-de-cp0;ONEPIECE;Uniforme de CP0;armure;uncommon;0;8;0;1;purify;PV +8 %
+ONEPIECE:onepiece-armure-armure-de-marine;ONEPIECE;Armure de marine;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-casque-de-marine-item;ONEPIECE;Casque de Marine;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-cuirasse-de-wano;ONEPIECE;Cuirasse de Wano;armure;common;0;10;0;1;cover;PV +10 %
+ONEPIECE:onepiece-armure-manteau-damiral-item;ONEPIECE;Manteau d’amiral;armure;uncommon;0;10;0;1;purify;PV +10 %
+ONEPIECE:onepiece-armure-plastron-de-king;ONEPIECE;Plastron de King;armure;uncommon;0;10;0;1;guardian;PV +10 %
+ONEPIECE:onepiece-armure-armure-de-skypiea;ONEPIECE;Armure de Skypiea;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-bouclier-de-germa;ONEPIECE;Bouclier de Germa;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-plastron-de-kaido;ONEPIECE;Plastron de Kaido;armure;uncommon;0;10;0;1;guardian;PV +10 %
+ONEPIECE:onepiece-armure-carapace-de-pekoms-item;ONEPIECE;Carapace de Pekoms;armure;common;0;6;0;1;bastion;PV +6 %
+ONEPIECE:onepiece-armure-exosquelette-germa-item;ONEPIECE;Exosquelette Germa;armure;common;0;6;0;1;bastion;PV +6 %
+ONEPIECE:onepiece-armure-garde-de-dressrosa;ONEPIECE;Garde de Dressrosa;armure;common;0;6;0;1;purify;PV +6 %
+ONEPIECE:onepiece-armure-masque-de-sogeking;ONEPIECE;Masque de Sogeking;armure;uncommon;0;8;0;1;bastion;PV +8 %
+ONEPIECE:onepiece-armure-raid-suit-de-germa;ONEPIECE;Raid Suit de Germa;armure;uncommon;0;10;0;1;mend;PV +10 %
+ONEPIECE:onepiece-armure-raid-suit-germa-66-item;ONEPIECE;Raid Suit Germa 66;armure;uncommon;0;10;0;1;cover;PV +10 %
+ONEPIECE:onepiece-armure-armure-de-don-krieg-item;ONEPIECE;Armure de Don Krieg;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-armure-de-pacifista-item;ONEPIECE;Armure de Pacifista;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-cuirasse-de-fishman;ONEPIECE;Cuirasse de fishman;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-protection-de-wapol;ONEPIECE;Protection de Wapol;armure;uncommon;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-tenue-des-tobiroppo;ONEPIECE;Tenue des Tobiroppo;armure;uncommon;0;8;0;1;purify;PV +8 %
+ONEPIECE:onepiece-armure-uniforme-du-baratie;ONEPIECE;Uniforme du Baratie;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+ONEPIECE:onepiece-armure-manteau-de-capitaine;ONEPIECE;Manteau de capitaine;armure;uncommon;0;12;0;1;cover;PV +12 %
+ONEPIECE:onepiece-armure-coque-du-navire-sunny;ONEPIECE;Coque du navire Sunny;armure;common;0;6;0;1;guardian;PV +6 %
+ONEPIECE:onepiece-armure-protection-de-tashigi;ONEPIECE;Protection de Tashigi;armure;uncommon;0;8;0;1;bastion;PV +8 %
+ONEPIECE:onepiece-armure-brassard-de-barto-club;ONEPIECE;Brassard de Barto Club;armure;common;0;8;0;1;cover;PV +8 %
+ONEPIECE:onepiece-armure-garde-de-baroque-works;ONEPIECE;Garde de Baroque Works;armure;common;0;9;0;1;ward;PV +9 %
+ONEPIECE:onepiece-armure-gilet-de-la-revolution;ONEPIECE;Gilet de la Révolution;armure;common;0;6;0;1;purify;PV +6 %
+ONEPIECE:onepiece-armure-gilet-de-soldat-de-zou;ONEPIECE;Gilet de soldat de Zou;armure;common;0;8;0;1;mend;PV +8 %
+ONEPIECE:onepiece-armure-tenue-de-guerrier-kuja;ONEPIECE;Tenue de guerrier Kuja;armure;uncommon;0;11;0;1;ward;PV +11 %
+ONEPIECE:onepiece-armure-armure-de-franky-shogun-item;ONEPIECE;Armure de Franky Shogun;armure;common;1;8;0;1;guardian;ATQ +1 % · PV +8 %
+ONEPIECE:onepiece-armure-epaulettes-de-don-krieg;ONEPIECE;Épaulettes de Don Krieg;armure;common;0;6;0;1;rebuke;PV +6 %
+ONEPIECE:onepiece-armure-armure-du-general-franky;ONEPIECE;Armure du General Franky;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-blouson-des-minks-sulong;ONEPIECE;Blouson des Minks Sulong;armure;common;0;8;0;1;mend;PV +8 %
+ONEPIECE:onepiece-armure-cape-de-silvers-rayleigh;ONEPIECE;Cape de Silvers Rayleigh;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-garde-des-pirates-de-kid;ONEPIECE;Garde des pirates de Kid;armure;common;0;8;0;1;cover;PV +8 %
+ONEPIECE:onepiece-armure-veste-du-royaume-de-drum;ONEPIECE;Veste du royaume de Drum;armure;uncommon;0;13;0;1;ward;PV +13 %
+ONEPIECE:onepiece-armure-armure-du-palais-de-ryugu;ONEPIECE;Armure du palais de Ryugu;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-blindage-du-franky-shogun;ONEPIECE;Blindage du Franky Shogun;armure;common;1;8;0;1;mend;ATQ +1 % · PV +8 %
+ONEPIECE:onepiece-armure-manteau-de-la-cross-guild;ONEPIECE;Manteau de la Cross Guild;armure;uncommon;0;10;0;1;rebuke;PV +10 %
+ONEPIECE:onepiece-armure-plastron-de-la-marine-g-5;ONEPIECE;Plastron de la Marine G-5;armure;uncommon;0;10;0;1;guardian;PV +10 %
+ONEPIECE:onepiece-armure-cape-de-l-equipage-du-roux;ONEPIECE;Cape de l'équipage du Roux;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-combinaison-des-pacifistas;ONEPIECE;Combinaison des Pacifistas;armure;common;0;9;0;1;ward;PV +9 %
+ONEPIECE:onepiece-armure-kimono-des-guerrieres-kuja;ONEPIECE;Kimono des guerrières Kuja;armure;uncommon;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-armure-de-la-tribu-des-mink;ONEPIECE;Armure de la tribu des Mink;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-armure-des-samourais-d-oden;ONEPIECE;Armure des samouraïs d'Oden;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-cotte-de-mailles-des-geants;ONEPIECE;Cotte de mailles des géants;armure;common;0;9;0;1;ward;PV +9 %
+ONEPIECE:onepiece-armure-ceinture-des-hommes-poissons;ONEPIECE;Ceinture des hommes-poissons;armure;common;0;6;0;1;rebuke;PV +6 %
+ONEPIECE:onepiece-armure-harnais-de-l-equipage-de-law;ONEPIECE;Harnais de l'équipage de Law;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+ONEPIECE:onepiece-armure-armure-de-soldat-de-la-marine;ONEPIECE;Armure de soldat de la Marine;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-armure-des-gardes-de-vegapunk;ONEPIECE;Armure des gardes de Vegapunk;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-plastron-de-la-flotte-de-bege;ONEPIECE;Plastron de la flotte de Bege;armure;uncommon;0;10;0;1;guardian;PV +10 %
+ONEPIECE:onepiece-armure-uniforme-de-la-marine-de-garp;ONEPIECE;Uniforme de la Marine de Garp;armure;uncommon;0;11;0;1;ward;PV +11 %
+ONEPIECE:onepiece-armure-armure-de-la-flotte-de-big-mom;ONEPIECE;Armure de la flotte de Big Mom;armure;common;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-gilet-de-la-famille-donquixote;ONEPIECE;Gilet de la famille Donquixote;armure;common;0;8;0;1;cover;PV +8 %
+ONEPIECE:onepiece-armure-gilet-des-soldats-de-dressrosa;ONEPIECE;Gilet des soldats de Dressrosa;armure;common;0;6;0;1;guardian;PV +6 %
+ONEPIECE:onepiece-armure-manteau-de-l-equipage-de-teach;ONEPIECE;Manteau de l'équipage de Teach;armure;uncommon;0;10;0;1;rebuke;PV +10 %
+ONEPIECE:onepiece-armure-vetement-du-royaume-d-alabasta;ONEPIECE;Vêtement du royaume d'Alabasta;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+ONEPIECE:onepiece-armure-combinaison-de-la-science-germa;ONEPIECE;Combinaison de la science Germa;armure;common;0;6;0;1;purify;PV +6 %
+ONEPIECE:onepiece-armure-manteau-de-la-marine-de-sengoku;ONEPIECE;Manteau de la Marine de Sengoku;armure;uncommon;0;10;0;1;bastion;PV +10 %
+ONEPIECE:onepiece-armure-tenue-des-gardiens-d-impel-down;ONEPIECE;Tenue des gardiens d'Impel Down;armure;uncommon;0;8;0;1;bastion;PV +8 %
+ONEPIECE:onepiece-armure-protection-de-la-famille-charlotte;ONEPIECE;Protection de la famille Charlotte;armure;uncommon;0;8;0;1;guardian;PV +8 %
+ONEPIECE:onepiece-armure-tenue-de-l-ile-des-hommes-poissons;ONEPIECE;Tenue de l'île des Hommes-Poissons;armure;uncommon;0;8;0;1;bastion;PV +8 %
+ONEPIECE:onepiece-editorial-armure-plastron-du-relais;ONEPIECE;Plastron du relais;armure;legendary;2;29;1;3;guardian|mend|cover;ATQ +2 % · PV +29 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-gants-du-relais;ONEPIECE;Gants du relais;armure;super_rare;1;20;0;2;ward|rebuke;ATQ +1 % · PV +20 %
+ONEPIECE:onepiece-editorial-armure-manteau-du-relais;ONEPIECE;Manteau du relais;armure;epic;1;23;1;3;rebuke|cover|bastion;ATQ +1 % · PV +23 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-brassards-du-relais;ONEPIECE;Brassards du relais;armure;rare;0;14;0;2;bastion|ward;PV +14 %
+ONEPIECE:onepiece-editorial-armure-garde-du-relais;ONEPIECE;Garde du relais;armure;epic;1;20;1;3;bastion|rebuke|mend;ATQ +1 % · PV +20 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-veste-du-relais;ONEPIECE;Veste du relais;armure;divine;3;34;2;4;guardian|mend|cover|ward;ATQ +3 % · PV +34 % · VIT +2 %
+ONEPIECE:onepiece-editorial-armure-cuirasse-du-relais;ONEPIECE;Cuirasse du relais;armure;super_rare;1;19;0;2;cover|guardian;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-epaulieres-du-relais;ONEPIECE;Épaulières du relais;armure;super_rare;1;16;0;2;bastion|cover;ATQ +1 % · PV +16 %
+ONEPIECE:onepiece-editorial-armure-bottes-du-relais;ONEPIECE;Bottes du relais;armure;uncommon;0;8;0;1;purify;PV +8 %
+ONEPIECE:onepiece-editorial-armure-casque-du-relais;ONEPIECE;Casque du relais;armure;rare;0;15;0;2;cover|rebuke;PV +15 %
+ONEPIECE:onepiece-editorial-armure-bouclier-du-relais;ONEPIECE;Bouclier du relais;armure;rare;0;15;0;2;guardian|mend;PV +15 %
+ONEPIECE:onepiece-editorial-armure-protege-bras-du-relais;ONEPIECE;Protège-bras du relais;armure;legendary;2;24;1;3;guardian|rebuke|mend;ATQ +2 % · PV +24 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-cape-du-relais;ONEPIECE;Cape du relais;armure;rare;0;13;0;2;guardian|rebuke;PV +13 %
+ONEPIECE:onepiece-editorial-armure-ceinture-du-relais;ONEPIECE;Ceinture du relais;armure;rare;0;13;0;2;rebuke|mend;PV +13 %
+ONEPIECE:onepiece-editorial-armure-jambieres-du-relais;ONEPIECE;Jambières du relais;armure;epic;1;20;1;3;purify|cover|bastion;ATQ +1 % · PV +20 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-tunique-du-relais;ONEPIECE;Tunique du relais;armure;legendary;2;28;1;3;rebuke|purify|ward;ATQ +2 % · PV +28 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-plastron-de-lelan;ONEPIECE;Plastron de l’élan;armure;epic;1;21;1;3;guardian|bastion|purify;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-gants-de-lelan;ONEPIECE;Gants de l’élan;armure;super_rare;1;19;0;2;mend|rebuke;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-manteau-de-lelan;ONEPIECE;Manteau de l’élan;armure;epic;1;21;1;3;guardian|bastion|purify;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-brassards-de-lelan;ONEPIECE;Brassards de l’élan;armure;rare;0;13;0;2;cover|purify;PV +13 %
+ONEPIECE:onepiece-editorial-armure-garde-de-lelan;ONEPIECE;Garde de l’élan;armure;super_rare;1;14;0;2;purify|rebuke;ATQ +1 % · PV +14 %
+ONEPIECE:onepiece-editorial-armure-veste-de-lelan;ONEPIECE;Veste de l’élan;armure;divine;3;34;2;4;mend|guardian|cover|ward;ATQ +3 % · PV +34 % · VIT +2 %
+ONEPIECE:onepiece-editorial-armure-cuirasse-de-lelan;ONEPIECE;Cuirasse de l’élan;armure;super_rare;1;19;0;2;guardian|cover;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-epaulieres-de-lelan;ONEPIECE;Épaulières de l’élan;armure;super_rare;1;17;0;2;ward|bastion;ATQ +1 % · PV +17 %
+ONEPIECE:onepiece-editorial-armure-bottes-de-lelan;ONEPIECE;Bottes de l’élan;armure;uncommon;0;8;0;1;purify;PV +8 %
+ONEPIECE:onepiece-editorial-armure-casque-de-lelan;ONEPIECE;Casque de l’élan;armure;rare;0;13;0;2;guardian|purify;PV +13 %
+ONEPIECE:onepiece-editorial-armure-bouclier-de-lelan;ONEPIECE;Bouclier de l’élan;armure;rare;0;16;0;2;guardian|ward;PV +16 %
+ONEPIECE:onepiece-editorial-armure-protege-bras-de-lelan;ONEPIECE;Protège-bras de l’élan;armure;legendary;2;26;1;3;cover|mend|guardian;ATQ +2 % · PV +26 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-cape-de-lelan;ONEPIECE;Cape de l’élan;armure;rare;0;13;0;2;guardian|bastion;PV +13 %
+ONEPIECE:onepiece-editorial-armure-ceinture-de-lelan;ONEPIECE;Ceinture de l’élan;armure;rare;0;14;0;2;guardian|ward;PV +14 %
+ONEPIECE:onepiece-editorial-armure-jambieres-de-lelan;ONEPIECE;Jambières de l’élan;armure;epic;1;21;1;3;bastion|purify|ward;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-tunique-de-lelan;ONEPIECE;Tunique de l’élan;armure;legendary;2;28;1;3;ward|purify|rebuke;ATQ +2 % · PV +28 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-plastron-du-rempart;ONEPIECE;Plastron du rempart;armure;legendary;2;25;1;3;guardian|bastion|purify;ATQ +2 % · PV +25 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-gants-du-rempart;ONEPIECE;Gants du rempart;armure;super_rare;1;19;0;2;mend|purify;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-manteau-du-rempart;ONEPIECE;Manteau du rempart;armure;epic;1;26;1;3;ward|mend|guardian;ATQ +1 % · PV +26 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-brassards-du-rempart;ONEPIECE;Brassards du rempart;armure;rare;0;13;0;2;cover|bastion;PV +13 %
+ONEPIECE:onepiece-editorial-armure-garde-du-rempart;ONEPIECE;Garde du rempart;armure;epic;1;21;1;3;ward|bastion|purify;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-veste-du-rempart;ONEPIECE;Veste du rempart;armure;divine;3;34;2;4;rebuke|bastion|purify|ward;ATQ +3 % · PV +34 % · VIT +2 %
+ONEPIECE:onepiece-editorial-armure-cuirasse-du-rempart;ONEPIECE;Cuirasse du rempart;armure;super_rare;1;20;0;2;ward|purify;ATQ +1 % · PV +20 %
+ONEPIECE:onepiece-editorial-armure-epaulieres-du-rempart;ONEPIECE;Épaulières du rempart;armure;super_rare;1;17;0;2;guardian|ward;ATQ +1 % · PV +17 %
+ONEPIECE:onepiece-editorial-armure-bottes-du-rempart;ONEPIECE;Bottes du rempart;armure;rare;0;16;0;2;cover|ward;PV +16 %
+ONEPIECE:onepiece-editorial-armure-casque-du-rempart;ONEPIECE;Casque du rempart;armure;rare;0;13;0;2;bastion|rebuke;PV +13 %
+ONEPIECE:onepiece-editorial-armure-bouclier-du-rempart;ONEPIECE;Bouclier du rempart;armure;rare;0;13;0;2;guardian|bastion;PV +13 %
+ONEPIECE:onepiece-editorial-armure-protege-bras-du-rempart;ONEPIECE;Protège-bras du rempart;armure;legendary;2;24;1;3;bastion|cover|purify;ATQ +2 % · PV +24 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-cape-du-rempart;ONEPIECE;Cape du rempart;armure;rare;0;13;0;2;guardian|rebuke;PV +13 %
+ONEPIECE:onepiece-editorial-armure-ceinture-du-rempart;ONEPIECE;Ceinture du rempart;armure;rare;0;13;0;2;mend|rebuke;PV +13 %
+ONEPIECE:onepiece-editorial-armure-jambieres-du-rempart;ONEPIECE;Jambières du rempart;armure;epic;1;20;1;3;guardian|cover|bastion;ATQ +1 % · PV +20 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-tunique-du-rempart;ONEPIECE;Tunique du rempart;armure;legendary;2;30;1;3;rebuke|ward|mend;ATQ +2 % · PV +30 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-plastron-du-souffle;ONEPIECE;Plastron du souffle;armure;legendary;2;27;1;3;guardian|cover|bastion;ATQ +2 % · PV +27 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-gants-du-souffle;ONEPIECE;Gants du souffle;armure;super_rare;1;19;0;2;purify|cover;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-manteau-du-souffle;ONEPIECE;Manteau du souffle;armure;epic;1;26;1;3;rebuke|ward|mend;ATQ +1 % · PV +26 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-brassards-du-souffle;ONEPIECE;Brassards du souffle;armure;rare;0;11;0;2;purify|guardian;PV +11 %
+ONEPIECE:onepiece-editorial-armure-garde-du-souffle;ONEPIECE;Garde du souffle;armure;epic;1;21;1;3;ward|purify|rebuke;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-veste-du-souffle;ONEPIECE;Veste du souffle;armure;divine;3;34;2;4;guardian|rebuke|mend|ward;ATQ +3 % · PV +34 % · VIT +2 %
+ONEPIECE:onepiece-editorial-armure-cuirasse-du-souffle;ONEPIECE;Cuirasse du souffle;armure;super_rare;1;20;0;2;ward|rebuke;ATQ +1 % · PV +20 %
+ONEPIECE:onepiece-editorial-armure-epaulieres-du-souffle;ONEPIECE;Épaulières du souffle;armure;super_rare;1;17;0;2;ward|purify;ATQ +1 % · PV +17 %
+ONEPIECE:onepiece-editorial-armure-bottes-du-souffle;ONEPIECE;Bottes du souffle;armure;rare;0;11;0;2;bastion|purify;PV +11 %
+ONEPIECE:onepiece-editorial-armure-casque-du-souffle;ONEPIECE;Casque du souffle;armure;rare;0;16;0;2;ward|bastion;PV +16 %
+ONEPIECE:onepiece-editorial-armure-bouclier-du-souffle;ONEPIECE;Bouclier du souffle;armure;rare;0;13;0;2;guardian|rebuke;PV +13 %
+ONEPIECE:onepiece-editorial-armure-protege-bras-du-souffle;ONEPIECE;Protège-bras du souffle;armure;legendary;2;25;1;3;bastion|purify|ward;ATQ +2 % · PV +25 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-cape-du-souffle;ONEPIECE;Cape du souffle;armure;rare;0;13;0;2;guardian|purify;PV +13 %
+ONEPIECE:onepiece-editorial-armure-ceinture-du-souffle;ONEPIECE;Ceinture du souffle;armure;super_rare;1;16;0;2;mend|rebuke;ATQ +1 % · PV +16 %
+ONEPIECE:onepiece-editorial-armure-jambieres-du-souffle;ONEPIECE;Jambières du souffle;armure;epic;1;22;1;3;guardian|mend|cover;ATQ +1 % · PV +22 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-tunique-du-souffle;ONEPIECE;Tunique du souffle;armure;legendary;2;27;1;3;purify|mend|guardian;ATQ +2 % · PV +27 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-plastron-de-la-riposte;ONEPIECE;Plastron de la riposte;armure;epic;1;24;1;3;guardian|purify|ward;ATQ +1 % · PV +24 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-gants-de-la-riposte;ONEPIECE;Gants de la riposte;armure;super_rare;1;19;0;2;rebuke|cover;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-manteau-de-la-riposte;ONEPIECE;Manteau de la riposte;armure;epic;1;23;1;3;mend|rebuke|guardian;ATQ +1 % · PV +23 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-brassards-de-la-riposte;ONEPIECE;Brassards de la riposte;armure;rare;0;14;0;2;bastion|ward;PV +14 %
+ONEPIECE:onepiece-editorial-armure-garde-de-la-riposte;ONEPIECE;Garde de la riposte;armure;super_rare;1;17;0;2;ward|guardian;ATQ +1 % · PV +17 %
+ONEPIECE:onepiece-editorial-armure-veste-de-la-riposte;ONEPIECE;Veste de la riposte;armure;divine;4;34;2;4;cover|ward|rebuke|retaliate;ATQ +4 % · PV +34 % · VIT +2 %
+ONEPIECE:onepiece-editorial-armure-cuirasse-de-la-riposte;ONEPIECE;Cuirasse de la riposte;armure;super_rare;1;19;0;2;mend|bastion;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-riposte;ONEPIECE;Épaulières de la riposte;armure;super_rare;1;16;0;2;bastion|mend;ATQ +1 % · PV +16 %
+ONEPIECE:onepiece-editorial-armure-bottes-de-la-riposte;ONEPIECE;Bottes de la riposte;armure;uncommon;0;10;0;1;cover;PV +10 %
+ONEPIECE:onepiece-editorial-armure-casque-de-la-riposte;ONEPIECE;Casque de la riposte;armure;rare;0;15;0;2;bastion|cover;PV +15 %
+ONEPIECE:onepiece-editorial-armure-bouclier-de-la-riposte;ONEPIECE;Bouclier de la riposte;armure;rare;0;16;0;2;guardian|ward;PV +16 %
+ONEPIECE:onepiece-editorial-armure-protege-bras-de-la-riposte;ONEPIECE;Protège-bras de la riposte;armure;legendary;2;24;1;3;purify|rebuke|mend;ATQ +2 % · PV +24 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-cape-de-la-riposte;ONEPIECE;Cape de la riposte;armure;rare;0;13;0;2;guardian|bastion;PV +13 %
+ONEPIECE:onepiece-editorial-armure-ceinture-de-la-riposte;ONEPIECE;Ceinture de la riposte;armure;rare;0;13;0;2;purify|cover;PV +13 %
+ONEPIECE:onepiece-editorial-armure-jambieres-de-la-riposte;ONEPIECE;Jambières de la riposte;armure;epic;1;21;1;3;ward|purify|rebuke;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-tunique-de-la-riposte;ONEPIECE;Tunique de la riposte;armure;legendary;2;29;1;3;mend|guardian|cover;ATQ +2 % · PV +29 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-plastron-de-la-percee;ONEPIECE;Plastron de la percée;armure;epic;1;21;1;3;guardian|bastion|purify;ATQ +1 % · PV +21 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-gants-de-la-percee;ONEPIECE;Gants de la percée;armure;super_rare;1;19;0;2;bastion|cover;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-manteau-de-la-percee;ONEPIECE;Manteau de la percée;armure;epic;1;25;1;3;mend|guardian|cover;ATQ +1 % · PV +25 % · VIT +1 %
+ONEPIECE:onepiece-editorial-armure-brassards-de-la-percee;ONEPIECE;Brassards de la percée;armure;rare;0;13;0;2;cover|bastion;PV +13 %
+ONEPIECE:onepiece-editorial-armure-garde-de-la-percee;ONEPIECE;Garde de la percée;armure;super_rare;1;16;0;2;mend|guardian;ATQ +1 % · PV +16 %
+ONEPIECE:onepiece-editorial-armure-veste-de-la-percee;ONEPIECE;Veste de la percée;armure;divine;3;34;2;4;rebuke|ward|mend|cover;ATQ +3 % · PV +34 % · VIT +2 %
+ONEPIECE:onepiece-editorial-armure-cuirasse-de-la-percee;ONEPIECE;Cuirasse de la percée;armure;super_rare;1;19;0;2;purify|mend;ATQ +1 % · PV +19 %
+ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-percee;ONEPIECE;Épaulières de la percée;armure;super_rare;1;16;0;2;purify|mend;ATQ +1 % · PV +16 %
+ONEPIECE:onepiece-editorial-armure-bottes-de-la-percee;ONEPIECE;Bottes de la percée;armure;uncommon;0;10;0;1;cover;PV +10 %
+ONEPIECE:onepiece-outil-sad-item;ONEPIECE;SAD;outil;legendary;5;9;9;3;omen|haste|rescue;ATQ +5 % · PV +9 % · VIT +9 %
+ONEPIECE:onepiece-outil-log-pose;ONEPIECE;Log Pose;outil;epic;5;7;8;3;omen|slow|mark;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-kairoseki-item;ONEPIECE;Kairôseki;outil;epic;5;7;8;3;disperse|mark|silence;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-clima-tact;ONEPIECE;Clima-Tact;outil;rare;3;4;5;2;rescue|mark;ATQ +3 % · PV +4 % · VIT +5 %
+ONEPIECE:onepiece-outil-dial-a-feu;ONEPIECE;Dial à feu;outil;super_rare;4;5;6;2;mark|rescue;ATQ +4 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-dial-daxe-item;ONEPIECE;Dial d’axe;outil;super_rare;4;5;6;2;disperse|mark;ATQ +4 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-poneglyphe-item;ONEPIECE;Poneglyphe;outil;legendary;6;9;8;3;mark|disperse|omen;ATQ +6 % · PV +9 % · VIT +8 %
+ONEPIECE:onepiece-outil-vivre-card;ONEPIECE;Vivre card;outil;divine;9;11;11;4;omen|disperse|haste|pierce;ATQ +9 % · PV +11 % · VIT +11 %
+ONEPIECE:onepiece-outil-dial-de-feu-item;ONEPIECE;Dial de feu;outil;super_rare;3;5;8;2;haste|slow;ATQ +3 % · PV +5 % · VIT +8 %
+ONEPIECE:onepiece-outil-rumble-ball;ONEPIECE;Rumble Ball;outil;legendary;6;9;11;3;mark|omen|haste;ATQ +6 % · PV +9 % · VIT +11 %
+ONEPIECE:onepiece-outil-bubble-coral-item;ONEPIECE;Bubble Coral;outil;rare;3;4;5;2;rescue|mark;ATQ +3 % · PV +4 % · VIT +5 %
+ONEPIECE:onepiece-outil-eternal-pose;ONEPIECE;Eternal Pose;outil;super_rare;4;5;6;2;rescue|mark;ATQ +4 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-seastone-tip;ONEPIECE;Seastone tip;outil;legendary;5;9;7;3;omen|silence|disperse;ATQ +5 % · PV +9 % · VIT +7 %
+ONEPIECE:onepiece-outil-treasure-map-item;ONEPIECE;Treasure Map;outil;divine;10;11;10;4;mark|disperse|omen|pierce;ATQ +10 % · PV +11 % · VIT +10 %
+ONEPIECE:onepiece-outil-balise-de-zou;ONEPIECE;Balise de Zou;outil;rare;2;4;4;2;rescue|slow;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-bubble-shield;ONEPIECE;Bubble shield;outil;rare;2;4;4;2;rescue|silence;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-carte-d-ohara;ONEPIECE;Carte d'Ohara;outil;rare;2;4;6;2;haste|omen;ATQ +2 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-den-den-mushi;ONEPIECE;Den Den Mushi;outil;rare;2;4;7;2;slow|haste;ATQ +2 % · PV +4 % · VIT +7 %
+ONEPIECE:onepiece-outil-dial-a-impact;ONEPIECE;Dial à impact;outil;super_rare;4;5;6;2;mark|omen;ATQ +4 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-dial-de-rejet-item;ONEPIECE;Dial de rejet;outil;super_rare;3;5;5;2;rescue|slow;ATQ +3 % · PV +5 % · VIT +5 %
+ONEPIECE:onepiece-outil-dial-declair-item;ONEPIECE;Dial d’éclair;outil;super_rare;3;5;8;2;haste|silence;ATQ +3 % · PV +5 % · VIT +8 %
+ONEPIECE:onepiece-outil-dial-dimpact-item;ONEPIECE;Dial d’impact;outil;super_rare;3;5;7;2;haste|rescue;ATQ +3 % · PV +5 % · VIT +7 %
+ONEPIECE:onepiece-outil-dial-explosif;ONEPIECE;Dial explosif;outil;super_rare;3;5;5;2;slow|rescue;ATQ +3 % · PV +5 % · VIT +5 %
+ONEPIECE:onepiece-outil-dial-a-souffle;ONEPIECE;Dial à souffle;outil;super_rare;3;5;4;2;disperse|omen;ATQ +3 % · PV +5 % · VIT +4 %
+ONEPIECE:onepiece-outil-balle-pop-green-item;ONEPIECE;Balle Pop Green;outil;rare;2;4;3;2;rescue|disperse;ATQ +2 % · PV +4 % · VIT +3 %
+ONEPIECE:onepiece-outil-dial-de-reserve;ONEPIECE;Dial de réserve;outil;super_rare;3;5;4;2;disperse|omen;ATQ +3 % · PV +5 % · VIT +4 %
+ONEPIECE:onepiece-outil-dial-de-skypiea;ONEPIECE;Dial de Skypiea;outil;super_rare;4;5;6;2;disperse|mark;ATQ +4 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-flute-de-melody-v11;ONEPIECE;Flûte de Melody;outil;super_rare;3;5;5;2;rescue|slow;ATQ +3 % · PV +5 % · VIT +5 %
+ONEPIECE:onepiece-outil-road-poneglyphe-item;ONEPIECE;Road Poneglyphe;outil;legendary;5;9;10;3;haste|silence|disperse;ATQ +5 % · PV +9 % · VIT +10 %
+ONEPIECE:onepiece-outil-boussole-de-nami;ONEPIECE;Boussole de Nami;outil;rare;2;4;4;2;slow|disperse;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-detecteur-du-cp0;ONEPIECE;Détecteur du CP0;outil;super_rare;3;5;7;2;rescue|haste;ATQ +3 % · PV +5 % · VIT +7 %
+ONEPIECE:onepiece-outil-dial-de-tonnerre-item;ONEPIECE;Dial de tonnerre;outil;super_rare;3;5;4;2;disperse|rescue;ATQ +3 % · PV +5 % · VIT +4 %
+ONEPIECE:onepiece-outil-escargophone-noir;ONEPIECE;Escargophone noir;outil;super_rare;4;5;7;2;mark|slow;ATQ +4 % · PV +5 % · VIT +7 %
+ONEPIECE:onepiece-outil-trousse-de-franky;ONEPIECE;Trousse de Franky;outil;divine;10;11;11;4;rescue|slow|mark|pierce;ATQ +10 % · PV +11 % · VIT +11 %
+ONEPIECE:onepiece-outil-carnet-de-vegapunk;ONEPIECE;Carnet de Vegapunk;outil;rare;3;4;5;2;mark|omen;ATQ +3 % · PV +4 % · VIT +5 %
+ONEPIECE:onepiece-outil-carte-du-calm-belt;ONEPIECE;Carte du Calm Belt;outil;rare;3;4;6;2;slow|mark;ATQ +3 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-collier-du-paladin-v11;ONEPIECE;Collier du Paladin;outil;rare;2;4;6;2;omen|haste;ATQ +2 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-franky-shogun-core;ONEPIECE;Franky Shogun Core;outil;super_rare;6;5;6;2;omen|mark;ATQ +6 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-pierre-blue-planet-v11;ONEPIECE;Pierre Blue Planet;outil;legendary;5;9;9;3;haste|disperse|omen;ATQ +5 % · PV +9 % · VIT +9 %
+ONEPIECE:onepiece-outil-vinsmoke-raid-suit-item;ONEPIECE;Vinsmoke Raid Suit;outil;divine;9;11;12;4;silence|haste|rescue|pierce;ATQ +9 % · PV +11 % · VIT +12 %
+ONEPIECE:onepiece-outil-cle-de-granit-marin;ONEPIECE;Clé de granit marin;outil;rare;2;4;6;2;haste|omen;ATQ +2 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-horloge-du-log-pose;ONEPIECE;Horloge du Log Pose;outil;super_rare;3;5;5;2;disperse|silence;ATQ +3 % · PV +5 % · VIT +5 %
+ONEPIECE:onepiece-outil-poudre-dance-powder;ONEPIECE;Poudre Dance Powder;outil;legendary;5;9;10;3;slow|haste|rescue;ATQ +5 % · PV +9 % · VIT +10 %
+ONEPIECE:onepiece-outil-sextant-des-pirates;ONEPIECE;Sextant des pirates;outil;legendary;5;9;10;3;slow|omen|haste;ATQ +5 % · PV +9 % · VIT +10 %
+ONEPIECE:onepiece-outil-antennes-black-voice-v11;ONEPIECE;Antennes Black Voice;outil;rare;2;4;4;2;rescue|silence;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-menottes-de-seastone;ONEPIECE;Menottes de Seastone;outil;epic;5;7;8;3;omen|slow|mark;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-mini-canon-de-franky;ONEPIECE;Mini canon de Franky;outil;epic;6;7;9;3;haste|rescue|slow;ATQ +6 % · PV +7 % · VIT +9 %
+ONEPIECE:onepiece-outil-sifflet-de-la-marine;ONEPIECE;Sifflet de la Marine;outil;legendary;5;9;9;3;disperse|haste|rescue;ATQ +5 % · PV +9 % · VIT +9 %
+ONEPIECE:onepiece-outil-mini-bulle-de-sabaody;ONEPIECE;Mini-bulle de Sabaody;outil;epic;5;7;9;3;silence|slow|mark;ATQ +5 % · PV +7 % · VIT +9 %
+ONEPIECE:onepiece-outil-telephone-black-voice-v11;ONEPIECE;Téléphone Black Voice;outil;legendary;5;9;6;3;rescue|disperse|omen;ATQ +5 % · PV +9 % · VIT +6 %
+ONEPIECE:onepiece-outil-bracelet-de-navigation;ONEPIECE;Bracelet de navigation;outil;rare;2;6;4;2;omen|slow;ATQ +2 % · PV +6 % · VIT +4 %
+ONEPIECE:onepiece-outil-carte-du-nouveau-monde;ONEPIECE;Carte du Nouveau Monde;outil;rare;2;4;6;2;haste|disperse;ATQ +2 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-gouvernail-miniaturise;ONEPIECE;Gouvernail miniaturisé;outil;super_rare;3;5;4;2;disperse|omen;ATQ +3 % · PV +5 % · VIT +4 %
+ONEPIECE:onepiece-outil-lunettes-de-navigation;ONEPIECE;Lunettes de navigation;outil;epic;4;7;8;3;omen|haste|rescue;ATQ +4 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-carnet-de-l-archeologue;ONEPIECE;Carnet de l'archéologue;outil;rare;3;4;3;2;disperse|omen;ATQ +3 % · PV +4 % · VIT +3 %
+ONEPIECE:onepiece-outil-echantillon-de-vegapunk;ONEPIECE;Échantillon de Vegapunk;outil;super_rare;4;5;7;2;mark|slow;ATQ +4 % · PV +5 % · VIT +7 %
+ONEPIECE:onepiece-outil-jeton-de-la-cross-guild;ONEPIECE;Jeton de la Cross Guild;outil;super_rare;4;5;6;2;rescue|mark;ATQ +4 % · PV +5 % · VIT +6 %
+ONEPIECE:onepiece-outil-porte-bulles-de-sabaody;ONEPIECE;Porte-bulles de Sabaody;outil;legendary;5;9;7;3;slow|disperse|omen;ATQ +5 % · PV +9 % · VIT +7 %
+ONEPIECE:onepiece-outil-aiguille-de-granit-marin;ONEPIECE;Aiguille de Granit marin;outil;rare;3;4;6;2;mark|silence;ATQ +3 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-journal-de-bord-de-roger;ONEPIECE;Journal de bord de Roger;outil;epic;5;7;7;3;mark|disperse|omen;ATQ +5 % · PV +7 % · VIT +7 %
+ONEPIECE:onepiece-outil-menottes-de-granit-marin-item;ONEPIECE;Menottes de granit marin;outil;epic;4;7;6;3;omen|silence|disperse;ATQ +4 % · PV +7 % · VIT +6 %
+ONEPIECE:onepiece-outil-menottes-en-granit-marin;ONEPIECE;Menottes en granit marin;outil;epic;4;7;8;3;haste|omen|rescue;ATQ +4 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-module-du-thousand-sunny;ONEPIECE;Module du Thousand Sunny;outil;epic;4;7;9;3;haste|silence|disperse;ATQ +4 % · PV +7 % · VIT +9 %
+ONEPIECE:onepiece-outil-sifflet-de-la-marine-g-5;ONEPIECE;Sifflet de la Marine G-5;outil;legendary;6;9;10;3;mark|slow|silence;ATQ +6 % · PV +9 % · VIT +10 %
+ONEPIECE:onepiece-outil-boussole-du-nouveau-monde;ONEPIECE;Boussole du Nouveau Monde;outil;rare;2;4;4;2;omen|silence;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-buster-call-den-den-mushi-item;ONEPIECE;Buster Call Den Den Mushi;outil;rare;2;4;4;2;silence|disperse;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-carnet-du-medecin-de-drum;ONEPIECE;Carnet du médecin de Drum;outil;rare;3;4;6;2;slow|mark;ATQ +3 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-kit-d-observation-de-nami;ONEPIECE;Kit d'observation de Nami;outil;epic;5;7;8;3;mark|silence|disperse;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-masque-anti-gaz-de-caesar;ONEPIECE;Masque anti-gaz de Caesar;outil;epic;5;7;8;3;omen|slow|mark;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-panneau-de-l-eternal-pose;ONEPIECE;Panneau de l'Eternal Pose;outil;legendary;5;9;10;3;haste|rescue|slow;ATQ +5 % · PV +9 % · VIT +10 %
+ONEPIECE:onepiece-outil-cle-de-prison-d-impel-down;ONEPIECE;Clé de prison d'Impel Down;outil;rare;2;4;6;2;disperse|haste;ATQ +2 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-coquille-flamme-de-skypiea;ONEPIECE;Coquille-flamme de Skypiea;outil;rare;3;4;6;2;mark|silence;ATQ +3 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-outil-kit-de-navigation-de-robin;ONEPIECE;Kit de navigation de Robin;outil;epic;5;7;8;3;disperse|slow|mark;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-megaphone-du-den-den-mushi;ONEPIECE;Mégaphone du Den Den Mushi;outil;epic;5;7;8;3;rescue|mark|silence;ATQ +5 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-carnet-des-road-poneglyphes;ONEPIECE;Carnet des Road Ponéglyphes;outil;rare;2;4;4;2;disperse|slow;ATQ +2 % · PV +4 % · VIT +4 %
+ONEPIECE:onepiece-outil-traceur-des-courants-marins;ONEPIECE;Traceur des courants marins;outil;divine;9;11;9;4;silence|disperse|omen|pierce;ATQ +9 % · PV +11 % · VIT +9 %
+ONEPIECE:onepiece-outil-trousse-medicale-de-chopper;ONEPIECE;Trousse médicale de Chopper;outil;divine;10;11;11;4;rescue|slow|mark|pierce;ATQ +10 % · PV +11 % · VIT +11 %
+ONEPIECE:onepiece-outil-livre-du-joueur-greed-island-v11;ONEPIECE;Livre du joueur Greed Island;outil;epic;4;7;8;3;omen|disperse|haste;ATQ +4 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-nautical-compass-d-east-blue;ONEPIECE;Nautical Compass d'East Blue;outil;epic;4;7;6;3;slow|disperse|omen;ATQ +4 % · PV +7 % · VIT +6 %
+ONEPIECE:onepiece-outil-mini-transpondeur-de-la-marine;ONEPIECE;Mini transpondeur de la Marine;outil;epic;4;7;8;3;rescue|omen|haste;ATQ +4 % · PV +7 % · VIT +8 %
+ONEPIECE:onepiece-outil-ecouteur-des-agents-baroque-works;ONEPIECE;Écouteur des agents Baroque Works;outil;super_rare;3;5;7;2;haste|disperse;ATQ +3 % · PV +5 % · VIT +7 %
+ONEPIECE:onepiece-editorial-outil-boussole-du-relais;ONEPIECE;Boussole du relais;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-lentille-du-relais;ONEPIECE;Lentille du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-sifflet-du-relais;ONEPIECE;Sifflet du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-balise-du-relais;ONEPIECE;Balise du relais;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-parchemin-du-relais;ONEPIECE;Parchemin du relais;outil;uncommon;3;3;4;1;mark;ATQ +3 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-corde-du-relais;ONEPIECE;Corde du relais;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-grapin-du-relais;ONEPIECE;Grapin du relais;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-insigne-du-relais;ONEPIECE;Insigne du relais;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-trousse-du-relais;ONEPIECE;Trousse du relais;outil;rare;3;4;5;2;rescue|mark;ATQ +3 % · PV +4 % · VIT +5 %
+ONEPIECE:onepiece-editorial-outil-sceau-du-relais;ONEPIECE;Sceau du relais;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-chronometre-du-relais;ONEPIECE;Chronomètre du relais;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-eclaireur-du-relais;ONEPIECE;Éclaireur du relais;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-bracelet-du-relais;ONEPIECE;Bracelet du relais;outil;common;0;4;1;1;disperse;PV +4 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-miroir-du-relais;ONEPIECE;Miroir du relais;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-carte-du-relais;ONEPIECE;Carte du relais;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-carnet-du-relais;ONEPIECE;Carnet du relais;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-boussole-de-lelan;ONEPIECE;Boussole de l’élan;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-lentille-de-lelan;ONEPIECE;Lentille de l’élan;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-sifflet-de-lelan;ONEPIECE;Sifflet de l’élan;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-balise-de-lelan;ONEPIECE;Balise de l’élan;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-parchemin-de-lelan;ONEPIECE;Parchemin de l’élan;outil;uncommon;2;3;3;1;slow;ATQ +2 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-corde-de-lelan;ONEPIECE;Corde de l’élan;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-grapin-de-lelan;ONEPIECE;Grapin de l’élan;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-insigne-de-lelan;ONEPIECE;Insigne de l’élan;outil;uncommon;1;3;3;1;silence;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-trousse-de-lelan;ONEPIECE;Trousse de l’élan;outil;rare;2;4;3;2;rescue|disperse;ATQ +2 % · PV +4 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-sceau-de-lelan;ONEPIECE;Sceau de l’élan;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-chronometre-de-lelan;ONEPIECE;Chronomètre de l’élan;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-eclaireur-de-lelan;ONEPIECE;Éclaireur de l’élan;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-bracelet-de-lelan;ONEPIECE;Bracelet de l’élan;outil;common;0;4;2;1;silence;PV +4 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-miroir-de-lelan;ONEPIECE;Miroir de l’élan;outil;uncommon;1;3;5;1;haste;ATQ +1 % · PV +3 % · VIT +5 %
+ONEPIECE:onepiece-editorial-outil-carte-de-lelan;ONEPIECE;Carte de l’élan;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-carnet-de-lelan;ONEPIECE;Carnet de l’élan;outil;common;1;2;3;1;mark;ATQ +1 % · PV +2 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-boussole-du-rempart;ONEPIECE;Boussole du rempart;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-lentille-du-rempart;ONEPIECE;Lentille du rempart;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-sifflet-du-rempart;ONEPIECE;Sifflet du rempart;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-balise-du-rempart;ONEPIECE;Balise du rempart;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-parchemin-du-rempart;ONEPIECE;Parchemin du rempart;outil;uncommon;2;3;2;1;disperse;ATQ +2 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-corde-du-rempart;ONEPIECE;Corde du rempart;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-grapin-du-rempart;ONEPIECE;Grapin du rempart;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-insigne-du-rempart;ONEPIECE;Insigne du rempart;outil;uncommon;1;3;5;1;haste;ATQ +1 % · PV +3 % · VIT +5 %
+ONEPIECE:onepiece-editorial-outil-trousse-du-rempart;ONEPIECE;Trousse du rempart;outil;rare;3;4;5;2;rescue|mark;ATQ +3 % · PV +4 % · VIT +5 %
+ONEPIECE:onepiece-editorial-outil-sceau-du-rempart;ONEPIECE;Sceau du rempart;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-chronometre-du-rempart;ONEPIECE;Chronomètre du rempart;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-eclaireur-du-rempart;ONEPIECE;Éclaireur du rempart;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-bracelet-du-rempart;ONEPIECE;Bracelet du rempart;outil;common;0;4;4;1;haste;PV +4 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-miroir-du-rempart;ONEPIECE;Miroir du rempart;outil;uncommon;1;3;3;1;silence;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-carte-du-rempart;ONEPIECE;Carte du rempart;outil;common;1;2;3;1;mark;ATQ +1 % · PV +2 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-carnet-du-rempart;ONEPIECE;Carnet du rempart;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-boussole-du-souffle;ONEPIECE;Boussole du souffle;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-lentille-du-souffle;ONEPIECE;Lentille du souffle;outil;uncommon;1;3;3;1;silence;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-sifflet-du-souffle;ONEPIECE;Sifflet du souffle;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-balise-du-souffle;ONEPIECE;Balise du souffle;outil;common;1;2;3;1;mark;ATQ +1 % · PV +2 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-parchemin-du-souffle;ONEPIECE;Parchemin du souffle;outil;uncommon;2;3;3;1;silence;ATQ +2 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-corde-du-souffle;ONEPIECE;Corde du souffle;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-grapin-du-souffle;ONEPIECE;Grapin du souffle;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-insigne-du-souffle;ONEPIECE;Insigne du souffle;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-trousse-du-souffle;ONEPIECE;Trousse du souffle;outil;rare;2;4;6;2;rescue|haste;ATQ +2 % · PV +4 % · VIT +6 %
+ONEPIECE:onepiece-editorial-outil-sceau-du-souffle;ONEPIECE;Sceau du souffle;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-chronometre-du-souffle;ONEPIECE;Chronomètre du souffle;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-eclaireur-du-souffle;ONEPIECE;Éclaireur du souffle;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-bracelet-du-souffle;ONEPIECE;Bracelet du souffle;outil;common;0;4;2;1;silence;PV +4 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-miroir-du-souffle;ONEPIECE;Miroir du souffle;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-carte-du-souffle;ONEPIECE;Carte du souffle;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-carnet-du-souffle;ONEPIECE;Carnet du souffle;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-boussole-de-la-riposte;ONEPIECE;Boussole de la riposte;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-lentille-de-la-riposte;ONEPIECE;Lentille de la riposte;outil;uncommon;1;3;2;1;disperse;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-sifflet-de-la-riposte;ONEPIECE;Sifflet de la riposte;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-balise-de-la-riposte;ONEPIECE;Balise de la riposte;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-parchemin-de-la-riposte;ONEPIECE;Parchemin de la riposte;outil;uncommon;2;3;3;1;slow;ATQ +2 % · PV +3 % · VIT +3 %
+ONEPIECE:onepiece-editorial-outil-corde-de-la-riposte;ONEPIECE;Corde de la riposte;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-grapin-de-la-riposte;ONEPIECE;Grapin de la riposte;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+ONEPIECE:onepiece-editorial-outil-insigne-de-la-riposte;ONEPIECE;Insigne de la riposte;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-trousse-de-la-riposte;ONEPIECE;Trousse de la riposte;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+ONEPIECE:onepiece-editorial-outil-sceau-de-la-riposte;ONEPIECE;Sceau de la riposte;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-chronometre-de-la-riposte;ONEPIECE;Chronomètre de la riposte;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-eclaireur-de-la-riposte;ONEPIECE;Éclaireur de la riposte;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+ONEPIECE:onepiece-editorial-outil-bracelet-de-la-riposte;ONEPIECE;Bracelet de la riposte;outil;common;0;4;1;1;disperse;PV +4 % · VIT +1 %
+ONEPIECE:onepiece-consommable-sort-trace-v11;ONEPIECE;Sort Trace;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-sort-return-v11;ONEPIECE;Sort Return;consommable;uncommon;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-bol-de-sanji;ONEPIECE;Bol de Sanji;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-soupe-de-wano;ONEPIECE;Soupe de Wano;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-poudre-du-dial;ONEPIECE;Poudre du Dial;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-rations-de-zou;ONEPIECE;Rations de Zou;consommable;uncommon;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-sake-de-pirate;ONEPIECE;Sake de pirate;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-sort-accompany-v11;ONEPIECE;Sort Accompany;consommable;uncommon;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-baume-des-minks;ONEPIECE;Baume des Minks;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-pommade-de-wano;ONEPIECE;Pommade de Wano;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-ration-du-sunny;ONEPIECE;Ration du Sunny;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-grenade-de-garde-v11;ONEPIECE;Grenade de garde;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-repas-du-baratie;ONEPIECE;Repas du Baratie;consommable;uncommon;0;0;0;1;ward;
+ONEPIECE:onepiece-consommable-riz-d-onigashima;ONEPIECE;Riz d'Onigashima;consommable;uncommon;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-soin-d-impel-down;ONEPIECE;Soin d'Impel Down;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-souffle-de-l-ange-v11;ONEPIECE;Souffle de l'Ange;consommable;uncommon;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-viande-du-banquet;ONEPIECE;Viande du banquet;consommable;uncommon;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-antidote-de-caesar;ONEPIECE;Antidote de Caesar;consommable;common;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-boisson-d-alabasta;ONEPIECE;Boisson d'Alabasta;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-huile-de-pacifista;ONEPIECE;Huile de Pacifista;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-recharge-de-franky;ONEPIECE;Recharge de Franky;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-tonique-de-l-ocean;ONEPIECE;Tonique de l'océan;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-trousse-de-chopper;ONEPIECE;Trousse de Chopper;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-antidote-du-baratie;ONEPIECE;Antidote du Baratie;consommable;common;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-ration-de-la-marine;ONEPIECE;Ration de la Marine;consommable;common;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-charge-d-impact-dial;ONEPIECE;Charge d'Impact Dial;consommable;common;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-charge-de-flame-dial;ONEPIECE;Charge de Flame Dial;consommable;common;0;0;0;1;shatter;
+ONEPIECE:onepiece-consommable-kit-de-soins-de-drum;ONEPIECE;Kit de soins de Drum;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-pilule-de-navigation;ONEPIECE;Pilule de navigation;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-ration-des-samourais;ONEPIECE;Ration des samouraïs;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-capsule-meteo-de-nami;ONEPIECE;Capsule météo de Nami;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-charge-de-bubble-dial;ONEPIECE;Charge de Bubble Dial;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-eau-tonique-des-minks;ONEPIECE;Eau tonique des Minks;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-soin-de-l-ile-celeste;ONEPIECE;Soin de l'île céleste;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-potion-de-secours-kuja;ONEPIECE;Potion de secours Kuja;consommable;common;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-rumble-ball-de-chopper;ONEPIECE;Rumble Ball de Chopper;consommable;uncommon;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-capsule-de-vent-de-nami;ONEPIECE;Capsule de vent de Nami;consommable;common;0;0;0;1;rallying;
+ONEPIECE:onepiece-consommable-gel-de-reparation-germa;ONEPIECE;Gel de réparation Germa;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-granule-de-granit-marin;ONEPIECE;Granule de granit marin;consommable;common;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-tisane-de-l-ile-de-drum;ONEPIECE;Tisane de l'île de Drum;consommable;uncommon;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-ecume-de-secours-sabaody;ONEPIECE;Écume de secours Sabaody;consommable;common;0;0;0;1;rallying;
+ONEPIECE:onepiece-consommable-potion-du-navire-hopital;ONEPIECE;Potion du navire hôpital;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-rations-revolutionnaires;ONEPIECE;Rations révolutionnaires;consommable;uncommon;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-tonique-du-nouveau-monde;ONEPIECE;Tonique du Nouveau Monde;consommable;uncommon;0;0;0;1;ward;
+ONEPIECE:onepiece-consommable-bain-d-eau-de-mer-purifie;ONEPIECE;Bain d'eau de mer purifié;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-infusion-de-l-ile-celeste;ONEPIECE;Infusion de l'île céleste;consommable;common;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-baume-de-l-equipage-de-law;ONEPIECE;Baume de l'équipage de Law;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-onguent-du-royaume-de-drum;ONEPIECE;Onguent du royaume de Drum;consommable;common;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-poisson-de-la-mer-all-blue;ONEPIECE;Poisson de la mer All Blue;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-capsule-d-impact-de-skypiea;ONEPIECE;Capsule d'impact de Skypiea;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-charge-de-bazooka-de-franky;ONEPIECE;Charge de bazooka de Franky;consommable;common;0;0;0;1;ward;
+ONEPIECE:onepiece-consommable-gomme-vegetale-de-pop-green;ONEPIECE;Gomme végétale de Pop Green;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-masque-respiratoire-jetable;ONEPIECE;Masque respiratoire jetable;consommable;common;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-ration-des-revolutionnaires;ONEPIECE;Ration des Révolutionnaires;consommable;uncommon;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-caisse-de-provisions-de-wano;ONEPIECE;Caisse de provisions de Wano;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-fruit-energetique-de-skypiea;ONEPIECE;Fruit énergétique de Skypiea;consommable;common;0;0;0;1;mend;
+ONEPIECE:onepiece-consommable-huile-de-reparation-du-sunny;ONEPIECE;Huile de réparation du Sunny;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-repas-du-banquet-de-dressrosa;ONEPIECE;Repas du banquet de Dressrosa;consommable;uncommon;0;0;0;1;rallying;
+ONEPIECE:onepiece-consommable-gel-medical-des-pirates-de-law;ONEPIECE;Gel médical des pirates de Law;consommable;common;0;0;0;1;ward;
+ONEPIECE:onepiece-consommable-ration-de-guerre-de-marineford;ONEPIECE;Ration de guerre de Marineford;consommable;common;0;0;0;1;haste;
+ONEPIECE:onepiece-consommable-biscuits-de-la-famille-charlotte;ONEPIECE;Biscuits de la famille Charlotte;consommable;common;0;0;0;1;purify;
+ONEPIECE:onepiece-consommable-rechange-de-la-trousse-de-chopper;ONEPIECE;Rechange de la trousse de Chopper;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-consommable-peche-de-l-ile-des-hommes-poissons;ONEPIECE;Pêche de l'île des Hommes-Poissons;consommable;common;0;0;0;1;aid;
+ONEPIECE:onepiece-consommable-boisson-de-l-ile-des-hommes-poissons;ONEPIECE;Boisson de l'île des Hommes-Poissons;consommable;common;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-baume-du-relais;ONEPIECE;Baume du relais;consommable;rare;0;0;0;2;rescue|mend;
+ONEPIECE:onepiece-editorial-consommable-infusion-du-relais;ONEPIECE;Infusion du relais;consommable;super_rare;0;0;0;2;mend|rallying;
+ONEPIECE:onepiece-editorial-consommable-ration-du-relais;ONEPIECE;Ration du relais;consommable;epic;0;0;0;3;haste|purify|mend;
+ONEPIECE:onepiece-editorial-consommable-bandage-du-relais;ONEPIECE;Bandage du relais;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-elixir-du-relais;ONEPIECE;Élixir du relais;consommable;rare;0;0;0;2;ward|aid;
+ONEPIECE:onepiece-editorial-consommable-poudre-du-relais;ONEPIECE;Poudre du relais;consommable;epic;0;0;0;3;rallying|purify|mend;
+ONEPIECE:onepiece-editorial-consommable-encens-du-relais;ONEPIECE;Encens du relais;consommable;super_rare;0;0;0;2;purify|ward;
+ONEPIECE:onepiece-editorial-consommable-cristal-du-relais;ONEPIECE;Cristal du relais;consommable;rare;0;0;0;2;purify|mend;
+ONEPIECE:onepiece-editorial-consommable-serum-du-relais;ONEPIECE;Sérum du relais;consommable;legendary;0;0;0;3;ward|aid|rallying;
+ONEPIECE:onepiece-editorial-consommable-talisman-du-relais;ONEPIECE;Talisman du relais;consommable;legendary;0;0;0;3;aid|haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-charge-du-relais;ONEPIECE;Charge du relais;consommable;rare;0;0;0;2;rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-graine-du-relais;ONEPIECE;Graine du relais;consommable;super_rare;0;0;0;2;rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-huile-du-relais;ONEPIECE;Huile du relais;consommable;super_rare;0;0;0;2;aid|mend;
+ONEPIECE:onepiece-editorial-consommable-breuvage-du-relais;ONEPIECE;Breuvage du relais;consommable;rare;0;0;0;2;aid|purify;
+ONEPIECE:onepiece-editorial-consommable-remede-du-relais;ONEPIECE;Remède du relais;consommable;epic;0;0;0;3;haste|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-tonique-du-relais;ONEPIECE;Tonique du relais;consommable;divine;0;0;0;4;purify|haste|rescue|mend;
+ONEPIECE:onepiece-editorial-consommable-baume-de-lelan;ONEPIECE;Baume de l’élan;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-infusion-de-lelan;ONEPIECE;Infusion de l’élan;consommable;super_rare;0;0;0;2;haste|ward;
+ONEPIECE:onepiece-editorial-consommable-ration-de-lelan;ONEPIECE;Ration de l’élan;consommable;epic;0;0;0;3;rescue|purify|mend;
+ONEPIECE:onepiece-editorial-consommable-bandage-de-lelan;ONEPIECE;Bandage de l’élan;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-elixir-de-lelan;ONEPIECE;Élixir de l’élan;consommable;rare;0;0;0;2;mend|rallying;
+ONEPIECE:onepiece-editorial-consommable-poudre-de-lelan;ONEPIECE;Poudre de l’élan;consommable;epic;0;0;0;3;rallying|haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-encens-de-lelan;ONEPIECE;Encens de l’élan;consommable;super_rare;0;0;0;2;haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-cristal-de-lelan;ONEPIECE;Cristal de l’élan;consommable;rare;0;0;0;2;rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-serum-de-lelan;ONEPIECE;Sérum de l’élan;consommable;legendary;0;0;0;3;haste|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-talisman-de-lelan;ONEPIECE;Talisman de l’élan;consommable;legendary;0;0;0;3;rescue|haste|purify;
+ONEPIECE:onepiece-editorial-consommable-charge-de-lelan;ONEPIECE;Charge de l’élan;consommable;rare;0;0;0;2;haste|purify;
+ONEPIECE:onepiece-editorial-consommable-graine-de-lelan;ONEPIECE;Graine de l’élan;consommable;super_rare;0;0;0;2;ward|haste;
+ONEPIECE:onepiece-editorial-consommable-huile-de-lelan;ONEPIECE;Huile de l’élan;consommable;super_rare;0;0;0;2;purify|mend;
+ONEPIECE:onepiece-editorial-consommable-breuvage-de-lelan;ONEPIECE;Breuvage de l’élan;consommable;rare;0;0;0;2;ward|rallying;
+ONEPIECE:onepiece-editorial-consommable-remede-de-lelan;ONEPIECE;Remède de l’élan;consommable;epic;0;0;0;3;purify|rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-tonique-de-lelan;ONEPIECE;Tonique de l’élan;consommable;divine;0;0;0;4;aid|ward|rallying|mend;
+ONEPIECE:onepiece-editorial-consommable-baume-du-rempart;ONEPIECE;Baume du rempart;consommable;rare;0;0;0;2;rescue|aid;
+ONEPIECE:onepiece-editorial-consommable-infusion-du-rempart;ONEPIECE;Infusion du rempart;consommable;epic;0;0;0;3;aid|haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-ration-du-rempart;ONEPIECE;Ration du rempart;consommable;epic;0;0;0;3;rescue|purify|mend;
+ONEPIECE:onepiece-editorial-consommable-bandage-du-rempart;ONEPIECE;Bandage du rempart;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-elixir-du-rempart;ONEPIECE;Élixir du rempart;consommable;rare;0;0;0;2;rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-poudre-du-rempart;ONEPIECE;Poudre du rempart;consommable;epic;0;0;0;3;rallying|haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-encens-du-rempart;ONEPIECE;Encens du rempart;consommable;super_rare;0;0;0;2;haste|mend;
+ONEPIECE:onepiece-editorial-consommable-cristal-du-rempart;ONEPIECE;Cristal du rempart;consommable;rare;0;0;0;2;rallying|ward;
+ONEPIECE:onepiece-editorial-consommable-serum-du-rempart;ONEPIECE;Sérum du rempart;consommable;legendary;0;0;0;3;aid|rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-talisman-du-rempart;ONEPIECE;Talisman du rempart;consommable;legendary;0;0;0;3;mend|aid|ward;
+ONEPIECE:onepiece-editorial-consommable-charge-du-rempart;ONEPIECE;Charge du rempart;consommable;rare;0;0;0;2;ward|aid;
+ONEPIECE:onepiece-editorial-consommable-graine-du-rempart;ONEPIECE;Graine du rempart;consommable;super_rare;0;0;0;2;purify|rescue;
+ONEPIECE:onepiece-editorial-consommable-huile-du-rempart;ONEPIECE;Huile du rempart;consommable;super_rare;0;0;0;2;aid|haste;
+ONEPIECE:onepiece-editorial-consommable-breuvage-du-rempart;ONEPIECE;Breuvage du rempart;consommable;rare;0;0;0;2;rescue|ward;
+ONEPIECE:onepiece-editorial-consommable-remede-du-rempart;ONEPIECE;Remède du rempart;consommable;legendary;0;0;0;3;rescue|ward|rallying;
+ONEPIECE:onepiece-editorial-consommable-tonique-du-rempart;ONEPIECE;Tonique du rempart;consommable;divine;0;0;0;4;aid|haste|rescue|mend;
+ONEPIECE:onepiece-editorial-consommable-baume-du-souffle;ONEPIECE;Baume du souffle;consommable;rare;0;0;0;2;rescue|mend;
+ONEPIECE:onepiece-editorial-consommable-infusion-du-souffle;ONEPIECE;Infusion du souffle;consommable;epic;0;0;0;3;ward|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-ration-du-souffle;ONEPIECE;Ration du souffle;consommable;epic;0;0;0;3;haste|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-bandage-du-souffle;ONEPIECE;Bandage du souffle;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-elixir-du-souffle;ONEPIECE;Élixir du souffle;consommable;rare;0;0;0;2;ward|aid;
+ONEPIECE:onepiece-editorial-consommable-poudre-du-souffle;ONEPIECE;Poudre du souffle;consommable;epic;0;0;0;3;haste|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-encens-du-souffle;ONEPIECE;Encens du souffle;consommable;super_rare;0;0;0;2;rallying|ward;
+ONEPIECE:onepiece-editorial-consommable-cristal-du-souffle;ONEPIECE;Cristal du souffle;consommable;rare;0;0;0;2;aid|purify;
+ONEPIECE:onepiece-editorial-consommable-serum-du-souffle;ONEPIECE;Sérum du souffle;consommable;legendary;0;0;0;3;haste|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-talisman-du-souffle;ONEPIECE;Talisman du souffle;consommable;divine;0;0;0;4;mend|ward|rallying|cover;
+ONEPIECE:onepiece-editorial-consommable-charge-du-souffle;ONEPIECE;Charge du souffle;consommable;rare;0;0;0;2;aid|rescue;
+ONEPIECE:onepiece-editorial-consommable-graine-du-souffle;ONEPIECE;Graine du souffle;consommable;super_rare;0;0;0;2;purify|rallying;
+ONEPIECE:onepiece-editorial-consommable-huile-du-souffle;ONEPIECE;Huile du souffle;consommable;super_rare;0;0;0;2;ward|haste;
+ONEPIECE:onepiece-editorial-consommable-breuvage-du-souffle;ONEPIECE;Breuvage du souffle;consommable;rare;0;0;0;2;haste|aid;
+ONEPIECE:onepiece-editorial-consommable-remede-du-souffle;ONEPIECE;Remède du souffle;consommable;legendary;0;0;0;3;haste|ward|rallying;
+ONEPIECE:onepiece-editorial-consommable-tonique-du-souffle;ONEPIECE;Tonique du souffle;consommable;divine;0;0;0;4;aid|rescue|purify|mend;
+ONEPIECE:onepiece-editorial-consommable-baume-de-la-riposte;ONEPIECE;Baume de la riposte;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-infusion-de-la-riposte;ONEPIECE;Infusion de la riposte;consommable;super_rare;0;0;0;2;aid|rescue;
+ONEPIECE:onepiece-editorial-consommable-ration-de-la-riposte;ONEPIECE;Ration de la riposte;consommable;epic;0;0;0;3;aid|rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-bandage-de-la-riposte;ONEPIECE;Bandage de la riposte;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-elixir-de-la-riposte;ONEPIECE;Élixir de la riposte;consommable;rare;0;0;0;2;rescue|rallying;
+ONEPIECE:onepiece-editorial-consommable-poudre-de-la-riposte;ONEPIECE;Poudre de la riposte;consommable;epic;0;0;0;3;purify|haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-encens-de-la-riposte;ONEPIECE;Encens de la riposte;consommable;super_rare;0;0;0;2;mend|purify;
+ONEPIECE:onepiece-editorial-consommable-cristal-de-la-riposte;ONEPIECE;Cristal de la riposte;consommable;rare;0;0;0;2;ward|rescue;
+ONEPIECE:onepiece-editorial-consommable-serum-de-la-riposte;ONEPIECE;Sérum de la riposte;consommable;legendary;0;0;0;3;ward|aid|rallying;
+ONEPIECE:onepiece-editorial-consommable-talisman-de-la-riposte;ONEPIECE;Talisman de la riposte;consommable;legendary;0;0;0;3;haste|mend|aid;
+ONEPIECE:onepiece-editorial-consommable-charge-de-la-riposte;ONEPIECE;Charge de la riposte;consommable;rare;0;0;0;2;mend|aid;
+ONEPIECE:onepiece-editorial-consommable-graine-de-la-riposte;ONEPIECE;Graine de la riposte;consommable;super_rare;0;0;0;2;mend|haste;
+ONEPIECE:onepiece-editorial-consommable-huile-de-la-riposte;ONEPIECE;Huile de la riposte;consommable;super_rare;0;0;0;2;aid|purify;
+ONEPIECE:onepiece-editorial-consommable-breuvage-de-la-riposte;ONEPIECE;Breuvage de la riposte;consommable;rare;0;0;0;2;mend|aid;
+ONEPIECE:onepiece-editorial-consommable-remede-de-la-riposte;ONEPIECE;Remède de la riposte;consommable;epic;0;0;0;3;purify|rallying|haste;
+ONEPIECE:onepiece-editorial-consommable-tonique-de-la-riposte;ONEPIECE;Tonique de la riposte;consommable;divine;0;0;0;4;rescue|aid|ward|mend;
+ONEPIECE:onepiece-editorial-consommable-baume-de-la-percee;ONEPIECE;Baume de la percée;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-infusion-de-la-percee;ONEPIECE;Infusion de la percée;consommable;super_rare;0;0;0;2;aid|purify;
+ONEPIECE:onepiece-editorial-consommable-ration-de-la-percee;ONEPIECE;Ration de la percée;consommable;epic;0;0;0;3;rallying|mend|aid;
+ONEPIECE:onepiece-editorial-consommable-bandage-de-la-percee;ONEPIECE;Bandage de la percée;consommable;uncommon;0;0;0;1;rescue;
+ONEPIECE:onepiece-editorial-consommable-elixir-de-la-percee;ONEPIECE;Élixir de la percée;consommable;rare;0;0;0;2;rescue|purify;
+ONEPIECE:onepiece-editorial-consommable-poudre-de-la-percee;ONEPIECE;Poudre de la percée;consommable;epic;0;0;0;3;purify|aid|ward;
+ONEPIECE:onepiece-editorial-consommable-encens-de-la-percee;ONEPIECE;Encens de la percée;consommable;super_rare;0;0;0;2;aid|ward;
+ONEPIECE:onepiece-editorial-consommable-cristal-de-la-percee;ONEPIECE;Cristal de la percée;consommable;rare;0;0;0;2;haste|rescue;
+ONEPIECE:onepiece-editorial-consommable-serum-de-la-percee;ONEPIECE;Sérum de la percée;consommable;legendary;0;0;0;3;haste|mend|aid;
+ONEPIECE:onepiece-editorial-consommable-talisman-de-la-percee;ONEPIECE;Talisman de la percée;consommable;legendary;0;0;0;3;rallying|mend|aid;
+ONEPIECE:onepiece-editorial-consommable-charge-de-la-percee;ONEPIECE;Charge de la percée;consommable;rare;0;0;0;2;purify|mend;
+ONEPIECE:onepiece-editorial-consommable-graine-de-la-percee;ONEPIECE;Graine de la percée;consommable;super_rare;0;0;0;2;aid|haste;
+ONEPIECE:onepiece-editorial-consommable-huile-de-la-percee;ONEPIECE;Huile de la percée;consommable;super_rare;0;0;0;2;mend|haste;
+ONEPIECE:onepiece-editorial-consommable-breuvage-de-la-percee;ONEPIECE;Breuvage de la percée;consommable;rare;0;0;0;2;aid|purify;
+ONEPIECE:fruit-bara-bara-no-mi;ONEPIECE;Bara Bara no Mi;arme;rare;11;3;3;2;mirror_step|veil;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-sube-sube-no-mi;ONEPIECE;Sube Sube no Mi;arme;super_rare;14;4;4;2;veil|poison;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-bomu-bomu-no-mi;ONEPIECE;Bomu Bomu no Mi;arme;rare;13;3;3;2;shatter|siphon;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-kiro-kiro-no-mi;ONEPIECE;Kiro Kiro no Mi;arme;rare;11;3;3;2;gravity|stasis;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-hana-hana-no-mi;ONEPIECE;Hana Hana no Mi;arme;rare;13;3;4;2;barrage|stasis;ATQ +13 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-doru-doru-no-mi;ONEPIECE;Doru Doru no Mi;arme;rare;11;3;3;2;counter_domain|stasis;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-baku-baku-no-mi;ONEPIECE;Baku Baku no Mi;arme;super_rare;16;4;4;2;devour|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-mane-mane-no-mi;ONEPIECE;Mane Mane no Mi;arme;rare;11;3;3;2;mirror_step|veil;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-supa-supa-no-mi;ONEPIECE;Supa Supa no Mi;arme;super_rare;16;4;4;2;bleed|siphon;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-toge-toge-no-mi;ONEPIECE;Toge Toge no Mi;arme;super_rare;16;4;4;2;bleed|siphon;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-ori-ori-no-mi;ONEPIECE;Ori Ori no Mi;arme;super_rare;16;4;4;2;stasis|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-bane-bane-no-mi;ONEPIECE;Bane Bane no Mi;arme;rare;15;3;4;2;barrage|shatter;ATQ +15 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-ito-ito-no-mi;ONEPIECE;Ito Ito no Mi;arme;rare;13;3;3;2;thread_bind|bleed;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-noro-noro-no-mi;ONEPIECE;Noro Noro no Mi;arme;rare;11;3;4;2;slow|fury;ATQ +11 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-doa-doa-no-mi;ONEPIECE;Doa Doa no Mi;arme;rare;11;3;3;2;mirror_step|veil;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-awa-awa-no-mi;ONEPIECE;Awa Awa no Mi;arme;epic;17;6;6;3;weaken|fury|poison;ATQ +17 % · PV +6 % · VIT +6 %
+ONEPIECE:fruit-beri-beri-no-mi;ONEPIECE;Beri Beri no Mi;arme;rare;11;3;3;2;veil|stasis;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-sabi-sabi-no-mi;ONEPIECE;Sabi Sabi no Mi;arme;epic;21;6;5;3;bleed|shatter|siphon;ATQ +21 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-shari-shari-no-mi;ONEPIECE;Shari Shari no Mi;arme;rare;13;3;4;2;barrage|poison;ATQ +13 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-horo-horo-no-mi;ONEPIECE;Horo Horo no Mi;arme;super_rare;14;4;5;2;eclipse|silence;ATQ +14 % · PV +4 % · VIT +5 %
+ONEPIECE:fruit-yomi-yomi-no-mi;ONEPIECE;Yomi Yomi no Mi;arme;super_rare;14;4;4;2;lifebloom|veil;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-kage-kage-no-mi;ONEPIECE;Kage Kage no Mi;arme;rare;11;3;3;2;mirror_step|torment;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-suke-suke-no-mi;ONEPIECE;Suke Suke no Mi;arme;super_rare;14;4;4;2;veil|siphon;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-nikyu-nikyu-no-mi;ONEPIECE;Nikyu Nikyu no Mi;arme;super_rare;16;4;4;2;sever|veil;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-toshi-toshi-no-mi;ONEPIECE;Toshi Toshi no Mi;arme;epic;19;6;5;3;omen|shatter|siphon;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-jiki-jiki-no-mi;ONEPIECE;Jiki Jiki no Mi;arme;rare;13;3;3;2;magnetize|shatter;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-ope-ope-no-mi;ONEPIECE;Ope Ope no Mi;arme;divine;29;11;9;4;soul_swap|disperse|stasis|pierce;ATQ +29 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-shiro-shiro-no-mi;ONEPIECE;Shiro Shiro no Mi;arme;rare;11;3;3;2;guardian|stasis;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-wara-wara-no-mi;ONEPIECE;Wara Wara no Mi;arme;rare;11;3;3;2;rebuke|fury;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-oto-oto-no-mi;ONEPIECE;Oto Oto no Mi;arme;super_rare;14;4;4;2;ricochet|siphon;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-mero-mero-no-mi;ONEPIECE;Mero Mero no Mi;arme;epic;17;6;5;3;chain_jail|stasis|siphon;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-doku-doku-no-mi;ONEPIECE;Doku Doku no Mi;arme;rare;11;3;3;2;venom_bloom|poison;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-horu-horu-no-mi;ONEPIECE;Horu Horu no Mi;arme;super_rare;14;4;4;2;rescue|veil;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-choki-choki-no-mi;ONEPIECE;Choki Choki no Mi;arme;rare;13;3;3;2;bleed|veil;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-gura-gura-no-mi;ONEPIECE;Gura Gura no Mi;arme;divine;30;11;9;4;nova|shatter|stasis|pierce;ATQ +30 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-kira-kira-no-mi;ONEPIECE;Kira Kira no Mi;arme;epic;17;6;5;3;counter_domain|guardian|veil;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-poke-poke-no-mi;ONEPIECE;Poke Poke no Mi;arme;super_rare;14;4;4;2;disperse|stasis;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-woshu-woshu-no-mi;ONEPIECE;Woshu Woshu no Mi;arme;super_rare;16;4;4;2;disperse|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-fuwa-fuwa-no-mi;ONEPIECE;Fuwa Fuwa no Mi;arme;super_rare;14;4;4;2;gravity|veil;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-deka-deka-no-mi;ONEPIECE;Deka Deka no Mi;arme;epic;19;6;5;3;sever|stasis|fury;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-mato-mato-no-mi;ONEPIECE;Mato Mato no Mi;arme;super_rare;16;4;4;2;omen|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-fuku-fuku-no-mi;ONEPIECE;Fuku Fuku no Mi;arme;rare;11;3;3;2;counter_domain|disperse;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-hobi-hobi-no-mi;ONEPIECE;Hobi Hobi no Mi;arme;super_rare;14;4;4;2;chain_jail|stasis;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-buki-buki-no-mi;ONEPIECE;Buki Buki no Mi;arme;epic;19;6;5;3;shatter|stasis|fury;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-guru-guru-no-mi;ONEPIECE;Guru Guru no Mi;arme;rare;15;3;4;2;barrage|shatter;ATQ +15 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-beta-beta-no-mi;ONEPIECE;Beta Beta no Mi;arme;epic;17;6;6;3;slow|stasis|fury;ATQ +17 % · PV +6 % · VIT +6 %
+ONEPIECE:fruit-zushi-zushi-no-mi;ONEPIECE;Zushi Zushi no Mi;arme;divine;29;11;9;4;storm|gravity|fury|pierce;ATQ +29 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-bari-bari-no-mi;ONEPIECE;Bari Bari no Mi;arme;super_rare;14;4;4;2;counter_domain|guardian;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-nui-nui-no-mi;ONEPIECE;Nui Nui no Mi;arme;super_rare;16;4;5;2;slow|shatter;ATQ +16 % · PV +4 % · VIT +5 %
+ONEPIECE:fruit-giro-giro-no-mi;ONEPIECE;Giro Giro no Mi;arme;epic;17;6;5;3;omen|stasis|fury;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-ato-ato-no-mi;ONEPIECE;Ato Ato no Mi;arme;rare;11;3;3;2;disperse|stasis;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-jake-jake-no-mi;ONEPIECE;Jake Jake no Mi;arme;super_rare;16;4;4;2;fury|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-pamu-pamu-no-mi;ONEPIECE;Pamu Pamu no Mi;arme;rare;13;3;3;2;shatter|veil;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-sui-sui-no-mi;ONEPIECE;Sui Sui no Mi;arme;rare;11;3;3;2;veil|poison;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-ton-ton-no-mi;ONEPIECE;Ton Ton no Mi;arme;rare;11;3;3;2;gravity|siphon;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-hira-hira-no-mi;ONEPIECE;Hira Hira no Mi;arme;super_rare;14;4;4;2;veil|siphon;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-ishi-ishi-no-mi;ONEPIECE;Ishi Ishi no Mi;arme;epic;19;6;5;3;shatter|stasis|fury;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-fude-fude-no-mi;ONEPIECE;Fude Fude no Mi;arme;super_rare;14;4;4;2;rallying|poison;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-nagi-nagi-no-mi;ONEPIECE;Nagi Nagi no Mi;arme;rare;11;3;4;2;chain_jail|silence;ATQ +11 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-chiyu-chiyu-no-mi;ONEPIECE;Chiyu Chiyu no Mi;arme;rare;13;3;3;2;rescue|shatter;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-maki-maki-no-mi;ONEPIECE;Maki Maki no Mi;arme;super_rare;14;4;4;2;omen|poison;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-soru-soru-no-mi;ONEPIECE;Soru Soru no Mi;arme;divine;29;11;11;4;resonance|rallying|poison|pierce;ATQ +29 % · PV +11 % · VIT +11 %
+ONEPIECE:fruit-mira-mira-no-mi;ONEPIECE;Mira Mira no Mi;arme;rare;11;3;3;2;veil|fury;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-pero-pero-no-mi;ONEPIECE;Pero Pero no Mi;arme;rare;11;3;3;2;omen|poison;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-bisu-bisu-no-mi;ONEPIECE;Bisu Bisu no Mi;arme;super_rare;14;4;4;2;counter_domain|guardian;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-bata-bata-no-mi;ONEPIECE;Bata Bata no Mi;arme;super_rare;14;4;4;2;veil|stasis;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-buku-buku-no-mi;ONEPIECE;Buku Buku no Mi;arme;epic;17;6;5;3;omen|veil|stasis;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-kuri-kuri-no-mi;ONEPIECE;Kuri Kuri no Mi;arme;super_rare;14;4;4;2;omen|poison;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-shibo-shibo-no-mi;ONEPIECE;Shibo Shibo no Mi;arme;super_rare;16;4;4;2;veil|shatter;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-memo-memo-no-mi;ONEPIECE;Memo Memo no Mi;arme;rare;13;3;3;2;disperse|sever;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-mochi-mochi-no-mi;ONEPIECE;Mochi Mochi no Mi;arme;epic;21;6;6;3;barrage|poison|shatter;ATQ +21 % · PV +6 % · VIT +6 %
+ONEPIECE:fruit-hoya-hoya-no-mi;ONEPIECE;Hoya Hoya no Mi;arme;rare;11;3;3;2;guardian|veil;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-netsu-netsu-no-mi;ONEPIECE;Netsu Netsu no Mi;arme;super_rare;14;4;4;2;burn|stasis;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-kuku-kuku-no-mi;ONEPIECE;Kuku Kuku no Mi;arme;super_rare;14;4;4;2;fury|stasis;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-gocha-gocha-no-mi;ONEPIECE;Gocha Gocha no Mi;arme;super_rare;16;4;4;2;siphon|shatter;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-oshi-oshi-no-mi;ONEPIECE;Oshi Oshi no Mi;arme;rare;11;3;4;2;slow|veil;ATQ +11 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-kobu-kobu-no-mi;ONEPIECE;Kobu Kobu no Mi;arme;super_rare;14;4;4;2;rallying|poison;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-kibi-kibi-no-mi;ONEPIECE;Kibi Kibi no Mi;arme;rare;13;3;4;2;silence|sever;ATQ +13 % · PV +3 % · VIT +4 %
+ONEPIECE:fruit-toki-toki-no-mi;ONEPIECE;Toki Toki no Mi;arme;super_rare;16;4;4;2;stasis|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-juku-juku-no-mi;ONEPIECE;Juku Juku no Mi;arme;super_rare;14;4;4;2;omen|veil;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-shiku-shiku-no-mi;ONEPIECE;Shiku Shiku no Mi;arme;rare;13;3;3;2;poison|shatter;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-wapu-wapu-no-mi;ONEPIECE;Wapu Wapu no Mi;arme;rare;11;3;3;2;veil|siphon;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-riki-riki-no-mi;ONEPIECE;Riki Riki no Mi;arme;epic;17;6;5;3;fury|stasis|poison;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-nomi-nomi-no-mi;ONEPIECE;Nomi Nomi no Mi;arme;super_rare;14;4;4;2;disperse|siphon;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-shima-shima-no-mi;ONEPIECE;Shima Shima no Mi;arme;super_rare;14;4;4;2;siphon|fury;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-gabu-gabu-no-mi;ONEPIECE;Gabu Gabu no Mi;arme;super_rare;16;4;4;2;sever|poison;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-muchi-muchi-no-mi;ONEPIECE;Muchi Muchi no Mi;arme;super_rare;14;4;5;2;silence|veil;ATQ +14 % · PV +4 % · VIT +5 %
+ONEPIECE:fruit-nori-nori-no-mi;ONEPIECE;Nori Nori no Mi;arme;rare;11;3;3;2;rallying|siphon;ATQ +11 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-tsutsu-tsutsu-no-mi;ONEPIECE;Tsutsu Tsutsu no Mi;arme;super_rare;16;4;4;2;shatter|stasis;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-iku-iku-no-mi;ONEPIECE;Iku Iku no Mi;arme;epic;19;6;5;3;fury|poison|shatter;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-aro-aro-no-mi;ONEPIECE;Aro Aro no Mi;arme;rare;13;3;3;2;omen|sever;ATQ +13 % · PV +3 % · VIT +3 %
+ONEPIECE:fruit-iba-iba-no-mi;ONEPIECE;Iba Iba no Mi;arme;super_rare;18;4;4;2;bleed|sever;ATQ +18 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-ushi-ushi-no-mi-modele-bison;ONEPIECE;Ushi Ushi no Mi, modèle Bison;arme;legendary;23;8;7;3;fury|sever|veil;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-hito-hito-no-mi;ONEPIECE;Hito Hito no Mi;arme;epic;19;6;5;3;fury|poison|shatter;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-tori-tori-no-mi-modele-faucon;ONEPIECE;Tori Tori no Mi, modèle Faucon;arme;epic;19;6;7;3;time_accel|veil|shatter;ATQ +19 % · PV +6 % · VIT +7 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-teckel;ONEPIECE;Inu Inu no Mi, modèle Teckel;arme;epic;17;6;5;3;guardian|stasis|fury;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-mogu-mogu-no-mi;ONEPIECE;Mogu Mogu no Mi;arme;epic;17;6;5;3;fury|veil|stasis;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-chacal;ONEPIECE;Inu Inu no Mi, modèle Chacal;arme;legendary;23;8;7;3;fury|sever|veil;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-uma-uma-no-mi;ONEPIECE;Uma Uma no Mi;arme;epic;19;6;5;3;fury|siphon|sever;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-neko-neko-no-mi-modele-leopard;ONEPIECE;Neko Neko no Mi, modèle Léopard;arme;legendary;23;8;8;3;barrage|fury|poison;ATQ +23 % · PV +8 % · VIT +8 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-loup;ONEPIECE;Inu Inu no Mi, modèle Loup;arme;epic;17;6;5;3;fury|veil|stasis;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-zou-zou-no-mi;ONEPIECE;Zou Zou no Mi;arme;epic;19;6;5;3;shatter|stasis|fury;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-ushi-ushi-no-mi-modele-girafe;ONEPIECE;Ushi Ushi no Mi, modèle Girafe;arme;epic;19;6;5;3;fury|poison|shatter;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-hebi-hebi-no-mi-modele-cobra-royal;ONEPIECE;Hebi Hebi no Mi, modèle Cobra royal;arme;epic;19;6;5;3;poison|shatter|siphon;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-hebi-hebi-no-mi-modele-anaconda;ONEPIECE;Hebi Hebi no Mi, modèle Anaconda;arme;epic;19;6;5;3;fury|sever|veil;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-tama-tama-no-mi;ONEPIECE;Tama Tama no Mi;arme;epic;21;6;6;3;barrage|siphon|sever;ATQ +21 % · PV +6 % · VIT +6 %
+ONEPIECE:fruit-kame-kame-no-mi;ONEPIECE;Kame Kame no Mi;arme;super_rare;16;4;4;2;guardian|shatter;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-sara-sara-no-mi-modele-axolotl;ONEPIECE;Sara Sara no Mi, modèle Axolotl;arme;legendary;23;8;7;3;rescue|siphon|sever;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-mushi-mushi-no-mi-modele-scarabee;ONEPIECE;Mushi Mushi no Mi, modèle Scarabée;arme;legendary;25;8;8;3;barrage|siphon|sever;ATQ +25 % · PV +8 % · VIT +8 %
+ONEPIECE:fruit-mushi-mushi-no-mi-modele-frelon;ONEPIECE;Mushi Mushi no Mi, modèle Frelon;arme;super_rare;14;4;4;2;poison|stasis;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-tori-tori-no-mi-modele-albatros;ONEPIECE;Tori Tori no Mi, modèle Albatros;arme;legendary;21;8;7;3;veil|stasis|fury;ATQ +21 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-tanuki;ONEPIECE;Inu Inu no Mi, modèle Tanuki;arme;legendary;23;8;7;3;fury|shatter|siphon;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-batto-batto-no-mi;ONEPIECE;Batto Batto no Mi;arme;legendary;21;8;7;3;fury|veil|stasis;ATQ +21 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-rako-rako-no-mi;ONEPIECE;Rako Rako no Mi;arme;legendary;21;8;7;3;fury|veil|stasis;ATQ +21 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-chien-de-chasse;ONEPIECE;Inu Inu no Mi, modèle Chien de chasse;arme;legendary;23;8;7;3;fury|poison|shatter;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-allosaure;ONEPIECE;Ryu Ryu no Mi, modèle Allosaure;arme;legendary;23;8;7;3;sever|fury|poison;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-zou-zou-no-mi-modele-mammouth;ONEPIECE;Zou Zou no Mi, modèle Mammouth;arme;legendary;25;8;7;3;shatter|siphon|sever;ATQ +25 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-spinosaure;ONEPIECE;Ryu Ryu no Mi, modèle Spinosaure;arme;epic;19;6;5;3;fury|siphon|sever;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-pteranodon;ONEPIECE;Ryu Ryu no Mi, modèle Ptéranodon;arme;epic;19;6;5;3;fury|shatter|siphon;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-brachiosaure;ONEPIECE;Ryu Ryu no Mi, modèle Brachiosaure;arme;epic;21;6;5;3;shatter|siphon|sever;ATQ +21 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-pachycephalosaure;ONEPIECE;Ryu Ryu no Mi, modèle Pachycéphalosaure;arme;super_rare;16;4;4;2;fury|sever;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-triceratops;ONEPIECE;Ryu Ryu no Mi, modèle Tricératops;arme;legendary;23;8;7;3;fury|shatter|siphon;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-kumo-kumo-no-mi-modele-rosamygale-grauvogeli;ONEPIECE;Kumo Kumo no Mi, modèle Rosamygale Grauvogeli;arme;legendary;23;8;7;3;guardian|poison|shatter;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-neko-neko-no-mi-modele-tigre-a-dents-de-sabre;ONEPIECE;Neko Neko no Mi, modèle Tigre à dents de sabre;arme;epic;19;6;5;3;fury|stasis|poison;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-hito-hito-no-mi-modele-nika;ONEPIECE;Hito Hito no Mi, modèle Nika;arme;divine;30;11;10;4;reverberation|barrage|sever|pierce;ATQ +30 % · PV +11 % · VIT +10 %
+ONEPIECE:fruit-tori-tori-no-mi-modele-phenix;ONEPIECE;Tori Tori no Mi, modèle Phénix;arme;divine;30;11;9;4;lifebloom|sever|veil|pierce;ATQ +30 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-hito-hito-no-mi-modele-daibutsu;ONEPIECE;Hito Hito no Mi, modèle Daibutsu;arme;legendary;23;8;7;3;shatter|poison|siphon;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-uo-uo-no-mi-modele-seiryu;ONEPIECE;Uo Uo no Mi, modèle Seiryu;arme;super_rare;14;4;4;2;storm|burn;ATQ +14 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-kyubi-no-kitsune;ONEPIECE;Inu Inu no Mi, modèle Kyûbi no Kitsune;arme;epic;17;6;5;3;fury|stasis|poison;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-hebi-hebi-no-mi-modele-yamata-no-orochi;ONEPIECE;Hebi Hebi no Mi, modèle Yamata no Orochi;arme;legendary;23;8;7;3;fury|poison|shatter;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-hito-hito-no-mi-modele-onyudo;ONEPIECE;Hito Hito no Mi, modèle Ônyûdô;arme;epic;17;6;5;3;guardian|fury|poison;ATQ +17 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-inu-inu-no-mi-modele-okuchi-no-makami;ONEPIECE;Inu Inu no Mi, modèle Ôkuchi no Makami;arme;epic;19;6;5;3;stasis|siphon|sever;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-uma-uma-no-mi-modele-pegase;ONEPIECE;Uma Uma no Mi, modèle Pégase;arme;epic;19;6;5;3;fury|shatter|siphon;ATQ +19 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-kirin;ONEPIECE;Ryu Ryu no Mi, modèle Kirin;arme;legendary;23;8;7;3;fury|siphon|sever;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-risu-risu-no-mi-modele-ratatoskr;ONEPIECE;Risu Risu no Mi, modèle Ratatoskr;arme;legendary;21;8;7;3;veil|fury|poison;ATQ +21 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-ryu-ryu-no-mi-modele-nidhoggr;ONEPIECE;Ryu Ryu no Mi, modèle Nidhöggr;arme;super_rare;16;4;4;2;burn|shatter;ATQ +16 % · PV +4 % · VIT +4 %
+ONEPIECE:fruit-moku-moku-no-mi;ONEPIECE;Moku Moku no Mi;arme;legendary;23;8;7;3;mirror_step|poison|sever;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-suna-suna-no-mi;ONEPIECE;Suna Suna no Mi;arme;legendary;21;8;8;3;thread_bind|slow|fury;ATQ +21 % · PV +8 % · VIT +8 %
+ONEPIECE:fruit-mera-mera-no-mi;ONEPIECE;Mera Mera no Mi;arme;legendary;23;8;7;3;nova|burn|shatter;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-goro-goro-no-mi;ONEPIECE;Goro Goro no Mi;arme;divine;29;11;9;4;storm|burn|fury|pierce;ATQ +29 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-hie-hie-no-mi;ONEPIECE;Hie Hie no Mi;arme;divine;29;11;9;4;chain_jail|stasis|fury|pierce;ATQ +29 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-yami-yami-no-mi;ONEPIECE;Yami Yami no Mi;arme;divine;29;11;10;4;soul_swap|silence|stasis|pierce;ATQ +29 % · PV +11 % · VIT +10 %
+ONEPIECE:fruit-pika-pika-no-mi;ONEPIECE;Pika Pika no Mi;arme;divine;29;11;9;4;time_accel|veil|siphon|pierce;ATQ +29 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-magu-magu-no-mi;ONEPIECE;Magu Magu no Mi;arme;divine;30;11;9;4;nova|burn|sever|pierce;ATQ +30 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-susu-susu-no-mi;ONEPIECE;Susu Susu no Mi;arme;legendary;21;8;7;3;veil|fury|poison;ATQ +21 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-numa-numa-no-mi;ONEPIECE;Numa Numa no Mi;arme;divine;30;11;9;4;devour|veil|sever|pierce;ATQ +30 % · PV +11 % · VIT +9 %
+ONEPIECE:fruit-gasu-gasu-no-mi;ONEPIECE;Gasu Gasu no Mi;arme;legendary;21;8;7;3;venom_bloom|poison|veil;ATQ +21 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-yuki-yuki-no-mi;ONEPIECE;Yuki Yuki no Mi;arme;legendary;23;8;7;3;stasis|sever|veil;ATQ +23 % · PV +8 % · VIT +7 %
+ONEPIECE:fruit-mori-mori-no-mi;ONEPIECE;Mori Mori no Mi;arme;legendary;21;8;8;3;thread_bind|slow|poison;ATQ +21 % · PV +8 % · VIT +8 %
+ONEPIECE:fruit-gunyo-gunyo-no-mi;ONEPIECE;Gunyo Gunyo no Mi;arme;epic;21;6;5;3;rallying|sever|veil;ATQ +21 % · PV +6 % · VIT +5 %
+ONEPIECE:fruit-akuma-no-mi;ONEPIECE;Akuma no Mi;arme;rare;11;3;3;2;torment|stasis;ATQ +11 % · PV +3 % · VIT +3 %
+NARUTO:naruto-arme-kiba-item;NARUTO;Kiba;arme;rare;12;0;1;2;shatter|sever;ATQ +12 % · VIT +1 %
+NARUTO:naruto-arme-nuibari;NARUTO;Nuibari;arme;epic;18;3;2;3;retaliate|sever|shatter;ATQ +18 % · PV +3 % · VIT +2 %
+NARUTO:naruto-arme-shibuki;NARUTO;Shibuki;arme;legendary;21;3;5;3;shatter|bleed|mark;ATQ +21 % · PV +3 % · VIT +5 %
+NARUTO:naruto-arme-kusanagi-item;NARUTO;Kusanagi;arme;super_rare;12;0;1;2;soul_cut|bleed;ATQ +12 % · VIT +1 %
+NARUTO:naruto-arme-samehada;NARUTO;Samehada;arme;legendary;23;3;4;3;barrage|pierce|sever;ATQ +23 % · PV +3 % · VIT +4 %
+NARUTO:naruto-arme-kabutowari;NARUTO;Kabutowari;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+NARUTO:naruto-arme-hiramekarei;NARUTO;Hiramekarei;arme;uncommon;8;0;0;1;bleed;ATQ +8 %
+NARUTO:naruto-arme-lance-d-anko;NARUTO;Lance d'Anko;arme;epic;20;3;3;3;sever|barrage|retaliate;ATQ +20 % · PV +3 % · VIT +3 %
+NARUTO:naruto-arme-sabre-de-sai;NARUTO;Sabre de Sai;arme;epic;20;3;2;3;shatter|retaliate|bleed;ATQ +20 % · PV +3 % · VIT +2 %
+NARUTO:naruto-arme-epee-de-darui;NARUTO;Épée de Darui;arme;common;7;0;0;1;shatter;ATQ +7 %
+NARUTO:naruto-arme-fuma-shuriken;NARUTO;Fûma shuriken;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+NARUTO:naruto-arme-kubikiribocho;NARUTO;Kubikiribōchō;arme;rare;11;1;2;2;barrage|retaliate;ATQ +11 % · PV +1 % · VIT +2 %
+NARUTO:naruto-arme-lames-d-asuma;NARUTO;Lames d'Asuma;arme;super_rare;15;0;3;2;shatter|mark;ATQ +15 % · VIT +3 %
+NARUTO:naruto-arme-shuriken-fuma;NARUTO;Shuriken Fūma;arme;divine;28;6;4;4;shatter|sever|retaliate|pierce;ATQ +28 % · PV +6 % · VIT +4 %
+NARUTO:naruto-arme-epee-de-chakra;NARUTO;Épée de Chakra;arme;common;7;0;0;1;shatter;ATQ +7 %
+NARUTO:naruto-arme-fils-de-chakra;NARUTO;Fils de chakra;arme;uncommon;8;0;0;1;shatter;ATQ +8 %
+NARUTO:naruto-arme-kunai-explosif;NARUTO;Kunai explosif;arme;super_rare;13;0;3;2;shatter|mark;ATQ +13 % · VIT +3 %
+NARUTO:naruto-arme-senbon-de-haku;NARUTO;Senbon de Haku;arme;legendary;22;3;5;3;mark|bleed|pierce;ATQ +22 % · PV +3 % · VIT +5 %
+NARUTO:naruto-arme-arc-de-kidomaru;NARUTO;Arc de Kidōmaru;arme;common;7;0;0;1;shatter;ATQ +7 %
+NARUTO:naruto-arme-biju-bomb-draft-v11;NARUTO;Bijû bomb draft;arme;common;6;0;0;1;sever;ATQ +6 %
+NARUTO:naruto-arme-eventail-gunbai;NARUTO;Éventail Gunbai;arme;common;7;0;0;1;shatter;ATQ +7 %
+NARUTO:naruto-arme-flute-de-tayuya;NARUTO;Flûte de Tayuya;arme;uncommon;8;0;1;1;barrage;ATQ +8 % · VIT +1 %
+NARUTO:naruto-arme-katana-samourai;NARUTO;Katana samouraï;arme;rare;12;1;1;2;shatter|retaliate;ATQ +12 % · PV +1 % · VIT +1 %
+NARUTO:naruto-arme-kunai-de-konoha;NARUTO;Kunai de Konoha;arme;rare;11;0;3;2;mark|shatter;ATQ +11 % · VIT +3 %
+NARUTO:naruto-arme-kunai-de-minato-item;NARUTO;Kunai de Minato;arme;rare;13;0;2;2;pierce|barrage;ATQ +13 % · VIT +2 %
+NARUTO:naruto-arme-kunai-hiraishin-item;NARUTO;Kunai Hiraishin;arme;super_rare;14;0;2;2;barrage|bleed;ATQ +14 % · VIT +2 %
+NARUTO:naruto-arme-epee-de-kusanagi;NARUTO;Épée de Kusanagi;arme;common;5;0;0;1;soul_cut;ATQ +5 %
+NARUTO:naruto-arme-epee-de-suigetsu-item;NARUTO;Épée de Suigetsu;arme;common;7;0;0;1;shatter;ATQ +7 %
+NARUTO:naruto-arme-fauchon-de-hidan-item;NARUTO;Fauchon de Hidan;arme;uncommon;8;0;0;1;sever;ATQ +8 %
+NARUTO:naruto-armure-masque-anbu-item;NARUTO;Masque ANBU;armure;super_rare;1;16;0;2;mend|purify;ATQ +1 % · PV +16 %
+NARUTO:naruto-armure-armure-de-kumo;NARUTO;Armure de Kumo;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-armure-de-suna-item;NARUTO;Armure de Suna;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-cape-de-hokage-item;NARUTO;Cape de Hokage;armure;uncommon;0;10;0;1;guardian;PV +10 %
+NARUTO:naruto-armure-cape-de-sasuke;NARUTO;Cape de Sasuke;armure;uncommon;0;10;0;1;guardian;PV +10 %
+NARUTO:naruto-armure-gilet-de-jonin;NARUTO;Gilet de jônin;armure;rare;0;11;0;2;rebuke|bastion;PV +11 %
+NARUTO:naruto-armure-masque-d-obito;NARUTO;Masque d'Obito;armure;super_rare;1;17;0;2;ward|rebuke;ATQ +1 % · PV +17 %
+NARUTO:naruto-armure-tenue-akatsuki;NARUTO;Tenue Akatsuki;armure;epic;1;22;1;3;mend|guardian|cover;ATQ +1 % · PV +22 % · VIT +1 %
+NARUTO:naruto-armure-cape-de-jiraiya;NARUTO;Cape de Jiraiya;armure;uncommon;0;10;0;1;guardian;PV +10 %
+NARUTO:naruto-armure-gilet-de-chunin;NARUTO;Gilet de Chūnin;armure;rare;0;13;0;2;purify|mend;PV +13 %
+NARUTO:naruto-armure-armure-de-madara;NARUTO;Armure de Madara;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-garde-de-kankuro;NARUTO;Garde de Kankurō;armure;rare;0;14;0;2;bastion|ward;PV +14 %
+NARUTO:naruto-armure-robe-de-l-ermite;NARUTO;Robe de l'ermite;armure;epic;1;20;1;3;purify|mend|guardian;ATQ +1 % · PV +20 % · VIT +1 %
+NARUTO:naruto-armure-tunique-de-gaara;NARUTO;Tunique de Gaara;armure;legendary;2;27;1;3;mend|rebuke|guardian;ATQ +2 % · PV +27 % · VIT +1 %
+NARUTO:naruto-armure-bouclier-de-sable;NARUTO;Bouclier de sable;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-manteau-de-hokage;NARUTO;Manteau de Hokage;armure;super_rare;1;20;0;2;bastion|ward;ATQ +1 % · PV +20 %
+NARUTO:naruto-armure-masque-de-kakashi;NARUTO;Masque de Kakashi;armure;super_rare;1;16;0;2;purify|cover;ATQ +1 % · PV +16 %
+NARUTO:naruto-armure-uniforme-des-anbu;NARUTO;Uniforme des Anbu;armure;legendary;2;24;1;3;guardian|cover|bastion;ATQ +2 % · PV +24 % · VIT +1 %
+NARUTO:naruto-armure-armure-de-samourai;NARUTO;Armure de samouraï;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-armure-dhashirama-item;NARUTO;Armure d’Hashirama;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-brassard-de-tenten;NARUTO;Brassard de Tenten;armure;uncommon;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-cape-de-lakatsuki-item;NARUTO;Cape de l’Akatsuki;armure;uncommon;0;10;0;1;guardian;PV +10 %
+NARUTO:naruto-armure-tenue-du-clan-nara;NARUTO;Tenue du clan Nara;armure;epic;1;20;1;3;purify|rebuke|mend;ATQ +1 % · PV +20 % · VIT +1 %
+NARUTO:naruto-armure-armure-de-hashirama;NARUTO;Armure de Hashirama;armure;common;0;8;0;1;guardian;PV +8 %
+NARUTO:naruto-armure-gilet-jonin-de-suna-item;NARUTO;Gilet jônin de Suna;armure;rare;0;15;0;2;cover|mend;PV +15 %
+NARUTO:naruto-armure-echarpe-du-clan-hyuga;NARUTO;Écharpe du clan Hyūga;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+NARUTO:naruto-armure-gilet-jonin-de-konoha-item;NARUTO;Gilet jônin de Konoha;armure;rare;0;11;0;2;purify|bastion;PV +11 %
+NARUTO:naruto-armure-veste-du-clan-aburame;NARUTO;Veste du clan Aburame;armure;divine;3;34;2;4;guardian|purify|ward|cover;ATQ +3 % · PV +34 % · VIT +2 %
+NARUTO:naruto-armure-tunique-du-clan-inuzuka;NARUTO;Tunique du clan Inuzuka;armure;legendary;2;27;1;3;mend|bastion|purify;ATQ +2 % · PV +27 % · VIT +1 %
+NARUTO:naruto-outil-masque-anbu;NARUTO;Masque Anbu;outil;rare;2;4;7;2;haste|slow;ATQ +2 % · PV +4 % · VIT +7 %
+NARUTO:naruto-outil-mode-ermite-v11;NARUTO;Mode Ermite;outil;super_rare;3;5;4;2;disperse|omen;ATQ +3 % · PV +5 % · VIT +4 %
+NARUTO:naruto-outil-papier-chakra;NARUTO;Papier chakra;outil;super_rare;4;5;9;2;haste|mark;ATQ +4 % · PV +5 % · VIT +9 %
+NARUTO:naruto-outil-poche-a-kunai-item;NARUTO;Poche à kunai;outil;legendary;5;9;7;3;disperse|silence|omen;ATQ +5 % · PV +9 % · VIT +7 %
+NARUTO:naruto-outil-trousse-ninja;NARUTO;Trousse ninja;outil;divine;9;11;11;4;rescue|omen|haste|pierce;ATQ +9 % · PV +11 % · VIT +11 %
+NARUTO:naruto-outil-bombe-fumigene;NARUTO;Bombe fumigène;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+NARUTO:naruto-outil-cable-de-piege;NARUTO;Câble de piège;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+NARUTO:naruto-outil-cle-de-barriere;NARUTO;Clé de barrière;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+NARUTO:naruto-outil-flute-de-melody-v11;NARUTO;Flûte de Melody;outil;rare;3;4;5;2;rescue|mark;ATQ +3 % · PV +4 % · VIT +5 %
+NARUTO:naruto-outil-gourde-de-gaara;NARUTO;Gourde de Gaara;outil;rare;3;4;5;2;mark|rescue;ATQ +3 % · PV +4 % · VIT +5 %
+NARUTO:naruto-outil-bombe-aveuglante-item;NARUTO;Bombe aveuglante;outil;common;1;2;3;1;mark;ATQ +1 % · PV +2 % · VIT +3 %
+NARUTO:naruto-outil-filets-de-chakra-item;NARUTO;Filets de chakra;outil;uncommon;1;3;5;1;haste;ATQ +1 % · PV +3 % · VIT +5 %
+NARUTO:naruto-outil-pilule-militaire-item;NARUTO;Pilule militaire;outil;epic;4;7;6;3;disperse|silence|omen;ATQ +4 % · PV +7 % · VIT +6 %
+NARUTO:naruto-outil-pochette-a-kunai;NARUTO;Pochette à kunai;outil;legendary;6;9;9;3;disperse|slow|mark;ATQ +6 % · PV +9 % · VIT +9 %
+NARUTO:naruto-outil-bandeau-de-konoha;NARUTO;Bandeau de Konoha;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+NARUTO:naruto-outil-pilule-detectrice;NARUTO;Pilule détectrice;outil;epic;4;7;7;3;slow|silence|disperse;ATQ +4 % · PV +7 % · VIT +7 %
+NARUTO:naruto-outil-collier-du-paladin-v11;NARUTO;Collier du Paladin;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+NARUTO:naruto-outil-compas-d-eclaireur;NARUTO;Compas d'éclaireur;outil;uncommon;1;3;2;1;disperse;ATQ +1 % · PV +3 % · VIT +2 %
+NARUTO:naruto-outil-eventail-de-temari;NARUTO;Éventail de Temari;outil;uncommon;1;3;2;1;disperse;ATQ +1 % · PV +3 % · VIT +2 %
+NARUTO:naruto-outil-fuinjutsu-portatif;NARUTO;Fūinjutsu portatif;outil;rare;2;4;3;2;rescue|omen;ATQ +2 % · PV +4 % · VIT +3 %
+NARUTO:naruto-outil-messager-de-konoha;NARUTO;Messager de Konoha;outil;super_rare;3;5;6;2;slow|silence;ATQ +3 % · PV +5 % · VIT +6 %
+NARUTO:naruto-outil-parchemin-explosif-item;NARUTO;Parchemin explosif;outil;super_rare;5;5;5;2;silence|disperse;ATQ +5 % · PV +5 % · VIT +5 %
+NARUTO:naruto-outil-pierre-blue-planet-v11;NARUTO;Pierre Blue Planet;outil;epic;5;7;11;3;haste|slow|mark;ATQ +5 % · PV +7 % · VIT +11 %
+NARUTO:naruto-outil-marque-de-hiraishin;NARUTO;Marque de Hiraishin;outil;rare;3;4;5;2;mark|omen;ATQ +3 % · PV +4 % · VIT +5 %
+NARUTO:naruto-outil-antennes-black-voice-v11;NARUTO;Antennes Black Voice;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+NARUTO:naruto-outil-balise-de-l-alliance;NARUTO;Balise de l'Alliance;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+NARUTO:naruto-outil-clochette-de-kakashi;NARUTO;Clochette de Kakashi;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+NARUTO:naruto-outil-contrat-des-serpents;NARUTO;Contrat des serpents;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+NARUTO:naruto-outil-sceau-de-suppression;NARUTO;Sceau de suppression;outil;legendary;5;9;9;3;disperse|haste|rescue;ATQ +5 % · PV +9 % · VIT +9 %
+NARUTO:naruto-consommable-sort-trace-v11;NARUTO;Sort Trace;consommable;legendary;0;0;0;3;rescue|purify|mend;
+NARUTO:naruto-consommable-sort-return-v11;NARUTO;Sort Return;consommable;legendary;0;0;0;3;mend|aid|ward;
+NARUTO:naruto-consommable-chakra-scelle;NARUTO;Chakra scellé;consommable;common;0;0;0;1;ward;
+NARUTO:naruto-consommable-ration-d-anbu;NARUTO;Ration d'Anbu;consommable;super_rare;0;0;0;2;rallying|ward;
+NARUTO:naruto-consommable-pilule-de-soin;NARUTO;Pilule de soin;consommable;rare;0;0;0;2;rescue|ward;
+NARUTO:naruto-consommable-soin-de-kabuto;NARUTO;Soin de Kabuto;consommable;epic;0;0;0;3;rescue|rallying|haste;
+NARUTO:naruto-consommable-sort-accompany-v11;NARUTO;Sort Accompany;consommable;legendary;0;0;0;3;aid|purify|mend;
+NARUTO:naruto-consommable-ration-de-ninja;NARUTO;Ration de ninja;consommable;super_rare;0;0;0;2;purify|ward;
+NARUTO:naruto-consommable-bandages-d-iruka;NARUTO;Bandages d'Iruka;consommable;common;0;0;0;1;rescue;
+NARUTO:naruto-consommable-grenade-de-garde-v11;NARUTO;Grenade de garde;consommable;uncommon;0;0;0;1;haste;
+NARUTO:naruto-consommable-cachet-de-kankuro;NARUTO;Cachet de Kankurō;consommable;common;0;0;0;1;rallying;
+NARUTO:naruto-consommable-cendre-aveuglante;NARUTO;Cendre aveuglante;consommable;common;0;0;0;1;haste;
+NARUTO:naruto-consommable-recharge-de-sceau;NARUTO;Recharge de sceau;consommable;super_rare;0;0;0;2;aid|rallying;
+NARUTO:naruto-consommable-souffle-de-l-ange-v11;NARUTO;Souffle de l'Ange;consommable;divine;0;0;0;4;purify|rallying|haste|mend;
+NARUTO:naruto-consommable-comprime-de-chakra;NARUTO;Comprimé de chakra;consommable;uncommon;0;0;0;1;rescue;
+NARUTO:naruto-consommable-fumigene-de-konoha;NARUTO;Fumigène de Konoha;consommable;uncommon;0;0;0;1;rescue;
+NARUTO:naruto-consommable-onguent-de-shizune;NARUTO;Onguent de Shizune;consommable;uncommon;0;0;0;1;haste;
+NARUTO:naruto-consommable-parchemin-explosif;NARUTO;Parchemin explosif;consommable;uncommon;0;0;0;1;purify;
+NARUTO:naruto-consommable-pilules-militaires;NARUTO;Pilules militaires;consommable;rare;0;0;0;2;haste|ward;
+NARUTO:naruto-consommable-poudre-d-explosion;NARUTO;Poudre d'explosion;consommable;rare;0;0;0;2;ward|haste;
+NARUTO:naruto-consommable-antidote-de-tsunade;NARUTO;Antidote de Tsunade;consommable;common;0;0;0;1;mend;
+NARUTO:naruto-consommable-pilule-des-akimichi;NARUTO;Pilule des Akimichi;consommable;rare;0;0;0;2;rallying|haste;
+NARUTO:naruto-consommable-remede-de-l-alliance;NARUTO;Remède de l'Alliance;consommable;epic;0;0;0;3;mend|aid|ward;
+NARUTO:naruto-consommable-solution-anti-poison;NARUTO;Solution anti-poison;consommable;epic;0;0;0;3;poison|aid|ward;
+NARUTO:naruto-consommable-recharge-de-parchemin;NARUTO;Recharge de parchemin;consommable;super_rare;0;0;0;2;purify|rallying;
+NARUTO:naruto-consommable-bandelette-de-guerison;NARUTO;Bandelette de guérison;consommable;common;0;0;0;1;mend;
+NARUTO:naruto-consommable-baume-du-clan-akimichi;NARUTO;Baume du clan Akimichi;consommable;common;0;0;0;1;rescue;
+NARUTO:naruto-consommable-eau-thermale-de-konoha;NARUTO;Eau thermale de Konoha;consommable;uncommon;0;0;0;1;rescue;
+NARUTO:naruto-consommable-poudre-de-substitution;NARUTO;Poudre de substitution;consommable;rare;0;0;0;2;ward|aid;
+HXH:hxh-arme-lames-de-ben;HXH;Lames de Ben;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+HXH:hxh-arme-lance-de-goz;HXH;Lance de Goz;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+HXH:hxh-arme-canne-de-ging-item;HXH;Canne de Ging;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+HXH:hxh-arme-epee-de-verite;HXH;Épée de Vérité;arme;common;7;0;0;1;shatter;ATQ +7 %
+HXH:hxh-arme-pieces-de-gotoh;HXH;Pièces de Gotoh;arme;uncommon;9;0;0;1;pierce;ATQ +9 %
+HXH:hxh-arme-toupies-de-gido;HXH;Toupies de Gido;arme;rare;12;1;1;2;retaliate|pierce;ATQ +12 % · PV +1 % · VIT +1 %
+HXH:hxh-arme-fusil-de-yorknew;HXH;Fusil de Yorknew;arme;uncommon;9;0;0;1;bleed;ATQ +9 %
+HXH:hxh-arme-yo-yos-de-killua;HXH;Yo-yos de Killua;arme;rare;12;0;1;2;bleed|sever;ATQ +12 % · VIT +1 %
+HXH:hxh-arme-ciseaux-de-binolt;HXH;Ciseaux de Binolt;arme;common;6;0;0;1;bleed;ATQ +6 %
+HXH:hxh-arme-sabre-de-nobunaga;HXH;Sabre de Nobunaga;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+HXH:hxh-arme-aiguilles-d-illumi;HXH;Aiguilles d'Illumi;arme;common;6;0;0;1;bleed;ATQ +6 %
+HXH:hxh-arme-eventail-de-kalluto;HXH;Éventail de Kalluto;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+HXH:hxh-arme-parapluie-de-feitan-item;HXH;Parapluie de Feitan;arme;uncommon;8;0;0;1;shatter;ATQ +8 %
+HXH:hxh-arme-canne-a-peche-de-gon;HXH;Canne à pêche de Gon;arme;common;6;0;0;1;sever;ATQ +6 %
+HXH:hxh-arme-confettis-de-kalluto;HXH;Confettis de Kalluto;arme;common;6;0;1;1;barrage;ATQ +6 % · VIT +1 %
+HXH:hxh-arme-pistolet-de-pakunoda;HXH;Pistolet de Pakunoda;arme;uncommon;9;0;0;1;sever;ATQ +9 %
+HXH:hxh-arme-sabre-du-garde-royal;HXH;Sabre du garde royal;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+HXH:hxh-arme-doubles-sabres-de-bois;HXH;Doubles sabres de bois;arme;common;7;0;0;1;shatter;ATQ +7 %
+HXH:hxh-arme-grand-calumet-de-morel;HXH;Grand calumet de Morel;arme;uncommon;7;0;2;1;mark;ATQ +7 % · VIT +2 %
+HXH:hxh-arme-pistolet-des-gardes-kakin;HXH;Pistolet des gardes Kakin;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+HXH:hxh-arme-cartes-coupantes-de-hisoka;HXH;Cartes coupantes de Hisoka;arme;common;6;0;0;1;sever;ATQ +6 %
+HXH:hxh-arme-couteau-du-candidat-hunter;HXH;Couteau du candidat Hunter;arme;common;7;0;0;1;shatter;ATQ +7 %
+HXH:hxh-arme-ballon-de-dodgeball-de-razor;HXH;Ballon de dodgeball de Razor;arme;common;7;0;0;1;pierce;ATQ +7 %
+HXH:hxh-arme-fouets-electriques-de-riehlvelt;HXH;Fouets électriques de Riehlvelt;arme;common;6;0;0;1;shatter;ATQ +6 %
+HXH:hxh-arme-fusil-des-mafieux-du-black-whale;HXH;Fusil des mafieux du Black Whale;arme;uncommon;9;0;0;1;sever;ATQ +9 %
+HXH:hxh-arme-fusil-de-la-brigade-de-surveillance;HXH;Fusil de la Brigade de surveillance;arme;common;8;0;0;1;pierce;ATQ +8 %
+HXH:hxh-editorial-arme-lame-du-relais;HXH;Lame du relais;arme;epic;20;3;2;3;shatter|retaliate|bleed;ATQ +20 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-arme-baton-du-relais;HXH;Bâton du relais;arme;rare;11;1;1;2;sever|retaliate;ATQ +11 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-arc-du-relais;HXH;Arc du relais;arme;rare;14;0;1;2;pierce|shatter;ATQ +14 % · VIT +1 %
+HXH:hxh-editorial-arme-marteau-du-relais;HXH;Marteau du relais;arme;legendary;23;4;3;3;sever|retaliate|shatter;ATQ +23 % · PV +4 % · VIT +3 %
+HXH:hxh-editorial-arme-lance-du-relais;HXH;Lance du relais;arme;epic;21;3;3;3;retaliate|pierce|barrage;ATQ +21 % · PV +3 % · VIT +3 %
+HXH:hxh-editorial-arme-dague-du-relais;HXH;Dague du relais;arme;super_rare;15;0;3;2;mark|shatter;ATQ +15 % · VIT +3 %
+HXH:hxh-editorial-arme-arbalete-du-relais;HXH;Arbalète du relais;arme;rare;13;1;1;2;retaliate|pierce;ATQ +13 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-sabre-du-relais;HXH;Sabre du relais;arme;divine;30;5;6;4;shatter|bleed|mark|pierce;ATQ +30 % · PV +5 % · VIT +6 %
+HXH:hxh-editorial-arme-fronde-du-relais;HXH;Fronde du relais;arme;super_rare;14;0;2;2;barrage|shatter;ATQ +14 % · VIT +2 %
+HXH:hxh-editorial-arme-hache-du-relais;HXH;Hache du relais;arme;super_rare;15;1;1;2;retaliate|shatter;ATQ +15 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-tonfa-du-relais;HXH;Tonfa du relais;arme;divine;29;5;7;4;bleed|mark|pierce|echo;ATQ +29 % · PV +5 % · VIT +7 %
+HXH:hxh-editorial-arme-fauchon-du-relais;HXH;Fauchon du relais;arme;super_rare;14;0;3;2;mark|pierce;ATQ +14 % · VIT +3 %
+HXH:hxh-editorial-arme-javelot-du-relais;HXH;Javelot du relais;arme;epic;18;3;3;3;sever|barrage|retaliate;ATQ +18 % · PV +3 % · VIT +3 %
+HXH:hxh-editorial-arme-epieu-du-relais;HXH;Épieu du relais;arme;super_rare;13;1;1;2;sever|retaliate;ATQ +13 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-glaive-du-relais;HXH;Glaive du relais;arme;super_rare;13;0;4;2;barrage|mark;ATQ +13 % · VIT +4 %
+HXH:hxh-editorial-arme-masse-du-relais;HXH;Masse du relais;arme;legendary;24;4;3;3;pierce|sever|retaliate;ATQ +24 % · PV +4 % · VIT +3 %
+HXH:hxh-editorial-arme-lame-de-lelan;HXH;Lame de l’élan;arme;epic;21;2;4;3;shatter|mark|pierce;ATQ +21 % · PV +2 % · VIT +4 %
+HXH:hxh-editorial-arme-baton-de-lelan;HXH;Bâton de l’élan;arme;rare;11;1;1;2;retaliate|shatter;ATQ +11 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-arc-de-lelan;HXH;Arc de l’élan;arme;rare;12;1;1;2;bleed|retaliate;ATQ +12 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-marteau-de-lelan;HXH;Marteau de l’élan;arme;legendary;24;3;5;3;shatter|mark|pierce;ATQ +24 % · PV +3 % · VIT +5 %
+HXH:hxh-editorial-arme-lance-de-lelan;HXH;Lance de l’élan;arme;epic;20;3;2;3;bleed|retaliate|shatter;ATQ +20 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-arme-dague-de-lelan;HXH;Dague de l’élan;arme;rare;12;1;1;2;retaliate|sever;ATQ +12 % · PV +1 % · VIT +1 %
+HXH:hxh-editorial-arme-arbalete-de-lelan;HXH;Arbalète de l’élan;arme;rare;14;0;2;2;barrage|pierce;ATQ +14 % · VIT +2 %
+HXH:hxh-editorial-arme-sabre-de-lelan;HXH;Sabre de l’élan;arme;legendary;24;3;5;3;shatter|mark|pierce;ATQ +24 % · PV +3 % · VIT +5 %
+HXH:hxh-editorial-arme-fronde-de-lelan;HXH;Fronde de l’élan;arme;super_rare;14;1;1;2;pierce|retaliate;ATQ +14 % · PV +1 % · VIT +1 %
+HXH:hxh-armure-cape-d-hisoka;HXH;Cape d'Hisoka;armure;common;0;8;0;1;guardian;PV +8 %
+HXH:hxh-armure-blouson-de-gon;HXH;Blouson de Gon;armure;common;0;6;0;1;bastion;PV +6 %
+HXH:hxh-armure-veste-de-morel;HXH;Veste de Morel;armure;rare;0;16;0;2;ward|guardian;PV +16 %
+HXH:hxh-armure-manteau-de-zeno;HXH;Manteau de Zeno;armure;uncommon;0;10;0;1;guardian;PV +10 %
+HXH:hxh-armure-robe-de-biscuit;HXH;Robe de Biscuit;armure;rare;0;13;0;2;rebuke|mend;PV +13 %
+HXH:hxh-armure-bandages-de-machi;HXH;Bandages de Machi;armure;common;0;8;0;1;rescue;PV +8 %
+HXH:hxh-armure-echarpe-de-melody;HXH;Écharpe de Melody;armure;common;0;6;0;1;purify;PV +6 %
+HXH:hxh-armure-protection-de-kite;HXH;Protection de Kite;armure;uncommon;0;8;0;1;guardian;PV +8 %
+HXH:hxh-armure-plastron-de-knuckle;HXH;Plastron de Knuckle;armure;uncommon;0;10;0;1;guardian;PV +10 %
+HXH:hxh-armure-carapace-chimera-ant;HXH;Carapace Chimera Ant;armure;common;0;6;0;1;purify;PV +6 %
+HXH:hxh-armure-epaulieres-de-feitan;HXH;Épaulières de Feitan;armure;common;0;6;0;1;rebuke;PV +6 %
+HXH:hxh-armure-manchettes-de-killua;HXH;Manchettes de Killua;armure;uncommon;0;11;0;1;ward;PV +11 %
+HXH:hxh-armure-tenue-d-examen-hunter;HXH;Tenue d'examen Hunter;armure;rare;0;11;0;2;purify|bastion;PV +11 %
+HXH:hxh-armure-bracelet-de-la-brigade;HXH;Bracelet de la Brigade;armure;common;0;8;0;1;rebuke;PV +8 %
+HXH:hxh-armure-garde-de-l-arene-celeste;HXH;Garde de l'arène céleste;armure;uncommon;0;8;0;1;guardian;PV +8 %
+HXH:hxh-armure-manteau-du-gardien-royal;HXH;Manteau du gardien royal;armure;uncommon;0;12;0;1;cover;PV +12 %
+HXH:hxh-armure-bottes-de-l-arene-celeste;HXH;Bottes de l'arène céleste;armure;common;0;6;0;1;rebuke;PV +6 %
+HXH:hxh-armure-coiffe-du-roi-des-fourmis;HXH;Coiffe du Roi des fourmis;armure;common;0;6;0;1;bastion;PV +6 %
+HXH:hxh-armure-armure-de-palm-transformee;HXH;Armure de Palm transformée;armure;common;0;8;0;1;guardian;PV +8 %
+HXH:hxh-armure-combinaison-du-black-whale;HXH;Combinaison du Black Whale;armure;common;0;8;0;1;mend;PV +8 %
+HXH:hxh-armure-gilet-de-securite-de-kakin;HXH;Gilet de sécurité de Kakin;armure;uncommon;0;11;0;1;ward;PV +11 %
+HXH:hxh-armure-protection-de-greed-island;HXH;Protection de Greed Island;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+HXH:hxh-armure-armure-de-la-mafia-nostrade;HXH;Armure de la mafia Nostrade;armure;common;0;8;0;1;guardian;PV +8 %
+HXH:hxh-armure-manteau-du-president-hunter;HXH;Manteau du président Hunter;armure;uncommon;0;12;0;1;mend;PV +12 %
+HXH:hxh-armure-gilet-de-securite-de-yorknew;HXH;Gilet de sécurité de Yorknew;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+HXH:hxh-armure-costume-de-la-brigade-fantome;HXH;Costume de la Brigade Fantôme;armure;common;0;6;0;1;purify;PV +6 %
+HXH:hxh-armure-uniforme-de-la-famille-zoldyck;HXH;Uniforme de la famille Zoldyck;armure;rare;0;14;0;2;ward|guardian;PV +14 %
+HXH:hxh-armure-protection-des-princes-de-kakin;HXH;Protection des princes de Kakin;armure;uncommon;0;8;0;1;purify;PV +8 %
+HXH:hxh-armure-veste-d-explorateur-de-greed-island;HXH;Veste d'explorateur de Greed Island;armure;rare;0;15;0;2;bastion|cover;PV +15 %
+HXH:hxh-armure-tenue-d-examen-hunter-ajustee-de-hxh;HXH;Tenue d'examen Hunter · ajustée de HXH;armure;rare;0;14;0;2;bastion|ward;PV +14 %
+HXH:hxh-editorial-armure-plastron-du-relais;HXH;Plastron du relais;armure;legendary;2;27;1;3;guardian|cover|bastion;ATQ +2 % · PV +27 % · VIT +1 %
+HXH:hxh-editorial-armure-gants-du-relais;HXH;Gants du relais;armure;epic;1;26;1;3;ward|rebuke|mend;ATQ +1 % · PV +26 % · VIT +1 %
+HXH:hxh-editorial-armure-manteau-du-relais;HXH;Manteau du relais;armure;legendary;2;27;1;3;rebuke|guardian|cover;ATQ +2 % · PV +27 % · VIT +1 %
+HXH:hxh-editorial-armure-brassards-du-relais;HXH;Brassards du relais;armure;super_rare;1;14;0;2;bastion|purify;ATQ +1 % · PV +14 %
+HXH:hxh-editorial-armure-garde-du-relais;HXH;Garde du relais;armure;epic;1;20;1;3;bastion|mend|guardian;ATQ +1 % · PV +20 % · VIT +1 %
+HXH:hxh-editorial-armure-veste-du-relais;HXH;Veste du relais;armure;divine;3;34;2;4;guardian|bastion|purify|ward;ATQ +3 % · PV +34 % · VIT +2 %
+HXH:hxh-editorial-armure-cuirasse-du-relais;HXH;Cuirasse du relais;armure;super_rare;1;21;0;2;cover|mend;ATQ +1 % · PV +21 %
+HXH:hxh-editorial-armure-epaulieres-du-relais;HXH;Épaulières du relais;armure;super_rare;1;14;0;2;bastion|guardian;ATQ +1 % · PV +14 %
+HXH:hxh-editorial-armure-bottes-du-relais;HXH;Bottes du relais;armure;rare;0;13;0;2;purify|mend;PV +13 %
+HXH:hxh-editorial-armure-casque-du-relais;HXH;Casque du relais;armure;super_rare;1;19;0;2;cover|purify;ATQ +1 % · PV +19 %
+HXH:hxh-editorial-armure-bouclier-du-relais;HXH;Bouclier du relais;armure;rare;0;13;0;2;guardian|purify;PV +13 %
+HXH:hxh-editorial-armure-protege-bras-du-relais;HXH;Protège-bras du relais;armure;legendary;2;26;1;3;guardian|mend|cover;ATQ +2 % · PV +26 % · VIT +1 %
+HXH:hxh-editorial-armure-cape-du-relais;HXH;Cape du relais;armure;super_rare;1;20;0;2;guardian|ward;ATQ +1 % · PV +20 %
+HXH:hxh-editorial-armure-ceinture-du-relais;HXH;Ceinture du relais;armure;super_rare;1;16;0;2;rebuke|mend;ATQ +1 % · PV +16 %
+HXH:hxh-editorial-armure-jambieres-du-relais;HXH;Jambières du relais;armure;epic;1;21;1;3;purify|bastion|ward;ATQ +1 % · PV +21 % · VIT +1 %
+HXH:hxh-editorial-armure-tunique-du-relais;HXH;Tunique du relais;armure;divine;3;34;2;4;rebuke|cover|bastion|ward;ATQ +3 % · PV +34 % · VIT +2 %
+HXH:hxh-editorial-armure-plastron-de-lelan;HXH;Plastron de l’élan;armure;legendary;2;27;1;3;guardian|rebuke|mend;ATQ +2 % · PV +27 % · VIT +1 %
+HXH:hxh-editorial-armure-gants-de-lelan;HXH;Gants de l’élan;armure;super_rare;1;19;0;2;mend|purify;ATQ +1 % · PV +19 %
+HXH:hxh-editorial-armure-manteau-de-lelan;HXH;Manteau de l’élan;armure;epic;1;24;1;3;guardian|purify|ward;ATQ +1 % · PV +24 % · VIT +1 %
+HXH:hxh-editorial-armure-brassards-de-lelan;HXH;Brassards de l’élan;armure;rare;0;13;0;2;cover|rebuke;PV +13 %
+HXH:hxh-editorial-armure-garde-de-lelan;HXH;Garde de l’élan;armure;epic;1;20;1;3;purify|rebuke|mend;ATQ +1 % · PV +20 % · VIT +1 %
+HXH:hxh-outil-carte-book-item;HXH;Carte Book;outil;rare;2;4;6;2;omen|haste;ATQ +2 % · PV +4 % · VIT +6 %
+HXH:hxh-outil-carte-trace;HXH;Carte Trace;outil;super_rare;3;5;7;2;haste|rescue;ATQ +3 % · PV +5 % · VIT +7 %
+HXH:hxh-outil-carte-return;HXH;Carte Return;outil;super_rare;4;5;9;2;mark|haste;ATQ +4 % · PV +5 % · VIT +9 %
+HXH:hxh-outil-chaine-de-vol;HXH;Chaîne de vol;outil;super_rare;4;5;7;2;mark|silence;ATQ +4 % · PV +5 % · VIT +7 %
+HXH:hxh-outil-chaine-prison;HXH;Chaîne Prison;outil;epic;4;7;9;3;silence|omen|haste;ATQ +4 % · PV +7 % · VIT +9 %
+HXH:hxh-outil-licence-hunter;HXH;Licence Hunter;outil;legendary;5;9;7;3;silence|disperse|omen;ATQ +5 % · PV +9 % · VIT +7 %
+HXH:hxh-outil-carte-accompany;HXH;Carte Accompany;outil;rare;3;4;6;2;silence|mark;ATQ +3 % · PV +4 % · VIT +6 %
+HXH:hxh-outil-flute-de-melody;HXH;Flûte de Melody;outil;epic;5;7;8;3;rescue|mark|silence;ATQ +5 % · PV +7 % · VIT +8 %
+HXH:hxh-outil-carte-risky-dice-item;HXH;Carte Risky Dice;outil;super_rare;3;5;4;2;disperse|omen;ATQ +3 % · PV +5 % · VIT +4 %
+HXH:hxh-outil-carte-blue-planet-item;HXH;Carte Blue Planet;outil;rare;2;4;6;2;haste|omen;ATQ +2 % · PV +4 % · VIT +6 %
+HXH:hxh-outil-bague-greed-island;HXH;Bague Greed Island;outil;rare;2;4;6;2;omen|haste;ATQ +2 % · PV +4 % · VIT +6 %
+HXH:hxh-outil-carte-greed-island-item;HXH;Carte Greed Island;outil;rare;2;4;4;2;silence|disperse;ATQ +2 % · PV +4 % · VIT +4 %
+HXH:hxh-outil-chaine-de-guerison;HXH;Chaîne de guérison;outil;super_rare;3;5;5;2;rescue|slow;ATQ +3 % · PV +5 % · VIT +5 %
+HXH:hxh-outil-chaine-du-jugement;HXH;Chaîne du Jugement;outil;super_rare;3;5;5;2;chain_jail|slow;ATQ +3 % · PV +5 % · VIT +5 %
+HXH:hxh-outil-collier-du-paladin;HXH;Collier du Paladin;outil;epic;4;7;8;3;omen|haste|rescue;ATQ +4 % · PV +7 % · VIT +8 %
+HXH:hxh-outil-pierre-blue-planet;HXH;Pierre Blue Planet;outil;divine;9;11;11;4;haste|omen|rescue|pierce;ATQ +9 % · PV +11 % · VIT +11 %
+HXH:hxh-outil-intercom-de-genthru-item;HXH;Intercom de Genthru;outil;legendary;6;9;9;3;rescue|slow|mark;ATQ +6 % · PV +9 % · VIT +9 %
+HXH:hxh-outil-aspirateur-deme-chan;HXH;Aspirateur Deme-chan;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+HXH:hxh-outil-carte-magnetic-force-item;HXH;Carte Magnetic Force;outil;rare;2;4;7;2;silence|haste;ATQ +2 % · PV +4 % · VIT +7 %
+HXH:hxh-outil-ring-de-greed-island-item;HXH;Ring de Greed Island;outil;divine;9;11;12;4;haste|rescue|slow|pierce;ATQ +9 % · PV +11 % · VIT +12 %
+HXH:hxh-outil-carte-de-localisation;HXH;Carte de localisation;outil;rare;2;4;6;2;haste|rescue;ATQ +2 % · PV +4 % · VIT +6 %
+HXH:hxh-outil-livre-de-greed-island;HXH;Livre de Greed Island;outil;legendary;6;9;11;3;mark|omen|haste;ATQ +6 % · PV +9 % · VIT +11 %
+HXH:hxh-outil-chaine-de-radiesthesie;HXH;Chaîne de radiesthésie;outil;super_rare;4;5;6;2;disperse|mark;ATQ +4 % · PV +5 % · VIT +6 %
+HXH:hxh-outil-chaines-de-radiesthesie;HXH;Chaînes de radiesthésie;outil;epic;5;7;8;3;slow|rescue|mark;ATQ +5 % · PV +7 % · VIT +8 %
+HXH:hxh-outil-grande-protection-d-aura;HXH;Grande protection d'aura;outil;epic;4;7;9;3;slow|omen|haste;ATQ +4 % · PV +7 % · VIT +9 %
+HXH:hxh-outil-carte-breath-of-archangel-item;HXH;Carte Breath of Archangel;outil;rare;3;4;4;2;silence|rescue;ATQ +3 % · PV +4 % · VIT +4 %
+HXH:hxh-outil-livre-du-joueur-greed-island;HXH;Livre du joueur Greed Island;outil;legendary;6;9;9;3;omen|mark|silence;ATQ +6 % · PV +9 % · VIT +9 %
+HXH:hxh-outil-carte-d-entree-de-greed-island;HXH;Carte d'entrée de Greed Island;outil;rare;2;4;6;2;omen|haste;ATQ +2 % · PV +4 % · VIT +6 %
+HXH:hxh-editorial-outil-boussole-du-relais;HXH;Boussole du relais;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+HXH:hxh-editorial-outil-lentille-du-relais;HXH;Lentille du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-outil-sifflet-du-relais;HXH;Sifflet du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-outil-balise-du-relais;HXH;Balise du relais;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+HXH:hxh-editorial-outil-parchemin-du-relais;HXH;Parchemin du relais;outil;uncommon;3;3;4;1;mark;ATQ +3 % · PV +3 % · VIT +4 %
+HXH:hxh-editorial-outil-corde-du-relais;HXH;Corde du relais;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+HXH:hxh-editorial-outil-grapin-du-relais;HXH;Grapin du relais;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+HXH:hxh-editorial-outil-insigne-du-relais;HXH;Insigne du relais;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-outil-trousse-du-relais;HXH;Trousse du relais;outil;uncommon;1;3;2;1;rescue;ATQ +1 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-outil-sceau-du-relais;HXH;Sceau du relais;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+HXH:hxh-editorial-outil-chronometre-du-relais;HXH;Chronomètre du relais;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+HXH:hxh-editorial-outil-eclaireur-du-relais;HXH;Éclaireur du relais;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+HXH:hxh-editorial-outil-bracelet-du-relais;HXH;Bracelet du relais;outil;common;0;4;1;1;disperse;PV +4 % · VIT +1 %
+HXH:hxh-editorial-outil-miroir-du-relais;HXH;Miroir du relais;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+HXH:hxh-editorial-outil-carte-du-relais;HXH;Carte du relais;outil;common;0;2;2;1;silence;PV +2 % · VIT +2 %
+HXH:hxh-editorial-outil-carnet-du-relais;HXH;Carnet du relais;outil;common;0;2;1;1;disperse;PV +2 % · VIT +1 %
+HXH:hxh-editorial-outil-boussole-de-lelan;HXH;Boussole de l’élan;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+HXH:hxh-editorial-outil-lentille-de-lelan;HXH;Lentille de l’élan;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+HXH:hxh-editorial-outil-sifflet-de-lelan;HXH;Sifflet de l’élan;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+HXH:hxh-editorial-outil-balise-de-lelan;HXH;Balise de l’élan;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+HXH:hxh-editorial-outil-parchemin-de-lelan;HXH;Parchemin de l’élan;outil;uncommon;2;3;3;1;slow;ATQ +2 % · PV +3 % · VIT +3 %
+HXH:hxh-editorial-outil-corde-de-lelan;HXH;Corde de l’élan;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+HXH:hxh-editorial-outil-grapin-de-lelan;HXH;Grapin de l’élan;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+HXH:hxh-consommable-sort-trace;HXH;Sort Trace;consommable;rare;0;0;0;2;rescue|purify;
+HXH:hxh-consommable-sort-return;HXH;Sort Return;consommable;uncommon;0;0;0;1;mend;
+HXH:hxh-consommable-patch-d-aura;HXH;Patch d'aura;consommable;common;0;0;0;1;aid;
+HXH:hxh-consommable-sort-accompany;HXH;Sort Accompany;consommable;uncommon;0;0;0;1;aid;
+HXH:hxh-consommable-repas-de-komugi;HXH;Repas de Komugi;consommable;uncommon;0;0;0;1;ward;
+HXH:hxh-consommable-grenade-de-garde;HXH;Grenade de garde;consommable;common;0;0;0;1;haste;
+HXH:hxh-consommable-bandages-de-machi;HXH;Bandages de Machi;consommable;common;0;0;0;1;rescue;
+HXH:hxh-consommable-potion-de-biscuit;HXH;Potion de Biscuit;consommable;uncommon;0;0;0;1;mend;
+HXH:hxh-consommable-souffle-de-l-ange;HXH;Souffle de l'Ange;consommable;rare;0;0;0;2;purify|rallying;
+HXH:hxh-consommable-spray-anti-poison;HXH;Spray anti-poison;consommable;rare;0;0;0;2;poison|haste;
+HXH:hxh-consommable-charge-d-aura-de-gon;HXH;Charge d'aura de Gon;consommable;common;0;0;0;1;ward;
+HXH:hxh-consommable-stimulant-de-knuckle;HXH;Stimulant de Knuckle;consommable;rare;0;0;0;2;purify|mend;
+HXH:hxh-consommable-gobelet-d-eau-de-wing;HXH;Gobelet d'eau de Wing;consommable;common;0;0;0;1;haste;
+HXH:hxh-consommable-ration-du-black-whale;HXH;Ration du Black Whale;consommable;uncommon;0;0;0;1;haste;
+HXH:hxh-consommable-carte-de-teleportation;HXH;Carte de téléportation;consommable;common;0;0;0;1;haste;
+HXH:hxh-consommable-antidote-du-garde-royal;HXH;Antidote du garde royal;consommable;common;0;0;0;1;aid;
+HXH:hxh-consommable-boisson-de-tonification;HXH;Boisson de tonification;consommable;common;0;0;0;1;haste;
+HXH:hxh-consommable-kit-de-soins-des-zoldyck;HXH;Kit de soins des Zoldyck;consommable;common;0;0;0;1;rescue;
+HXH:hxh-consommable-poudre-de-fumee-de-morel;HXH;Poudre de fumée de Morel;consommable;uncommon;0;0;0;1;purify;
+HXH:hxh-consommable-rose-miniature-de-netero;HXH;Rose miniature de Netero;consommable;uncommon;0;0;0;1;ward;
+HXH:hxh-consommable-soin-de-l-equipe-de-kite;HXH;Soin de l'équipe de Kite;consommable;uncommon;0;0;0;1;rescue;
+HXH:hxh-consommable-trousse-de-soin-de-kakin;HXH;Trousse de soin de Kakin;consommable;rare;0;0;0;2;rescue|aid;
+HXH:hxh-consommable-potion-de-l-arene-celeste;HXH;Potion de l'arène céleste;consommable;uncommon;0;0;0;1;aid;
+HXH:hxh-consommable-ration-d-eclaireur-hunter;HXH;Ration d'éclaireur Hunter;consommable;uncommon;0;0;0;1;rescue;
+HXH:hxh-consommable-recharge-de-la-carte-return;HXH;Recharge de la carte Return;consommable;uncommon;0;0;0;1;rallying;
+HXH:hxh-consommable-cachet-du-medecin-de-l-arene;HXH;Cachet du médecin de l'arène;consommable;common;0;0;0;1;aid;
+HXH:hxh-consommable-carte-de-soin-de-greed-island;HXH;Carte de soin de Greed Island;consommable;common;0;0;0;1;rescue;
+HXH:hxh-consommable-nourriture-de-l-examen-hunter;HXH;Nourriture de l'examen Hunter;consommable;common;0;0;0;1;aid;
+HXH:hxh-consommable-cartes-de-greed-island-consommables;HXH;Cartes de Greed Island consommables;consommable;common;0;0;0;1;mend;
+HXH:hxh-editorial-consommable-baume-du-relais;HXH;Baume du relais;consommable;rare;0;0;0;2;rescue|haste;
+HXH:hxh-editorial-consommable-infusion-du-relais;HXH;Infusion du relais;consommable;epic;0;0;0;3;mend|rescue|purify;
+HXH:hxh-editorial-consommable-ration-du-relais;HXH;Ration du relais;consommable;legendary;0;0;0;3;haste|ward|rallying;
+HXH:hxh-editorial-consommable-bandage-du-relais;HXH;Bandage du relais;consommable;rare;0;0;0;2;rescue|mend;
+HXH:hxh-editorial-consommable-elixir-du-relais;HXH;Élixir du relais;consommable;super_rare;0;0;0;2;ward|rallying;
+HXH:hxh-editorial-consommable-poudre-du-relais;HXH;Poudre du relais;consommable;epic;0;0;0;3;rallying|mend|aid;
+HXH:hxh-editorial-consommable-encens-du-relais;HXH;Encens du relais;consommable;super_rare;0;0;0;2;purify|mend;
+HXH:hxh-editorial-consommable-cristal-du-relais;HXH;Cristal du relais;consommable;super_rare;0;0;0;2;purify|mend;
+HXH:hxh-editorial-consommable-serum-du-relais;HXH;Sérum du relais;consommable;legendary;0;0;0;3;ward|rallying|haste;
+HXH:hxh-editorial-consommable-talisman-du-relais;HXH;Talisman du relais;consommable;divine;0;0;0;4;aid|rescue|purify|mend;
+HXH:hxh-editorial-consommable-charge-du-relais;HXH;Charge du relais;consommable;super_rare;0;0;0;2;rallying|aid;
+HXH:hxh-editorial-consommable-graine-du-relais;HXH;Graine du relais;consommable;super_rare;0;0;0;2;rallying|haste;
+HXH:hxh-editorial-consommable-huile-du-relais;HXH;Huile du relais;consommable;epic;0;0;0;3;aid|rallying|haste;
+HXH:hxh-editorial-consommable-breuvage-du-relais;HXH;Breuvage du relais;consommable;super_rare;0;0;0;2;aid|ward;
+HXH:hxh-editorial-consommable-remede-du-relais;HXH;Remède du relais;consommable;legendary;0;0;0;3;haste|aid|ward;
+HXH:hxh-editorial-consommable-tonique-du-relais;HXH;Tonique du relais;consommable;divine;0;0;0;4;purify|haste|rescue|mend;
+HXH:hxh-editorial-consommable-baume-de-lelan;HXH;Baume de l’élan;consommable;rare;0;0;0;2;rescue|rallying;
+HXH:hxh-editorial-consommable-infusion-de-lelan;HXH;Infusion de l’élan;consommable;epic;0;0;0;3;haste|rescue|purify;
+HXH:hxh-editorial-consommable-ration-de-lelan;HXH;Ration de l’élan;consommable;legendary;0;0;0;3;rescue|mend|aid;
+HXH:hxh-editorial-consommable-bandage-de-lelan;HXH;Bandage de l’élan;consommable;rare;0;0;0;2;rescue|rallying;
+HXH:hxh-editorial-consommable-elixir-de-lelan;HXH;Élixir de l’élan;consommable;super_rare;0;0;0;2;mend|ward;
+HXH:hxh-editorial-consommable-poudre-de-lelan;HXH;Poudre de l’élan;consommable;epic;0;0;0;3;rallying|purify|mend;
+JOJO:jojo-arme-couteaux-de-dio;JOJO;Couteaux de DIO;arme;common;5;0;0;1;reverberation;ATQ +5 %
+JOJO:jojo-arme-epee-de-bruford;JOJO;Épée de Bruford;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+JOJO:jojo-arme-marteau-de-tarkus;JOJO;Marteau de Tarkus;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+JOJO:jojo-arme-revolver-de-mista-item;JOJO;Revolver de Mista;arme;uncommon;8;0;2;1;mark;ATQ +8 % · VIT +2 %
+JOJO:jojo-arme-arbalete-de-joseph;JOJO;Arbalète de Joseph;arme;common;8;0;0;1;pierce;ATQ +8 %
+JOJO:jojo-arme-balles-de-stroheim;JOJO;Balles de Stroheim;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+JOJO:jojo-arme-hache-de-speedwagon-item;JOJO;Hache de Speedwagon;arme;uncommon;9;0;1;1;shatter;ATQ +9 % · VIT +1 %
+JOJO:jojo-arme-echarpe-de-lisa-lisa;JOJO;Écharpe de Lisa Lisa;arme;common;6;0;0;1;sever;ATQ +6 %
+JOJO:jojo-arme-chapeau-lame-de-speedwagon;JOJO;Chapeau-lame de Speedwagon;arme;common;7;0;1;1;shatter;ATQ +7 % · VIT +1 %
+JOJO:jojo-editorial-arme-lame-du-relais;JOJO;Lame du relais;arme;epic;22;2;3;3;shatter|pierce|barrage;ATQ +22 % · PV +2 % · VIT +3 %
+JOJO:jojo-editorial-arme-baton-du-relais;JOJO;Bâton du relais;arme;rare;11;1;1;2;sever|retaliate;ATQ +11 % · PV +1 % · VIT +1 %
+JOJO:jojo-editorial-arme-arc-du-relais;JOJO;Arc du relais;arme;rare;13;0;3;2;pierce|mark;ATQ +13 % · VIT +3 %
+JOJO:jojo-editorial-arme-marteau-du-relais;JOJO;Marteau du relais;arme;legendary;23;4;3;3;sever|retaliate|shatter;ATQ +23 % · PV +4 % · VIT +3 %
+JOJO:jojo-editorial-arme-lance-du-relais;JOJO;Lance du relais;arme;epic;21;3;3;3;retaliate|pierce|barrage;ATQ +21 % · PV +3 % · VIT +3 %
+JOJO:jojo-editorial-arme-dague-du-relais;JOJO;Dague du relais;arme;rare;12;0;3;2;mark|bleed;ATQ +12 % · VIT +3 %
+JOJO:jojo-editorial-arme-arbalete-du-relais;JOJO;Arbalète du relais;arme;rare;11;1;3;2;retaliate|mark;ATQ +11 % · PV +1 % · VIT +3 %
+JOJO:jojo-editorial-arme-sabre-du-relais;JOJO;Sabre du relais;arme;legendary;24;3;5;3;shatter|mark|pierce;ATQ +24 % · PV +3 % · VIT +5 %
+JOJO:jojo-editorial-arme-fronde-du-relais;JOJO;Fronde du relais;arme;super_rare;13;0;4;2;barrage|mark;ATQ +13 % · VIT +4 %
+JOJO:jojo-editorial-arme-hache-du-relais;JOJO;Hache du relais;arme;super_rare;16;1;1;2;retaliate|pierce;ATQ +16 % · PV +1 % · VIT +1 %
+JOJO:jojo-editorial-arme-tonfa-du-relais;JOJO;Tonfa du relais;arme;divine;28;5;7;4;bleed|pierce|barrage|mark;ATQ +28 % · PV +5 % · VIT +7 %
+JOJO:jojo-editorial-arme-fauchon-du-relais;JOJO;Fauchon du relais;arme;super_rare;14;0;3;2;mark|pierce;ATQ +14 % · VIT +3 %
+JOJO:jojo-armure-cape-de-pucci;JOJO;Cape de Pucci;armure;common;0;8;0;1;guardian;PV +8 %
+JOJO:jojo-armure-cape-de-rohan;JOJO;Cape de Rohan;armure;common;0;8;0;1;guardian;PV +8 %
+JOJO:jojo-armure-robe-de-trish;JOJO;Robe de Trish;armure;super_rare;1;16;0;2;rebuke|cover;ATQ +1 % · PV +16 %
+JOJO:jojo-armure-veste-d-ermes;JOJO;Veste d'Ermes;armure;epic;1;23;1;3;guardian|rebuke|mend;ATQ +1 % · PV +23 % · VIT +1 %
+JOJO:jojo-armure-gilet-de-mista;JOJO;Gilet de Mista;armure;uncommon;0;8;0;1;bastion;PV +8 %
+JOJO:jojo-armure-costume-de-kira;JOJO;Costume de Kira;armure;uncommon;0;8;0;1;purify;PV +8 %
+JOJO:jojo-armure-tenue-de-koichi;JOJO;Tenue de Koichi;armure;super_rare;1;17;0;2;purify|ward;ATQ +1 % · PV +17 %
+JOJO:jojo-armure-veste-de-josuke;JOJO;Veste de Josuke;armure;legendary;2;28;1;3;guardian|ward|rebuke;ATQ +2 % · PV +28 % · VIT +1 %
+JOJO:jojo-armure-veste-de-jotaro-item;JOJO;Veste de Jotaro;armure;legendary;2;27;1;3;rebuke|mend|guardian;ATQ +2 % · PV +27 % · VIT +1 %
+JOJO:jojo-armure-carapace-de-iggy;JOJO;Carapace de Iggy;armure;common;0;6;0;1;guardian;PV +6 %
+JOJO:jojo-armure-garde-vampirique-item;JOJO;Garde vampirique;armure;uncommon;0;10;0;1;mend;PV +10 %
+JOJO:jojo-armure-tenue-de-zeppeli;JOJO;Tenue de Zeppeli;armure;super_rare;1;16;0;2;mend|bastion;ATQ +1 % · PV +16 %
+JOJO:jojo-armure-veste-de-kakyoin;JOJO;Veste de Kakyoin;armure;divine;3;34;2;4;cover|bastion|purify|ward;ATQ +3 % · PV +34 % · VIT +2 %
+JOJO:jojo-armure-blouson-de-giorno;JOJO;Blouson de Giorno;armure;common;0;6;0;1;rebuke;PV +6 %
+JOJO:jojo-armure-blouson-de-jotaro;JOJO;Blouson de Jotaro;armure;common;0;6;0;1;rebuke;PV +6 %
+JOJO:jojo-armure-echarpe-de-caesar;JOJO;Écharpe de Caesar;armure;uncommon;0;10;0;1;cover;PV +10 %
+JOJO:jojo-armure-manteau-de-joseph;JOJO;Manteau de Joseph;armure;rare;0;13;0;2;rebuke|purify;PV +13 %
+JOJO:jojo-armure-tunique-de-jolyne;JOJO;Tunique de Jolyne;armure;epic;1;24;1;3;rebuke|purify|ward;ATQ +1 % · PV +24 % · VIT +1 %
+JOJO:jojo-armure-manteau-de-weather;JOJO;Manteau de Weather;armure;rare;0;16;0;2;ward|guardian;PV +16 %
+JOJO:jojo-armure-protection-de-f-f;JOJO;Protection de F.F.;armure;rare;0;13;0;2;rebuke|mend;PV +13 %
+JOJO:jojo-armure-manteau-de-jonathan;JOJO;Manteau de Jonathan;armure;rare;0;13;0;2;bastion|rebuke;PV +13 %
+JOJO:jojo-outil-manga-de-rohan;JOJO;Manga de Rohan;outil;super_rare;3;5;8;2;silence|haste;ATQ +3 % · PV +5 % · VIT +8 %
+JOJO:jojo-outil-carnet-de-pucci;JOJO;Carnet de Pucci;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+JOJO:jojo-outil-livre-de-boingo;JOJO;Livre de Boingo;outil;super_rare;3;5;7;2;rescue|haste;ATQ +3 % · PV +5 % · VIT +7 %
+JOJO:jojo-outil-piece-de-d-arby;JOJO;Pièce de D'Arby;outil;epic;4;7;8;3;haste|omen|rescue;ATQ +4 % · PV +7 % · VIT +8 %
+JOJO:jojo-outil-briquet-de-polpo-item;JOJO;Briquet de Polpo;outil;uncommon;1;3;5;1;haste;ATQ +1 % · PV +3 % · VIT +5 %
+JOJO:jojo-outil-masque-de-pierre;JOJO;Masque de pierre;outil;super_rare;3;5;6;2;silence|slow;ATQ +3 % · PV +5 % · VIT +6 %
+JOJO:jojo-outil-miroir-de-joseph;JOJO;Miroir de Joseph;outil;epic;5;7;8;3;rescue|slow|mark;ATQ +5 % · PV +7 % · VIT +8 %
+JOJO:jojo-outil-bracelet-de-tonio;JOJO;Bracelet de Tonio;outil;common;0;4;1;1;rescue;PV +4 % · VIT +1 %
+JOJO:jojo-outil-briquet-de-jotaro-item;JOJO;Briquet de Jotaro;outil;uncommon;1;3;3;1;slow;ATQ +1 % · PV +3 % · VIT +3 %
+JOJO:jojo-outil-carte-de-passione;JOJO;Carte de Passione;outil;uncommon;1;3;2;1;omen;ATQ +1 % · PV +3 % · VIT +2 %
+JOJO:jojo-outil-appareil-de-joseph;JOJO;Appareil de Joseph;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+JOJO:jojo-outil-bague-de-lisa-lisa-item;JOJO;Bague de Lisa Lisa;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+JOJO:jojo-outil-boussole-de-morioh;JOJO;Boussole de Morioh;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+JOJO:jojo-outil-ecouteur-de-jotaro;JOJO;Écouteur de Jotaro;outil;rare;2;4;7;2;haste|slow;ATQ +2 % · PV +4 % · VIT +7 %
+JOJO:jojo-outil-pierre-rouge-d-aja;JOJO;Pierre rouge d'Aja;outil;legendary;6;9;9;3;mark|silence|disperse;ATQ +6 % · PV +9 % · VIT +9 %
+JOJO:jojo-outil-telephone-de-doppio;JOJO;Téléphone de Doppio;outil;legendary;5;9;9;3;disperse|omen|haste;ATQ +5 % · PV +9 % · VIT +9 %
+JOJO:jojo-outil-cigarettes-de-jotaro-item;JOJO;Cigarettes de Jotaro;outil;rare;2;4;7;2;haste|silence;ATQ +2 % · PV +4 % · VIT +7 %
+JOJO:jojo-outil-telephone-de-passione-item;JOJO;Téléphone de Passione;outil;divine;9;11;8;4;rescue|disperse|omen|pierce;ATQ +9 % · PV +11 % · VIT +8 %
+JOJO:jojo-outil-coquille-de-coco-jumbo;JOJO;Coquille de Coco Jumbo;outil;rare;3;4;6;2;slow|mark;ATQ +3 % · PV +4 % · VIT +6 %
+JOJO:jojo-outil-bouteille-d-huile-hamon;JOJO;Bouteille d'huile Hamon;outil;common;0;2;4;1;haste;PV +2 % · VIT +4 %
+JOJO:jojo-outil-casque-de-weather-report;JOJO;Casque de Weather Report;outil;rare;3;6;6;2;silence|mark;ATQ +3 % · PV +6 % · VIT +6 %
+JOJO:jojo-consommable-gomme-d-iggy;JOJO;Gomme d'Iggy;consommable;uncommon;0;0;0;1;rescue;
+JOJO:jojo-consommable-the-de-rohan;JOJO;Thé de Rohan;consommable;legendary;0;0;0;3;rallying|rescue|purify;
+JOJO:jojo-consommable-plat-de-tonio;JOJO;Plat de Tonio;consommable;uncommon;0;0;0;1;aid;
+JOJO:jojo-consommable-souffle-hamon;JOJO;Souffle Hamon;consommable;legendary;0;0;0;3;haste|rallying|rescue;
+JOJO:jojo-consommable-baume-de-trish;JOJO;Baume de Trish;consommable;common;0;0;0;1;rescue;
+JOJO:jojo-consommable-cafe-de-d-arby;JOJO;Café de D'Arby;consommable;common;0;0;0;1;mend;
+JOJO:jojo-consommable-soin-de-joseph;JOJO;Soin de Joseph;consommable;epic;0;0;0;3;rescue|purify|mend;
+JOJO:jojo-consommable-encas-de-morioh;JOJO;Encas de Morioh;consommable;common;0;0;0;1;rescue;
+JOJO:jojo-consommable-eponge-de-josuke;JOJO;Éponge de Josuke;consommable;uncommon;0;0;0;1;mend;
+JOJO:jojo-consommable-ration-de-joseph;JOJO;Ration de Joseph;consommable;rare;0;0;0;2;ward|purify;
+JOJO:jojo-consommable-potion-de-zeppeli;JOJO;Potion de Zeppeli;consommable;rare;0;0;0;2;rescue|mend;
+JOJO:jojo-consommable-soin-de-lisa-lisa;JOJO;Soin de Lisa Lisa;consommable;epic;0;0;0;3;rescue|aid|ward;
+JOJO:jojo-consommable-boisson-de-weather;JOJO;Boisson de Weather;consommable;common;0;0;0;1;ward;
+JOJO:jojo-consommable-bandage-de-jonathan;JOJO;Bandage de Jonathan;consommable;common;0;0;0;1;rescue;
+JOJO:jojo-consommable-gel-de-highway-star;JOJO;Gel de Highway Star;consommable;uncommon;0;0;0;1;purify;
+JOJO:jojo-consommable-reparation-stroheim;JOJO;Réparation Stroheim;consommable;super_rare;0;0;0;2;mend|haste;
+JOJO:jojo-consommable-trousse-de-passione;JOJO;Trousse de Passione;consommable;divine;0;0;0;4;rescue|rallying|haste|mend;
+JOJO:jojo-consommable-ration-de-bucciarati;JOJO;Ration de Bucciarati;consommable;rare;0;0;0;2;purify|rescue;
+JOJO:jojo-consommable-ration-des-crusaders;JOJO;Ration des Crusaders;consommable;rare;0;0;0;2;rescue|ward;
+JOJO:jojo-consommable-ration-green-dolphin;JOJO;Ration Green Dolphin;consommable;super_rare;0;0;0;2;mend|aid;
+JOJO:jojo-consommable-soin-de-foo-fighters;JOJO;Soin de Foo Fighters;consommable;super_rare;0;0;0;2;rescue|purify;
+BERSERK:berserk-arme-dragon-slayer;BERSERK;Dragon Slayer;arme;divine;27;5;4;4;soul_cut|shatter|sever|pierce;ATQ +27 % · PV +5 % · VIT +4 %
+BERSERK:berserk-arme-epee-des-sylphes;BERSERK;Épée des sylphes;arme;epic;20;3;2;3;shatter|sever|retaliate;ATQ +20 % · PV +3 % · VIT +2 %
+BERSERK:berserk-arme-dague-de-salamandre;BERSERK;Dague de salamandre;arme;epic;21;3;3;3;retaliate|pierce|barrage;ATQ +21 % · PV +3 % · VIT +3 %
+BERSERK:berserk-arme-hache-des-gnomes;BERSERK;Hache des gnomes;arme;super_rare;15;1;2;2;retaliate|barrage;ATQ +15 % · PV +1 % · VIT +2 %
+BERSERK:berserk-arme-sabre-de-griffith;BERSERK;Sabre de Griffith;arme;super_rare;16;0;1;2;shatter|bleed;ATQ +16 % · VIT +1 %
+BERSERK:berserk-arme-epee-de-casca;BERSERK;Épée de Casca;arme;rare;13;0;1;2;shatter|sever;ATQ +13 % · VIT +1 %
+BERSERK:berserk-arme-couteaux-de-judeau;BERSERK;Couteaux de Judeau;arme;uncommon;9;0;0;1;sever;ATQ +9 %
+BERSERK:berserk-arme-masse-de-pippin;BERSERK;Masse de Pippin;arme;uncommon;8;1;0;1;retaliate;ATQ +8 % · PV +1 %
+BERSERK:berserk-arme-epee-de-guts-age-dor;BERSERK;Épée de Guts · Âge d’or;arme;rare;13;0;1;2;shatter|bleed;ATQ +13 % · VIT +1 %
+BERSERK:berserk-arme-baton-dazan;BERSERK;Bâton d’Azan;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+BERSERK:berserk-arme-hallebarde-de-boscogn;BERSERK;Hallebarde de Boscogn;arme;uncommon;10;0;0;1;pierce;ATQ +10 %
+BERSERK:berserk-arme-arbalete-a-repetition;BERSERK;Arbalète à répétition;arme;rare;12;0;4;2;mark|barrage;ATQ +12 % · VIT +4 %
+BERSERK:berserk-arme-lance-roquettes-de-rickert;BERSERK;Lance-roquettes de Rickert;arme;super_rare;15;1;1;2;retaliate|bleed;ATQ +15 % · PV +1 % · VIT +1 %
+BERSERK:berserk-arme-katars-de-silat;BERSERK;Katars de Silat;arme;common;5;1;0;1;retaliate;ATQ +5 % · PV +1 %
+BERSERK:berserk-arme-chakrams-de-silat;BERSERK;Chakrams de Silat;arme;common;5;0;2;1;mark;ATQ +5 % · VIT +2 %
+BERSERK:berserk-arme-epee-des-beherits;BERSERK;Épée des Beherits;arme;legendary;22;3;3;3;fate_rewrite|shatter|sever;ATQ +22 % · PV +3 % · VIT +3 %
+BERSERK:berserk-arme-dague-dargent;BERSERK;Dague d’argent;arme;common;6;1;0;1;retaliate;ATQ +6 % · PV +1 %
+BERSERK:berserk-armure-armure-du-berserker;BERSERK;Armure du Berserker;armure;divine;3;34;2;4;guardian|bastion|purify|ward;ATQ +3 % · PV +34 % · VIT +2 %
+BERSERK:berserk-armure-cape-des-sylphes;BERSERK;Cape des sylphes;armure;legendary;2;27;1;3;guardian|rebuke|mend;ATQ +2 % · PV +27 % · VIT +1 %
+BERSERK:berserk-armure-surcot-dargent;BERSERK;Surcot d’argent;armure;epic;1;23;1;3;ward|cover|bastion;ATQ +1 % · PV +23 % · VIT +1 %
+BERSERK:berserk-armure-armure-du-guerrier-noir;BERSERK;Armure du Guerrier noir;armure;epic;1;24;1;3;guardian|ward|rebuke;ATQ +1 % · PV +24 % · VIT +1 %
+BERSERK:berserk-armure-armure-de-guts-faucon;BERSERK;Armure de Guts · Faucon;armure;rare;0;15;2;2;guardian|cover;PV +15 % · VIT +2 %
+BERSERK:berserk-armure-armure-de-griffith-faucon;BERSERK;Armure de Griffith · Faucon;armure;super_rare;3;17;2;2;guardian|rebuke;ATQ +3 % · PV +17 % · VIT +2 %
+BERSERK:berserk-armure-armure-de-casca-faucon;BERSERK;Armure de Casca · Faucon;armure;rare;0;15;2;2;guardian|cover;PV +15 % · VIT +2 %
+BERSERK:berserk-armure-armure-lourde-de-pippin;BERSERK;Armure lourde de Pippin;armure;super_rare;1;19;0;2;guardian|cover;ATQ +1 % · PV +19 %
+BERSERK:berserk-armure-armure-dazan;BERSERK;Armure d’Azan;armure;rare;0;15;0;2;guardian|mend;PV +15 %
+BERSERK:berserk-armure-armure-de-farnese-chevaliers;BERSERK;Armure de Farnese · Chevaliers;armure;uncommon;0;10;0;1;guardian;PV +10 %
+BERSERK:berserk-armure-armure-de-boscogn;BERSERK;Armure de Boscogn;armure;super_rare;1;19;0;2;guardian|mend;ATQ +1 % · PV +19 %
+BERSERK:berserk-armure-armure-dadon;BERSERK;Armure d’Adon;armure;uncommon;0;10;0;1;guardian;PV +10 %
+BERSERK:berserk-armure-casque-de-bazuso;BERSERK;Casque de Bazuso;armure;uncommon;0;10;0;1;rebuke;PV +10 %
+BERSERK:berserk-armure-garde-du-relais-denoch;BERSERK;Garde du relais d’Enoch;armure;common;0;6;0;1;purify;PV +6 %
+BERSERK:berserk-armure-manteau-de-la-route-noire;BERSERK;Manteau de la route noire;armure;common;0;10;0;1;cover;PV +10 %
+BERSERK:berserk-armure-brassards-du-dernier-rempart;BERSERK;Brassards du dernier rempart;armure;common;0;8;0;1;cover;PV +8 %
+BERSERK:berserk-armure-gorgerin-de-la-veille;BERSERK;Gorgerin de la veille;armure;common;0;8;0;1;cover;PV +8 %
+BERSERK:berserk-outil-pierre-ailee;BERSERK;Pierre ailée;outil;legendary;6;9;11;3;mark|haste|rescue;ATQ +6 % · PV +9 % · VIT +11 %
+BERSERK:berserk-outil-balai-de-sorciere;BERSERK;Balai de sorcière;outil;epic;5;7;8;3;slow|rescue|mark;ATQ +5 % · PV +7 % · VIT +8 %
+BERSERK:berserk-outil-bras-canon-de-guts;BERSERK;Bras-canon de Guts;outil;divine;11;11;12;4;haste|rescue|slow|pierce;ATQ +11 % · PV +11 % · VIT +12 %
+BERSERK:berserk-outil-miroir-du-chemin-astral;BERSERK;Miroir du chemin astral;outil;super_rare;4;5;6;2;mark|rescue;ATQ +4 % · PV +5 % · VIT +6 %
+BERSERK:berserk-outil-pompe-lance-flammes-de-rickert;BERSERK;Pompe lance-flammes de Rickert;outil;super_rare;5;5;5;2;disperse|slow;ATQ +5 % · PV +5 % · VIT +5 %
+BERSERK:berserk-outil-trousse-du-forgeron-itinerant;BERSERK;Trousse du forgeron itinérant;outil;super_rare;3;5;7;2;rescue|haste;ATQ +3 % · PV +5 % · VIT +7 %
+BERSERK:berserk-outil-carte-des-refuges;BERSERK;Carte des refuges;outil;rare;2;4;3;2;disperse|omen;ATQ +2 % · PV +4 % · VIT +3 %
+BERSERK:berserk-outil-sifflet-de-lavant-garde;BERSERK;Sifflet de l’avant-garde;outil;rare;2;4;4;2;silence|disperse;ATQ +2 % · PV +4 % · VIT +4 %
+BERSERK:berserk-outil-boussole-du-seahorse;BERSERK;Boussole du Seahorse;outil;rare;2;4;6;2;haste|omen;ATQ +2 % · PV +4 % · VIT +6 %
+BERSERK:berserk-outil-lentille-du-guetteur;BERSERK;Lentille du guetteur;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+BERSERK:berserk-outil-corde-du-passage-etroit;BERSERK;Corde du passage étroit;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+BERSERK:berserk-outil-clochette-du-refuge;BERSERK;Clochette du refuge;outil;uncommon;1;3;2;1;disperse;ATQ +1 % · PV +3 % · VIT +2 %
+BERSERK:berserk-outil-insigne-du-messager;BERSERK;Insigne du messager;outil;uncommon;2;3;4;1;mark;ATQ +2 % · PV +3 % · VIT +4 %
+BERSERK:berserk-outil-carnet-des-ombres;BERSERK;Carnet des ombres;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+BERSERK:berserk-outil-pierre-de-rappel;BERSERK;Pierre de rappel;outil;common;0;2;1;1;rescue;PV +2 % · VIT +1 %
+BERSERK:berserk-outil-eclat-de-verre-poli;BERSERK;Éclat de verre poli;outil;common;0;2;1;1;omen;PV +2 % · VIT +1 %
+BERSERK:berserk-outil-crochet-de-la-caravane;BERSERK;Crochet de la caravane;outil;common;0;2;2;1;slow;PV +2 % · VIT +2 %
+BERSERK:berserk-consommable-poussiere-delfe;BERSERK;Poussière d’elfe;consommable;divine;0;0;0;4;rescue|purify|mend|cover;
+BERSERK:berserk-consommable-baume-du-refuge;BERSERK;Baume du refuge;consommable;legendary;0;0;0;3;rescue|purify|mend;
+BERSERK:berserk-consommable-infusion-des-cerisiers;BERSERK;Infusion des cerisiers;consommable;epic;0;0;0;3;mend|rallying|haste;
+BERSERK:berserk-consommable-bandage-de-campagne;BERSERK;Bandage de campagne;consommable;epic;0;0;0;3;rescue|haste|purify;
+BERSERK:berserk-consommable-ration-du-faucon;BERSERK;Ration du Faucon;consommable;super_rare;0;0;0;2;purify|mend;
+BERSERK:berserk-consommable-huile-de-la-longue-veille;BERSERK;Huile de la longue veille;consommable;super_rare;0;0;0;2;haste|rescue;
+BERSERK:berserk-consommable-poudre-de-cendre-froide;BERSERK;Poudre de cendre froide;consommable;super_rare;0;0;0;2;rallying|purify;
+BERSERK:berserk-consommable-encens-du-repos-lucide;BERSERK;Encens du repos lucide;consommable;rare;0;0;0;2;ward|aid;
+BERSERK:berserk-consommable-bouillon-du-convoi;BERSERK;Bouillon du convoi;consommable;rare;0;0;0;2;rescue|haste;
+BERSERK:berserk-consommable-compresse-de-la-traversee;BERSERK;Compresse de la traversée;consommable;rare;0;0;0;2;rescue|purify;
+BERSERK:berserk-consommable-onction-du-rempart;BERSERK;Onction du rempart;consommable;uncommon;0;0;0;1;mend;
+BERSERK:berserk-consommable-sel-de-leveil;BERSERK;Sel de l’éveil;consommable;uncommon;0;0;0;1;mend;
+BERSERK:berserk-consommable-bombe-miniature;BERSERK;Bombe miniature;consommable;uncommon;0;0;0;1;ward;
+BERSERK:berserk-consommable-herbes-de-la-lisiere;BERSERK;Herbes de la lisière;consommable;uncommon;0;0;0;1;rescue;
+BERSERK:berserk-consommable-sachet-de-la-marche-forcee;BERSERK;Sachet de la marche forcée;consommable;common;0;0;0;1;purify;
+BERSERK:berserk-consommable-cire-du-trait-silencieux;BERSERK;Cire du trait silencieux;consommable;common;0;0;0;1;purify;
+BERSERK:berserk-consommable-goutte-du-courage;BERSERK;Goutte du courage;consommable;common;0;0;0;1;aid;
+BERSERK:berserk-arme-lance-de-locus-forme-humanoide;BERSERK;Lance de Locus · forme humanoïde;arme;uncommon;9;0;0;1;shatter;ATQ +9 %
+BERSERK:berserk-armure-tablier-du-forgeron-itinerant;BERSERK;Tablier du forgeron itinérant;armure;uncommon;0;8;0;1;rebuke;PV +8 %
+BERSERK:berserk-outil-grimoire-du-retour-lucide;BERSERK;Grimoire du retour lucide;outil;epic;4;7;6;3;silence|disperse|omen;ATQ +4 % · PV +7 % · VIT +6 %
+BERSERK:berserk-consommable-ration-de-la-pluie-noire;BERSERK;Ration de la pluie noire;consommable;common;0;0;0;1;ward;

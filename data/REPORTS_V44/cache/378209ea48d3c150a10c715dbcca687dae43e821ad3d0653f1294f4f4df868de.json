@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 349762,
+        "ns": 0,
+        "title": "Biblo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2135227,
+        "length": 5612,
+        "fullurl": "https://onepiece.fandom.com/wiki/Biblo",
+        "editurl": "https://onepiece.fandom.com/wiki/Biblo?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Biblo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Biblo Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biblo Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biblo Artwork Treasure Cruise.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biblo Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Biblo Shows Straw Hats Chest.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "continue": {
+    "imcontinue": "2948|Hizashi_Suffering.png",
+    "continue": "||info"
+  },
+  "query": {
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Shin (Racine)",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Shin_(Racine)",
+        "editurl": "https://naruto.fandom.com/wiki/Shin_(Racine)?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Shin_(Racine)"
+      },
+      {
+        "ns": 0,
+        "title": "Nono Yakushi",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Nono_Yakushi",
+        "editurl": "https://naruto.fandom.com/wiki/Nono_Yakushi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Nono_Yakushi"
+      },
+      {
+        "pageid": 1552,
+        "ns": 0,
+        "title": "Akamaru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-04-18T11:35:26Z",
+        "lastrevid": 1461329,
+        "length": 29136,
+        "fullurl": "https://naruto.fandom.com/wiki/Akamaru",
+        "editurl": "https://naruto.fandom.com/wiki/Akamaru?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Akamaru",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Aka.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akamaru (epilogue).png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akamaru p1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Akamaru part II.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Forces Jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Shinobi Forces Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Double-Headed Wolf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Eight Man Squad.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Infinite Tsukuyomi Victimes 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Inuzuka Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba's Long Day.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba & Akamaru in Shippuden.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba and Akamaru transform.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba vs Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Man Beast Clone.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sakura's team.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1584,
+        "ns": 0,
+        "title": "Tenten",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:44:34Z",
+        "lastrevid": 1467902,
+        "length": 58137,
+        "fullurl": "https://naruto.fandom.com/wiki/Tenten",
+        "editurl": "https://naruto.fandom.com/wiki/Tenten?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Tenten",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Allied Forces jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Shinobi Forces Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Pisces.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:First Division.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Female.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hi no Maki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konoha 11 Decision.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konoha 11 attacking Obito.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Naruto and Tenten.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sakura healing Hinata.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sogu Tensasai After-Effects.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Guy Part 1.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Guy Wedding.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Guy corner Deidara.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Guy escapes the pit.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Guy vs Kisame.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Tenten.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Temari vs Tenten.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten's Dream.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten's tools.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten - Allied Shinobi Forces.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten - The Last -.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Bashosen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Caught.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Freed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Part 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Part I.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Part II.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten Part III.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten and Ajisai watching the giant ants.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten and Neji at Fuu's cocoon.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten and Rock Lee vs Guren.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten ep237.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Enemy of the Byakugan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Twin Rising Dragons Control.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Youth symbol.png"
+          }
+        ]
+      },
+      {
+        "pageid": 1593,
+        "ns": 0,
+        "title": "Kurenai Yūhi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:58:04Z",
+        "lastrevid": 1467920,
+        "length": 29904,
+        "fullurl": "https://naruto.fandom.com/wiki/Kurenai_Y%C5%ABhi",
+        "editurl": "https://naruto.fandom.com/wiki/Kurenai_Y%C5%ABhi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kurenai_Y%C5%ABhi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Gemini.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma's funeral.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma Guy and Kurenai plead Hiruzen.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Demonic Illusion.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Everyone listening to the Moon announcement.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Female.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hair Camouflage.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai Child-NM.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai JoninVest-NarutoMobile.webp"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai Part I.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai The Last.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai and Hinata.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai and child.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai and the young protesters.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai full.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai p3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai tells Boruto about the past.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kurenai vs Itachi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Yin.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Obito's year group.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sarutobi Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shikamaru Protects Kurenai.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shinobi Stop Neji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:String Bean Illusion1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Kurenai Wedding.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Youth symbol.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2948,
+        "ns": 0,
+        "title": "Hizashi Hyūga",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-18T15:52:50Z",
+        "lastrevid": 1466085,
+        "length": 11793,
+        "fullurl": "https://naruto.fandom.com/wiki/Hizashi_Hy%C5%ABga",
+        "editurl": "https://naruto.fandom.com/wiki/Hizashi_Hy%C5%ABga?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Hizashi_Hy%C5%ABga",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Capricorn.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Byakugan.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiashi fights Hizashi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hizashi's Byakugan.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hizashi Blazing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hizashi Kaiten.png"
+          }
+        ]
+      },
+      {
+        "pageid": 3018,
+        "ns": 0,
+        "title": "Yoroi Akadō",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-19T00:44:50Z",
+        "lastrevid": 1458328,
+        "length": 6877,
+        "fullurl": "https://naruto.fandom.com/wiki/Yoroi_Akad%C5%8D",
+        "editurl": "https://naruto.fandom.com/wiki/Yoroi_Akad%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Yoroi_Akad%C5%8D"
+      },
+      {
+        "pageid": 3880,
+        "ns": 0,
+        "title": "Ebizō",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-22T01:11:28Z",
+        "lastrevid": 1434429,
+        "length": 5413,
+        "fullurl": "https://naruto.fandom.com/wiki/Ebiz%C5%8D",
+        "editurl": "https://naruto.fandom.com/wiki/Ebiz%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Ebiz%C5%8D"
+      },
+      {
+        "pageid": 3913,
+        "ns": 0,
+        "title": "Oboro",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-01-17T22:21:33Z",
+        "lastrevid": 1458598,
+        "length": 5573,
+        "fullurl": "https://naruto.fandom.com/wiki/Oboro",
+        "editurl": "https://naruto.fandom.com/wiki/Oboro?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Oboro"
+      },
+      {
+        "pageid": 3939,
+        "ns": 0,
+        "title": "Genma Shiranui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-06-25T08:17:46Z",
+        "lastrevid": 1465302,
+        "length": 11669,
+        "fullurl": "https://naruto.fandom.com/wiki/Genma_Shiranui",
+        "editurl": "https://naruto.fandom.com/wiki/Genma_Shiranui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Genma_Shiranui"
+      },
+      {
+        "pageid": 3981,
+        "ns": 0,
+        "title": "Koharu Utatane",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-21T01:59:53Z",
+        "lastrevid": 1466184,
+        "length": 18378,
+        "fullurl": "https://naruto.fandom.com/wiki/Koharu_Utatane",
+        "editurl": "https://naruto.fandom.com/wiki/Koharu_Utatane?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Koharu_Utatane"
+      },
+      {
+        "pageid": 4263,
+        "ns": 0,
+        "title": "Izumo Kamizuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-03-27T16:08:47Z",
+        "lastrevid": 1458676,
+        "length": 12520,
+        "fullurl": "https://naruto.fandom.com/wiki/Izumo_Kamizuki",
+        "editurl": "https://naruto.fandom.com/wiki/Izumo_Kamizuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Izumo_Kamizuki"
+      },
+      {
+        "pageid": 4273,
+        "ns": 0,
+        "title": "Mahiru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:11Z",
+        "lastrevid": 1448395,
+        "length": 2168,
+        "fullurl": "https://naruto.fandom.com/wiki/Mahiru",
+        "editurl": "https://naruto.fandom.com/wiki/Mahiru?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Mahiru"
+      },
+      {
+        "pageid": 4351,
+        "ns": 0,
+        "title": "Kotetsu Hagane",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:55:43Z",
+        "lastrevid": 1467916,
+        "length": 12748,
+        "fullurl": "https://naruto.fandom.com/wiki/Kotetsu_Hagane",
+        "editurl": "https://naruto.fandom.com/wiki/Kotetsu_Hagane?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kotetsu_Hagane"
+      },
+      {
+        "pageid": 14827,
+        "ns": 0,
+        "title": "Ibuse",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-23T01:42:17Z",
+        "lastrevid": 1458570,
+        "length": 3163,
+        "fullurl": "https://naruto.fandom.com/wiki/Ibuse",
+        "editurl": "https://naruto.fandom.com/wiki/Ibuse?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Ibuse"
+      },
+      {
+        "pageid": 19557,
+        "ns": 0,
+        "title": "Sumashi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:24Z",
+        "lastrevid": 1440169,
+        "length": 1583,
+        "fullurl": "https://naruto.fandom.com/wiki/Sumashi",
+        "editurl": "https://naruto.fandom.com/wiki/Sumashi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Sumashi"
+      },
+      {
+        "pageid": 21731,
+        "ns": 0,
+        "title": "Okisuke",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:26Z",
+        "lastrevid": 1451100,
+        "length": 6187,
+        "fullurl": "https://naruto.fandom.com/wiki/Okisuke",
+        "editurl": "https://naruto.fandom.com/wiki/Okisuke?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Okisuke"
+      },
+      {
+        "pageid": 28984,
+        "ns": 0,
+        "title": "Mabui",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:59:07Z",
+        "lastrevid": 1467922,
+        "length": 5960,
+        "fullurl": "https://naruto.fandom.com/wiki/Mabui",
+        "editurl": "https://naruto.fandom.com/wiki/Mabui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Mabui"
+      },
+      {
+        "pageid": 43067,
+        "ns": 0,
+        "title": "Motoi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-28T14:11:13Z",
+        "lastrevid": 1453503,
+        "length": 7750,
+        "fullurl": "https://naruto.fandom.com/wiki/Motoi",
+        "editurl": "https://naruto.fandom.com/wiki/Motoi?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Motoi"
+      },
+      {
+        "pageid": 120779,
+        "ns": 0,
+        "title": "Might Duy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:51:10Z",
+        "lastrevid": 1467910,
+        "length": 5678,
+        "fullurl": "https://naruto.fandom.com/wiki/Might_Duy",
+        "editurl": "https://naruto.fandom.com/wiki/Might_Duy?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Might_Duy"
+      }
+    ]
+  }
+}

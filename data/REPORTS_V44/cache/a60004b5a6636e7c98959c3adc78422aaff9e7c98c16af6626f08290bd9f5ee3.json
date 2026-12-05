@@ -1,0 +1,725 @@
+{
+  "continue": {
+    "imcontinue": "49016|Flèche_Main.png",
+    "continue": "||info"
+  },
+  "query": {
+    "redirects": [
+      {
+        "from": "Gunko",
+        "to": "Sainte Manmayer Gunko"
+      },
+      {
+        "from": "Sommers",
+        "to": "Saint Shepherd Sommers"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Bian",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Bian",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Bian?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Bian"
+      },
+      {
+        "pageid": 303,
+        "ns": 0,
+        "title": "Baggy",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1478754,
+        "length": 59560,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Baggy",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Baggy?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Baggy",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Alliance Impel Down à Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:BAGGY OPENING 28.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:BE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy-Galdino.jpeg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy 13 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy 14 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy 3D2Y.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy 9 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Anime Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Anime Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Avis de Recherche Hors-Série.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Avis de Recherche Live-Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Avis de Recherche Red.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Avocat Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Cape.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Coloré Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Concept Enfant.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Dream Pointer.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Ed War.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Exécution de Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Figurine 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Impel Down Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Live-Action Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Manga Pre Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Marineford.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy OP Thousand Storm.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy One Piece Romance Dawn.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Pre Ellipse Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Premier Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Première Apparence.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Prisonnier Impel Down.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Second Avis de Recherche.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Seconde Apparence.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Stampede.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Troisième Apparence.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Unlimited Cruise 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy carte joker.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy cube.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy et Shanks Jeunes.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy rétréci.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Baggy Épisode Spécial 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Bara Bara no Mi Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Buggy One Py Berry Match.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chibi Baggy Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:DeQue1-Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:GashaponGrandBattle4-Buggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:HQS by Tsume Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:ImpelRfl.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:L'Équipage du Clown Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lego Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Lego Chibi Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Les Pirates d'Expédition Jolly Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Luffy avec Buggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nouvel Équipage de Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:OnePieceLogbox-Baggy & Luffy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:One Piece Unlimited World Red Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:PRE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Petit Berry.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Prototype de l'équipage de Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Présentation Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Raftel Hill Baggy"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SBS Tome 4 Cheveux Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:SBS Tome 6 Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Special buggy ball.gif"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Super Deformed Figure 36.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Super Deformed Figure 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Super Deformed Figure 48.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Super Deformed Figure 50.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Super Deformed Figure 75.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:We Are ! - Baggy.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:We Are (Remix TVXQ) - Baggy et Alvida.png"
+          }
+        ]
+      },
+      {
+        "pageid": 8328,
+        "ns": 0,
+        "title": "Claw D. Clover",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1470827,
+        "length": 14437,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Claw_D._Clover",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Claw_D._Clover?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Claw_D._Clover",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Claw D. Clover Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Claw D. Clover Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Claw D. Clover Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover Jeune.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover blessé.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover l'aventurier.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover tué Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover à 79 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Clover à 81 ans.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Gunko clover olvia vegapunk.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Sans titre31.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tombe du professeur Clover.png"
+          }
+        ]
+      },
+      {
+        "pageid": 12035,
+        "ns": 0,
+        "title": "Chiken",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:38:35Z",
+        "lastrevid": 1470810,
+        "length": 2142,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Chiken",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Chiken?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Chiken",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Chiken Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chiken Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Chiken Portrait.png"
+          }
+        ]
+      },
+      {
+        "pageid": 17259,
+        "ns": 0,
+        "title": "Hangan",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1451306,
+        "length": 2935,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hangan",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hangan?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hangan",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:BE.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hangan Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hangan Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hangan Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hangan full.png"
+          }
+        ]
+      },
+      {
+        "pageid": 49016,
+        "ns": 0,
+        "title": "Kairiken",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1451856,
+        "length": 2541,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kairiken",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kairiken?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kairiken"
+      },
+      {
+        "pageid": 473155,
+        "ns": 0,
+        "title": "Hihimaru",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477062,
+        "length": 4988,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hihimaru",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hihimaru?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hihimaru"
+      },
+      {
+        "pageid": 474182,
+        "ns": 0,
+        "title": "Kotetsu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1462067,
+        "length": 2067,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kotetsu",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kotetsu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kotetsu"
+      },
+      {
+        "pageid": 518858,
+        "ns": 0,
+        "title": "Kinoko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471311,
+        "length": 5227,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Kinoko",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Kinoko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Kinoko"
+      },
+      {
+        "pageid": 530337,
+        "ns": 0,
+        "title": "Cho",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477219,
+        "length": 6048,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Cho",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Cho?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Cho"
+      },
+      {
+        "pageid": 602567,
+        "ns": 0,
+        "title": "Ikkaku (Wano)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471192,
+        "length": 3116,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Ikkaku_(Wano)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Ikkaku_(Wano)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Ikkaku_(Wano)"
+      },
+      {
+        "pageid": 602597,
+        "ns": 0,
+        "title": "Hidayu",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471133,
+        "length": 5952,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hidayu",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hidayu?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hidayu"
+      },
+      {
+        "pageid": 604457,
+        "ns": 0,
+        "title": "Home",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1472437,
+        "length": 2338,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Home",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Home?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Home"
+      },
+      {
+        "pageid": 613526,
+        "ns": 0,
+        "title": "Hound",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471172,
+        "length": 3998,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hound",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hound?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hound"
+      },
+      {
+        "pageid": 613532,
+        "ns": 0,
+        "title": "Pomsky",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1479539,
+        "length": 7090,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Pomsky",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Pomsky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Pomsky"
+      },
+      {
+        "pageid": 614387,
+        "ns": 0,
+        "title": "Hippan Natte",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1477113,
+        "length": 2770,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hippan_Natte",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hippan_Natte?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hippan_Natte"
+      },
+      {
+        "pageid": 616036,
+        "ns": 0,
+        "title": "Sainte Manmayer Gunko",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481268,
+        "length": 37002,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Sainte_Manmayer_Gunko",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Sainte_Manmayer_Gunko?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Sainte_Manmayer_Gunko"
+      },
+      {
+        "pageid": 616320,
+        "ns": 0,
+        "title": "Saint Shepherd Sommers",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1481251,
+        "length": 35582,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Saint_Shepherd_Sommers",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Saint_Shepherd_Sommers?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Saint_Shepherd_Sommers"
+      },
+      {
+        "pageid": 616596,
+        "ns": 0,
+        "title": "Björn (enfant)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1480609,
+        "length": 9542,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Bj%C3%B6rn_(enfant)",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Bj%C3%B6rn_(enfant)?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Bj%C3%B6rn_(enfant)"
+      },
+      {
+        "pageid": 617951,
+        "ns": 0,
+        "title": "Elbow",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1462700,
+        "length": 1509,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Elbow",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Elbow?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Elbow"
+      }
+    ]
+  }
+}

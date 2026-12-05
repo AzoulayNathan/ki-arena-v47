@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "One Piece Fragrance",
+        "pageid": 347351,
+        "size": 9493,
+        "wordcount": 1282,
+        "snippet": "",
+        "timestamp": "2026-10-13T10:14:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Ishin Denshin Impel Down",
+        "pageid": 353949,
+        "size": 6337,
+        "wordcount": 787,
+        "snippet": "",
+        "timestamp": "2026-02-05T21:00:25Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Nico Robin/Aptitudes et Compétences",
+        "pageid": 19093,
+        "size": 31877,
+        "wordcount": 5120,
+        "snippet": "",
+        "timestamp": "2026-09-18T17:22:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nico Robin",
+        "pageid": 230,
+        "size": 5266,
+        "wordcount": 836,
+        "snippet": "",
+        "timestamp": "2026-06-07T18:04:05Z"
+      },
+      {
+        "ns": 0,
+        "title": "Nico Robin/Divers",
+        "pageid": 19095,
+        "size": 19280,
+        "wordcount": 3050,
+        "snippet": "",
+        "timestamp": "2026-11-14T19:10:51Z"
+      }
+    ]
+  }
+}

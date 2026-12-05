@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Macro (Automate)",
+        "pageid": 27984,
+        "size": 2758,
+        "wordcount": 404,
+        "snippet": "",
+        "timestamp": "2026-10-09T13:53:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "One Piece Blue Deep : Characters World",
+        "pageid": 118908,
+        "size": 64923,
+        "wordcount": 8602,
+        "snippet": "",
+        "timestamp": "2025-11-23T17:57:15Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sondages de Popularité",
+        "pageid": 227166,
+        "size": 152927,
+        "wordcount": 11704,
+        "snippet": "",
+        "timestamp": "2026-10-09T21:22:05Z"
+      }
+    ]
+  }
+}

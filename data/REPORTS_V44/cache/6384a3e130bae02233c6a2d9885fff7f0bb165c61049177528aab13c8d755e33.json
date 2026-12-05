@@ -1,0 +1,52 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 72898,
+        "ns": 0,
+        "title": "Tsuno",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:13Z",
+        "lastrevid": 2229261,
+        "length": 3040,
+        "fullurl": "https://dragonball.fandom.com/wiki/Tsuno",
+        "editurl": "https://dragonball.fandom.com/wiki/Tsuno?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Tsuno",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:ElderTsuno.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsuno1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsuno3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsuno4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsuno5.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsuno6.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

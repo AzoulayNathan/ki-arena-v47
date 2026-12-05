@@ -1,0 +1,660 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Kiba",
+        "to": "Kiba Inuzuka"
+      },
+      {
+        "from": "Fuma Shuriken",
+        "to": "Fūma Shuriken"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Bijû bomb draft",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Bij%C3%BB_bomb_draft",
+        "editurl": "https://naruto.fandom.com/wiki/Bij%C3%BB_bomb_draft?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Bij%C3%BB_bomb_draft"
+      },
+      {
+        "ns": 0,
+        "title": "Arc de Kidōmaru",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Arc_de_Kid%C5%8Dmaru",
+        "editurl": "https://naruto.fandom.com/wiki/Arc_de_Kid%C5%8Dmaru?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Arc_de_Kid%C5%8Dmaru"
+      },
+      {
+        "ns": 0,
+        "title": "Senbon de Haku",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Senbon_de_Haku",
+        "editurl": "https://naruto.fandom.com/wiki/Senbon_de_Haku?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Senbon_de_Haku"
+      },
+      {
+        "ns": 0,
+        "title": "Kunai explosif",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Kunai_explosif",
+        "editurl": "https://naruto.fandom.com/wiki/Kunai_explosif?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kunai_explosif"
+      },
+      {
+        "ns": 0,
+        "title": "Fils de chakra",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Fils_de_chakra",
+        "editurl": "https://naruto.fandom.com/wiki/Fils_de_chakra?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Fils_de_chakra"
+      },
+      {
+        "ns": 0,
+        "title": "Épée de Chakra",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/%C3%89p%C3%A9e_de_Chakra",
+        "editurl": "https://naruto.fandom.com/wiki/%C3%89p%C3%A9e_de_Chakra?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/%C3%89p%C3%A9e_de_Chakra"
+      },
+      {
+        "ns": 0,
+        "title": "Épée de Darui",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/%C3%89p%C3%A9e_de_Darui",
+        "editurl": "https://naruto.fandom.com/wiki/%C3%89p%C3%A9e_de_Darui?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/%C3%89p%C3%A9e_de_Darui"
+      },
+      {
+        "ns": 0,
+        "title": "Sabre de Sai",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Sabre_de_Sai",
+        "editurl": "https://naruto.fandom.com/wiki/Sabre_de_Sai?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Sabre_de_Sai"
+      },
+      {
+        "ns": 0,
+        "title": "Lance d'Anko",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://naruto.fandom.com/wiki/Lance_d%27Anko",
+        "editurl": "https://naruto.fandom.com/wiki/Lance_d%27Anko?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Lance_d%27Anko"
+      },
+      {
+        "pageid": 1589,
+        "ns": 0,
+        "title": "Kiba Inuzuka",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-15T23:37:21Z",
+        "lastrevid": 1457806,
+        "length": 71603,
+        "fullurl": "https://naruto.fandom.com/wiki/Kiba_Inuzuka",
+        "editurl": "https://naruto.fandom.com/wiki/Kiba_Inuzuka?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kiba_Inuzuka",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:5th Divison.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Forces Jutsu.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Allied Shinobi Forces Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Astrological Sign Cancer.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Bikochumo Beetle.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Double headed wolf.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Everyone listening to the Moon announcement.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Face Copying Technique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fang passing fang.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Four Legs Technique.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Infinite Tsukuyomi Victimes 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Inuzuka Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jinjū Kongō Henge Santōrō.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba's dream.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba & Tsume vs Preta Path.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba - The Last -.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba Inuzuka - Allied Shinobi Forces.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba Part 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba Part II.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba and Akamaru's Dual wolf fang.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba and Akamaru transform.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba and Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba in New Era.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba p1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba vs Naruto.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kiba vs Ukon.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kid Kiba.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konoha 11 Decision.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konoha 11 attacking Obito.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Konohagakure Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Military Police Symbol.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Earth.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Yang.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Passing Fang.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sai, Kiba & Chōji.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sakura's team.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team 8 and Team Gai congratulate Naruto and Hinata.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team 8 hides from gaara.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Kurenai Chūnin Exams.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Team Two.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tsunade Promoting Genin.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Youth symbol.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2939,
+        "ns": 0,
+        "title": "Samehada",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T13:13:01Z",
+        "lastrevid": 1469594,
+        "length": 10477,
+        "fullurl": "https://naruto.fandom.com/wiki/Samehada",
+        "editurl": "https://naruto.fandom.com/wiki/Samehada?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Samehada",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Infiltrator.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kisame merged with Samehada.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samehada's ability.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samehada Absorbing Chakra.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samehada hidden blades.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Samehada unwrapped.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shizuma Wielding Samehada.png"
+          }
+        ]
+      },
+      {
+        "pageid": 4662,
+        "ns": 0,
+        "title": "Shibuki",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2025-12-01T20:23:12Z",
+        "lastrevid": 1456733,
+        "length": 5254,
+        "fullurl": "https://naruto.fandom.com/wiki/Shibuki",
+        "editurl": "https://naruto.fandom.com/wiki/Shibuki?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Shibuki",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Browse Information.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Camera font awesome.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fu convinces Shibuki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Gender Male.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mission Protect the Waterfall Village!.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nature Icon Water.svg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shibuki.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shibuki1.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shibuki And His Father.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Takigakure Symbol.svg"
+          }
+        ]
+      },
+      {
+        "pageid": 8072,
+        "ns": 0,
+        "title": "Kubikiribōchō",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-02T09:09:36Z",
+        "lastrevid": 1459121,
+        "length": 7222,
+        "fullurl": "https://naruto.fandom.com/wiki/Kubikirib%C5%8Dch%C5%8D",
+        "editurl": "https://naruto.fandom.com/wiki/Kubikirib%C5%8Dch%C5%8D?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kubikirib%C5%8Dch%C5%8D",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jūzō wielding the Kubikiribōchō.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killer Bee piercing through Suigetsu's sword.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kubikiribocho repairing.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Suigetsu interrogates.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zabuza's sword.png"
+          }
+        ]
+      },
+      {
+        "pageid": 15133,
+        "ns": 0,
+        "title": "Fūma Shuriken",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-03-06T03:51:00Z",
+        "lastrevid": 1462083,
+        "length": 3409,
+        "fullurl": "https://naruto.fandom.com/wiki/F%C5%ABma_Shuriken",
+        "editurl": "https://naruto.fandom.com/wiki/F%C5%ABma_Shuriken?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/F%C5%ABma_Shuriken",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Fūma Shuriken.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiruzen's Shuriken.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Toroi larger shuriken.png"
+          }
+        ]
+      },
+      {
+        "pageid": 18401,
+        "ns": 0,
+        "title": "Hiramekarei",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-02T09:09:45Z",
+        "lastrevid": 1459226,
+        "length": 4364,
+        "fullurl": "https://naruto.fandom.com/wiki/Hiramekarei",
+        "editurl": "https://naruto.fandom.com/wiki/Hiramekarei?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Hiramekarei",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chōjūrō Wielding Hiramekarei.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiramekarei Kaihō.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiramekarei Unleashing Anime.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiramekarei bandaged.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hiramekarei movie.png"
+          }
+        ]
+      },
+      {
+        "pageid": 30012,
+        "ns": 0,
+        "title": "Sword of Kusanagi (Orochimaru)",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-02T09:09:50Z",
+        "lastrevid": 1457019,
+        "length": 3536,
+        "fullurl": "https://naruto.fandom.com/wiki/Sword_of_Kusanagi_(Orochimaru)",
+        "editurl": "https://naruto.fandom.com/wiki/Sword_of_Kusanagi_(Orochimaru)?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Sword_of_Kusanagi_(Orochimaru)",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Kusanagi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kusanagi no Tsurugi.PNG"
+          }
+        ]
+      },
+      {
+        "pageid": 45809,
+        "ns": 0,
+        "title": "Gunbai",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-02T09:09:53Z",
+        "lastrevid": 1448405,
+        "length": 3165,
+        "fullurl": "https://naruto.fandom.com/wiki/Gunbai",
+        "editurl": "https://naruto.fandom.com/wiki/Gunbai?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Gunbai",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Gunbai.png"
+          }
+        ]
+      },
+      {
+        "pageid": 53154,
+        "ns": 0,
+        "title": "Chakra Blade",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-07-09T06:31:52Z",
+        "lastrevid": 1465718,
+        "length": 4711,
+        "fullurl": "https://naruto.fandom.com/wiki/Chakra_Blade",
+        "editurl": "https://naruto.fandom.com/wiki/Chakra_Blade?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Chakra_Blade",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Ao Impales Mugino.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Asuma With His Chakra Blades.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Boruto Chakra Blade.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nowaki's Chakra Blade.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tenten's chakra blade.png"
+          }
+        ]
+      },
+      {
+        "pageid": 64781,
+        "ns": 0,
+        "title": "Kabutowari",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-02-02T09:10:12Z",
+        "lastrevid": 1460763,
+        "length": 3952,
+        "fullurl": "https://naruto.fandom.com/wiki/Kabutowari",
+        "editurl": "https://naruto.fandom.com/wiki/Kabutowari?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Kabutowari",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Jinin's Kabutowari.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kabutowari.png"
+          }
+        ]
+      },
+      {
+        "pageid": 64787,
+        "ns": 0,
+        "title": "Nuibari",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-19T20:12:01Z",
+        "lastrevid": 1467886,
+        "length": 3344,
+        "fullurl": "https://naruto.fandom.com/wiki/Nuibari",
+        "editurl": "https://naruto.fandom.com/wiki/Nuibari?action=edit",
+        "canonicalurl": "https://naruto.fandom.com/wiki/Nuibari",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Nuibari katana.png"
+          }
+        ]
+      }
+    ]
+  }
+}

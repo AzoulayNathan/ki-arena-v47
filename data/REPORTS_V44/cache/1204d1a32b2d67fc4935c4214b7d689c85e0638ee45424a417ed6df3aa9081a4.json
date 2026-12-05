@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 221936,
+        "ns": 0,
+        "title": "Tribunal de la Marine",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-18T22:32:27Z",
+        "lastrevid": 1478459,
+        "length": 2721,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Tribunal_de_la_Marine",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Tribunal_de_la_Marine?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Tribunal_de_la_Marine",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:MM.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tribunal de la Marine Manga Couleurs.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Tribunal de la Marine Manga Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

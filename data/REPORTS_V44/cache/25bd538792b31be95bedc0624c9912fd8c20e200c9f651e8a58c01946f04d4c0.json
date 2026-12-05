@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 593198,
+        "ns": 0,
+        "title": "Roasie",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-17T22:44:21Z",
+        "lastrevid": 2278972,
+        "length": 13734,
+        "fullurl": "https://dragonball.fandom.com/wiki/Roasie",
+        "editurl": "https://dragonball.fandom.com/wiki/Roasie?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Roasie",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:DBS logo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rozie.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rozie12.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rozie saves rib.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Rozy.PNG"
+          },
+          {
+            "ns": 6,
+            "title": "File:Suunewpiic.png"
+          }
+        ]
+      }
+    ]
+  }
+}

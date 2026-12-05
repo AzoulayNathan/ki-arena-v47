@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 3865,
+        "ns": 0,
+        "title": "Cargo",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-25T23:06:11Z",
+        "lastrevid": 2274767,
+        "length": 5169,
+        "fullurl": "https://dragonball.fandom.com/wiki/Cargo",
+        "editurl": "https://dragonball.fandom.com/wiki/Cargo?action=edit",
+        "canonicalurl": "https://dragonball.fandom.com/wiki/Cargo",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Cargo... owned.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cargo.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "File:Z Ball.svg"
+          }
+        ]
+      }
+    ]
+  }
+}

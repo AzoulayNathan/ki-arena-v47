@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Bijo Bijo no Mi",
+        "pageid": 383134,
+        "size": 4903,
+        "wordcount": 757,
+        "snippet": "",
+        "timestamp": "2026-11-26T23:01:03Z"
+      },
+      {
+        "ns": 0,
+        "title": "Sui Sui no Mi",
+        "pageid": 96444,
+        "size": 5839,
+        "wordcount": 900,
+        "snippet": "",
+        "timestamp": "2026-07-18T04:54:33Z"
+      },
+      {
+        "ns": 0,
+        "title": "Shima Shima no Mi",
+        "pageid": 609210,
+        "size": 2294,
+        "wordcount": 330,
+        "snippet": "",
+        "timestamp": "2026-02-11T12:40:20Z"
+      }
+    ]
+  }
+}

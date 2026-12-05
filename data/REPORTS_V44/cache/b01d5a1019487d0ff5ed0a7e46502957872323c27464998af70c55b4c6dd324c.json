@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Continuous Energy Bullet",
+        "pageid": 5267,
+        "size": 38992,
+        "wordcount": 6240,
+        "snippet": "",
+        "timestamp": "2026-11-01T20:26:04Z"
+      },
+      {
+        "ns": 0,
+        "title": "Full Power Energy Wave",
+        "pageid": 6809,
+        "size": 10566,
+        "wordcount": 1707,
+        "snippet": "",
+        "timestamp": "2026-05-29T20:27:50Z"
+      },
+      {
+        "ns": 0,
+        "title": "High-Pressure Energy Wave",
+        "pageid": 35302,
+        "size": 7189,
+        "wordcount": 1067,
+        "snippet": "",
+        "timestamp": "2026-08-24T05:00:34Z"
+      }
+    ]
+  }
+}

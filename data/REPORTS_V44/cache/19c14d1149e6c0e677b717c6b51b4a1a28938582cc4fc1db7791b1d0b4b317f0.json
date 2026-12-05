@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gold Experience",
+        "pageid": 1206,
+        "size": 7914,
+        "wordcount": 1273,
+        "snippet": "",
+        "timestamp": "2026-10-28T10:20:07Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gold Experience Requiem",
+        "pageid": 5412,
+        "size": 8301,
+        "wordcount": 1273,
+        "snippet": "",
+        "timestamp": "2025-01-11T12:57:28Z"
+      },
+      {
+        "ns": 0,
+        "title": "Giorno Giovanna",
+        "pageid": 2307,
+        "size": 56483,
+        "wordcount": 9309,
+        "snippet": "",
+        "timestamp": "2026-11-05T12:13:55Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 4783,
+        "ns": 0,
+        "title": "Jikono",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-16T12:57:51Z",
+        "lastrevid": 424650,
+        "length": 2144,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Jikono",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Jikono?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Jikono",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:France Flag.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jikono.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Jikono11.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Arab world Flag.png"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 45
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yukako Yamagishi",
+        "pageid": 4950,
+        "size": 56095,
+        "wordcount": 6308,
+        "snippet": "trio invites <span class=\"searchmatch\">Rohan</span> Kishibe to sit at their table but the mangaka refuses. When <span class=\"searchmatch\">Rohan</span> gets in a fight with a boy over a table, they berate <span class=\"searchmatch\">Rohan</span> for his attitude",
+        "timestamp": "2026-11-30T03:50:46Z"
+      },
+      {
+        "ns": 0,
+        "title": "Akira Otoishi",
+        "pageid": 149,
+        "size": 28564,
+        "wordcount": 3288,
+        "snippet": "Kagamari, who tells them that <span class=\"searchmatch\">Rohan</span> is busy at the moment, but <span class=\"searchmatch\">Rohan</span>, in turn, scolds his editor for treating him like a &quot;slow mangaka who can&#039;t sign autographs&quot;",
+        "timestamp": "2026-11-30T03:53:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Morioh (JoJolion)",
+        "pageid": 3095,
+        "size": 52403,
+        "wordcount": 6655,
+        "snippet": "Orchard <span class=\"searchmatch\">Rohan&#039;s</span> House Minor Locations Lovers&#039; <span class=\"searchmatch\">Cape</span> Manga Debut: JoJolion Chapter 1: Welcome to Morioh (Mentioned)Mentioned only Namesake: Boyoyoing <span class=\"searchmatch\">Cape</span> (Part",
+        "timestamp": "2026-10-30T20:32:47Z"
+      }
+    ]
+  }
+}

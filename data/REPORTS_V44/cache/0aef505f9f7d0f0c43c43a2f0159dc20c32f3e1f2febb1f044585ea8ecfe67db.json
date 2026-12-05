@@ -1,0 +1,606 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "redirects": [
+      {
+        "from": "Black Den Den Mushi",
+        "to": "Den Den Mushi",
+        "tofragment": "Black Den Den Mushi"
+      },
+      {
+        "from": "Road Poneglyph",
+        "to": "Poneglyph",
+        "tofragment": "Overview and Types"
+      }
+    ],
+    "pages": [
+      {
+        "ns": 0,
+        "title": "Poudre Dance Powder",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Poudre_Dance_Powder",
+        "editurl": "https://onepiece.fandom.com/wiki/Poudre_Dance_Powder?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Poudre_Dance_Powder"
+      },
+      {
+        "ns": 0,
+        "title": "Horloge du Log Pose",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Horloge_du_Log_Pose",
+        "editurl": "https://onepiece.fandom.com/wiki/Horloge_du_Log_Pose?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Horloge_du_Log_Pose"
+      },
+      {
+        "ns": 0,
+        "title": "Clé de granit marin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Cl%C3%A9_de_granit_marin",
+        "editurl": "https://onepiece.fandom.com/wiki/Cl%C3%A9_de_granit_marin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Cl%C3%A9_de_granit_marin"
+      },
+      {
+        "ns": 0,
+        "title": "Vinsmoke Raid Suit",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Vinsmoke_Raid_Suit",
+        "editurl": "https://onepiece.fandom.com/wiki/Vinsmoke_Raid_Suit?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Vinsmoke_Raid_Suit"
+      },
+      {
+        "ns": 0,
+        "title": "Franky Shogun Core",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Franky_Shogun_Core",
+        "editurl": "https://onepiece.fandom.com/wiki/Franky_Shogun_Core?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Franky_Shogun_Core"
+      },
+      {
+        "ns": 0,
+        "title": "Collier du Paladin",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Collier_du_Paladin",
+        "editurl": "https://onepiece.fandom.com/wiki/Collier_du_Paladin?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Collier_du_Paladin"
+      },
+      {
+        "ns": 0,
+        "title": "Carte du Calm Belt",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Carte_du_Calm_Belt",
+        "editurl": "https://onepiece.fandom.com/wiki/Carte_du_Calm_Belt?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Carte_du_Calm_Belt"
+      },
+      {
+        "ns": 0,
+        "title": "Carnet de Vegapunk",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Carnet_de_Vegapunk",
+        "editurl": "https://onepiece.fandom.com/wiki/Carnet_de_Vegapunk?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Carnet_de_Vegapunk"
+      },
+      {
+        "ns": 0,
+        "title": "Trousse de Franky",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Trousse_de_Franky",
+        "editurl": "https://onepiece.fandom.com/wiki/Trousse_de_Franky?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Trousse_de_Franky"
+      },
+      {
+        "ns": 0,
+        "title": "Dial de tonnerre",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_de_tonnerre",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_de_tonnerre?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_de_tonnerre"
+      },
+      {
+        "ns": 0,
+        "title": "Détecteur du CP0",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/D%C3%A9tecteur_du_CP0",
+        "editurl": "https://onepiece.fandom.com/wiki/D%C3%A9tecteur_du_CP0?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/D%C3%A9tecteur_du_CP0"
+      },
+      {
+        "ns": 0,
+        "title": "Flûte de Melody",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Fl%C3%BBte_de_Melody",
+        "editurl": "https://onepiece.fandom.com/wiki/Fl%C3%BBte_de_Melody?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Fl%C3%BBte_de_Melody"
+      },
+      {
+        "ns": 0,
+        "title": "Dial de Skypiea",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_de_Skypiea",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_de_Skypiea?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_de_Skypiea"
+      },
+      {
+        "ns": 0,
+        "title": "Dial de réserve",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_de_r%C3%A9serve",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_de_r%C3%A9serve?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_de_r%C3%A9serve"
+      },
+      {
+        "ns": 0,
+        "title": "Balle Pop Green",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Balle_Pop_Green",
+        "editurl": "https://onepiece.fandom.com/wiki/Balle_Pop_Green?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Balle_Pop_Green"
+      },
+      {
+        "ns": 0,
+        "title": "Dial à souffle",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_souffle",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_souffle?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_%C3%A0_souffle"
+      },
+      {
+        "ns": 0,
+        "title": "Dial explosif",
+        "missing": true,
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "fullurl": "https://onepiece.fandom.com/wiki/Dial_explosif",
+        "editurl": "https://onepiece.fandom.com/wiki/Dial_explosif?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Dial_explosif"
+      },
+      {
+        "pageid": 1662,
+        "ns": 0,
+        "title": "Poneglyph",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T03:40:23Z",
+        "lastrevid": 2138965,
+        "length": 41663,
+        "fullurl": "https://onepiece.fandom.com/wiki/Poneglyph",
+        "editurl": "https://onepiece.fandom.com/wiki/Poneglyph?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Poneglyph",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Arabasta Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Mom's Road Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Big Mom's Second Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Coastal Ruins Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Copying Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fish-Man Island's Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Fish-Man Island Road Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Flower Capital Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Kouzuki Family Carving Poneglyphs.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:NoPicAvailable.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Non-Canon Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ohara Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Onigashima Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Poneglyph Division.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Poneglyph Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Discovers the Ryugu Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Reading Skypiea Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Robin Reading Zou Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roger Pirates's Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Room of Treasure.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Ryugu Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shandora Ruins Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Skypiea Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sukiyaki Reveals Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tomb of the Kings Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tree of Knowledge Chamber.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unknown Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wano Road Poneglyph.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Zou's Poneglyph.png"
+          }
+        ]
+      },
+      {
+        "pageid": 2210,
+        "ns": 0,
+        "title": "Den Den Mushi",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:06:03Z",
+        "lastrevid": 2138625,
+        "length": 35562,
+        "fullurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi",
+        "editurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Den_Den_Mushi",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:16th Branch's Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Black Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Caesar Clown Talking Through Trafalgar Law's Den Den Mushi.gif"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cellphone Den Den Mushi One Piece School.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Den Den Mushi Freed.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Den Den Mushi Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Dengo Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earpiece Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Earpiece Den Den Mushi Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:F-Wani Summoning-Exclusive Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Garp Den Den Mushi Live Action.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Golden Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Horned Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Livestream Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mihawk Using an Earpiece Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mont-d'Or's personalized Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Mosa Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Projector Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Roger At Age 33.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Sabaody Archipelago Proko.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shiki's Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Silver Alliance's Den Den Mushi Earpiece.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Silver Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Small Surveillance Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Smart Tanishi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Snail Projector.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Virtual Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Visual Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:White Den Den Mushi.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wild Den Den Mushi.png"
+          }
+        ]
+      },
+      {
+        "pageid": 33427,
+        "ns": 0,
+        "title": "Blue Planet",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-30T11:16:34Z",
+        "lastrevid": 2138476,
+        "length": 40049,
+        "fullurl": "https://onepiece.fandom.com/wiki/Blue_Planet",
+        "editurl": "https://onepiece.fandom.com/wiki/Blue_Planet?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Blue_Planet",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Blue Planet by Boichi End.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Blue Planet by Boichi Start.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Chapter 472.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Cipher Pol Inteligence Bureau Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Grand Line Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Lucci Backstory Kingdom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Model of the World.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:New World Compass Alignment.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece Chart by Takahashi Tsunemasa.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:One Piece World Map Concept.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Post-War Town 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Post-War Town 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Post-War Town 3.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Post-War Town 4.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Red Line Compass Alignment.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shanks' Island.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Shiki Island.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Summit War Newsroom.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Summit War Town 1.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Summit War Town 2.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:The Potential Rulers of the Seas.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Whitebeard and Roger.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:World Infobox.png"
+          }
+        ]
+      }
+    ]
+  }
+}

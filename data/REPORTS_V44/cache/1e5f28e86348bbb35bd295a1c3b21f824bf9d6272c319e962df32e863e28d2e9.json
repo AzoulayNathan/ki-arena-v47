@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Technique de l'Alliance Shinobi",
+        "pageid": 34415,
+        "size": 4560,
+        "wordcount": 709,
+        "snippet": "",
+        "timestamp": "2021-01-27T21:06:57Z"
+      },
+      {
+        "ns": 0,
+        "title": "Alliance Shinobi",
+        "pageid": 1686,
+        "size": 11064,
+        "wordcount": 1741,
+        "snippet": "",
+        "timestamp": "2026-03-13T14:09:41Z"
+      },
+      {
+        "ns": 0,
+        "title": "L'Art de l'Alliance Shinobi",
+        "pageid": 26683,
+        "size": 3102,
+        "wordcount": 496,
+        "snippet": "",
+        "timestamp": "2024-05-25T16:06:12Z"
+      }
+    ]
+  }
+}

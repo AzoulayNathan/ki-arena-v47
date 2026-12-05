@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 329031,
+        "ns": 0,
+        "title": "Hana",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2120030,
+        "length": 2028,
+        "fullurl": "https://onepiece.fandom.com/wiki/Hana",
+        "editurl": "https://onepiece.fandom.com/wiki/Hana?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Hana",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hana Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hana Digitally Colored.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Hana Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Wano Citizens Captured.png"
+          }
+        ]
+      }
+    ]
+  }
+}

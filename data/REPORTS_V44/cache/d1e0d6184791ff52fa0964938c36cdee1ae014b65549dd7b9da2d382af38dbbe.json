@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 617055,
+        "ns": 0,
+        "title": "Thorman",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471696,
+        "length": 6084,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Thorman",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Thorman?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Thorman",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Robin choquée.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thorman Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thorman Forme Démonique.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thorman Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thorman Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Thorman renversé.png"
+          }
+        ]
+      }
+    ]
+  }
+}

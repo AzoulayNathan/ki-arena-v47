@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Farnese",
+        "pageid": 2011,
+        "size": 31607,
+        "wordcount": 5044,
+        "snippet": "",
+        "timestamp": "2026-09-24T23:14:29Z"
+      },
+      {
+        "ns": 0,
+        "title": "Gallery:Farnese",
+        "pageid": 14019,
+        "size": 10515,
+        "wordcount": 1639,
+        "snippet": "",
+        "timestamp": "2025-08-25T21:18:37Z"
+      },
+      {
+        "ns": 0,
+        "title": "Silver Surcoat",
+        "pageid": 2265,
+        "size": 2158,
+        "wordcount": 306,
+        "snippet": "",
+        "timestamp": "2025-11-12T15:00:28Z"
+      }
+    ]
+  }
+}

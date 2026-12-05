@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Yoshihiro Kira",
+        "pageid": 3997,
+        "size": 8101,
+        "wordcount": 1212,
+        "snippet": "",
+        "timestamp": "2025-11-11T14:28:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "Atom Heart Father",
+        "pageid": 4027,
+        "size": 6355,
+        "wordcount": 925,
+        "snippet": "",
+        "timestamp": "2024-08-02T19:08:56Z"
+      },
+      {
+        "ns": 0,
+        "title": "Hayato Kawajiri",
+        "pageid": 5687,
+        "size": 7873,
+        "wordcount": 1273,
+        "snippet": "",
+        "timestamp": "2023-09-24T11:46:35Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 40151,
+        "ns": 0,
+        "title": "Killua's yo-yos",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-08-29T19:03:47Z",
+        "lastrevid": 425331,
+        "length": 6057,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Killua%27s_yo-yos",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Killua%27s_yo-yos?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Killua%27s_yo-yos",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Killua-yoyo manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killua hits Sub with his Yo-yo.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killua kills two chimera ant soldiers 113.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killua yo-yos 2011.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Killua yo-yos HXH 99 EP89.png"
+          }
+        ]
+      }
+    ]
+  }
+}

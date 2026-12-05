@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Z Sword",
+        "pageid": 3277,
+        "size": 1535,
+        "wordcount": 252,
+        "snippet": "",
+        "timestamp": "2026-06-06T07:07:54Z"
+      },
+      {
+        "ns": 0,
+        "title": "Son Gohan",
+        "pageid": 361,
+        "size": 89706,
+        "wordcount": 15000,
+        "snippet": "",
+        "timestamp": "2026-11-04T12:28:48Z"
+      },
+      {
+        "ns": 0,
+        "title": "Planète Kaishin (Univers 7)",
+        "pageid": 17961,
+        "size": 9057,
+        "wordcount": 1521,
+        "snippet": "",
+        "timestamp": "2026-05-23T18:57:09Z"
+      }
+    ]
+  }
+}

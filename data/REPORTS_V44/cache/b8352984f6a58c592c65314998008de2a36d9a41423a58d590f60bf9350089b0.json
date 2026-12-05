@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Void Century",
+        "pageid": 1611,
+        "size": 33523,
+        "wordcount": 5551,
+        "snippet": "",
+        "timestamp": "2026-12-03T02:22:27Z"
+      },
+      {
+        "ns": 0,
+        "title": "Map",
+        "pageid": 3087,
+        "size": 8493,
+        "wordcount": 1371,
+        "snippet": "",
+        "timestamp": "2026-10-16T06:07:51Z"
+      },
+      {
+        "ns": 0,
+        "title": "Enies Lobby",
+        "pageid": 2158,
+        "size": 11936,
+        "wordcount": 1883,
+        "snippet": "",
+        "timestamp": "2026-09-18T06:35:37Z"
+      }
+    ]
+  }
+}

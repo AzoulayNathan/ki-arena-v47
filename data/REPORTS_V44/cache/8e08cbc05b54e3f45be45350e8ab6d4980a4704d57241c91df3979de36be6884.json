@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Ging Freecss",
+        "pageid": 16582,
+        "size": 80264,
+        "wordcount": 13399,
+        "snippet": "",
+        "timestamp": "2026-07-02T19:54:13Z"
+      },
+      {
+        "ns": 0,
+        "title": "Épisode 1 (1999)",
+        "pageid": 16878,
+        "size": 9283,
+        "wordcount": 1676,
+        "snippet": "",
+        "timestamp": "2025-03-17T16:28:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Île de la Baleine",
+        "pageid": 611,
+        "size": 13983,
+        "wordcount": 2375,
+        "snippet": "",
+        "timestamp": "2024-07-21T22:08:54Z"
+      }
+    ]
+  }
+}

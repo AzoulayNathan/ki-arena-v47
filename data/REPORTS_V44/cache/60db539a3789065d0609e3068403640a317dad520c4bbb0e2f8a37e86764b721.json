@@ -1,0 +1,60 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 5003,
+        "ns": 0,
+        "title": "Nakoh",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-04T13:49:00Z",
+        "lastrevid": 1471660,
+        "length": 4709,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Nakoh",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Nakoh?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Nakoh",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:DeQue3-Nakoh.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Dr. Nakoh prend les armes avec les habitants de Kokoyashi.jpg"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakoh Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakoh Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakoh Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakoh Manga Post Ellipse Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakoh Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Nakoh sans lunettes.png"
+          }
+        ]
+      }
+    ]
+  }
+}

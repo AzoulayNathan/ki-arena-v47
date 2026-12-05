@@ -1,0 +1,44 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 364659,
+        "ns": 0,
+        "title": "Hou Hou",
+        "contentmodel": "wikitext",
+        "pagelanguage": "fr",
+        "pagelanguagehtmlcode": "fr",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-11-27T17:07:44Z",
+        "lastrevid": 1472439,
+        "length": 2811,
+        "fullurl": "https://onepiece.fandom.com/fr/wiki/Hou_Hou",
+        "editurl": "https://onepiece.fandom.com/fr/wiki/Hou_Hou?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/fr/wiki/Hou_Hou",
+        "images": [
+          {
+            "ns": 6,
+            "title": "Fichier:Flèche Main.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hou Hou Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hou Hou Jouet Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hou Hou Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "Fichier:Hou Hou Portrait.png"
+          }
+        ]
+      }
+    ]
+  }
+}

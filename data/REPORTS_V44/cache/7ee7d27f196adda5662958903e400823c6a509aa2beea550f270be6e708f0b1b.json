@@ -1,0 +1,32 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 108570,
+        "ns": 0,
+        "title": "Hanal",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-09-06T15:06:08Z",
+        "lastrevid": 424721,
+        "length": 1717,
+        "fullurl": "https://hunterxhunter.fandom.com/wiki/Hanal",
+        "editurl": "https://hunterxhunter.fandom.com/wiki/Hanal?action=edit",
+        "canonicalurl": "https://hunterxhunter.fandom.com/wiki/Hanal",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Hanal Manga.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Male.png"
+          }
+        ]
+      }
+    ]
+  }
+}

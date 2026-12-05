@@ -1,0 +1,36 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 356646,
+        "ns": 0,
+        "title": "Achao",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-03T14:20:36Z",
+        "lastrevid": 2138036,
+        "length": 4103,
+        "fullurl": "https://onepiece.fandom.com/wiki/Achao",
+        "editurl": "https://onepiece.fandom.com/wiki/Achao?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Achao",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Achao Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Achao Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Giant Warrior Pirates Vs Marines.png"
+          }
+        ]
+      }
+    ]
+  }
+}

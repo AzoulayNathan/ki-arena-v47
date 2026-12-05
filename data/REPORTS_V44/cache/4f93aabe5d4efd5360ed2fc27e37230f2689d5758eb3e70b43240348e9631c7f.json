@@ -1,0 +1,41 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "searchinfo": {
+      "totalhits": 68
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jolyne Cujoh",
+        "pageid": 2610,
+        "size": 56372,
+        "wordcount": 10298,
+        "snippet": ". ma <span class=\"searchmatch\">de</span> hajimaru kotoba <span class=\"searchmatch\">de</span>...... ma... masu...... sono masutā tsumari............ bēshon............... o yo......Tsumari... dakara sono... ma <span class=\"searchmatch\">de</span> hajimaru",
+        "timestamp": "2026-11-24T16:57:08Z"
+      },
+      {
+        "ns": 0,
+        "title": "Eldis",
+        "pageid": 216246,
+        "size": 6260,
+        "wordcount": 623,
+        "snippet": "Ermes Costello, Enrico <span class=\"searchmatch\">Pucci</span> uses Made in Heaven&#039;s ability to accelerate time until the universe reaches a new beginning. <span class=\"searchmatch\">Pucci</span> explains that, once a person",
+        "timestamp": "2026-11-19T05:36:35Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dio Brando",
+        "pageid": 1528,
+        "size": 137174,
+        "wordcount": 25323,
+        "snippet": "kaketaku nakatta no da. Osana-najimi <span class=\"searchmatch\">de</span> tomo ni onaji-ka <span class=\"searchmatch\">de</span> sodatta, omae o andeddo ni shite mo omoshiroku mo nantomo nain <span class=\"searchmatch\">de</span> na... Dakara ano 2-kishi ni shokei",
+        "timestamp": "2026-12-03T02:35:16Z"
+      }
+    ]
+  }
+}

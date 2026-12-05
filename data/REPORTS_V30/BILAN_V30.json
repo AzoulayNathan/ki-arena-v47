@@ -1,0 +1,56 @@
+{
+  "version": "V30",
+  "source_zip_v29_verified": true,
+  "personnages": 3136,
+  "equipements": 1415,
+  "nouveaux_portraits": 16,
+  "equipements_webp_associes": 1415,
+  "fruits_du_demon": 151,
+  "doublons_source_exacte": 60,
+  "doublons_source_plusieurs_identites": 28,
+  "univers": {
+    "BERSERK": {
+      "personnages": 174,
+      "portraits_secours_non_canoniques": 162,
+      "equipements_avec_images": 72
+    },
+    "DB": {
+      "personnages": 388,
+      "herites_non_certifies": 383,
+      "doublons_identite_a_revoir": 1,
+      "nouveaux_portraits": 12,
+      "equipements_avec_images": 156
+    },
+    "HXH": {
+      "personnages": 504,
+      "herites_non_certifies": 503,
+      "doublons_identite_a_revoir": 7,
+      "equipements_avec_images": 204
+    },
+    "JOJO": {
+      "personnages": 209,
+      "herites_non_certifies": 199,
+      "nouveaux_portraits": 2,
+      "doublons_identite_a_revoir": 3,
+      "equipements_avec_images": 84
+    },
+    "NARUTO": {
+      "personnages": 284,
+      "herites_non_certifies": 283,
+      "nouveaux_portraits": 2,
+      "equipements_avec_images": 116
+    },
+    "ONEPIECE": {
+      "personnages": 1577,
+      "herites_non_certifies": 1574,
+      "doublons_identite_a_revoir": 40,
+      "equipements_avec_images": 783
+    }
+  },
+  "limites": [
+    "Tous les fichiers existent, mais certaines illustrations héritées sont hors sujet.",
+    "162 portraits de secours non canoniques et de nombreuses images héritées restent à contrôler.",
+    "La création de 16 portraits distincts ne suffit pas à certifier les milliers d’images.",
+    "Les mécaniques, les statistiques et les règles de combat ne sont pas modifiées."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Jeet",
+        "pageid": 2647,
+        "size": 3368,
+        "wordcount": 483,
+        "snippet": "",
+        "timestamp": "2026-08-16T12:58:36Z"
+      },
+      {
+        "ns": 0,
+        "title": "Jeet/Image Gallery",
+        "pageid": 26803,
+        "size": 2034,
+        "wordcount": 243,
+        "snippet": "",
+        "timestamp": "2023-11-04T11:24:45Z"
+      },
+      {
+        "ns": 0,
+        "title": "Episode 75 (1999)",
+        "pageid": 16062,
+        "size": 8281,
+        "wordcount": 1339,
+        "snippet": "",
+        "timestamp": "2025-12-02T02:44:17Z"
+      }
+    ]
+  }
+}

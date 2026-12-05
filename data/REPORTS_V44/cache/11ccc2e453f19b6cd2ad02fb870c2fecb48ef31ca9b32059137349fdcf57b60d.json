@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Mûri",
+        "pageid": 15131,
+        "size": 7027,
+        "wordcount": 1190,
+        "snippet": "",
+        "timestamp": "2026-11-30T12:46:01Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Z épisode 48",
+        "pageid": 6130,
+        "size": 1726,
+        "wordcount": 251,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:20:59Z"
+      },
+      {
+        "ns": 0,
+        "title": "Dragon Ball Z épisode 53",
+        "pageid": 6135,
+        "size": 3041,
+        "wordcount": 463,
+        "snippet": "",
+        "timestamp": "2026-12-01T18:21:05Z"
+      }
+    ]
+  }
+}

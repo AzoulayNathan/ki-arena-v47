@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Gilet de Protection",
+        "pageid": 8114,
+        "size": 19991,
+        "wordcount": 3380,
+        "snippet": "",
+        "timestamp": "2025-11-09T21:59:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Genma Shiranui",
+        "pageid": 915,
+        "size": 10220,
+        "wordcount": 1577,
+        "snippet": "",
+        "timestamp": "2025-01-16T06:03:26Z"
+      },
+      {
+        "ns": 0,
+        "title": "Tessen Togeito",
+        "pageid": 35356,
+        "size": 2730,
+        "wordcount": 376,
+        "snippet": "",
+        "timestamp": "2024-05-29T15:38:27Z"
+      }
+    ]
+  }
+}

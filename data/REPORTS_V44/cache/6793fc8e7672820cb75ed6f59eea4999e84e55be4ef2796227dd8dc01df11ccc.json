@@ -1,0 +1,25 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "SBS Volume 104",
+        "pageid": 337861,
+        "size": 8212,
+        "wordcount": 1368,
+        "snippet": "",
+        "timestamp": "2026-08-16T23:26:30Z"
+      },
+      {
+        "ns": 0,
+        "title": "Chiyu Chiyu no Mi",
+        "pageid": 259504,
+        "size": 6822,
+        "wordcount": 1070,
+        "snippet": "",
+        "timestamp": "2026-07-02T15:26:15Z"
+      }
+    ]
+  }
+}

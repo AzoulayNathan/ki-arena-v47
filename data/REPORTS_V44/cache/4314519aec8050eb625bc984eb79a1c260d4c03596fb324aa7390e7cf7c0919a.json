@@ -1,0 +1,48 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 10871,
+        "ns": 0,
+        "title": "Tequila Wolf",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-02T22:07:22Z",
+        "lastrevid": 2094193,
+        "length": 5434,
+        "fullurl": "https://onepiece.fandom.com/wiki/Tequila_Wolf",
+        "editurl": "https://onepiece.fandom.com/wiki/Tequila_Wolf?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Tequila_Wolf",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Chief (Tequila Wolf) Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Nico Robin Slave Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Soran Portrait.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tequila Wolf Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Tequila Wolf Ruins.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Unidentified Giant Bridge.png"
+          }
+        ]
+      }
+    ]
+  }
+}

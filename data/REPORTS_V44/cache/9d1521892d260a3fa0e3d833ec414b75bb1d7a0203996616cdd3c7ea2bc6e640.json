@@ -1,0 +1,38 @@
+{
+  "batchcomplete": true,
+  "continue": {
+    "sroffset": 3,
+    "continue": "-||"
+  },
+  "query": {
+    "search": [
+      {
+        "ns": 0,
+        "title": "Wamuu",
+        "pageid": 2595,
+        "size": 21656,
+        "wordcount": 3544,
+        "snippet": "",
+        "timestamp": "2025-01-07T19:53:19Z"
+      },
+      {
+        "ns": 0,
+        "title": "JoJo's Bizarre Adventure : All Star Battle",
+        "pageid": 354,
+        "size": 554944,
+        "wordcount": 83927,
+        "snippet": "",
+        "timestamp": "2023-04-17T09:15:14Z"
+      },
+      {
+        "ns": 0,
+        "title": "Wham, le guerrier ultime",
+        "pageid": 8404,
+        "size": 2910,
+        "wordcount": 452,
+        "snippet": "",
+        "timestamp": "2024-03-03T21:58:24Z"
+      }
+    ]
+  }
+}

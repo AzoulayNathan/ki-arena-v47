@@ -1,0 +1,40 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 58088,
+        "ns": 0,
+        "title": "Splash and Splatter",
+        "contentmodel": "wikitext",
+        "pagelanguage": "en",
+        "pagelanguagehtmlcode": "en",
+        "pagelanguagedir": "ltr",
+        "touched": "2026-12-01T19:09:52Z",
+        "lastrevid": 2113052,
+        "length": 4265,
+        "fullurl": "https://onepiece.fandom.com/wiki/Splash_and_Splatter",
+        "editurl": "https://onepiece.fandom.com/wiki/Splash_and_Splatter?action=edit",
+        "canonicalurl": "https://onepiece.fandom.com/wiki/Splash_and_Splatter",
+        "images": [
+          {
+            "ns": 6,
+            "title": "File:Splash and Splatter Anime Concept Art.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Splash and Splatter Anime Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Splash and Splatter Manga Infobox.png"
+          },
+          {
+            "ns": 6,
+            "title": "File:Splash and Splatter as Nurses.png"
+          }
+        ]
+      }
+    ]
+  }
+}
