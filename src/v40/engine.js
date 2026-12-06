@@ -1,4 +1,7 @@
 import {finishMultiplier,gearMultiplier} from '../v51/editions.js';
+import {DRAFT_BANDS} from '../arena/rules.js';
+import {rankBudget,distributeExact} from '../survival/encounter.js';
+import {seedState} from '../survival/random.js';
 import {APPROVED_ART} from '../v44/approved-art.js';
 import {RECOVERED_ART} from '../v47/recovered-art.js';
 import {tryEvolveUnit} from '../v22/evolutions.js';
@@ -109,14 +112,53 @@ export const take=(r,a)=>a[Math.min(a.length-1,Math.floor(random(r)*a.length))];
 export function shuffle(r,a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(random(r)*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b;}
 export const power=h=>(h.attack||0)+(h.maxHp||0)+(h.speed||0);
 export function unique(r,pool,n){const seen=new Set();return shuffle(r,pool).filter(x=>!seen.has(x.person||x.id)&&seen.add(x.person||x.id)).slice(0,n);}
-export function createRun(worlds,{seed,mode='adventure'}={}){const c=catalog(worlds);const r={schema:40,id:uid(),seed:seed||uid(),seeded:!!seed,draws:0,worlds:c.worlds,phase:'draft',act:0,step:0,lane:null,coins:100,units:[],items:[],dead:[],relics:[],activeRelics:[],history:[],trail:[],draftStep:0,revision:0,mode,difficulty:mode==='challenge'?1.28:mode==='discovery'?.84:1.06,startedAt:Date.now(),catalogVersion:25};r.map=makeMap(r);r.offers=draftOffers(r);return r;}
+export function createRun(worlds,{seed,mode='adventure'}={}){const c=catalog(worlds);const r={schema:40,id:uid(),seed:seed||uid(),seeded:!!seed,draws:0,worlds:c.worlds,phase:'draft',act:0,step:0,lane:null,coins:100,units:[],items:[],dead:[],relics:[],activeRelics:[],history:[],trail:[],draftStep:0,revision:0,mode,difficulty:mode==='challenge'?1.28:mode==='discovery'?.84:1,startedAt:Date.now(),catalogVersion:25};r.map=makeMap(r);r.offers=draftOffers(r);return r;}
+export function initialBounds(band,N){const b=DRAFT_BANDS[band];return {lo:Math.max(1,Math.round(b.lo*N/600)),hi:Math.max(1,Math.min(N,Math.round(b.hi*N/600)))};}
 export function unit(h,finish='black'){const mul=finishMultiplier(finish);return {uid:uid(),cardId:h.id,person:h.person,name:h.name,finish,level:1,wins:0,attack:Math.round(h.attack*mul),maxHp:Math.round(h.maxHp*mul),speed:Math.round(h.speed*mul),hp:Math.round(h.maxHp*mul),weapon:null,armor:null};}
-export function draftOffers(r){const c=catalog(r.worlds),hero=r.draftStep<5;const seen=new Set(r.units.map(u=>u.person));let pool=hero?c.heroes.filter(h=>!seen.has(h.person)&&h.percentile>=.12&&h.percentile<=.34):c.items.filter(g=>g.category==='arme'&&RARITIES.indexOf(g.rarity)<=2&&!r.items.some(i=>i.cardId===g.id));if(pool.length<3)pool=hero?c.heroes.filter(h=>!seen.has(h.person)):c.items.filter(g=>g.category==='arme');return unique(r,pool,3).map((h,i)=>({id:h.id,finish:random(r)<.5?'white':'black',hidden:i===2,token:uid()}));}
+export function draftOffers(r){const c=catalog(r.worlds),hero=r.draftStep<5,seen=new Set(r.units.map(u=>u.person)),used=new Set(),bands=['midA','midB','mystery'];
+if(hero){
+  return bands.map((band,i)=>{
+    const {lo,hi}=initialBounds(band,c.N);
+    let pool=c.heroes.filter(h=>!seen.has(h.person)&&!used.has(h.person)&&h.poolRank>=lo&&h.poolRank<=hi);
+    if(pool.length<1)pool=c.heroes.filter(h=>!seen.has(h.person)&&!used.has(h.person));
+    if(pool.length<1)pool=c.heroes.filter(h=>!seen.has(h.person));
+    const h=take(r,pool);if(h)used.add(h.person);
+    return {id:h.id,finish:random(r)<.5?'white':'black',hidden:i===2,token:uid(),band,bounds:{lo,hi},sourceSize:c.N};
+  });
+}
+let pool=c.items.filter(g=>g.category==='arme'&&RARITIES.indexOf(g.rarity)<=2&&!r.items.some(i=>i.cardId===g.id));
+if(pool.length<3)pool=c.items.filter(g=>g.category==='arme'&&!r.items.some(i=>i.cardId===g.id));
+return unique(r,pool,3).map((h,i)=>({id:h.id,finish:random(r)<.5?'white':'black',hidden:i===2,token:uid()}));}
 export function chooseDraft(r,token){if(r.phase!=='draft')return false;const o=r.offers.find(x=>x.token===token);if(!o)return false;const h=catalog(r.worlds).byId.get(o.id);if(r.draftStep<5)r.units.push(unit(h,o.finish));else r.items.push({uid:uid(),cardId:h.id,finish:o.finish});r.draftStep++;r.revision++;if(r.draftStep===7){r.phase='map';r.originPower=r.units.reduce((n,u)=>n+power(u),0)/5;r.offers=[]}else r.offers=draftOffers(r);return true;}
 export function makeMap(r){const kinds=['normal','normal','event','shop','normal','rest','elite','treasure'];return Array.from({length:10},(_,row)=>Array.from({length:row===0||row===9?1:3},(_,lane)=>({id:r.act+':'+row+':'+(row===0||row===9?1:lane),row,lane:row===0||row===9?1:lane,kind:row===9?'boss':row===0?'normal':row===8?'rest':take(r,kinds),done:false})));}
 export function reachable(r){if(r.phase!=='map')return [];const row=r.map[r.step]||[];if(r.step===0)return row.length?[row.find(n=>n.lane===1)||row[0]]:[];return row.filter(n=>r.lane==null||Math.abs(n.lane-r.lane)<=1||n.row===9);}
 export function enterNode(r,id){const n=reachable(r).find(n=>n.id===id);if(!n)return false;r.node=n;r.lane=n.lane;r.trail.push(id);r.revision++;if(['normal','elite','boss'].includes(n.kind)){r.enemies=encounter(r,n.kind);r.phase='prepare'}else if(n.kind==='shop'){r.phase='shop';r.shopMode=null;r.shopRerollCost=25;r.stock=makeStock(r)}else if(n.kind==='treasure'){r.phase='treasure';r.rewards=treasureOffers(r);r.rewardStage=0}else if(n.kind==='rest')r.phase='rest';else{r.phase='event';r.event=take(r,EVENTS)}return true;}
-export function encounter(r,kind='normal'){const c=catalog(r.worlds),count=kind==='boss'?5:kind==='elite'?4:Math.min(5,3+Math.floor(r.step/4));const centre=Math.min(.93,.18+r.act*.115+r.step*.014+(kind==='elite'?.04:kind==='boss'?.065:0));const eligible=c.heroes.filter(h=>Math.abs(h.percentile-centre)<.13);const pool=eligible.length>=count?eligible:c.heroes;const difficulty=r.difficulty||1;return unique(r,pool,count).map(h=>{const u=unit(h);const k=difficulty*(1+r.act*.045)*(kind==='boss'?.91:kind==='elite'?.88:.81);u.attack=Math.round(u.attack*k);u.maxHp=Math.round(u.maxHp*k);u.hp=u.maxHp;u.speed=Math.round(u.speed*(.9+(r.act*.015)));return u;});}
+export function encounter(r,kind='normal'){
+  const c=catalog(r.worlds),N=c.N,wave=Math.max(1,r.act*10+r.step+1),diff=r.difficulty||1;
+  let B=Math.max(1,Math.round(rankBudget(N,wave,kind)*diff));
+  const minimum=Math.ceil(B/N);
+  let k=Math.max(minimum, kind==='boss'?5:kind==='elite'?4:3);
+  if(wave>=10)k=Math.max(5,k);
+  k=Math.max(1,Math.min(k,B,5));
+  if(B>k*N)B=k*N;
+  const bridge={rng:seedState(String(r.seed)+':enc:'+r.act+':'+r.step+':'+kind+':'+r.draws)};
+  let ranks;
+  try{ranks=distributeExact(bridge,N,B,k);}catch{ranks=Array.from({length:k},(_,i)=>Math.max(1,Math.min(N,Math.round(((i+.5)*B)/k))));}
+  const used=new Set();
+  return ranks.map((rank)=>{
+    let h=c.heroes[rank-1];
+    if(h&&!used.has(h.person)){used.add(h.person);const u=unit(h);u.rank=h.poolRank;return u;}
+    let best=null,bestDist=Infinity;
+    for(const cand of c.heroes){
+      if(used.has(cand.person))continue;
+      const d=Math.abs(cand.poolRank-rank);
+      if(d<bestDist){best=cand;bestDist=d;}
+    }
+    h=best||c.heroes[Math.min(N-1,Math.max(0,rank-1))]||c.heroes[0];
+    used.add(h.person);
+    const u=unit(h);u.rank=h.poolRank;return u;
+  });
+}
 export function equippedCard(r,u){const c=catalog(r.worlds),h=c.byId.get(u.cardId);const gear=[u.weapon,u.armor].map(id=>r.items.find(x=>x.uid===id)).filter(Boolean).map(e=>({...c.byId.get(e.cardId),finish:e.finish}));const boosts=gear.map(g=>{const b=gearBaseBoosts(g);const mul=gearMultiplier(g.finish);return {atk:Math.round(b.atk*mul),hp:Math.round(b.hp*mul),speed:Math.round(b.speed*mul)};});const total=boosts.reduce((a,b)=>({atk:a.atk+b.atk,hp:a.hp+b.hp,speed:a.speed+b.speed}),{atk:0,hp:0,speed:0});const effects=[...h.effects.map(e=>({...e,key:u.uid+':'+e.key})),...gear.flatMap((g,i)=>g.effects.map(e=>({...e,key:u.uid+':g'+i+':'+e.key,strength:(e.strength||1)*finishMultiplier(g.finish)}))),...relicEffects({...r,units:r.units,catalogVersion:25},u)];return {...h,attack:Math.round(u.attack*(1+total.atk/100)),maxHp:Math.round(u.maxHp*(1+total.hp/100)),speed:Math.max(1,Math.round(u.speed*(1+total.speed/100))),effects,gearBoosts:total,gearBoostDetail:boosts};}
 export function startBattle(r){if(r.phase!=='prepare'||!r.units.length)return false;const a=r.units.slice(0,5),c=catalog(r.worlds);r.battle=runArenaBattle(a.map(u=>equippedCard(r,u)),r.enemies.map(u=>({...c.byId.get(u.cardId),...u,id:u.cardId,effects:c.byId.get(u.cardId).effects})),{seed:r.seed+':combat:'+r.act+':'+r.step,maxRounds:30,hpRatiosA:a.map(u=>u.hp/u.maxHp)});r.played=a.map(u=>u.uid);r.phase='combat';r.cursor=0;r.revision++;return true;}
 export function levelUnit(u){u.wins++;const lvl=1+[2,5,9,14].filter(n=>u.wins>=n).length;if(lvl>u.level){const factor=1.1**(lvl-u.level),ratio=u.hp/u.maxHp;for(const k of ['attack','maxHp','speed'])u[k]=Math.round(u[k]*factor);u.hp=Math.max(1,Math.round(u.maxHp*ratio));u.level=lvl;return true}return false;}
@@ -192,9 +234,9 @@ export function validateRun(r){if(!r||r.schema!==40||!Array.isArray(r.worlds)||!
 export function migrateLegacy(old){if(!old||!Array.isArray(old.units)||!old.worlds?.length)throw Error('Ancienne sauvegarde non reconnue.');const r=createRun(old.worlds);const c=catalog(r.worlds);r.units=old.units.filter(u=>c.byId.has(u.cardId)).map(u=>({...unit(c.byId.get(u.cardId),u.finish||'black'),...u,level:Math.max(1,Math.min(5,u.level||1)),hp:Math.min(u.hp,u.maxHp)}));if(!r.units.length)throw Error('Aucun allié compatible dans cette sauvegarde.');r.items=(old.items||[]).filter(g=>c.byId.has(g.cardId));r.coins=Math.max(0,old.coins||0);r.act=Math.max(0,old.act||0);r.step=Math.min(9,old.step||0);r.draftStep=7;r.phase='map';r.map=makeMap(r);r.history=old.history||[];r.originPower=r.units.slice(0,5).reduce((s,u)=>s+power(u),0)/Math.min(5,r.units.length);r.migratedFrom=old.releaseVersion||old.version||'V39';return validateRun(r);}
 export function battleTeams(a,b,seed='ARCADE'){return runArenaBattle(a,b,{seed,maxRounds:30});}
 export function createMini(mode,worlds,seed=uid()){const c=catalog(worlds),m={schema:40,mode,worlds,seed,draws:0,phase:'play',round:0,score:0,lives:3,team:[],enemy:[],budget:100,offers:[],slots:Array(5).fill(null),history:[],selected:[],flipped:[],matched:[],moves:0};if(mode==='pairs'){const p=unique(m,c.heroes,6).map(h=>h.id);m.board=shuffle(m,[...p,...p])}else if(['intruder','relay'].includes(mode))prepareMemory(m);else if(mode==='rank'){m.queue=unique(m,c.heroes,5).map(h=>h.id)}else if(mode==='duel')duelNext(m);else if(mode==='draft')miniDraftOffers(m);else if(mode==='tournament'){m.team=unique(m,c.heroes.filter(h=>h.percentile>.3&&h.percentile<.6),5).map(h=>h.id);m.phase='prepare'}else m.phase='select';return m;}
-export const miniPrice=h=>10+Math.round(h.percentile*18);
-export function miniDraftOffers(m){const c=catalog(m.worlds),persons=new Set(m.team.map(id=>c.byId.get(id).person));const available=c.heroes.filter(h=>!persons.has(h.person)&&miniPrice(h)<=m.budget-(4-m.team.length)*10);m.offers=unique(m,available,3).map(h=>h.id);if(!m.offers.length)throw Error('Budget insuffisant.');}
-export function miniDraftPick(m,id){if(m.mode!=='draft'||m.phase!=='play'||!m.offers.includes(id)||m.team.length>=5)return false;const h=catalog(m.worlds).byId.get(id);m.budget-=miniPrice(h);m.team.push(id);if(m.team.length===5)m.phase='prepare';else miniDraftOffers(m);return true;}
+export const miniPrice=(h,N)=>10+Math.round(((h.poolRank||1)/Math.max(1,N||600))*18);
+export function miniDraftOffers(m){const c=catalog(m.worlds),persons=new Set(m.team.map(id=>c.byId.get(id).person));const available=c.heroes.filter(h=>!persons.has(h.person)&&miniPrice(h,c.N)<=m.budget-(4-m.team.length)*10);m.offers=unique(m,available,3).map(h=>h.id);if(!m.offers.length)throw Error('Budget insuffisant.');}
+export function miniDraftPick(m,id){if(m.mode!=='draft'||m.phase!=='play'||!m.offers.includes(id)||m.team.length>=5)return false;const h=catalog(m.worlds).byId.get(id);m.budget-=miniPrice(h,catalog(m.worlds).N);m.team.push(id);if(m.team.length===5)m.phase='prepare';else miniDraftOffers(m);return true;}
 export function miniBattle(m){const c=catalog(m.worlds);if(m.team.length!==5)return false;const avg=m.team.reduce((n,id)=>n+c.byId.get(id).percentile,0)/5;const pool=c.heroes.filter(h=>Math.abs(h.percentile-(avg+(m.mode==='tournament'?(m.round-1)*.025:0)))<.10);m.enemy=m.customEnemy?.length===5?m.customEnemy:unique(m,pool.length>=5?pool:c.heroes,5).map(h=>h.id);m.battle=battleTeams(m.team.map(id=>c.byId.get(id)),m.enemy.map(id=>c.byId.get(id)),m.seed+':'+m.round);m.phase='combat';m.cursor=0;return true;}
 export function miniFinish(m){if(m.phase!=='combat')return false;const won=m.battle.winner==='A';m.history.push({win:won,rounds:m.battle.rounds});if(won)m.score++;m.phase=m.mode==='tournament'&&won&&m.round<2?'round-win':'result';return true;}
 export function duelNext(m){const c=catalog(m.worlds);m.choices=unique(m,c.heroes,2).map(h=>h.id);m.answer=null;}

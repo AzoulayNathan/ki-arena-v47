@@ -11,6 +11,21 @@
 .cin47.royal48.cinema51.rank-5{--edge51:3%;--top51:2.2%;--end51:94%;--shade51:.65;--title51:#ffd0d6;--font51:Impact,"Arial Black",sans-serif;--title-style51:italic;--weight51:700}
 .cin47.royal48.cinema51.rank-6{--edge51:2.7%;--top51:1.9%;--end51:97%;--shade51:.56;--title51:#ffe3a0;--font51:"Palatino Linotype",Georgia,serif;--title-style51:italic}
 .cin47.royal48.cinema51.rank-7{--edge51:2.2%;--top51:1.3%;--end51:100%;--shade51:.48;--title51:#fff6d8;--font51:"Bodoni MT",Georgia,serif;--weight51:900}
+
+/* All rarities fill the frame like divine (rank-7); art centered */
+.cin47.royal48.cinema51,
+.cin47.royal48.cinema51.rank-2,
+.cin47.royal48.cinema51.rank-3,
+.cin47.royal48.cinema51.rank-4,
+.cin47.royal48.cinema51.rank-5,
+.cin47.royal48.cinema51.rank-6,
+.cin47.royal48.cinema51.rank-7{
+  --edge51:2.2%!important;
+  --top51:1.3%!important;
+  --end51:100%!important;
+  --shade51:.48!important;
+}
+
 .cin47.royal48.cinema51.material-white{--surface51:238,231,216;--ink51:#30261e}
 .cin47.royal48.cinema51.material-gold{--surface51:45,24,7;--edition51:#ffd67a;--ink51:#fff0c8}
 .cin47.royal48.cinema51.material-ultimate{--surface51:46,9,16;--edition51:#ff583f;--ink51:#ffe9cf}
@@ -34,13 +49,13 @@
 .cin47.royal48.cinema51 .cin47-art img{
   position:absolute!important;
   left:50%!important;
-  top:42%!important;
+  top:50%!important;
   width:128%!important;
   height:128%!important;
   max-width:none!important;
   transform:translate(-50%,-50%)!important;
   object-fit:cover!important;
-  object-position:50% 18%!important;
+  object-position:50% 42%!important;
   background:none!important;
   display:block!important;
 }

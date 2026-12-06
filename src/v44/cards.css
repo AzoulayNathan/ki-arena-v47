@@ -679,7 +679,7 @@ button.primary.play-xl.play-alt{
 .draft-offers .v21-face .v21-card-art img,
 .v21-face .v21-card-art img{
   object-fit:cover!important;
-  object-position:50% 18%!important;
+  object-position:50% 42%!important;
 }
 .v21-face.v21-equipment .v21-card-art img.v21-equip-photo{
   object-fit:contain!important;
@@ -799,7 +799,7 @@ button.primary.play-xl.play-alt{
 .pick-reveal .v21-face img,
 .pick-reveal .card img{
   object-fit:cover!important;
-  object-position:50% 18%!important;
+  object-position:50% 42%!important;
   width:100%!important;
   height:100%!important;
 }
@@ -879,12 +879,12 @@ button.primary.play-xl.play-alt{
 .v21-face img.v21-art,
 .v44-card-shell img{
   object-fit:cover!important;
-  object-position:50% 20%!important;
+  object-position:50% 42%!important;
 }
 .draft-offers .v21-art,
 .draft-offers img{
   object-fit:cover!important;
-  object-position:50% 18%!important;
+  object-position:50% 42%!important;
 }
 
 /* uniform card art v2 */
@@ -893,7 +893,7 @@ button.primary.play-xl.play-alt{
 .v44-card-shell img,
 .v21-equip-photo{
   object-fit:cover!important;
-  object-position:50% 18%!important;
+  object-position:50% 42%!important;
   background:#0b1424;
 }
 .v21-face .v21-card-art.missing{
@@ -1086,7 +1086,7 @@ button.primary.play-xl.play-alt{
 }
 .inspect-layout .v21-card-art img{
   object-fit:cover!important;
-  object-position:50% 18%!important;
+  object-position:50% 42%!important;
 }
 
 /* combat impact */

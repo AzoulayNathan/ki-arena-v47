@@ -12,7 +12,7 @@
 .cin47.material-white{--ink:#29252a;--muted:#645d57;--paper:#eee8db;--frame-a:#fffdf6;--frame-b:#b7afa4;--plate:#f7f1e7}
 .cin47.material-gold{--ink:#fff1cf;--muted:#e5c88c;--paper:#2b1d0f;--frame-a:#ffe3a1;--frame-b:#936024;--plate:#382614}
 .cin47-art{position:absolute;inset:var(--frame) var(--frame) auto;height:var(--art-end);background:#22212a;overflow:hidden;border-radius:3%;z-index:0}
-.cin47-art img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.cin47-art img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block}
 .cin47.object .cin47-art img{object-fit:contain;object-position:center;background:radial-gradient(ellipse,#443e48,#18171d)}
 .cin47-missing{display:none;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:8%;color:#e6d9cd;font-size:7cqw;background:#2c262c}
 .cin47-art.art-error .cin47-missing,.cin47-art:not(:has(img)) .cin47-missing{display:flex}

@@ -72,12 +72,12 @@
 
 /* V43 — print-inspired finish, artwork first, 7 distinct foil grades. */
 .card{--frame:1px;--foot:34%;--foil:.02;--glow-size:3px;--r:#b0aaa3;border:var(--frame) solid var(--r);border-radius:11px;background:#171517;box-shadow:0 6px 16px #0007,0 0 var(--glow-size) var(--glow);transition:transform .18s ease,box-shadow .22s ease;filter:none}
-.card.r-common{--foot:35%;--foil:.07;--glow-size:3px;--r:#b9b3ac;--glow:#c9c1b620}
-.card.r-uncommon{--foot:33%;--foil:.13;--glow-size:5px;--r:#7bc5a2;--glow:#7bc5a234}
-.card.r-rare{--foot:31%;--foil:.22;--glow-size:8px;--r:#75b9e8;--glow:#75b9e84b}
-.card.r-super_rare{--foot:29%;--foil:.33;--glow-size:10px;--r:#bca2e7;--glow:#bca2e75a}
-.card.r-epic{--foot:27%;--foil:.43;--glow-size:14px;--r:#e94a56;--glow:#e94a5665;--frame:2px}
-.card.r-legendary{--foot:25%;--foil:.56;--glow-size:18px;--r:#eac67e;--glow:#eac67e72;--frame:2px}
+.card.r-common{--foot:23%;--foil:.07;--glow-size:3px;--r:#b9b3ac;--glow:#c9c1b620}
+.card.r-uncommon{--foot:23%;--foil:.13;--glow-size:5px;--r:#7bc5a2;--glow:#7bc5a234}
+.card.r-rare{--foot:23%;--foil:.22;--glow-size:8px;--r:#75b9e8;--glow:#75b9e84b}
+.card.r-super_rare{--foot:23%;--foil:.33;--glow-size:10px;--r:#bca2e7;--glow:#bca2e75a}
+.card.r-epic{--foot:23%;--foil:.43;--glow-size:14px;--r:#e94a56;--glow:#e94a5665;--frame:2px}
+.card.r-legendary{--foot:23%;--foil:.56;--glow-size:18px;--r:#eac67e;--glow:#eac67e72;--frame:2px}
 .card.r-divine{--foot:23%;--foil:.70;--glow-size:22px;--r:#fff4d9;--glow:#fff4d985;--frame:2px}
 .card.r-common,.card.r-uncommon,.card.r-rare,.card.r-super_rare,.card.r-epic,.card.r-legendary,.card.r-divine{box-shadow:0 6px 16px #0008,0 0 var(--glow-size) var(--glow),inset 0 0 0 1px #ffffff18}
 .card.f-black{background:#151315;color:#f6f0e7}.card.f-white{background:#eee9df;color:#1c191a}.card.f-gold{background:#1b1710;color:#ffefcf}
@@ -110,4 +110,7 @@
 @media(prefers-reduced-motion:reduce){.card .card-foil{animation:none!important}.card:hover{transform:none}}.reduced .card .card-foil{animation:none!important}.reduced .card:hover{transform:none}
 /* v44-draft-frame — large well-framed draft offers (hooks for cards.css) */
 .draft-offers .card{width:100%;aspect-ratio:2/3}
-.draft-offers .card-picture img{object-fit:cover;object-position:50% 18%}
+.draft-offers .card-picture img{object-fit:cover;object-position:50% 42%}
+
+.setup-diff{display:flex;flex-direction:column;gap:6px;margin:14px 0 18px;font:600 12px/1.2 system-ui;letter-spacing:.04em;text-transform:uppercase;color:#c9d2e4}
+.setup-diff select{appearance:none;border:1px solid #ffffff22;background:#121826;color:#f2f5ff;border-radius:10px;padding:10px 12px;font:600 14px/1.2 system-ui;text-transform:none;letter-spacing:0}
