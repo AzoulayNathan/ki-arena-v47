@@ -1,0 +1,19 @@
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const worldColors={DB:'#66baff',ONEPIECE:'#b98aff',NARUTO:'#ffd16a',HXH:'#dc8dff',JOJO:'#ff526a',BERSERK:'#a6a4ff'};
+export function packColor(w){return worldColors[w]||'#e8c382'}
+export function packArt(slug){return `assets/v51/packs/${slug}.webp`}
+export function launchPack({world,label,slug,count=1,motion=true,cue=()=>{},done=()=>{},rank=0}){
+ const stage=document.createElement('div');stage.className='pack51-stage';stage.style.setProperty('--pc',packColor(world));stage.setAttribute('role','dialog');stage.setAttribute('aria-modal','true');stage.setAttribute('aria-label','Ouverture du booster');
+ const art=packArt(slug);
+ stage.innerHTML=`<div class="p51-backdrop"></div><div class="p51-stars"></div><div class="p51-head"><span>KI ARENA</span><button type="button" class="p51-quiet" data-skip>Passer ↠</button></div><div class="p51-center"><div class="p51-orbit"></div><div class="p51-orbit o2"></div><div class="p51-pedestal"></div><div class="p51-cutarea"><div class="p51-half upper"><img src="${esc(art)}" alt=""></div><div class="p51-half lower"><img src="${esc(art)}" alt=""></div><div class="p51-seam"><span></span></div><div class="p51-cardburst">${Array.from({length:5},(_,i)=>`<i style="--i:${i}"><span>KI</span></i>`).join('')}</div></div><div class="p51-flash"></div></div><div class="p51-bottom"><h2>${esc(label)}</h2><p data-hint>${count>1?`${count} boosters · `:''}Glisse sur le sceau pour couper le pack</p><button class="p51-action" data-cut>✦ Couper le sceau</button></div>`;
+ document.body.append(stage);
+ let state='sealed',timer=null,first=null;
+ const bodyOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+ const prior=document.activeElement;
+ const finish=(skip=false)=>{if(state==='done')return;state='done';clearTimeout(timer);document.removeEventListener('keydown',key);stage.remove();document.body.style.overflow=bodyOverflow;done(skip);if(prior?.isConnected)prior.focus({preventScroll:true});};
+ const cut=()=>{if(state!=='sealed')return;state='cut';stage.classList.add('is-cut');stage.querySelector('[data-cut]').disabled=true;stage.querySelector('[data-hint]').textContent='Révélation…';cue('pack');cue('slash');timer=setTimeout(()=>{if(state!=='cut')return;cue('reveal'+rank);finish(false)},motion?1450:30);};
+ const key=e=>{if(e.key==='Escape'){e.preventDefault();finish(true)}else if(e.key==='Tab'){const all=[...stage.querySelectorAll('button:not(:disabled)')];if(all.length===1){e.preventDefault();all[0].focus()}else if(e.shiftKey&&document.activeElement===all[0]){e.preventDefault();all.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===all.at(-1)){e.preventDefault();all[0].focus()}}};
+ document.addEventListener('keydown',key);stage.querySelector('[data-skip]').onclick=()=>finish(true);stage.querySelector('[data-cut]').onclick=cut;
+ const zone=stage.querySelector('.p51-cutarea');zone.addEventListener('pointerdown',e=>{if(state!=='sealed')return;first={x:e.clientX,y:e.clientY,id:e.pointerId};zone.setPointerCapture?.(e.pointerId)});zone.addEventListener('pointermove',e=>{if(!first||state!=='sealed'||e.pointerId!==first.id)return;const d=Math.abs(e.clientX-first.x);const pct=Math.min(100,d/(zone.clientWidth*.53)*100);zone.style.setProperty('--cut',pct+'%');if(pct>=100&&Math.abs(e.clientY-first.y)<zone.clientHeight*.65){first=null;cut()}});zone.addEventListener('pointerup',()=>{first=null;if(state==='sealed')zone.style.setProperty('--cut','0%')});zone.addEventListener('pointercancel',()=>{first=null;if(state==='sealed')zone.style.setProperty('--cut','0%')});
+ if(!motion)stage.classList.add('no-motion');cue('reward');stage.querySelector('[data-cut]').focus();return {finish,cut,get state(){return state}};
+}

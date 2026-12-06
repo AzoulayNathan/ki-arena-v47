@@ -17,7 +17,8 @@ export function cardMarkup21(h,{seed='ARENA',skin,edition,equipment=false,legacy
  const candidates=equipment?[]:cardArtFallbackChain(h,{seed,raw:true,preferSpecial:false});
  const portraitCandidates=[...new Set([candidate,...candidates].filter(Boolean))];
  // Gear: scraped illustration first (assets/equipment/…). Pictogram only if no image. No notes / spell line on face.
- const exactEq=equipment?(h.category==='relique'||h._relic?(h.asset||''):equipmentArtUrl(h)):'';
+ const forced=equipment&&h.portrait&&!/v44\/original|missing-object|v22\/equipment\//i.test(String(h.portrait))?h.portrait:'';
+ const exactEq=equipment?(forced||(h.category==='relique'||h._relic?(h.asset||''):equipmentArtUrl(h))):'';
  const art=equipment
   ?(exactEq||asset(h.asset&&(h.category==='relique'||h._relic)?h.asset:equipmentIcon(h)))
   :(portraitCandidates[0]||'');

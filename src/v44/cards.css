@@ -1317,8 +1317,39 @@ button.primary.play-xl.play-alt{
 .treasure-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media(max-width:720px){.treasure-options{grid-template-columns:1fr}.shop-sell-item{width:100%}}
 .design-gallery .atelier-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.design-tile .v44-card-shell,.design-tile .cin47{width:100%!important;max-width:200px;margin:0 auto;aspect-ratio:2/3;height:auto!important;min-height:180px;position:relative}
-.design-tile .cin47{position:absolute!important;inset:0!important;height:100%!important}
+.design-tile .v44-card-shell{
+  width:100%!important;
+  max-width:200px;
+  margin:0 auto;
+  aspect-ratio:2/3;
+  height:auto!important;
+  min-height:180px;
+  position:relative;
+  background:transparent;
+  filter:none!important;
+  opacity:1!important;
+}
+.design-tile .v44-card-shell .cin47{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  max-width:none!important;
+  height:100%!important;
+  min-height:0!important;
+}
+.design-tile .v21-face,
+.design-tile .arcade-shell .v21-face{
+  width:100%!important;
+  max-width:200px;
+  margin:0 auto;
+  aspect-ratio:2/3!important;
+  height:auto!important;
+  display:block!important;
+  filter:none!important;
+  opacity:1!important;
+}
+.design-tile .arcade-shell{background:transparent}
+.design-gallery .atelier-fx-note{margin:-6px 0 12px;opacity:.78;font-size:13px}
 
 /* Combat / précombat : faces cinéma (cin47) — plus de .v21-face */
 .fighter .v44-card-shell,
