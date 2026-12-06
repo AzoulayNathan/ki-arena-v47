@@ -1,6 +1,5 @@
-/* Auto-scraped gear art — Fandom/Bing, no Freepik/ORIGINAL stubs. */
+/* Auto-scraped gear art — queries always use object name + universe. */
 export const GEAR_ART_OVERRIDES = {
-  "v25:ONEPIECE:114": "assets/v51/gear/v25_ONEPIECE_114.webp",
   "BERSERK:berserk-arme-arbalete-a-repetition": "assets/v51/gear/BERSERK_berserk-arme-arbalete-a-repetition.webp",
   "BERSERK:berserk-arme-baton-dazan": "assets/v51/gear/BERSERK_berserk-arme-baton-dazan.webp",
   "BERSERK:berserk-arme-chakrams-de-silat": "assets/v51/gear/BERSERK_berserk-arme-chakrams-de-silat.webp",
@@ -72,6 +71,7 @@ export const GEAR_ART_OVERRIDES = {
   "BERSERK:berserk-outil-pierre-de-rappel": "assets/v51/gear/BERSERK_berserk-outil-pierre-de-rappel.webp",
   "BERSERK:berserk-outil-pompe-lance-flammes-de-rickert": "assets/v51/gear/BERSERK_berserk-outil-pompe-lance-flammes-de-rickert.webp",
   "BERSERK:berserk-outil-sifflet-de-lavant-garde": "assets/v51/gear/BERSERK_berserk-outil-sifflet-de-lavant-garde.webp",
+  "BERSERK:berserk-outil-trousse-du-forgeron-itinerant": "assets/v51/gear/BERSERK_berserk-outil-trousse-du-forgeron-itinerant.webp",
   "DB:db-arme-arbalete-de-la-planete-vegeta": "assets/v51/gear/DB_db-arme-arbalete-de-la-planete-vegeta.webp",
   "DB:db-arme-arbalete-de-mai-item": "assets/v51/gear/DB_db-arme-arbalete-de-mai-item.webp",
   "DB:db-arme-arme-energetique-de-jaco-item": "assets/v51/gear/DB_db-arme-arme-energetique-de-jaco-item.webp",
@@ -1095,6 +1095,7 @@ export const GEAR_ART_OVERRIDES = {
   "ONEPIECE:onepiece-editorial-armure-cuirasse-du-rempart": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-cuirasse-du-rempart.webp",
   "ONEPIECE:onepiece-editorial-armure-cuirasse-du-souffle": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-cuirasse-du-souffle.webp",
   "ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-percee": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-epaulieres-de-la-percee.webp",
+  "ONEPIECE:onepiece-editorial-armure-epaulieres-de-la-riposte": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-epaulieres-de-la-riposte.webp",
   "ONEPIECE:onepiece-editorial-armure-epaulieres-de-lelan": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-epaulieres-de-lelan.webp",
   "ONEPIECE:onepiece-editorial-armure-epaulieres-du-relais": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-epaulieres-du-relais.webp",
   "ONEPIECE:onepiece-editorial-armure-epaulieres-du-rempart": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-epaulieres-du-rempart.webp",
@@ -1113,6 +1114,7 @@ export const GEAR_ART_OVERRIDES = {
   "ONEPIECE:onepiece-editorial-armure-garde-du-souffle": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-garde-du-souffle.webp",
   "ONEPIECE:onepiece-editorial-armure-jambieres-de-la-riposte": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-jambieres-de-la-riposte.webp",
   "ONEPIECE:onepiece-editorial-armure-jambieres-de-lelan": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-jambieres-de-lelan.webp",
+  "ONEPIECE:onepiece-editorial-armure-jambieres-du-relais": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-jambieres-du-relais.webp",
   "ONEPIECE:onepiece-editorial-armure-jambieres-du-rempart": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-jambieres-du-rempart.webp",
   "ONEPIECE:onepiece-editorial-armure-jambieres-du-souffle": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-jambieres-du-souffle.webp",
   "ONEPIECE:onepiece-editorial-armure-manteau-de-la-percee": "assets/v51/gear/ONEPIECE_onepiece-editorial-armure-manteau-de-la-percee.webp",
@@ -1148,6 +1150,7 @@ export const GEAR_ART_OVERRIDES = {
   "ONEPIECE:onepiece-editorial-consommable-bandage-de-lelan": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-bandage-de-lelan.webp",
   "ONEPIECE:onepiece-editorial-consommable-bandage-du-relais": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-bandage-du-relais.webp",
   "ONEPIECE:onepiece-editorial-consommable-bandage-du-rempart": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-bandage-du-rempart.webp",
+  "ONEPIECE:onepiece-editorial-consommable-bandage-du-souffle": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-bandage-du-souffle.webp",
   "ONEPIECE:onepiece-editorial-consommable-baume-de-la-percee": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-baume-de-la-percee.webp",
   "ONEPIECE:onepiece-editorial-consommable-baume-de-la-riposte": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-baume-de-la-riposte.webp",
   "ONEPIECE:onepiece-editorial-consommable-baume-de-lelan": "assets/v51/gear/ONEPIECE_onepiece-editorial-consommable-baume-de-lelan.webp",
@@ -1583,6 +1586,7 @@ export const GEAR_ART_OVERRIDES = {
   "v25:ONEPIECE:111": "assets/v51/gear/v25_ONEPIECE_111.webp",
   "v25:ONEPIECE:112": "assets/v51/gear/v25_ONEPIECE_112.webp",
   "v25:ONEPIECE:113": "assets/v51/gear/v25_ONEPIECE_113.webp",
+  "v25:ONEPIECE:114": "assets/v51/gear/v25_ONEPIECE_114.webp",
   "v25:ONEPIECE:115": "assets/v51/gear/v25_ONEPIECE_115.webp",
   "v25:ONEPIECE:116": "assets/v51/gear/v25_ONEPIECE_116.webp",
   "v25:ONEPIECE:117": "assets/v51/gear/v25_ONEPIECE_117.webp",
