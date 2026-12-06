@@ -1,5 +1,5 @@
 import {finishMultiplier,gearMultiplier} from '../v51/editions.js';
-import {DRAFT_BANDS} from '../arena/rules.js';
+import {DRAFT_BANDS,virtualToLocalRank} from '../arena/rules.js';
 import {rankBudget,distributeExact} from '../survival/encounter.js';
 import {seedState} from '../survival/random.js';
 import {APPROVED_ART} from '../v44/approved-art.js';
@@ -113,7 +113,7 @@ export function shuffle(r,a){const b=[...a];for(let i=b.length-1;i>0;i--){const 
 export const power=h=>(h.attack||0)+(h.maxHp||0)+(h.speed||0);
 export function unique(r,pool,n){const seen=new Set();return shuffle(r,pool).filter(x=>!seen.has(x.person||x.id)&&seen.add(x.person||x.id)).slice(0,n);}
 export function createRun(worlds,{seed,mode='adventure'}={}){const c=catalog(worlds);const r={schema:40,id:uid(),seed:seed||uid(),seeded:!!seed,draws:0,worlds:c.worlds,phase:'draft',act:0,step:0,lane:null,coins:100,units:[],items:[],dead:[],relics:[],activeRelics:[],history:[],trail:[],draftStep:0,revision:0,mode,difficulty:mode==='challenge'?1.28:mode==='discovery'?.84:1,startedAt:Date.now(),catalogVersion:25};r.map=makeMap(r);r.offers=draftOffers(r);return r;}
-export function initialBounds(band,N){const b=DRAFT_BANDS[band];return {lo:Math.max(1,Math.round(b.lo*N/600)),hi:Math.max(1,Math.min(N,Math.round(b.hi*N/600)))};}
+export function initialBounds(band,N){const b=DRAFT_BANDS[band];return {lo:virtualToLocalRank(b.lo,N),hi:Math.min(N,virtualToLocalRank(b.hi,N))};}
 export function unit(h,finish='black'){const mul=finishMultiplier(finish);return {uid:uid(),cardId:h.id,person:h.person,name:h.name,finish,level:1,wins:0,attack:Math.round(h.attack*mul),maxHp:Math.round(h.maxHp*mul),speed:Math.round(h.speed*mul),hp:Math.round(h.maxHp*mul),weapon:null,armor:null};}
 export function draftOffers(r){const c=catalog(r.worlds),hero=r.draftStep<5,seen=new Set(r.units.map(u=>u.person)),used=new Set(),bands=['midA','midB','mystery'];
 if(hero){
