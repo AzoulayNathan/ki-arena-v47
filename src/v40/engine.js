@@ -1,6 +1,6 @@
 import {finishMultiplier,gearMultiplier} from '../v51/editions.js';
-import {DRAFT_BANDS,virtualToLocalRank} from '../arena/rules.js';
-import {rankBudget,distributeExact} from '../survival/encounter.js';
+import {DRAFT_BANDS} from '../arena/rules.js';
+import {distributeExact} from '../survival/encounter.js';
 import {seedState} from '../survival/random.js';
 import {APPROVED_ART} from '../v44/approved-art.js';
 import {RECOVERED_ART} from '../v47/recovered-art.js';
@@ -113,7 +113,7 @@ export function shuffle(r,a){const b=[...a];for(let i=b.length-1;i>0;i--){const 
 export const power=h=>(h.attack||0)+(h.maxHp||0)+(h.speed||0);
 export function unique(r,pool,n){const seen=new Set();return shuffle(r,pool).filter(x=>!seen.has(x.person||x.id)&&seen.add(x.person||x.id)).slice(0,n);}
 export function createRun(worlds,{seed,mode='adventure'}={}){const c=catalog(worlds);const r={schema:40,id:uid(),seed:seed||uid(),seeded:!!seed,draws:0,worlds:c.worlds,phase:'draft',act:0,step:0,lane:null,coins:100,units:[],items:[],dead:[],relics:[],activeRelics:[],history:[],trail:[],draftStep:0,revision:0,mode,difficulty:mode==='challenge'?1.28:mode==='discovery'?.84:1,startedAt:Date.now(),catalogVersion:25};r.map=makeMap(r);r.offers=draftOffers(r);return r;}
-export function initialBounds(band,N){const b=DRAFT_BANDS[band];return {lo:virtualToLocalRank(b.lo,N),hi:Math.min(N,virtualToLocalRank(b.hi,N))};}
+export function initialBounds(band,N){const b=DRAFT_BANDS[band];return {lo:Math.max(1,Math.round((b.lo||1)*N/600)),hi:Math.max(1,Math.min(N,Math.round(b.hi*N/600)))};}
 export function unit(h,finish='black'){const mul=finishMultiplier(finish);return {uid:uid(),cardId:h.id,person:h.person,name:h.name,finish,level:1,wins:0,attack:Math.round(h.attack*mul),maxHp:Math.round(h.maxHp*mul),speed:Math.round(h.speed*mul),hp:Math.round(h.maxHp*mul),weapon:null,armor:null};}
 export function draftOffers(r){const c=catalog(r.worlds),hero=r.draftStep<5,seen=new Set(r.units.map(u=>u.person)),used=new Set(),bands=['midA','midB','mystery'];
 if(hero){
@@ -134,8 +134,10 @@ export function makeMap(r){const kinds=['normal','normal','event','shop','normal
 export function reachable(r){if(r.phase!=='map')return [];const row=r.map[r.step]||[];if(r.step===0)return row.length?[row.find(n=>n.lane===1)||row[0]]:[];return row.filter(n=>r.lane==null||Math.abs(n.lane-r.lane)<=1||n.row===9);}
 export function enterNode(r,id){const n=reachable(r).find(n=>n.id===id);if(!n)return false;r.node=n;r.lane=n.lane;r.trail.push(id);r.revision++;if(['normal','elite','boss'].includes(n.kind)){r.enemies=encounter(r,n.kind);r.phase='prepare'}else if(n.kind==='shop'){r.phase='shop';r.shopMode=null;r.shopRerollCost=25;r.stock=makeStock(r)}else if(n.kind==='treasure'){r.phase='treasure';r.rewards=treasureOffers(r);r.rewardStage=0}else if(n.kind==='rest')r.phase='rest';else{r.phase='event';r.event=take(r,EVENTS)}return true;}
 export function encounter(r,kind='normal'){
+  /* Pool ÷ 10 waves, évolutif : B = round((N/10)*(vague + cran)); cran elite=+1, boss=+2 */
   const c=catalog(r.worlds),N=c.N,wave=Math.max(1,r.act*10+r.step+1),diff=r.difficulty||1;
-  let B=Math.max(1,Math.round(rankBudget(N,wave,kind)*diff));
+  const cran=({normal:0,elite:1,boss:2}[kind]||0);
+  let B=Math.max(1,Math.round((N/10)*(wave+cran)*diff));
   const minimum=Math.ceil(B/N);
   let k=Math.max(minimum, kind==='boss'?5:kind==='elite'?4:3);
   if(wave>=10)k=Math.max(5,k);
