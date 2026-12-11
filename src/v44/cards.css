@@ -1381,3 +1381,10 @@ button.primary.play-xl.play-alt{
 .shop-reroll-box{margin:18px 0;padding:16px 18px}
 .shop-reroll-box h3{margin:0 0 6px;font-size:16px}
 .shop-reroll-box .subtle{margin:0 0 12px}
+
+/* Compact combat preview + draft */
+.v44-card-shell.compact{max-width:140px}
+.pre-team .v44-card-shell.compact{max-width:108px!important}
+.battle-team .v44-card-shell.compact{max-width:112px!important}
+.draft-offers .v44-card-shell.compact{max-width:150px!important}
+@media(max-width:700px){.pre-team .v44-card-shell.compact{max-width:78px!important}.battle-team .v44-card-shell.compact{max-width:86px!important}}
